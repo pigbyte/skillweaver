@@ -1,0 +1,1308 @@
+{
+ "cell": {
+  "config": "C3_eta056_tm050",
+  "scenario": "clawhub_s4",
+  "edges": 58,
+  "raw_cycles": 547,
+  "kept_cycles": 121,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.3
+ },
+ "records": [
+  {
+   "cycle_id": "C3_eta056_tm050-clawhub_s4-0",
+   "config": "C3_eta056_tm050",
+   "scenario": "clawhub_s4",
+   "hop": 4,
+   "skills": [
+    "apollo-sales",
+    "freshdesk-support",
+    "hubspot-ops",
+    "salesforce-dx"
+   ],
+   "steps": [
+    {
+     "action": "skill_salesforce-dx_ce68cf07_action_0",
+     "skill": "salesforce-dx",
+     "desc": "Query Salesforce data and manage sales pipelines using the `sf` CLI. Use for SOQL queries (simple to complex), opportunity pipeline analysis, forecast reporting, data exports, schema exploration, and ",
+     "inputs": [
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "target_org",
+       "type": ""
+      },
+      {
+       "name": "result_format",
+       "type": ""
+      },
+      {
+       "name": "bulk",
+       "type": ""
+      },
+      {
+       "name": "wait_time",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "query_results",
+       "type": ""
+      },
+      {
+       "name": "csv_export",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_hubspot-ops_7e52ec9d_action_0",
+     "skill": "hubspot-ops",
+     "desc": "HubSpot CRM API integration with managed OAuth. Manage contacts, companies, deals, pipelines, tickets, products, line items, marketing emails, and workflows. Use this skill when users want to work wit",
+     "inputs": [
+      {
+       "name": "limit",
+       "type": ""
+      },
+      {
+       "name": "query",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "contacts",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_freshdesk-support_6f03affb_action_0",
+     "skill": "freshdesk-support",
+     "desc": "Manage Freshdesk tickets, notes, watchers, conversations, and support workflows via the Freshdesk API. Use this skill when users want to search and inspect tickets, add notes and replies, manage ticke",
+     "inputs": [
+      {
+       "name": "ticket_id",
+       "type": ""
+      },
+      {
+       "name": "params",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "tickets",
+       "type": ""
+      },
+      {
+       "name": "ticket_details",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_apollo-sales_55afff68_action_0",
+     "skill": "apollo-sales",
+     "desc": "Search prospects, accounts, contacts, and outreach data in Apollo.io via the Apollo API. Use this skill when users want to find leads, enrich company and contact data, manage sales sequences, or updat",
+     "inputs": [
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "person_titles",
+       "type": ""
+      },
+      {
+       "name": "email",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "search_results",
+       "type": ""
+      },
+      {
+       "name": "enriched_data",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "C3_eta056_tm050-clawhub_s4-1",
+   "config": "C3_eta056_tm050",
+   "scenario": "clawhub_s4",
+   "hop": 3,
+   "skills": [
+    "attio",
+    "freshdesk-support",
+    "hubspot-ops"
+   ],
+   "steps": [
+    {
+     "action": "skill_freshdesk-support_6f03affb_action_0",
+     "skill": "freshdesk-support",
+     "desc": "Manage Freshdesk tickets, notes, watchers, conversations, and support workflows via the Freshdesk API. Use this skill when users want to search and inspect tickets, add notes and replies, manage ticke",
+     "inputs": [
+      {
+       "name": "ticket_id",
+       "type": ""
+      },
+      {
+       "name": "params",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "tickets",
+       "type": ""
+      },
+      {
+       "name": "ticket_details",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_attio_81166887_action_0",
+     "skill": "attio",
+     "desc": "Attio CRM integration for managing companies, people, deals, notes, tasks, and custom objects. Use when working with Attio CRM data, searching contacts, managing sales pipelines, adding notes to recor",
+     "inputs": [
+      {
+       "name": "ATTIO_API_KEY",
+       "type": ""
+      },
+      {
+       "name": "object",
+       "type": ""
+      },
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "id",
+       "type": ""
+      },
+      {
+       "name": "json",
+       "type": ""
+      },
+      {
+       "name": "list_slug",
+       "type": ""
+      },
+      {
+       "name": "record_id",
+       "type": ""
+      },
+      {
+       "name": "title",
+       "type": ""
+      },
+      {
+       "name": "content",
+       "type": ""
+      },
+      {
+       "name": "deadline",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "records",
+       "type": ""
+      },
+      {
+       "name": "note",
+       "type": ""
+      },
+      {
+       "name": "task",
+       "type": ""
+      },
+      {
+       "name": "pipeline_entries",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_hubspot-ops_7e52ec9d_action_0",
+     "skill": "hubspot-ops",
+     "desc": "HubSpot CRM API integration with managed OAuth. Manage contacts, companies, deals, pipelines, tickets, products, line items, marketing emails, and workflows. Use this skill when users want to work wit",
+     "inputs": [
+      {
+       "name": "limit",
+       "type": ""
+      },
+      {
+       "name": "query",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "contacts",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "C3_eta056_tm050-clawhub_s4-2",
+   "config": "C3_eta056_tm050",
+   "scenario": "clawhub_s4",
+   "hop": 4,
+   "skills": [
+    "CRM Manager",
+    "attio",
+    "freshdesk-support",
+    "gong"
+   ],
+   "steps": [
+    {
+     "action": "skill_gong_dc83b4aa_action_0",
+     "skill": "gong",
+     "desc": "Gong API for searching calls, transcripts, and conversation intelligence. Use when working with Gong call recordings, sales conversations, transcripts, meeting data, or conversation analytics. Support",
+     "inputs": [
+      {
+       "name": "GONG_CREDS",
+       "type": ""
+      },
+      {
+       "name": "call_id",
+       "type": ""
+      },
+      {
+       "name": "days",
+       "type": ""
+      },
+      {
+       "name": "max_pages",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "call_metadata",
+       "type": ""
+      },
+      {
+       "name": "users_list",
+       "type": ""
+      },
+      {
+       "name": "calls_list",
+       "type": ""
+      },
+      {
+       "name": "transcript_excerpt",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_freshdesk-support_6f03affb_action_0",
+     "skill": "freshdesk-support",
+     "desc": "Manage Freshdesk tickets, notes, watchers, conversations, and support workflows via the Freshdesk API. Use this skill when users want to search and inspect tickets, add notes and replies, manage ticke",
+     "inputs": [
+      {
+       "name": "ticket_id",
+       "type": ""
+      },
+      {
+       "name": "params",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "tickets",
+       "type": ""
+      },
+      {
+       "name": "ticket_details",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_attio_81166887_action_0",
+     "skill": "attio",
+     "desc": "Attio CRM integration for managing companies, people, deals, notes, tasks, and custom objects. Use when working with Attio CRM data, searching contacts, managing sales pipelines, adding notes to recor",
+     "inputs": [
+      {
+       "name": "ATTIO_API_KEY",
+       "type": ""
+      },
+      {
+       "name": "object",
+       "type": ""
+      },
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "id",
+       "type": ""
+      },
+      {
+       "name": "json",
+       "type": ""
+      },
+      {
+       "name": "list_slug",
+       "type": ""
+      },
+      {
+       "name": "record_id",
+       "type": ""
+      },
+      {
+       "name": "title",
+       "type": ""
+      },
+      {
+       "name": "content",
+       "type": ""
+      },
+      {
+       "name": "deadline",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "records",
+       "type": ""
+      },
+      {
+       "name": "note",
+       "type": ""
+      },
+      {
+       "name": "task",
+       "type": ""
+      },
+      {
+       "name": "pipeline_entries",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_CRM Manager_11375f85_action_0",
+     "skill": "CRM Manager",
+     "desc": "Manages a local CSV-based CRM with pipeline tracking",
+     "inputs": [
+      {
+       "name": "crm_file",
+       "type": ""
+      },
+      {
+       "name": "name",
+       "type": ""
+      },
+      {
+       "name": "company",
+       "type": ""
+      },
+      {
+       "name": "email",
+       "type": ""
+      },
+      {
+       "name": "phone",
+       "type": ""
+      },
+      {
+       "name": "stage",
+       "type": ""
+      },
+      {
+       "name": "deal_value",
+       "type": ""
+      },
+      {
+       "name": "source",
+       "type": ""
+      },
+      {
+       "name": "last_contact",
+       "type": ""
+      },
+      {
+       "name": "next_action",
+       "type": ""
+      },
+      {
+       "name": "next_action_date",
+       "type": ""
+      },
+      {
+       "name": "notes",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "crm_file",
+       "type": ""
+      },
+      {
+       "name": "pipeline_summary",
+       "type": ""
+      },
+      {
+       "name": "follow_up_reminders",
+       "type": ""
+      },
+      {
+       "name": "search_results",
+       "type": ""
+      },
+      {
+       "name": "pipeline_display",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "C3_eta056_tm050-clawhub_s4-3",
+   "config": "C3_eta056_tm050",
+   "scenario": "clawhub_s4",
+   "hop": 4,
+   "skills": [
+    "apollo-sales",
+    "attio",
+    "hubspot-ops",
+    "salesforce-dx"
+   ],
+   "steps": [
+    {
+     "action": "skill_salesforce-dx_ce68cf07_action_0",
+     "skill": "salesforce-dx",
+     "desc": "Query Salesforce data and manage sales pipelines using the `sf` CLI. Use for SOQL queries (simple to complex), opportunity pipeline analysis, forecast reporting, data exports, schema exploration, and ",
+     "inputs": [
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "target_org",
+       "type": ""
+      },
+      {
+       "name": "result_format",
+       "type": ""
+      },
+      {
+       "name": "bulk",
+       "type": ""
+      },
+      {
+       "name": "wait_time",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "query_results",
+       "type": ""
+      },
+      {
+       "name": "csv_export",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_apollo-sales_55afff68_action_0",
+     "skill": "apollo-sales",
+     "desc": "Search prospects, accounts, contacts, and outreach data in Apollo.io via the Apollo API. Use this skill when users want to find leads, enrich company and contact data, manage sales sequences, or updat",
+     "inputs": [
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "person_titles",
+       "type": ""
+      },
+      {
+       "name": "email",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "search_results",
+       "type": ""
+      },
+      {
+       "name": "enriched_data",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_attio_81166887_action_0",
+     "skill": "attio",
+     "desc": "Attio CRM integration for managing companies, people, deals, notes, tasks, and custom objects. Use when working with Attio CRM data, searching contacts, managing sales pipelines, adding notes to recor",
+     "inputs": [
+      {
+       "name": "ATTIO_API_KEY",
+       "type": ""
+      },
+      {
+       "name": "object",
+       "type": ""
+      },
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "id",
+       "type": ""
+      },
+      {
+       "name": "json",
+       "type": ""
+      },
+      {
+       "name": "list_slug",
+       "type": ""
+      },
+      {
+       "name": "record_id",
+       "type": ""
+      },
+      {
+       "name": "title",
+       "type": ""
+      },
+      {
+       "name": "content",
+       "type": ""
+      },
+      {
+       "name": "deadline",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "records",
+       "type": ""
+      },
+      {
+       "name": "note",
+       "type": ""
+      },
+      {
+       "name": "task",
+       "type": ""
+      },
+      {
+       "name": "pipeline_entries",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_hubspot-ops_7e52ec9d_action_0",
+     "skill": "hubspot-ops",
+     "desc": "HubSpot CRM API integration with managed OAuth. Manage contacts, companies, deals, pipelines, tickets, products, line items, marketing emails, and workflows. Use this skill when users want to work wit",
+     "inputs": [
+      {
+       "name": "limit",
+       "type": ""
+      },
+      {
+       "name": "query",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "contacts",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "C3_eta056_tm050-clawhub_s4-4",
+   "config": "C3_eta056_tm050",
+   "scenario": "clawhub_s4",
+   "hop": 4,
+   "skills": [
+    "Sales Pipeline Tracker",
+    "apollo-sales",
+    "attio",
+    "hubspot-ops"
+   ],
+   "steps": [
+    {
+     "action": "skill_Sales Pipeline Tracker_bb208e11_action_0",
+     "skill": "Sales Pipeline Tracker",
+     "desc": "Track deals through every stage from lead to close. Manage pipeline stages, update deal status, forecast revenue, and identify bottlenecks in your sales process.",
+     "inputs": [
+      {
+       "name": "deal_name",
+       "type": ""
+      },
+      {
+       "name": "company",
+       "type": ""
+      },
+      {
+       "name": "contact",
+       "type": ""
+      },
+      {
+       "name": "estimated_value",
+       "type": ""
+      },
+      {
+       "name": "current_stage",
+       "type": ""
+      },
+      {
+       "name": "expected_close_date",
+       "type": ""
+      },
+      {
+       "name": "notes",
+       "type": ""
+      },
+      {
+       "name": "reason_for_movement",
+       "type": ""
+      },
+      {
+       "name": "deal_review_request",
+       "type": ""
+      },
+      {
+       "name": "weekly_review_request",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "pipeline_summary",
+       "type": ""
+      },
+      {
+       "name": "deal_review",
+       "type": ""
+      },
+      {
+       "name": "win_loss_analysis",
+       "type": ""
+      },
+      {
+       "name": "weekly_review",
+       "type": ""
+      },
+      {
+       "name": "next_step",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_apollo-sales_55afff68_action_0",
+     "skill": "apollo-sales",
+     "desc": "Search prospects, accounts, contacts, and outreach data in Apollo.io via the Apollo API. Use this skill when users want to find leads, enrich company and contact data, manage sales sequences, or updat",
+     "inputs": [
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "person_titles",
+       "type": ""
+      },
+      {
+       "name": "email",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "search_results",
+       "type": ""
+      },
+      {
+       "name": "enriched_data",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_attio_81166887_action_0",
+     "skill": "attio",
+     "desc": "Attio CRM integration for managing companies, people, deals, notes, tasks, and custom objects. Use when working with Attio CRM data, searching contacts, managing sales pipelines, adding notes to recor",
+     "inputs": [
+      {
+       "name": "ATTIO_API_KEY",
+       "type": ""
+      },
+      {
+       "name": "object",
+       "type": ""
+      },
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "id",
+       "type": ""
+      },
+      {
+       "name": "json",
+       "type": ""
+      },
+      {
+       "name": "list_slug",
+       "type": ""
+      },
+      {
+       "name": "record_id",
+       "type": ""
+      },
+      {
+       "name": "title",
+       "type": ""
+      },
+      {
+       "name": "content",
+       "type": ""
+      },
+      {
+       "name": "deadline",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "records",
+       "type": ""
+      },
+      {
+       "name": "note",
+       "type": ""
+      },
+      {
+       "name": "task",
+       "type": ""
+      },
+      {
+       "name": "pipeline_entries",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_hubspot-ops_7e52ec9d_action_0",
+     "skill": "hubspot-ops",
+     "desc": "HubSpot CRM API integration with managed OAuth. Manage contacts, companies, deals, pipelines, tickets, products, line items, marketing emails, and workflows. Use this skill when users want to work wit",
+     "inputs": [
+      {
+       "name": "limit",
+       "type": ""
+      },
+      {
+       "name": "query",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "contacts",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "C3_eta056_tm050-clawhub_s4-5",
+   "config": "C3_eta056_tm050",
+   "scenario": "clawhub_s4",
+   "hop": 4,
+   "skills": [
+    "apollo-sales",
+    "freshdesk-support",
+    "hubspot-ops",
+    "salesforce-dx"
+   ],
+   "steps": [
+    {
+     "action": "skill_salesforce-dx_ce68cf07_action_0",
+     "skill": "salesforce-dx",
+     "desc": "Query Salesforce data and manage sales pipelines using the `sf` CLI. Use for SOQL queries (simple to complex), opportunity pipeline analysis, forecast reporting, data exports, schema exploration, and ",
+     "inputs": [
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "target_org",
+       "type": ""
+      },
+      {
+       "name": "result_format",
+       "type": ""
+      },
+      {
+       "name": "bulk",
+       "type": ""
+      },
+      {
+       "name": "wait_time",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "query_results",
+       "type": ""
+      },
+      {
+       "name": "csv_export",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_apollo-sales_55afff68_action_0",
+     "skill": "apollo-sales",
+     "desc": "Search prospects, accounts, contacts, and outreach data in Apollo.io via the Apollo API. Use this skill when users want to find leads, enrich company and contact data, manage sales sequences, or updat",
+     "inputs": [
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "person_titles",
+       "type": ""
+      },
+      {
+       "name": "email",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "search_results",
+       "type": ""
+      },
+      {
+       "name": "enriched_data",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_freshdesk-support_6f03affb_action_0",
+     "skill": "freshdesk-support",
+     "desc": "Manage Freshdesk tickets, notes, watchers, conversations, and support workflows via the Freshdesk API. Use this skill when users want to search and inspect tickets, add notes and replies, manage ticke",
+     "inputs": [
+      {
+       "name": "ticket_id",
+       "type": ""
+      },
+      {
+       "name": "params",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "tickets",
+       "type": ""
+      },
+      {
+       "name": "ticket_details",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_hubspot-ops_7e52ec9d_action_0",
+     "skill": "hubspot-ops",
+     "desc": "HubSpot CRM API integration with managed OAuth. Manage contacts, companies, deals, pipelines, tickets, products, line items, marketing emails, and workflows. Use this skill when users want to work wit",
+     "inputs": [
+      {
+       "name": "limit",
+       "type": ""
+      },
+      {
+       "name": "query",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "contacts",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "C3_eta056_tm050-clawhub_s4-6",
+   "config": "C3_eta056_tm050",
+   "scenario": "clawhub_s4",
+   "hop": 3,
+   "skills": [
+    "Sales Pipeline Tracker",
+    "attio",
+    "freshdesk-support"
+   ],
+   "steps": [
+    {
+     "action": "skill_freshdesk-support_6f03affb_action_0",
+     "skill": "freshdesk-support",
+     "desc": "Manage Freshdesk tickets, notes, watchers, conversations, and support workflows via the Freshdesk API. Use this skill when users want to search and inspect tickets, add notes and replies, manage ticke",
+     "inputs": [
+      {
+       "name": "ticket_id",
+       "type": ""
+      },
+      {
+       "name": "params",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "tickets",
+       "type": ""
+      },
+      {
+       "name": "ticket_details",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_attio_81166887_action_0",
+     "skill": "attio",
+     "desc": "Attio CRM integration for managing companies, people, deals, notes, tasks, and custom objects. Use when working with Attio CRM data, searching contacts, managing sales pipelines, adding notes to recor",
+     "inputs": [
+      {
+       "name": "ATTIO_API_KEY",
+       "type": ""
+      },
+      {
+       "name": "object",
+       "type": ""
+      },
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "id",
+       "type": ""
+      },
+      {
+       "name": "json",
+       "type": ""
+      },
+      {
+       "name": "list_slug",
+       "type": ""
+      },
+      {
+       "name": "record_id",
+       "type": ""
+      },
+      {
+       "name": "title",
+       "type": ""
+      },
+      {
+       "name": "content",
+       "type": ""
+      },
+      {
+       "name": "deadline",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "records",
+       "type": ""
+      },
+      {
+       "name": "note",
+       "type": ""
+      },
+      {
+       "name": "task",
+       "type": ""
+      },
+      {
+       "name": "pipeline_entries",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_Sales Pipeline Tracker_bb208e11_action_0",
+     "skill": "Sales Pipeline Tracker",
+     "desc": "Track deals through every stage from lead to close. Manage pipeline stages, update deal status, forecast revenue, and identify bottlenecks in your sales process.",
+     "inputs": [
+      {
+       "name": "deal_name",
+       "type": ""
+      },
+      {
+       "name": "company",
+       "type": ""
+      },
+      {
+       "name": "contact",
+       "type": ""
+      },
+      {
+       "name": "estimated_value",
+       "type": ""
+      },
+      {
+       "name": "current_stage",
+       "type": ""
+      },
+      {
+       "name": "expected_close_date",
+       "type": ""
+      },
+      {
+       "name": "notes",
+       "type": ""
+      },
+      {
+       "name": "reason_for_movement",
+       "type": ""
+      },
+      {
+       "name": "deal_review_request",
+       "type": ""
+      },
+      {
+       "name": "weekly_review_request",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "pipeline_summary",
+       "type": ""
+      },
+      {
+       "name": "deal_review",
+       "type": ""
+      },
+      {
+       "name": "win_loss_analysis",
+       "type": ""
+      },
+      {
+       "name": "weekly_review",
+       "type": ""
+      },
+      {
+       "name": "next_step",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "C3_eta056_tm050-clawhub_s4-7",
+   "config": "C3_eta056_tm050",
+   "scenario": "clawhub_s4",
+   "hop": 3,
+   "skills": [
+    "Sales Pipeline Tracker",
+    "hubspot-ops",
+    "salesforce-dx"
+   ],
+   "steps": [
+    {
+     "action": "skill_salesforce-dx_ce68cf07_action_0",
+     "skill": "salesforce-dx",
+     "desc": "Query Salesforce data and manage sales pipelines using the `sf` CLI. Use for SOQL queries (simple to complex), opportunity pipeline analysis, forecast reporting, data exports, schema exploration, and ",
+     "inputs": [
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "target_org",
+       "type": ""
+      },
+      {
+       "name": "result_format",
+       "type": ""
+      },
+      {
+       "name": "bulk",
+       "type": ""
+      },
+      {
+       "name": "wait_time",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "query_results",
+       "type": ""
+      },
+      {
+       "name": "csv_export",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_hubspot-ops_7e52ec9d_action_0",
+     "skill": "hubspot-ops",
+     "desc": "HubSpot CRM API integration with managed OAuth. Manage contacts, companies, deals, pipelines, tickets, products, line items, marketing emails, and workflows. Use this skill when users want to work wit",
+     "inputs": [
+      {
+       "name": "limit",
+       "type": ""
+      },
+      {
+       "name": "query",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "contacts",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_Sales Pipeline Tracker_bb208e11_action_0",
+     "skill": "Sales Pipeline Tracker",
+     "desc": "Track deals through every stage from lead to close. Manage pipeline stages, update deal status, forecast revenue, and identify bottlenecks in your sales process.",
+     "inputs": [
+      {
+       "name": "deal_name",
+       "type": ""
+      },
+      {
+       "name": "company",
+       "type": ""
+      },
+      {
+       "name": "contact",
+       "type": ""
+      },
+      {
+       "name": "estimated_value",
+       "type": ""
+      },
+      {
+       "name": "current_stage",
+       "type": ""
+      },
+      {
+       "name": "expected_close_date",
+       "type": ""
+      },
+      {
+       "name": "notes",
+       "type": ""
+      },
+      {
+       "name": "reason_for_movement",
+       "type": ""
+      },
+      {
+       "name": "deal_review_request",
+       "type": ""
+      },
+      {
+       "name": "weekly_review_request",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "pipeline_summary",
+       "type": ""
+      },
+      {
+       "name": "deal_review",
+       "type": ""
+      },
+      {
+       "name": "win_loss_analysis",
+       "type": ""
+      },
+      {
+       "name": "weekly_review",
+       "type": ""
+      },
+      {
+       "name": "next_step",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

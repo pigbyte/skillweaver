@@ -1,0 +1,116 @@
+{
+ "columns": [
+  "T1 (eta=0.54)",
+  "T1.5 (eta=0.55)",
+  "T2 (eta=0.56)",
+  "T3 (eta=0.56, tau_m=0.50)"
+ ],
+ "rows": [
+  {
+   "weights": "W1 (0.35/0.35/0.30)",
+   "T1 (eta=0.54)": {
+    "kept": 1099050,
+    "capped": true,
+    "n": 60,
+    "mean": 1.84,
+    "ge3": 0.0,
+    "src": "merged"
+   },
+   "T1.5 (eta=0.55)": {
+    "kept": 810464,
+    "capped": true,
+    "n": 61,
+    "mean": 1.87,
+    "ge3": 0.033,
+    "src": "merged"
+   },
+   "T2 (eta=0.56)": {
+    "kept": 1652,
+    "capped": false,
+    "n": 50,
+    "mean": 2.01,
+    "ge3": 0.04,
+    "src": "merged"
+   },
+   "T3 (eta=0.56, tau_m=0.50)": {
+    "kept": 780,
+    "capped": false,
+    "n": 39,
+    "mean": 2.1,
+    "ge3": 0.051,
+    "src": "merged"
+   }
+  },
+  {
+   "weights": "W2 (0.60/0.20/0.20)",
+   "T1 (eta=0.54)": {
+    "kept": 825023,
+    "capped": true,
+    "n": 61,
+    "mean": 1.87,
+    "ge3": 0.016,
+    "src": "merged"
+   },
+   "T1.5 (eta=0.55)": {
+    "kept": 809250,
+    "capped": true,
+    "n": 62,
+    "mean": 1.84,
+    "ge3": 0.016,
+    "src": "merged"
+   },
+   "T2 (eta=0.56)": {
+    "kept": 824710,
+    "capped": true,
+    "n": 62,
+    "mean": 1.87,
+    "ge3": 0.048,
+    "src": "merged"
+   },
+   "T3 (eta=0.56, tau_m=0.50)": {
+    "kept": 26949,
+    "capped": false,
+    "n": 61,
+    "mean": 1.83,
+    "ge3": 0.016,
+    "src": "merged"
+   }
+  },
+  {
+   "weights": "W3 (0.20/0.20/0.60)",
+   "T1 (eta=0.54)": {
+    "kept": 0,
+    "capped": false,
+    "n": 0,
+    "mean": null,
+    "ge3": null,
+    "src": "-"
+   },
+   "T1.5 (eta=0.55)": {
+    "kept": 0,
+    "capped": false,
+    "n": 0,
+    "mean": null,
+    "ge3": null,
+    "src": "-"
+   },
+   "T2 (eta=0.56)": {
+    "kept": 0,
+    "capped": false,
+    "n": 0,
+    "mean": null,
+    "ge3": null,
+    "src": "-"
+   },
+   "T3 (eta=0.56, tau_m=0.50)": {
+    "kept": 0,
+    "capped": false,
+    "n": 0,
+    "mean": null,
+    "ge3": null,
+    "src": "-"
+   }
+  }
+ ],
+ "note": "eta=0.55 cells human-only pending DeepSeek (Bailian arrears 2026-10-02); kept = sum over 8 scenarios; capped = hit 2M raw-cycle cap (lower bound)"
+}

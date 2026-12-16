@@ -1,0 +1,4378 @@
+[
+ {
+  "cycle_id": "TM55-clawhub_s1-1",
+  "config": "TM55",
+  "scenario": "clawhub_s1",
+  "hop": 3,
+  "skills": [
+   "caldav-calendar",
+   "email-daily-summary",
+   "meeting-to-action"
+  ],
+  "steps": [
+   {
+    "action": "skill_meeting-to-action_189f2911_action_0",
+    "skill": "meeting-to-action",
+    "desc": "Convert meeting notes or transcripts into clear summaries, decisions, and action items with owners and due dates. Use when a user asks to turn a meeting recording, transcript, or notes into a follow-u",
+    "inputs": [
+     {
+      "name": "transcript_or_notes",
+      "type": ""
+     },
+     {
+      "name": "participant_list_and_roles",
+      "type": ""
+     },
+     {
+      "name": "preferred_due_date_format_and_timezone",
+      "type": ""
+     },
+     {
+      "name": "audience_for_recap",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "short_summary_and_key_decisions",
+      "type": ""
+     },
+     {
+      "name": "action_items",
+      "type": ""
+     },
+     {
+      "name": "open_questions_or_risks",
+      "type": ""
+     },
+     {
+      "name": "draft_follow_up_message_or_email",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_email-daily-summary_a1864f39_action_0",
+    "skill": "email-daily-summary",
+    "desc": "Automatically logs into email accounts (Gmail, Outlook, QQ Mail, etc.) and generates daily email summaries. Use when the user wants to get a summary of their emails, check important messages, or creat",
+    "inputs": [
+     {
+      "name": "email_account",
+      "type": ""
+     },
+     {
+      "name": "email_input_index",
+      "type": ""
+     },
+     {
+      "name": "password_input_index",
+      "type": ""
+     },
+     {
+      "name": "next_button_index",
+      "type": ""
+     },
+     {
+      "name": "login_button_index",
+      "type": ""
+     },
+     {
+      "name": "browser_mode",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "emails_list",
+      "type": ""
+     },
+     {
+      "name": "email_summary",
+      "type": ""
+     },
+     {
+      "name": "screenshot",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_caldav-calendar_0c0df50d_action_0",
+    "skill": "caldav-calendar",
+    "desc": "Sync and query CalDAV calendars (iCloud, Google, Fastmail, Nextcloud, etc.) using vdirsyncer + khal. Works on Linux.",
+    "inputs": [
+     {
+      "name": "command",
+      "type": ""
+     },
+     {
+      "name": "date_range",
+      "type": ""
+     },
+     {
+      "name": "search_term",
+      "type": ""
+     },
+     {
+      "name": "event_details",
+      "type": ""
+     },
+     {
+      "name": "calendar_name",
+      "type": ""
+     },
+     {
+      "name": "format",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "event_list",
+      "type": ""
+     },
+     {
+      "name": "sync_status",
+      "type": ""
+     },
+     {
+      "name": "search_results",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-clawhub_s1-2",
+  "config": "TM55",
+  "scenario": "clawhub_s1",
+  "hop": 3,
+  "skills": [
+   "email-daily-summary",
+   "email-gmail-outlook",
+   "meeting-to-action"
+  ],
+  "steps": [
+   {
+    "action": "skill_meeting-to-action_189f2911_action_0",
+    "skill": "meeting-to-action",
+    "desc": "Convert meeting notes or transcripts into clear summaries, decisions, and action items with owners and due dates. Use when a user asks to turn a meeting recording, transcript, or notes into a follow-u",
+    "inputs": [
+     {
+      "name": "transcript_or_notes",
+      "type": ""
+     },
+     {
+      "name": "participant_list_and_roles",
+      "type": ""
+     },
+     {
+      "name": "preferred_due_date_format_and_timezone",
+      "type": ""
+     },
+     {
+      "name": "audience_for_recap",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "short_summary_and_key_decisions",
+      "type": ""
+     },
+     {
+      "name": "action_items",
+      "type": ""
+     },
+     {
+      "name": "open_questions_or_risks",
+      "type": ""
+     },
+     {
+      "name": "draft_follow_up_message_or_email",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_email-gmail-outlook_a6e8811d_action_0",
+    "skill": "email-gmail-outlook",
+    "desc": "Email Management - Secure Gmail, Outlook & Exchange - multi account support. Read, search, or triage inbox/email; send, reply, forward, delete; view email, a secure log-cli & gws alternative for AI em",
+    "inputs": [
+     {
+      "name": "emailId",
+      "type": ""
+     },
+     {
+      "name": "threadId",
+      "type": ""
+     },
+     {
+      "name": "from",
+      "type": ""
+     },
+     {
+      "name": "to",
+      "type": ""
+     },
+     {
+      "name": "subject",
+      "type": ""
+     },
+     {
+      "name": "label",
+      "type": ""
+     },
+     {
+      "name": "q",
+      "type": ""
+     },
+     {
+      "name": "after",
+      "type": ""
+     },
+     {
+      "name": "before",
+      "type": ""
+     },
+     {
+      "name": "unread",
+      "type": ""
+     },
+     {
+      "name": "has-attachment",
+      "type": ""
+     },
+     {
+      "name": "include-body",
+      "type": ""
+     },
+     {
+      "name": "all",
+      "type": ""
+     },
+     {
+      "name": "profile",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "email",
+      "type": ""
+     },
+     {
+      "name": "thread",
+      "type": ""
+     },
+     {
+      "name": "messages",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_email-daily-summary_a1864f39_action_0",
+    "skill": "email-daily-summary",
+    "desc": "Automatically logs into email accounts (Gmail, Outlook, QQ Mail, etc.) and generates daily email summaries. Use when the user wants to get a summary of their emails, check important messages, or creat",
+    "inputs": [
+     {
+      "name": "email_account",
+      "type": ""
+     },
+     {
+      "name": "email_input_index",
+      "type": ""
+     },
+     {
+      "name": "password_input_index",
+      "type": ""
+     },
+     {
+      "name": "next_button_index",
+      "type": ""
+     },
+     {
+      "name": "login_button_index",
+      "type": ""
+     },
+     {
+      "name": "browser_mode",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "emails_list",
+      "type": ""
+     },
+     {
+      "name": "email_summary",
+      "type": ""
+     },
+     {
+      "name": "screenshot",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-clawhub_s1-4",
+  "config": "TM55",
+  "scenario": "clawhub_s1",
+  "hop": 4,
+  "skills": [
+   "caldav-calendar",
+   "email-daily-summary",
+   "email-gmail-outlook",
+   "meeting-to-action"
+  ],
+  "steps": [
+   {
+    "action": "skill_meeting-to-action_189f2911_action_0",
+    "skill": "meeting-to-action",
+    "desc": "Convert meeting notes or transcripts into clear summaries, decisions, and action items with owners and due dates. Use when a user asks to turn a meeting recording, transcript, or notes into a follow-u",
+    "inputs": [
+     {
+      "name": "transcript_or_notes",
+      "type": ""
+     },
+     {
+      "name": "participant_list_and_roles",
+      "type": ""
+     },
+     {
+      "name": "preferred_due_date_format_and_timezone",
+      "type": ""
+     },
+     {
+      "name": "audience_for_recap",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "short_summary_and_key_decisions",
+      "type": ""
+     },
+     {
+      "name": "action_items",
+      "type": ""
+     },
+     {
+      "name": "open_questions_or_risks",
+      "type": ""
+     },
+     {
+      "name": "draft_follow_up_message_or_email",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_email-gmail-outlook_a6e8811d_action_0",
+    "skill": "email-gmail-outlook",
+    "desc": "Email Management - Secure Gmail, Outlook & Exchange - multi account support. Read, search, or triage inbox/email; send, reply, forward, delete; view email, a secure log-cli & gws alternative for AI em",
+    "inputs": [
+     {
+      "name": "emailId",
+      "type": ""
+     },
+     {
+      "name": "threadId",
+      "type": ""
+     },
+     {
+      "name": "from",
+      "type": ""
+     },
+     {
+      "name": "to",
+      "type": ""
+     },
+     {
+      "name": "subject",
+      "type": ""
+     },
+     {
+      "name": "label",
+      "type": ""
+     },
+     {
+      "name": "q",
+      "type": ""
+     },
+     {
+      "name": "after",
+      "type": ""
+     },
+     {
+      "name": "before",
+      "type": ""
+     },
+     {
+      "name": "unread",
+      "type": ""
+     },
+     {
+      "name": "has-attachment",
+      "type": ""
+     },
+     {
+      "name": "include-body",
+      "type": ""
+     },
+     {
+      "name": "all",
+      "type": ""
+     },
+     {
+      "name": "profile",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "email",
+      "type": ""
+     },
+     {
+      "name": "thread",
+      "type": ""
+     },
+     {
+      "name": "messages",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_email-daily-summary_a1864f39_action_0",
+    "skill": "email-daily-summary",
+    "desc": "Automatically logs into email accounts (Gmail, Outlook, QQ Mail, etc.) and generates daily email summaries. Use when the user wants to get a summary of their emails, check important messages, or creat",
+    "inputs": [
+     {
+      "name": "email_account",
+      "type": ""
+     },
+     {
+      "name": "email_input_index",
+      "type": ""
+     },
+     {
+      "name": "password_input_index",
+      "type": ""
+     },
+     {
+      "name": "next_button_index",
+      "type": ""
+     },
+     {
+      "name": "login_button_index",
+      "type": ""
+     },
+     {
+      "name": "browser_mode",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "emails_list",
+      "type": ""
+     },
+     {
+      "name": "email_summary",
+      "type": ""
+     },
+     {
+      "name": "screenshot",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_caldav-calendar_0c0df50d_action_0",
+    "skill": "caldav-calendar",
+    "desc": "Sync and query CalDAV calendars (iCloud, Google, Fastmail, Nextcloud, etc.) using vdirsyncer + khal. Works on Linux.",
+    "inputs": [
+     {
+      "name": "command",
+      "type": ""
+     },
+     {
+      "name": "date_range",
+      "type": ""
+     },
+     {
+      "name": "search_term",
+      "type": ""
+     },
+     {
+      "name": "event_details",
+      "type": ""
+     },
+     {
+      "name": "calendar_name",
+      "type": ""
+     },
+     {
+      "name": "format",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "event_list",
+      "type": ""
+     },
+     {
+      "name": "sync_status",
+      "type": ""
+     },
+     {
+      "name": "search_results",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-clawhub_s2-0",
+  "config": "TM55",
+  "scenario": "clawhub_s2",
+  "hop": 4,
+  "skills": [
+   "Summarizer",
+   "copywriting",
+   "image-generation-cellcog",
+   "video-subtitles"
+  ],
+  "steps": [
+   {
+    "action": "skill_Summarizer_cb990b7e_action_0",
+    "skill": "Summarizer",
+    "desc": "'Summarizes any source without losing the claim: documents, meetings, papers, threads, transcripts, data, and code changes. Use when asked to summarize, condense, shorten, recap, distill, or write a T",
+    "inputs": [
+     {
+      "name": "source",
+      "type": ""
+     },
+     {
+      "name": "config_paths",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "summary",
+      "type": ""
+     },
+     {
+      "name": "memory_updates",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_video-subtitles_fe4c7031_action_0",
+    "skill": "video-subtitles",
+    "desc": "Generate SRT subtitles from video/audio with translation support. Transcribes Hebrew (ivrit.ai) and English (whisper), translates between languages, burns subtitles into video. Use for creating captio",
+    "inputs": [
+     {
+      "name": "video_file",
+      "type": ""
+     },
+     {
+      "name": "srt",
+      "type": ""
+     },
+     {
+      "name": "burn",
+      "type": ""
+     },
+     {
+      "name": "embed",
+      "type": ""
+     },
+     {
+      "name": "translate",
+      "type": ""
+     },
+     {
+      "name": "lang",
+      "type": ""
+     },
+     {
+      "name": "output_path",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "text_transcript",
+      "type": ""
+     },
+     {
+      "name": "srt_file",
+      "type": ""
+     },
+     {
+      "name": "burned_video",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_copywriting_8e59f99c_action_0",
+    "skill": "copywriting",
+    "desc": "Write persuasive copy for landing pages, emails, ads, sales pages, and marketing materials. Use when you need to write headlines, CTAs, product descriptions, ad copy, email sequences, or any text mean",
+    "inputs": [
+     {
+      "name": "copy_type",
+      "type": ""
+     },
+     {
+      "name": "target_audience",
+      "type": ""
+     },
+     {
+      "name": "product_details",
+      "type": ""
+     },
+     {
+      "name": "framework_preference",
+      "type": ""
+     },
+     {
+      "name": "tone",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "copy_result",
+      "type": ""
+     },
+     {
+      "name": "headline_options",
+      "type": ""
+     },
+     {
+      "name": "cta_options",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_image-generation-cellcog_564492b6_action_0",
+    "skill": "image-generation-cellcog",
+    "desc": "\"AI image generation and photo editing powered by CellCog. Text-to-image, image-to-image, consistent characters, product photography, reference-based generation, style transfer, sets of images, social",
+    "inputs": [
+     {
+      "name": "prompt",
+      "type": ""
+     },
+     {
+      "name": "notify_session_key",
+      "type": ""
+     },
+     {
+      "name": "task_label",
+      "type": ""
+     },
+     {
+      "name": "chat_mode",
+      "type": ""
+     },
+     {
+      "name": "chat_tier",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "message",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-clawhub_s2-1",
+  "config": "TM55",
+  "scenario": "clawhub_s2",
+  "hop": 4,
+  "skills": [
+   "Summarizer",
+   "canvas-design",
+   "content-writer",
+   "copywriting"
+  ],
+  "steps": [
+   {
+    "action": "skill_Summarizer_cb990b7e_action_0",
+    "skill": "Summarizer",
+    "desc": "'Summarizes any source without losing the claim: documents, meetings, papers, threads, transcripts, data, and code changes. Use when asked to summarize, condense, shorten, recap, distill, or write a T",
+    "inputs": [
+     {
+      "name": "source",
+      "type": ""
+     },
+     {
+      "name": "config_paths",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "summary",
+      "type": ""
+     },
+     {
+      "name": "memory_updates",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_content-writer_0fa32d5c_action_0",
+    "skill": "content-writer",
+    "desc": "\"Multi-platform content generator for Chinese social media. Produces publish-ready posts for 小红书, 知乎, 公众号, and 抖音 with platform-native formatting, hooks, and CTAs.\"",
+    "inputs": [
+     {
+      "name": "topic_title",
+      "type": ""
+     },
+     {
+      "name": "target_platform",
+      "type": ""
+     },
+     {
+      "name": "word_count",
+      "type": ""
+     },
+     {
+      "name": "style",
+      "type": ""
+     },
+     {
+      "name": "image_suggestions_needed",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "generated_content",
+      "type": ""
+     },
+     {
+      "name": "image_suggestions",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_canvas-design_89876195_action_0",
+    "skill": "canvas-design",
+    "desc": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create ori",
+    "inputs": [
+     {
+      "name": "user_instructions",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "design_philosophy",
+      "type": ""
+     },
+     {
+      "name": "manifesto",
+      "type": ""
+     },
+     {
+      "name": "visual_art",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_copywriting_8e59f99c_action_0",
+    "skill": "copywriting",
+    "desc": "Write persuasive copy for landing pages, emails, ads, sales pages, and marketing materials. Use when you need to write headlines, CTAs, product descriptions, ad copy, email sequences, or any text mean",
+    "inputs": [
+     {
+      "name": "copy_type",
+      "type": ""
+     },
+     {
+      "name": "target_audience",
+      "type": ""
+     },
+     {
+      "name": "product_details",
+      "type": ""
+     },
+     {
+      "name": "framework_preference",
+      "type": ""
+     },
+     {
+      "name": "tone",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "copy_result",
+      "type": ""
+     },
+     {
+      "name": "headline_options",
+      "type": ""
+     },
+     {
+      "name": "cta_options",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-clawhub_s2-2",
+  "config": "TM55",
+  "scenario": "clawhub_s2",
+  "hop": 4,
+  "skills": [
+   "blog-writer",
+   "content-writer",
+   "copywriting",
+   "image-generation-cellcog"
+  ],
+  "steps": [
+   {
+    "action": "skill_image-generation-cellcog_564492b6_action_0",
+    "skill": "image-generation-cellcog",
+    "desc": "\"AI image generation and photo editing powered by CellCog. Text-to-image, image-to-image, consistent characters, product photography, reference-based generation, style transfer, sets of images, social",
+    "inputs": [
+     {
+      "name": "prompt",
+      "type": ""
+     },
+     {
+      "name": "notify_session_key",
+      "type": ""
+     },
+     {
+      "name": "task_label",
+      "type": ""
+     },
+     {
+      "name": "chat_mode",
+      "type": ""
+     },
+     {
+      "name": "chat_tier",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "message",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_content-writer_0fa32d5c_action_0",
+    "skill": "content-writer",
+    "desc": "\"Multi-platform content generator for Chinese social media. Produces publish-ready posts for 小红书, 知乎, 公众号, and 抖音 with platform-native formatting, hooks, and CTAs.\"",
+    "inputs": [
+     {
+      "name": "topic_title",
+      "type": ""
+     },
+     {
+      "name": "target_platform",
+      "type": ""
+     },
+     {
+      "name": "word_count",
+      "type": ""
+     },
+     {
+      "name": "style",
+      "type": ""
+     },
+     {
+      "name": "image_suggestions_needed",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "generated_content",
+      "type": ""
+     },
+     {
+      "name": "image_suggestions",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_blog-writer_2392cd6e_action_0",
+    "skill": "blog-writer",
+    "desc": "This skill should be used when writing blog posts, articles, or long-form content in the writer's distinctive writing style. It produces authentic, opinionated content that matches the writer's voice—",
+    "inputs": [
+     {
+      "name": "topic",
+      "type": ""
+     },
+     {
+      "name": "angle_or_thesis",
+      "type": ""
+     },
+     {
+      "name": "research_materials",
+      "type": ""
+     },
+     {
+      "name": "target_length",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "blog_post",
+      "type": ""
+     },
+     {
+      "name": "notion_publication",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_copywriting_8e59f99c_action_0",
+    "skill": "copywriting",
+    "desc": "Write persuasive copy for landing pages, emails, ads, sales pages, and marketing materials. Use when you need to write headlines, CTAs, product descriptions, ad copy, email sequences, or any text mean",
+    "inputs": [
+     {
+      "name": "copy_type",
+      "type": ""
+     },
+     {
+      "name": "target_audience",
+      "type": ""
+     },
+     {
+      "name": "product_details",
+      "type": ""
+     },
+     {
+      "name": "framework_preference",
+      "type": ""
+     },
+     {
+      "name": "tone",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "copy_result",
+      "type": ""
+     },
+     {
+      "name": "headline_options",
+      "type": ""
+     },
+     {
+      "name": "cta_options",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-clawhub_s2-3",
+  "config": "TM55",
+  "scenario": "clawhub_s2",
+  "hop": 4,
+  "skills": [
+   "Summarizer",
+   "blog-writer",
+   "canvas-design",
+   "image-generation-cellcog"
+  ],
+  "steps": [
+   {
+    "action": "skill_Summarizer_cb990b7e_action_0",
+    "skill": "Summarizer",
+    "desc": "'Summarizes any source without losing the claim: documents, meetings, papers, threads, transcripts, data, and code changes. Use when asked to summarize, condense, shorten, recap, distill, or write a T",
+    "inputs": [
+     {
+      "name": "source",
+      "type": ""
+     },
+     {
+      "name": "config_paths",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "summary",
+      "type": ""
+     },
+     {
+      "name": "memory_updates",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_blog-writer_2392cd6e_action_0",
+    "skill": "blog-writer",
+    "desc": "This skill should be used when writing blog posts, articles, or long-form content in the writer's distinctive writing style. It produces authentic, opinionated content that matches the writer's voice—",
+    "inputs": [
+     {
+      "name": "topic",
+      "type": ""
+     },
+     {
+      "name": "angle_or_thesis",
+      "type": ""
+     },
+     {
+      "name": "research_materials",
+      "type": ""
+     },
+     {
+      "name": "target_length",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "blog_post",
+      "type": ""
+     },
+     {
+      "name": "notion_publication",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_image-generation-cellcog_564492b6_action_0",
+    "skill": "image-generation-cellcog",
+    "desc": "\"AI image generation and photo editing powered by CellCog. Text-to-image, image-to-image, consistent characters, product photography, reference-based generation, style transfer, sets of images, social",
+    "inputs": [
+     {
+      "name": "prompt",
+      "type": ""
+     },
+     {
+      "name": "notify_session_key",
+      "type": ""
+     },
+     {
+      "name": "task_label",
+      "type": ""
+     },
+     {
+      "name": "chat_mode",
+      "type": ""
+     },
+     {
+      "name": "chat_tier",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "message",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_canvas-design_89876195_action_0",
+    "skill": "canvas-design",
+    "desc": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create ori",
+    "inputs": [
+     {
+      "name": "user_instructions",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "design_philosophy",
+      "type": ""
+     },
+     {
+      "name": "manifesto",
+      "type": ""
+     },
+     {
+      "name": "visual_art",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-clawhub_s2-4",
+  "config": "TM55",
+  "scenario": "clawhub_s2",
+  "hop": 4,
+  "skills": [
+   "Summarizer",
+   "blog-writer",
+   "content-writer",
+   "video-subtitles"
+  ],
+  "steps": [
+   {
+    "action": "skill_Summarizer_cb990b7e_action_0",
+    "skill": "Summarizer",
+    "desc": "'Summarizes any source without losing the claim: documents, meetings, papers, threads, transcripts, data, and code changes. Use when asked to summarize, condense, shorten, recap, distill, or write a T",
+    "inputs": [
+     {
+      "name": "source",
+      "type": ""
+     },
+     {
+      "name": "config_paths",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "summary",
+      "type": ""
+     },
+     {
+      "name": "memory_updates",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_video-subtitles_fe4c7031_action_0",
+    "skill": "video-subtitles",
+    "desc": "Generate SRT subtitles from video/audio with translation support. Transcribes Hebrew (ivrit.ai) and English (whisper), translates between languages, burns subtitles into video. Use for creating captio",
+    "inputs": [
+     {
+      "name": "video_file",
+      "type": ""
+     },
+     {
+      "name": "srt",
+      "type": ""
+     },
+     {
+      "name": "burn",
+      "type": ""
+     },
+     {
+      "name": "embed",
+      "type": ""
+     },
+     {
+      "name": "translate",
+      "type": ""
+     },
+     {
+      "name": "lang",
+      "type": ""
+     },
+     {
+      "name": "output_path",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "text_transcript",
+      "type": ""
+     },
+     {
+      "name": "srt_file",
+      "type": ""
+     },
+     {
+      "name": "burned_video",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_content-writer_0fa32d5c_action_0",
+    "skill": "content-writer",
+    "desc": "\"Multi-platform content generator for Chinese social media. Produces publish-ready posts for 小红书, 知乎, 公众号, and 抖音 with platform-native formatting, hooks, and CTAs.\"",
+    "inputs": [
+     {
+      "name": "topic_title",
+      "type": ""
+     },
+     {
+      "name": "target_platform",
+      "type": ""
+     },
+     {
+      "name": "word_count",
+      "type": ""
+     },
+     {
+      "name": "style",
+      "type": ""
+     },
+     {
+      "name": "image_suggestions_needed",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "generated_content",
+      "type": ""
+     },
+     {
+      "name": "image_suggestions",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_blog-writer_2392cd6e_action_0",
+    "skill": "blog-writer",
+    "desc": "This skill should be used when writing blog posts, articles, or long-form content in the writer's distinctive writing style. It produces authentic, opinionated content that matches the writer's voice—",
+    "inputs": [
+     {
+      "name": "topic",
+      "type": ""
+     },
+     {
+      "name": "angle_or_thesis",
+      "type": ""
+     },
+     {
+      "name": "research_materials",
+      "type": ""
+     },
+     {
+      "name": "target_length",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "blog_post",
+      "type": ""
+     },
+     {
+      "name": "notion_publication",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-clawhub_s2-5",
+  "config": "TM55",
+  "scenario": "clawhub_s2",
+  "hop": 4,
+  "skills": [
+   "Summarizer",
+   "blog-writer",
+   "canvas-design",
+   "copywriting"
+  ],
+  "steps": [
+   {
+    "action": "skill_Summarizer_cb990b7e_action_0",
+    "skill": "Summarizer",
+    "desc": "'Summarizes any source without losing the claim: documents, meetings, papers, threads, transcripts, data, and code changes. Use when asked to summarize, condense, shorten, recap, distill, or write a T",
+    "inputs": [
+     {
+      "name": "source",
+      "type": ""
+     },
+     {
+      "name": "config_paths",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "summary",
+      "type": ""
+     },
+     {
+      "name": "memory_updates",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_copywriting_8e59f99c_action_0",
+    "skill": "copywriting",
+    "desc": "Write persuasive copy for landing pages, emails, ads, sales pages, and marketing materials. Use when you need to write headlines, CTAs, product descriptions, ad copy, email sequences, or any text mean",
+    "inputs": [
+     {
+      "name": "copy_type",
+      "type": ""
+     },
+     {
+      "name": "target_audience",
+      "type": ""
+     },
+     {
+      "name": "product_details",
+      "type": ""
+     },
+     {
+      "name": "framework_preference",
+      "type": ""
+     },
+     {
+      "name": "tone",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "copy_result",
+      "type": ""
+     },
+     {
+      "name": "headline_options",
+      "type": ""
+     },
+     {
+      "name": "cta_options",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_canvas-design_89876195_action_0",
+    "skill": "canvas-design",
+    "desc": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create ori",
+    "inputs": [
+     {
+      "name": "user_instructions",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "design_philosophy",
+      "type": ""
+     },
+     {
+      "name": "manifesto",
+      "type": ""
+     },
+     {
+      "name": "visual_art",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_blog-writer_2392cd6e_action_0",
+    "skill": "blog-writer",
+    "desc": "This skill should be used when writing blog posts, articles, or long-form content in the writer's distinctive writing style. It produces authentic, opinionated content that matches the writer's voice—",
+    "inputs": [
+     {
+      "name": "topic",
+      "type": ""
+     },
+     {
+      "name": "angle_or_thesis",
+      "type": ""
+     },
+     {
+      "name": "research_materials",
+      "type": ""
+     },
+     {
+      "name": "target_length",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "blog_post",
+      "type": ""
+     },
+     {
+      "name": "notion_publication",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-clawhub_s2-6",
+  "config": "TM55",
+  "scenario": "clawhub_s2",
+  "hop": 4,
+  "skills": [
+   "FFmpeg Video Editor",
+   "Summarizer",
+   "content-writer",
+   "image-generation-cellcog"
+  ],
+  "steps": [
+   {
+    "action": "skill_Summarizer_cb990b7e_action_0",
+    "skill": "Summarizer",
+    "desc": "'Summarizes any source without losing the claim: documents, meetings, papers, threads, transcripts, data, and code changes. Use when asked to summarize, condense, shorten, recap, distill, or write a T",
+    "inputs": [
+     {
+      "name": "source",
+      "type": ""
+     },
+     {
+      "name": "config_paths",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "summary",
+      "type": ""
+     },
+     {
+      "name": "memory_updates",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_FFmpeg Video Editor_2edb00cc_action_0",
+    "skill": "FFmpeg Video Editor",
+    "desc": "Generate FFmpeg commands from natural language video editing requests - cut, trim, convert, compress, change aspect ratio, extract audio, and more.",
+    "inputs": [
+     {
+      "name": "input_file",
+      "type": ""
+     },
+     {
+      "name": "operation",
+      "type": ""
+     },
+     {
+      "name": "start_time",
+      "type": ""
+     },
+     {
+      "name": "end_time",
+      "type": ""
+     },
+     {
+      "name": "output_format",
+      "type": ""
+     },
+     {
+      "name": "aspect_ratio",
+      "type": ""
+     },
+     {
+      "name": "output_filename",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "ffmpeg_command",
+      "type": ""
+     },
+     {
+      "name": "output_file",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_content-writer_0fa32d5c_action_0",
+    "skill": "content-writer",
+    "desc": "\"Multi-platform content generator for Chinese social media. Produces publish-ready posts for 小红书, 知乎, 公众号, and 抖音 with platform-native formatting, hooks, and CTAs.\"",
+    "inputs": [
+     {
+      "name": "topic_title",
+      "type": ""
+     },
+     {
+      "name": "target_platform",
+      "type": ""
+     },
+     {
+      "name": "word_count",
+      "type": ""
+     },
+     {
+      "name": "style",
+      "type": ""
+     },
+     {
+      "name": "image_suggestions_needed",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "generated_content",
+      "type": ""
+     },
+     {
+      "name": "image_suggestions",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_image-generation-cellcog_564492b6_action_0",
+    "skill": "image-generation-cellcog",
+    "desc": "\"AI image generation and photo editing powered by CellCog. Text-to-image, image-to-image, consistent characters, product photography, reference-based generation, style transfer, sets of images, social",
+    "inputs": [
+     {
+      "name": "prompt",
+      "type": ""
+     },
+     {
+      "name": "notify_session_key",
+      "type": ""
+     },
+     {
+      "name": "task_label",
+      "type": ""
+     },
+     {
+      "name": "chat_mode",
+      "type": ""
+     },
+     {
+      "name": "chat_tier",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "message",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-clawhub_s2-7",
+  "config": "TM55",
+  "scenario": "clawhub_s2",
+  "hop": 4,
+  "skills": [
+   "canvas-design",
+   "content-writer",
+   "copywriting",
+   "image-generation-cellcog"
+  ],
+  "steps": [
+   {
+    "action": "skill_image-generation-cellcog_564492b6_action_0",
+    "skill": "image-generation-cellcog",
+    "desc": "\"AI image generation and photo editing powered by CellCog. Text-to-image, image-to-image, consistent characters, product photography, reference-based generation, style transfer, sets of images, social",
+    "inputs": [
+     {
+      "name": "prompt",
+      "type": ""
+     },
+     {
+      "name": "notify_session_key",
+      "type": ""
+     },
+     {
+      "name": "task_label",
+      "type": ""
+     },
+     {
+      "name": "chat_mode",
+      "type": ""
+     },
+     {
+      "name": "chat_tier",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "message",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_canvas-design_89876195_action_0",
+    "skill": "canvas-design",
+    "desc": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create ori",
+    "inputs": [
+     {
+      "name": "user_instructions",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "design_philosophy",
+      "type": ""
+     },
+     {
+      "name": "manifesto",
+      "type": ""
+     },
+     {
+      "name": "visual_art",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_copywriting_8e59f99c_action_0",
+    "skill": "copywriting",
+    "desc": "Write persuasive copy for landing pages, emails, ads, sales pages, and marketing materials. Use when you need to write headlines, CTAs, product descriptions, ad copy, email sequences, or any text mean",
+    "inputs": [
+     {
+      "name": "copy_type",
+      "type": ""
+     },
+     {
+      "name": "target_audience",
+      "type": ""
+     },
+     {
+      "name": "product_details",
+      "type": ""
+     },
+     {
+      "name": "framework_preference",
+      "type": ""
+     },
+     {
+      "name": "tone",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "copy_result",
+      "type": ""
+     },
+     {
+      "name": "headline_options",
+      "type": ""
+     },
+     {
+      "name": "cta_options",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_content-writer_0fa32d5c_action_0",
+    "skill": "content-writer",
+    "desc": "\"Multi-platform content generator for Chinese social media. Produces publish-ready posts for 小红书, 知乎, 公众号, and 抖音 with platform-native formatting, hooks, and CTAs.\"",
+    "inputs": [
+     {
+      "name": "topic_title",
+      "type": ""
+     },
+     {
+      "name": "target_platform",
+      "type": ""
+     },
+     {
+      "name": "word_count",
+      "type": ""
+     },
+     {
+      "name": "style",
+      "type": ""
+     },
+     {
+      "name": "image_suggestions_needed",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "generated_content",
+      "type": ""
+     },
+     {
+      "name": "image_suggestions",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-clawhub_s3-0",
+  "config": "TM55",
+  "scenario": "clawhub_s3",
+  "hop": 4,
+  "skills": [
+   "csv-pipeline",
+   "dashboard-web-app-cellcog",
+   "sql-toolkit",
+   "stock-analysis-cellcog"
+  ],
+  "steps": [
+   {
+    "action": "skill_stock-analysis-cellcog_d7dc82c9_action_0",
+    "skill": "stock-analysis-cellcog",
+    "desc": "\"AI financial analysis and stock research powered by CellCog. Stock analysis, valuation models, portfolio optimization, earnings breakdowns, investment research, financial statements, tax planning, DC",
+    "inputs": [
+     {
+      "name": "prompt",
+      "type": ""
+     },
+     {
+      "name": "notify_session_key",
+      "type": ""
+     },
+     {
+      "name": "task_label",
+      "type": ""
+     },
+     {
+      "name": "chat_mode",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "message",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_dashboard-web-app-cellcog_b0e69f92_action_0",
+    "skill": "dashboard-web-app-cellcog",
+    "desc": "\"AI dashboard and web app generation powered by CellCog. Interactive dashboards, KPI trackers, data visualization, charts, analytics apps, data explorers, calculators, games. Responsive HTML apps with",
+    "inputs": [
+     {
+      "name": "prompt",
+      "type": ""
+     },
+     {
+      "name": "notify_session_key",
+      "type": ""
+     },
+     {
+      "name": "task_label",
+      "type": ""
+     },
+     {
+      "name": "chat_mode",
+      "type": ""
+     },
+     {
+      "name": "agent_provider",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "message",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_sql-toolkit_90507dd2_action_0",
+    "skill": "sql-toolkit",
+    "desc": "Query, design, migrate, and optimize SQL databases. Use when working with SQLite, PostgreSQL, or MySQL — schema design, writing queries, creating migrations, indexing, backup/restore, and debugging sl",
+    "inputs": [
+     {
+      "name": "database_type",
+      "type": ""
+     },
+     {
+      "name": "query",
+      "type": ""
+     },
+     {
+      "name": "schema_operations",
+      "type": ""
+     },
+     {
+      "name": "connection_details",
+      "type": ""
+     },
+     {
+      "name": "file_path",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "query_results",
+      "type": ""
+     },
+     {
+      "name": "schema_info",
+      "type": ""
+     },
+     {
+      "name": "exported_data",
+      "type": ""
+     },
+     {
+      "name": "status",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_csv-pipeline_efa4bf86_action_0",
+    "skill": "csv-pipeline",
+    "desc": "Process, transform, analyze, and report on CSV and JSON data files. Use when the user needs to filter rows, join datasets, compute aggregates, convert formats, deduplicate, or generate summary reports",
+    "inputs": [
+     {
+      "name": "data_file",
+      "type": ""
+     },
+     {
+      "name": "delimiter",
+      "type": ""
+     },
+     {
+      "name": "operations",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "processed_data",
+      "type": ""
+     },
+     {
+      "name": "summary_report",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-clawhub_s3-1",
+  "config": "TM55",
+  "scenario": "clawhub_s3",
+  "hop": 4,
+  "skills": [
+   "excel-spreadsheet-cellcog",
+   "excel-weekly-dashboard",
+   "sql-toolkit",
+   "stock-analysis-cellcog"
+  ],
+  "steps": [
+   {
+    "action": "skill_stock-analysis-cellcog_d7dc82c9_action_0",
+    "skill": "stock-analysis-cellcog",
+    "desc": "\"AI financial analysis and stock research powered by CellCog. Stock analysis, valuation models, portfolio optimization, earnings breakdowns, investment research, financial statements, tax planning, DC",
+    "inputs": [
+     {
+      "name": "prompt",
+      "type": ""
+     },
+     {
+      "name": "notify_session_key",
+      "type": ""
+     },
+     {
+      "name": "task_label",
+      "type": ""
+     },
+     {
+      "name": "chat_mode",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "message",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_sql-toolkit_90507dd2_action_0",
+    "skill": "sql-toolkit",
+    "desc": "Query, design, migrate, and optimize SQL databases. Use when working with SQLite, PostgreSQL, or MySQL — schema design, writing queries, creating migrations, indexing, backup/restore, and debugging sl",
+    "inputs": [
+     {
+      "name": "database_type",
+      "type": ""
+     },
+     {
+      "name": "query",
+      "type": ""
+     },
+     {
+      "name": "schema_operations",
+      "type": ""
+     },
+     {
+      "name": "connection_details",
+      "type": ""
+     },
+     {
+      "name": "file_path",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "query_results",
+      "type": ""
+     },
+     {
+      "name": "schema_info",
+      "type": ""
+     },
+     {
+      "name": "exported_data",
+      "type": ""
+     },
+     {
+      "name": "status",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_excel-spreadsheet-cellcog_f2fe4902_action_0",
+    "skill": "excel-spreadsheet-cellcog",
+    "desc": "\"AI Excel spreadsheet generation powered by CellCog. Financial models, budget templates, data trackers, projections, pivot tables, complex formulas — XLSX output. Data manipulation, analysis, charts, ",
+    "inputs": [
+     {
+      "name": "prompt",
+      "type": ""
+     },
+     {
+      "name": "notify_session_key",
+      "type": ""
+     },
+     {
+      "name": "task_label",
+      "type": ""
+     },
+     {
+      "name": "chat_mode",
+      "type": ""
+     },
+     {
+      "name": "chat_tier",
+      "type": ""
+     },
+     {
+      "name": "agent_provider",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "message",
+      "type": ""
+     },
+     {
+      "name": "spreadsheet",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_excel-weekly-dashboard_dd63b4a0_action_0",
+    "skill": "excel-weekly-dashboard",
+    "desc": "Designs refreshable Excel dashboards (Power Query + structured tables + validation + pivot reporting). Use when you need a repeatable weekly KPI workbook that updates from files with minimal manual wo",
+    "inputs": [
+     {
+      "name": "source_data_files",
+      "type": ""
+     },
+     {
+      "name": "week_definition",
+      "type": ""
+     },
+     {
+      "name": "data_dictionary",
+      "type": ""
+     },
+     {
+      "name": "bad_data_patterns",
+      "type": ""
+     },
+     {
+      "name": "existing_workbook",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "build_plan",
+      "type": ""
+     },
+     {
+      "name": "workbook_spec",
+      "type": ""
+     },
+     {
+      "name": "power_query_steps",
+      "type": ""
+     },
+     {
+      "name": "refresh_checklist",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-clawhub_s3-2",
+  "config": "TM55",
+  "scenario": "clawhub_s3",
+  "hop": 4,
+  "skills": [
+   "csv-pipeline",
+   "excel-spreadsheet-cellcog",
+   "sql-toolkit",
+   "stock-analysis-cellcog"
+  ],
+  "steps": [
+   {
+    "action": "skill_stock-analysis-cellcog_d7dc82c9_action_0",
+    "skill": "stock-analysis-cellcog",
+    "desc": "\"AI financial analysis and stock research powered by CellCog. Stock analysis, valuation models, portfolio optimization, earnings breakdowns, investment research, financial statements, tax planning, DC",
+    "inputs": [
+     {
+      "name": "prompt",
+      "type": ""
+     },
+     {
+      "name": "notify_session_key",
+      "type": ""
+     },
+     {
+      "name": "task_label",
+      "type": ""
+     },
+     {
+      "name": "chat_mode",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "message",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_excel-spreadsheet-cellcog_f2fe4902_action_0",
+    "skill": "excel-spreadsheet-cellcog",
+    "desc": "\"AI Excel spreadsheet generation powered by CellCog. Financial models, budget templates, data trackers, projections, pivot tables, complex formulas — XLSX output. Data manipulation, analysis, charts, ",
+    "inputs": [
+     {
+      "name": "prompt",
+      "type": ""
+     },
+     {
+      "name": "notify_session_key",
+      "type": ""
+     },
+     {
+      "name": "task_label",
+      "type": ""
+     },
+     {
+      "name": "chat_mode",
+      "type": ""
+     },
+     {
+      "name": "chat_tier",
+      "type": ""
+     },
+     {
+      "name": "agent_provider",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "message",
+      "type": ""
+     },
+     {
+      "name": "spreadsheet",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_csv-pipeline_efa4bf86_action_0",
+    "skill": "csv-pipeline",
+    "desc": "Process, transform, analyze, and report on CSV and JSON data files. Use when the user needs to filter rows, join datasets, compute aggregates, convert formats, deduplicate, or generate summary reports",
+    "inputs": [
+     {
+      "name": "data_file",
+      "type": ""
+     },
+     {
+      "name": "delimiter",
+      "type": ""
+     },
+     {
+      "name": "operations",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "processed_data",
+      "type": ""
+     },
+     {
+      "name": "summary_report",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_sql-toolkit_90507dd2_action_0",
+    "skill": "sql-toolkit",
+    "desc": "Query, design, migrate, and optimize SQL databases. Use when working with SQLite, PostgreSQL, or MySQL — schema design, writing queries, creating migrations, indexing, backup/restore, and debugging sl",
+    "inputs": [
+     {
+      "name": "database_type",
+      "type": ""
+     },
+     {
+      "name": "query",
+      "type": ""
+     },
+     {
+      "name": "schema_operations",
+      "type": ""
+     },
+     {
+      "name": "connection_details",
+      "type": ""
+     },
+     {
+      "name": "file_path",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "query_results",
+      "type": ""
+     },
+     {
+      "name": "schema_info",
+      "type": ""
+     },
+     {
+      "name": "exported_data",
+      "type": ""
+     },
+     {
+      "name": "status",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-clawhub_s3-3",
+  "config": "TM55",
+  "scenario": "clawhub_s3",
+  "hop": 4,
+  "skills": [
+   "csv-pipeline",
+   "excel-spreadsheet-cellcog",
+   "mx-macro-data",
+   "sql-toolkit"
+  ],
+  "steps": [
+   {
+    "action": "skill_mx-macro-data_fd5accde_action_0",
+    "skill": "mx-macro-data",
+    "desc": "基于东方财富数据库，支持自然语言查询全球宏观经济数据，涵盖国民经济核算、价格指数、货币金融、财政收支、对外贸易、就业民生、产业运行等多个领域，适配各类宏观经济研究、市场分析、政策解读等多元专业场景需求。返回结果包含数据说明及 csv 文件。Natural language query for macroeconomic data from financial databases, covering",
+    "inputs": [
+     {
+      "name": "query",
+      "type": ""
+     },
+     {
+      "name": "EM_API_KEY",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "csv_files",
+      "type": ""
+     },
+     {
+      "name": "description_file",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_csv-pipeline_efa4bf86_action_0",
+    "skill": "csv-pipeline",
+    "desc": "Process, transform, analyze, and report on CSV and JSON data files. Use when the user needs to filter rows, join datasets, compute aggregates, convert formats, deduplicate, or generate summary reports",
+    "inputs": [
+     {
+      "name": "data_file",
+      "type": ""
+     },
+     {
+      "name": "delimiter",
+      "type": ""
+     },
+     {
+      "name": "operations",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "processed_data",
+      "type": ""
+     },
+     {
+      "name": "summary_report",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_sql-toolkit_90507dd2_action_0",
+    "skill": "sql-toolkit",
+    "desc": "Query, design, migrate, and optimize SQL databases. Use when working with SQLite, PostgreSQL, or MySQL — schema design, writing queries, creating migrations, indexing, backup/restore, and debugging sl",
+    "inputs": [
+     {
+      "name": "database_type",
+      "type": ""
+     },
+     {
+      "name": "query",
+      "type": ""
+     },
+     {
+      "name": "schema_operations",
+      "type": ""
+     },
+     {
+      "name": "connection_details",
+      "type": ""
+     },
+     {
+      "name": "file_path",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "query_results",
+      "type": ""
+     },
+     {
+      "name": "schema_info",
+      "type": ""
+     },
+     {
+      "name": "exported_data",
+      "type": ""
+     },
+     {
+      "name": "status",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_excel-spreadsheet-cellcog_f2fe4902_action_0",
+    "skill": "excel-spreadsheet-cellcog",
+    "desc": "\"AI Excel spreadsheet generation powered by CellCog. Financial models, budget templates, data trackers, projections, pivot tables, complex formulas — XLSX output. Data manipulation, analysis, charts, ",
+    "inputs": [
+     {
+      "name": "prompt",
+      "type": ""
+     },
+     {
+      "name": "notify_session_key",
+      "type": ""
+     },
+     {
+      "name": "task_label",
+      "type": ""
+     },
+     {
+      "name": "chat_mode",
+      "type": ""
+     },
+     {
+      "name": "chat_tier",
+      "type": ""
+     },
+     {
+      "name": "agent_provider",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "message",
+      "type": ""
+     },
+     {
+      "name": "spreadsheet",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-clawhub_s3-4",
+  "config": "TM55",
+  "scenario": "clawhub_s3",
+  "hop": 4,
+  "skills": [
+   "csv-pipeline",
+   "excel-spreadsheet-cellcog",
+   "sql-toolkit",
+   "stock-analysis-cellcog"
+  ],
+  "steps": [
+   {
+    "action": "skill_stock-analysis-cellcog_d7dc82c9_action_0",
+    "skill": "stock-analysis-cellcog",
+    "desc": "\"AI financial analysis and stock research powered by CellCog. Stock analysis, valuation models, portfolio optimization, earnings breakdowns, investment research, financial statements, tax planning, DC",
+    "inputs": [
+     {
+      "name": "prompt",
+      "type": ""
+     },
+     {
+      "name": "notify_session_key",
+      "type": ""
+     },
+     {
+      "name": "task_label",
+      "type": ""
+     },
+     {
+      "name": "chat_mode",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "message",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_sql-toolkit_90507dd2_action_0",
+    "skill": "sql-toolkit",
+    "desc": "Query, design, migrate, and optimize SQL databases. Use when working with SQLite, PostgreSQL, or MySQL — schema design, writing queries, creating migrations, indexing, backup/restore, and debugging sl",
+    "inputs": [
+     {
+      "name": "database_type",
+      "type": ""
+     },
+     {
+      "name": "query",
+      "type": ""
+     },
+     {
+      "name": "schema_operations",
+      "type": ""
+     },
+     {
+      "name": "connection_details",
+      "type": ""
+     },
+     {
+      "name": "file_path",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "query_results",
+      "type": ""
+     },
+     {
+      "name": "schema_info",
+      "type": ""
+     },
+     {
+      "name": "exported_data",
+      "type": ""
+     },
+     {
+      "name": "status",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_csv-pipeline_efa4bf86_action_0",
+    "skill": "csv-pipeline",
+    "desc": "Process, transform, analyze, and report on CSV and JSON data files. Use when the user needs to filter rows, join datasets, compute aggregates, convert formats, deduplicate, or generate summary reports",
+    "inputs": [
+     {
+      "name": "data_file",
+      "type": ""
+     },
+     {
+      "name": "delimiter",
+      "type": ""
+     },
+     {
+      "name": "operations",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "processed_data",
+      "type": ""
+     },
+     {
+      "name": "summary_report",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_excel-spreadsheet-cellcog_f2fe4902_action_0",
+    "skill": "excel-spreadsheet-cellcog",
+    "desc": "\"AI Excel spreadsheet generation powered by CellCog. Financial models, budget templates, data trackers, projections, pivot tables, complex formulas — XLSX output. Data manipulation, analysis, charts, ",
+    "inputs": [
+     {
+      "name": "prompt",
+      "type": ""
+     },
+     {
+      "name": "notify_session_key",
+      "type": ""
+     },
+     {
+      "name": "task_label",
+      "type": ""
+     },
+     {
+      "name": "chat_mode",
+      "type": ""
+     },
+     {
+      "name": "chat_tier",
+      "type": ""
+     },
+     {
+      "name": "agent_provider",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "message",
+      "type": ""
+     },
+     {
+      "name": "spreadsheet",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-clawhub_s3-5",
+  "config": "TM55",
+  "scenario": "clawhub_s3",
+  "hop": 4,
+  "skills": [
+   "excel-spreadsheet-cellcog",
+   "excel-weekly-dashboard",
+   "sql-toolkit",
+   "stock-analysis-cellcog"
+  ],
+  "steps": [
+   {
+    "action": "skill_stock-analysis-cellcog_d7dc82c9_action_0",
+    "skill": "stock-analysis-cellcog",
+    "desc": "\"AI financial analysis and stock research powered by CellCog. Stock analysis, valuation models, portfolio optimization, earnings breakdowns, investment research, financial statements, tax planning, DC",
+    "inputs": [
+     {
+      "name": "prompt",
+      "type": ""
+     },
+     {
+      "name": "notify_session_key",
+      "type": ""
+     },
+     {
+      "name": "task_label",
+      "type": ""
+     },
+     {
+      "name": "chat_mode",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "message",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_sql-toolkit_90507dd2_action_0",
+    "skill": "sql-toolkit",
+    "desc": "Query, design, migrate, and optimize SQL databases. Use when working with SQLite, PostgreSQL, or MySQL — schema design, writing queries, creating migrations, indexing, backup/restore, and debugging sl",
+    "inputs": [
+     {
+      "name": "database_type",
+      "type": ""
+     },
+     {
+      "name": "query",
+      "type": ""
+     },
+     {
+      "name": "schema_operations",
+      "type": ""
+     },
+     {
+      "name": "connection_details",
+      "type": ""
+     },
+     {
+      "name": "file_path",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "query_results",
+      "type": ""
+     },
+     {
+      "name": "schema_info",
+      "type": ""
+     },
+     {
+      "name": "exported_data",
+      "type": ""
+     },
+     {
+      "name": "status",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_excel-weekly-dashboard_dd63b4a0_action_0",
+    "skill": "excel-weekly-dashboard",
+    "desc": "Designs refreshable Excel dashboards (Power Query + structured tables + validation + pivot reporting). Use when you need a repeatable weekly KPI workbook that updates from files with minimal manual wo",
+    "inputs": [
+     {
+      "name": "source_data_files",
+      "type": ""
+     },
+     {
+      "name": "week_definition",
+      "type": ""
+     },
+     {
+      "name": "data_dictionary",
+      "type": ""
+     },
+     {
+      "name": "bad_data_patterns",
+      "type": ""
+     },
+     {
+      "name": "existing_workbook",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "build_plan",
+      "type": ""
+     },
+     {
+      "name": "workbook_spec",
+      "type": ""
+     },
+     {
+      "name": "power_query_steps",
+      "type": ""
+     },
+     {
+      "name": "refresh_checklist",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_excel-spreadsheet-cellcog_f2fe4902_action_0",
+    "skill": "excel-spreadsheet-cellcog",
+    "desc": "\"AI Excel spreadsheet generation powered by CellCog. Financial models, budget templates, data trackers, projections, pivot tables, complex formulas — XLSX output. Data manipulation, analysis, charts, ",
+    "inputs": [
+     {
+      "name": "prompt",
+      "type": ""
+     },
+     {
+      "name": "notify_session_key",
+      "type": ""
+     },
+     {
+      "name": "task_label",
+      "type": ""
+     },
+     {
+      "name": "chat_mode",
+      "type": ""
+     },
+     {
+      "name": "chat_tier",
+      "type": ""
+     },
+     {
+      "name": "agent_provider",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "message",
+      "type": ""
+     },
+     {
+      "name": "spreadsheet",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-clawhub_s3-7",
+  "config": "TM55",
+  "scenario": "clawhub_s3",
+  "hop": 4,
+  "skills": [
+   "dashboard-web-app-cellcog",
+   "excel-spreadsheet-cellcog",
+   "excel-weekly-dashboard",
+   "sql-toolkit"
+  ],
+  "steps": [
+   {
+    "action": "skill_excel-weekly-dashboard_dd63b4a0_action_0",
+    "skill": "excel-weekly-dashboard",
+    "desc": "Designs refreshable Excel dashboards (Power Query + structured tables + validation + pivot reporting). Use when you need a repeatable weekly KPI workbook that updates from files with minimal manual wo",
+    "inputs": [
+     {
+      "name": "source_data_files",
+      "type": ""
+     },
+     {
+      "name": "week_definition",
+      "type": ""
+     },
+     {
+      "name": "data_dictionary",
+      "type": ""
+     },
+     {
+      "name": "bad_data_patterns",
+      "type": ""
+     },
+     {
+      "name": "existing_workbook",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "build_plan",
+      "type": ""
+     },
+     {
+      "name": "workbook_spec",
+      "type": ""
+     },
+     {
+      "name": "power_query_steps",
+      "type": ""
+     },
+     {
+      "name": "refresh_checklist",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_dashboard-web-app-cellcog_b0e69f92_action_0",
+    "skill": "dashboard-web-app-cellcog",
+    "desc": "\"AI dashboard and web app generation powered by CellCog. Interactive dashboards, KPI trackers, data visualization, charts, analytics apps, data explorers, calculators, games. Responsive HTML apps with",
+    "inputs": [
+     {
+      "name": "prompt",
+      "type": ""
+     },
+     {
+      "name": "notify_session_key",
+      "type": ""
+     },
+     {
+      "name": "task_label",
+      "type": ""
+     },
+     {
+      "name": "chat_mode",
+      "type": ""
+     },
+     {
+      "name": "agent_provider",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "message",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_excel-spreadsheet-cellcog_f2fe4902_action_0",
+    "skill": "excel-spreadsheet-cellcog",
+    "desc": "\"AI Excel spreadsheet generation powered by CellCog. Financial models, budget templates, data trackers, projections, pivot tables, complex formulas — XLSX output. Data manipulation, analysis, charts, ",
+    "inputs": [
+     {
+      "name": "prompt",
+      "type": ""
+     },
+     {
+      "name": "notify_session_key",
+      "type": ""
+     },
+     {
+      "name": "task_label",
+      "type": ""
+     },
+     {
+      "name": "chat_mode",
+      "type": ""
+     },
+     {
+      "name": "chat_tier",
+      "type": ""
+     },
+     {
+      "name": "agent_provider",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "message",
+      "type": ""
+     },
+     {
+      "name": "spreadsheet",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_sql-toolkit_90507dd2_action_0",
+    "skill": "sql-toolkit",
+    "desc": "Query, design, migrate, and optimize SQL databases. Use when working with SQLite, PostgreSQL, or MySQL — schema design, writing queries, creating migrations, indexing, backup/restore, and debugging sl",
+    "inputs": [
+     {
+      "name": "database_type",
+      "type": ""
+     },
+     {
+      "name": "query",
+      "type": ""
+     },
+     {
+      "name": "schema_operations",
+      "type": ""
+     },
+     {
+      "name": "connection_details",
+      "type": ""
+     },
+     {
+      "name": "file_path",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "query_results",
+      "type": ""
+     },
+     {
+      "name": "schema_info",
+      "type": ""
+     },
+     {
+      "name": "exported_data",
+      "type": ""
+     },
+     {
+      "name": "status",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-skillhub_s2-0",
+  "config": "TM55",
+  "scenario": "skillhub_s2",
+  "hop": 3,
+  "skills": [
+   "\"ai-logo-maker\"",
+   "\"poster-design-studio\"",
+   "\"suno-lyrics-to-song\""
+  ],
+  "steps": [
+   {
+    "action": "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+    "skill": "\"ai-logo-maker\"",
+    "desc": "\"输入品牌名称、行业方向或参考图,生成专业 AI Logo、品牌标识和应用图标。这款 AI logo 设计工具从你的品牌简报出发——公司名、行业气质、配色偏好——先探索多个设计方向,再用精确品牌色、简洁几何和可缩放构图精修最强概念。制作企业 logo、创业公司标志、字母标、徽章和组合标识,从网站 favicon 到门头招牌都清晰可辨。从文字描述出发,将已有草图和品牌素材转化为精致标识,或在已认可草",
+    "inputs": [
+     {
+      "name": "brand_name",
+      "type": ""
+     },
+     {
+      "name": "industry_clue",
+      "type": ""
+     },
+     {
+      "name": "style_preference",
+      "type": ""
+     },
+     {
+      "name": "color_hex",
+      "type": ""
+     },
+     {
+      "name": "reference_images",
+      "type": ""
+     },
+     {
+      "name": "usage_context",
+      "type": ""
+     },
+     {
+      "name": "count",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "logo_images",
+      "type": ""
+     },
+     {
+      "name": "task_id",
+      "type": ""
+     },
+     {
+      "name": "billing_info",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+    "skill": "\"suno-lyrics-to-song\"",
+    "desc": "\"输入完整歌词、歌词草稿、零散歌词行或一个 hook，把歌词变成歌。这个 Suno 歌词成曲流程可选择保留模式完整保留原词，也可选择优化模式改善措辞、节奏、押韵、hook 和演唱流畅度；再整理主歌、副歌、桥段与重复结构，确定曲风、情绪、编曲和人声方向，用 Suno 自定义歌词生成可试听歌曲。适合 Suno 歌词生成歌曲、歌词生成歌曲、用歌词生成音乐、中文歌词生成歌曲、歌词草稿成歌、歌词谱曲、歌词配",
+    "inputs": [
+     {
+      "name": "lyrics",
+      "type": ""
+     },
+     {
+      "name": "mode",
+      "type": ""
+     },
+     {
+      "name": "title",
+      "type": ""
+     },
+     {
+      "name": "prompt",
+      "type": ""
+     },
+     {
+      "name": "vocal_gender",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "clips",
+      "type": ""
+     },
+     {
+      "name": "task_id",
+      "type": ""
+     },
+     {
+      "name": "billing_info",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_\"poster-design-studio\"_17a1ffab_action_0",
+    "skill": "\"poster-design-studio\"",
+    "desc": "\"将一段活动描述、一张产品照片或品牌参考图，转化为抓人眼球的活动海报、宣传 banner 或社交媒体配图。这款 AI海报设计与制作工具生成图片丰富的海报，搭配清晰视觉层级、按品类匹配的风格和预留文字区域，覆盖活动、音乐节、电影、产品发布和促销场景。你可以把它当作 AI宣传单制作工具来制作促销宣传单，当作活动海报设计工具，当作电影海报生成器，当作音乐节海报设计工具，当作产品发布会海报的 banner",
+    "inputs": [
+     {
+      "name": "activity_description",
+      "type": ""
+     },
+     {
+      "name": "source_photo",
+      "type": ""
+     },
+     {
+      "name": "approved_draft",
+      "type": ""
+     },
+     {
+      "name": "poster_type",
+      "type": ""
+     },
+     {
+      "name": "headline",
+      "type": ""
+     },
+     {
+      "name": "focal_point",
+      "type": ""
+     },
+     {
+      "name": "style_direction",
+      "type": ""
+     },
+     {
+      "name": "canvas",
+      "type": ""
+     },
+     {
+      "name": "text_zone_preference",
+      "type": ""
+     },
+     {
+      "name": "visual_references",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "poster_image",
+      "type": ""
+     },
+     {
+      "name": "task_id",
+      "type": ""
+     },
+     {
+      "name": "billing_info",
+      "type": ""
+     },
+     {
+      "name": "artifact_link",
+      "type": ""
+     },
+     {
+      "name": "dimensions",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-skillhub_s2-1",
+  "config": "TM55",
+  "scenario": "skillhub_s2",
+  "hop": 4,
+  "skills": [
+   "'中文 AI 去痕工具'",
+   "wechat-ai-publisher",
+   "微信公众号写作工具",
+   "降AI率 · 去AI味 · 中文专用优化"
+  ],
+  "steps": [
+   {
+    "action": "skill_wechat-ai-publisher_af60d307_action_0",
+    "skill": "wechat-ai-publisher",
+    "desc": "微信公众号内容的采集、选题、撰写、去AI味、排版、发布全链路 skill。附 8 句可直接复制的开场白，复制一句话就能开始，不用记参数和流程。输入素材/选题/链接，输出一篇能直接进草稿箱的排版好的文章：素材采集 → 四维选题打分 → 按模板撰写 → 去AI味 → 标题优化 → 配图压缩上传 → 排版 → 自动建草稿 → 归档。内置 4 套写作模板（资讯速递/深度解读/工具实测/观点专栏）、四维选题",
+    "inputs": [
+     {
+      "name": "app_id",
+      "type": ""
+     },
+     {
+      "name": "app_secret",
+      "type": ""
+     },
+     {
+      "name": "markdown_converter",
+      "type": ""
+     },
+     {
+      "name": "markdown_theme",
+      "type": ""
+     },
+     {
+      "name": "source_material",
+      "type": ""
+     },
+     {
+      "name": "topic",
+      "type": ""
+     },
+     {
+      "name": "url",
+      "type": ""
+     },
+     {
+      "name": "template",
+      "type": ""
+     },
+     {
+      "name": "target_audience",
+      "type": ""
+     },
+     {
+      "name": "word_count",
+      "type": ""
+     },
+     {
+      "name": "cover_image",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "draft_article",
+      "type": ""
+     },
+     {
+      "name": "title_options",
+      "type": ""
+     },
+     {
+      "name": "topic_scores",
+      "type": ""
+     },
+     {
+      "name": "ai_detection_results",
+      "type": ""
+     },
+     {
+      "name": "quality_check_results",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_微信公众号写作工具_660a195b_action_0",
+    "skill": "微信公众号写作工具",
+    "desc": "微信公众号财经投资类文章写作。输出1500-2000字财经公众号文章，采用财新网文章风格——以新闻专业主义为根基，独立、理性、客观、中立，以数据驱动深度叙事，用冷静克制的正式书面语体呈现高信息密度的财经分析。先审视选题再写作，优化手机阅读体验，去AI味。核心特性：五条品质底线（真实性/合理性/诚实性/专业性/可读性）、推断纪律、反向验证、财新网文章风格规范。触发词：写公众号、公众号文章、财经文章、",
+    "inputs": [
+     {
+      "name": "topic",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "article",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_'中文 AI 去痕工具'_021ec964_action_0",
+    "skill": "'中文 AI 去痕工具'",
+    "desc": "中文AI文本去痕Skill。去除文本中的AI生成痕迹，让内容听起来更自然、更像人类书写。\n\n基于维基百科\"AI写作特征\"指南，检测并修复24种AI写作模式。\n\n\n\n**触发场景**（满足任一即触发）：\n\n1. 用户需要编辑或审阅文本，去除AI写作痕迹\n\n2. 文本包含夸大的象征意义、宣传性语言\n\n3. 文本有破折号过度使用、三段式法则等AI特征\n\n4. 用户希望让AI生成的中文内容更口语化\n\n5.",
+    "inputs": [
+     {
+      "name": "text",
+      "type": ""
+     },
+     {
+      "name": "tone",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "humanized_text",
+      "type": ""
+     },
+     {
+      "name": "score",
+      "type": ""
+     },
+     {
+      "name": "comparison",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+    "skill": "降AI率 · 去AI味 · 中文专用优化",
+    "desc": "采用五层爆破法和多轮迭代策略有效降AI率、去AI味，同时保留原意、事实准确性和逻辑完整性。给出优化结果同时输出改造日志和五项量化自评分。",
+    "inputs": [
+     {
+      "name": "original_text",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "optimized_text",
+      "type": ""
+     },
+     {
+      "name": "transformation_log",
+      "type": ""
+     },
+     {
+      "name": "quantitative_scores",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-skillhub_s2-2",
+  "config": "TM55",
+  "scenario": "skillhub_s2",
+  "hop": 4,
+  "skills": [
+   "\"ai-logo-maker\"",
+   "\"personalized-song-maker\"",
+   "\"suno-lyrics-to-song\"",
+   "official-document-skill"
+  ],
+  "steps": [
+   {
+    "action": "skill_\"personalized-song-maker\"_ac867648_action_0",
+    "skill": "\"personalized-song-maker\"",
+    "desc": "\"把一个人的故事、场合和必须写进歌里的细节，变成原创歌词和一首全新生成的歌曲。这个 AI 定制歌曲制作和专属歌曲生成器工作流会先收集收件人、关系、场合、回忆和必须包含的细节，起草标题、歌词、段落结构、曲风和情绪供你确认，然后生成一首完整的原创歌曲，并在交付后检查故事准确度、名字发音、副歌、歌词呈现和演唱效果。适合定制生日歌、婚礼歌曲、纪念日歌曲、表白求婚歌曲、家庭纪念歌曲以及企业或团队司歌，每次只",
+    "inputs": [
+     {
+      "name": "occasion",
+      "type": ""
+     },
+     {
+      "name": "recipient",
+      "type": ""
+     },
+     {
+      "name": "story_details",
+      "type": ""
+     },
+     {
+      "name": "required_names_or_phrases",
+      "type": ""
+     },
+     {
+      "name": "language",
+      "type": ""
+     },
+     {
+      "name": "emotional_direction",
+      "type": ""
+     },
+     {
+      "name": "privacy_details_to_omit",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "title",
+      "type": ""
+     },
+     {
+      "name": "lyrics",
+      "type": ""
+     },
+     {
+      "name": "production_card",
+      "type": ""
+     },
+     {
+      "name": "audio_material_or_link",
+      "type": ""
+     },
+     {
+      "name": "task_status",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+    "skill": "\"ai-logo-maker\"",
+    "desc": "\"输入品牌名称、行业方向或参考图,生成专业 AI Logo、品牌标识和应用图标。这款 AI logo 设计工具从你的品牌简报出发——公司名、行业气质、配色偏好——先探索多个设计方向,再用精确品牌色、简洁几何和可缩放构图精修最强概念。制作企业 logo、创业公司标志、字母标、徽章和组合标识,从网站 favicon 到门头招牌都清晰可辨。从文字描述出发,将已有草图和品牌素材转化为精致标识,或在已认可草",
+    "inputs": [
+     {
+      "name": "brand_name",
+      "type": ""
+     },
+     {
+      "name": "industry_clue",
+      "type": ""
+     },
+     {
+      "name": "style_preference",
+      "type": ""
+     },
+     {
+      "name": "color_hex",
+      "type": ""
+     },
+     {
+      "name": "reference_images",
+      "type": ""
+     },
+     {
+      "name": "usage_context",
+      "type": ""
+     },
+     {
+      "name": "count",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "logo_images",
+      "type": ""
+     },
+     {
+      "name": "task_id",
+      "type": ""
+     },
+     {
+      "name": "billing_info",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+    "skill": "\"suno-lyrics-to-song\"",
+    "desc": "\"输入完整歌词、歌词草稿、零散歌词行或一个 hook，把歌词变成歌。这个 Suno 歌词成曲流程可选择保留模式完整保留原词，也可选择优化模式改善措辞、节奏、押韵、hook 和演唱流畅度；再整理主歌、副歌、桥段与重复结构，确定曲风、情绪、编曲和人声方向，用 Suno 自定义歌词生成可试听歌曲。适合 Suno 歌词生成歌曲、歌词生成歌曲、用歌词生成音乐、中文歌词生成歌曲、歌词草稿成歌、歌词谱曲、歌词配",
+    "inputs": [
+     {
+      "name": "lyrics",
+      "type": ""
+     },
+     {
+      "name": "mode",
+      "type": ""
+     },
+     {
+      "name": "title",
+      "type": ""
+     },
+     {
+      "name": "prompt",
+      "type": ""
+     },
+     {
+      "name": "vocal_gender",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "clips",
+      "type": ""
+     },
+     {
+      "name": "task_id",
+      "type": ""
+     },
+     {
+      "name": "billing_info",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_official-document-skill_29ba76dd_action_0",
+    "skill": "official-document-skill",
+    "desc": "Draft, revise, polish, humanize, and quality-check Chinese official documents and government-style practical writing (公文、党政机关公文、事务文书、申论应用文、人民日报风格政务表达), producing deliverable drafts with correct docume",
+    "inputs": [
+     {
+      "name": "document_type",
+      "type": ""
+     },
+     {
+      "name": "content",
+      "type": ""
+     },
+     {
+      "name": "scenario_details",
+      "type": ""
+     },
+     {
+      "name": "facts",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "draft_document",
+      "type": ""
+     },
+     {
+      "name": "format_checks",
+      "type": ""
+     },
+     {
+      "name": "ai_flavor_reduction",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-skillhub_s2-3",
+  "config": "TM55",
+  "scenario": "skillhub_s2",
+  "hop": 3,
+  "skills": [
+   "\"ai-logo-maker\"",
+   "\"personalized-song-maker\"",
+   "official-document-skill"
+  ],
+  "steps": [
+   {
+    "action": "skill_\"personalized-song-maker\"_ac867648_action_0",
+    "skill": "\"personalized-song-maker\"",
+    "desc": "\"把一个人的故事、场合和必须写进歌里的细节，变成原创歌词和一首全新生成的歌曲。这个 AI 定制歌曲制作和专属歌曲生成器工作流会先收集收件人、关系、场合、回忆和必须包含的细节，起草标题、歌词、段落结构、曲风和情绪供你确认，然后生成一首完整的原创歌曲，并在交付后检查故事准确度、名字发音、副歌、歌词呈现和演唱效果。适合定制生日歌、婚礼歌曲、纪念日歌曲、表白求婚歌曲、家庭纪念歌曲以及企业或团队司歌，每次只",
+    "inputs": [
+     {
+      "name": "occasion",
+      "type": ""
+     },
+     {
+      "name": "recipient",
+      "type": ""
+     },
+     {
+      "name": "story_details",
+      "type": ""
+     },
+     {
+      "name": "required_names_or_phrases",
+      "type": ""
+     },
+     {
+      "name": "language",
+      "type": ""
+     },
+     {
+      "name": "emotional_direction",
+      "type": ""
+     },
+     {
+      "name": "privacy_details_to_omit",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "title",
+      "type": ""
+     },
+     {
+      "name": "lyrics",
+      "type": ""
+     },
+     {
+      "name": "production_card",
+      "type": ""
+     },
+     {
+      "name": "audio_material_or_link",
+      "type": ""
+     },
+     {
+      "name": "task_status",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_official-document-skill_29ba76dd_action_0",
+    "skill": "official-document-skill",
+    "desc": "Draft, revise, polish, humanize, and quality-check Chinese official documents and government-style practical writing (公文、党政机关公文、事务文书、申论应用文、人民日报风格政务表达), producing deliverable drafts with correct docume",
+    "inputs": [
+     {
+      "name": "document_type",
+      "type": ""
+     },
+     {
+      "name": "content",
+      "type": ""
+     },
+     {
+      "name": "scenario_details",
+      "type": ""
+     },
+     {
+      "name": "facts",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "draft_document",
+      "type": ""
+     },
+     {
+      "name": "format_checks",
+      "type": ""
+     },
+     {
+      "name": "ai_flavor_reduction",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+    "skill": "\"ai-logo-maker\"",
+    "desc": "\"输入品牌名称、行业方向或参考图,生成专业 AI Logo、品牌标识和应用图标。这款 AI logo 设计工具从你的品牌简报出发——公司名、行业气质、配色偏好——先探索多个设计方向,再用精确品牌色、简洁几何和可缩放构图精修最强概念。制作企业 logo、创业公司标志、字母标、徽章和组合标识,从网站 favicon 到门头招牌都清晰可辨。从文字描述出发,将已有草图和品牌素材转化为精致标识,或在已认可草",
+    "inputs": [
+     {
+      "name": "brand_name",
+      "type": ""
+     },
+     {
+      "name": "industry_clue",
+      "type": ""
+     },
+     {
+      "name": "style_preference",
+      "type": ""
+     },
+     {
+      "name": "color_hex",
+      "type": ""
+     },
+     {
+      "name": "reference_images",
+      "type": ""
+     },
+     {
+      "name": "usage_context",
+      "type": ""
+     },
+     {
+      "name": "count",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "logo_images",
+      "type": ""
+     },
+     {
+      "name": "task_id",
+      "type": ""
+     },
+     {
+      "name": "billing_info",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-skillhub_s2-4",
+  "config": "TM55",
+  "scenario": "skillhub_s2",
+  "hop": 3,
+  "skills": [
+   "'中文 AI 去痕工具'",
+   "libai-skill",
+   "降AI率 · 去AI味 · 中文专用优化"
+  ],
+  "steps": [
+   {
+    "action": "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+    "skill": "降AI率 · 去AI味 · 中文专用优化",
+    "desc": "采用五层爆破法和多轮迭代策略有效降AI率、去AI味，同时保留原意、事实准确性和逻辑完整性。给出优化结果同时输出改造日志和五项量化自评分。",
+    "inputs": [
+     {
+      "name": "original_text",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "optimized_text",
+      "type": ""
+     },
+     {
+      "name": "transformation_log",
+      "type": ""
+     },
+     {
+      "name": "quantitative_scores",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_libai-skill_b43aa702_action_0",
+    "skill": "libai-skill",
+    "desc": "李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写和质控流水线，确保最终文本通过人工审查。",
+    "inputs": [
+     {
+      "name": "text",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "processed_text",
+      "type": ""
+     },
+     {
+      "name": "diagnosis_report",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_'中文 AI 去痕工具'_021ec964_action_0",
+    "skill": "'中文 AI 去痕工具'",
+    "desc": "中文AI文本去痕Skill。去除文本中的AI生成痕迹，让内容听起来更自然、更像人类书写。\n\n基于维基百科\"AI写作特征\"指南，检测并修复24种AI写作模式。\n\n\n\n**触发场景**（满足任一即触发）：\n\n1. 用户需要编辑或审阅文本，去除AI写作痕迹\n\n2. 文本包含夸大的象征意义、宣传性语言\n\n3. 文本有破折号过度使用、三段式法则等AI特征\n\n4. 用户希望让AI生成的中文内容更口语化\n\n5.",
+    "inputs": [
+     {
+      "name": "text",
+      "type": ""
+     },
+     {
+      "name": "tone",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "humanized_text",
+      "type": ""
+     },
+     {
+      "name": "score",
+      "type": ""
+     },
+     {
+      "name": "comparison",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-skillhub_s2-5",
+  "config": "TM55",
+  "scenario": "skillhub_s2",
+  "hop": 4,
+  "skills": [
+   "\"personalized-song-maker\"",
+   "\"poster-design-studio\"",
+   "\"suno-lyrics-to-song\"",
+   "official-document-skill"
+  ],
+  "steps": [
+   {
+    "action": "skill_\"personalized-song-maker\"_ac867648_action_0",
+    "skill": "\"personalized-song-maker\"",
+    "desc": "\"把一个人的故事、场合和必须写进歌里的细节，变成原创歌词和一首全新生成的歌曲。这个 AI 定制歌曲制作和专属歌曲生成器工作流会先收集收件人、关系、场合、回忆和必须包含的细节，起草标题、歌词、段落结构、曲风和情绪供你确认，然后生成一首完整的原创歌曲，并在交付后检查故事准确度、名字发音、副歌、歌词呈现和演唱效果。适合定制生日歌、婚礼歌曲、纪念日歌曲、表白求婚歌曲、家庭纪念歌曲以及企业或团队司歌，每次只",
+    "inputs": [
+     {
+      "name": "occasion",
+      "type": ""
+     },
+     {
+      "name": "recipient",
+      "type": ""
+     },
+     {
+      "name": "story_details",
+      "type": ""
+     },
+     {
+      "name": "required_names_or_phrases",
+      "type": ""
+     },
+     {
+      "name": "language",
+      "type": ""
+     },
+     {
+      "name": "emotional_direction",
+      "type": ""
+     },
+     {
+      "name": "privacy_details_to_omit",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "title",
+      "type": ""
+     },
+     {
+      "name": "lyrics",
+      "type": ""
+     },
+     {
+      "name": "production_card",
+      "type": ""
+     },
+     {
+      "name": "audio_material_or_link",
+      "type": ""
+     },
+     {
+      "name": "task_status",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_\"poster-design-studio\"_17a1ffab_action_0",
+    "skill": "\"poster-design-studio\"",
+    "desc": "\"将一段活动描述、一张产品照片或品牌参考图，转化为抓人眼球的活动海报、宣传 banner 或社交媒体配图。这款 AI海报设计与制作工具生成图片丰富的海报，搭配清晰视觉层级、按品类匹配的风格和预留文字区域，覆盖活动、音乐节、电影、产品发布和促销场景。你可以把它当作 AI宣传单制作工具来制作促销宣传单，当作活动海报设计工具，当作电影海报生成器，当作音乐节海报设计工具，当作产品发布会海报的 banner",
+    "inputs": [
+     {
+      "name": "activity_description",
+      "type": ""
+     },
+     {
+      "name": "source_photo",
+      "type": ""
+     },
+     {
+      "name": "approved_draft",
+      "type": ""
+     },
+     {
+      "name": "poster_type",
+      "type": ""
+     },
+     {
+      "name": "headline",
+      "type": ""
+     },
+     {
+      "name": "focal_point",
+      "type": ""
+     },
+     {
+      "name": "style_direction",
+      "type": ""
+     },
+     {
+      "name": "canvas",
+      "type": ""
+     },
+     {
+      "name": "text_zone_preference",
+      "type": ""
+     },
+     {
+      "name": "visual_references",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "poster_image",
+      "type": ""
+     },
+     {
+      "name": "task_id",
+      "type": ""
+     },
+     {
+      "name": "billing_info",
+      "type": ""
+     },
+     {
+      "name": "artifact_link",
+      "type": ""
+     },
+     {
+      "name": "dimensions",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_official-document-skill_29ba76dd_action_0",
+    "skill": "official-document-skill",
+    "desc": "Draft, revise, polish, humanize, and quality-check Chinese official documents and government-style practical writing (公文、党政机关公文、事务文书、申论应用文、人民日报风格政务表达), producing deliverable drafts with correct docume",
+    "inputs": [
+     {
+      "name": "document_type",
+      "type": ""
+     },
+     {
+      "name": "content",
+      "type": ""
+     },
+     {
+      "name": "scenario_details",
+      "type": ""
+     },
+     {
+      "name": "facts",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "draft_document",
+      "type": ""
+     },
+     {
+      "name": "format_checks",
+      "type": ""
+     },
+     {
+      "name": "ai_flavor_reduction",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+    "skill": "\"suno-lyrics-to-song\"",
+    "desc": "\"输入完整歌词、歌词草稿、零散歌词行或一个 hook，把歌词变成歌。这个 Suno 歌词成曲流程可选择保留模式完整保留原词，也可选择优化模式改善措辞、节奏、押韵、hook 和演唱流畅度；再整理主歌、副歌、桥段与重复结构，确定曲风、情绪、编曲和人声方向，用 Suno 自定义歌词生成可试听歌曲。适合 Suno 歌词生成歌曲、歌词生成歌曲、用歌词生成音乐、中文歌词生成歌曲、歌词草稿成歌、歌词谱曲、歌词配",
+    "inputs": [
+     {
+      "name": "lyrics",
+      "type": ""
+     },
+     {
+      "name": "mode",
+      "type": ""
+     },
+     {
+      "name": "title",
+      "type": ""
+     },
+     {
+      "name": "prompt",
+      "type": ""
+     },
+     {
+      "name": "vocal_gender",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "clips",
+      "type": ""
+     },
+     {
+      "name": "task_id",
+      "type": ""
+     },
+     {
+      "name": "billing_info",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-skillhub_s2-6",
+  "config": "TM55",
+  "scenario": "skillhub_s2",
+  "hop": 3,
+  "skills": [
+   "\"ai-logo-maker\"",
+   "\"personalized-song-maker\"",
+   "\"poster-design-studio\""
+  ],
+  "steps": [
+   {
+    "action": "skill_\"personalized-song-maker\"_ac867648_action_0",
+    "skill": "\"personalized-song-maker\"",
+    "desc": "\"把一个人的故事、场合和必须写进歌里的细节，变成原创歌词和一首全新生成的歌曲。这个 AI 定制歌曲制作和专属歌曲生成器工作流会先收集收件人、关系、场合、回忆和必须包含的细节，起草标题、歌词、段落结构、曲风和情绪供你确认，然后生成一首完整的原创歌曲，并在交付后检查故事准确度、名字发音、副歌、歌词呈现和演唱效果。适合定制生日歌、婚礼歌曲、纪念日歌曲、表白求婚歌曲、家庭纪念歌曲以及企业或团队司歌，每次只",
+    "inputs": [
+     {
+      "name": "occasion",
+      "type": ""
+     },
+     {
+      "name": "recipient",
+      "type": ""
+     },
+     {
+      "name": "story_details",
+      "type": ""
+     },
+     {
+      "name": "required_names_or_phrases",
+      "type": ""
+     },
+     {
+      "name": "language",
+      "type": ""
+     },
+     {
+      "name": "emotional_direction",
+      "type": ""
+     },
+     {
+      "name": "privacy_details_to_omit",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "title",
+      "type": ""
+     },
+     {
+      "name": "lyrics",
+      "type": ""
+     },
+     {
+      "name": "production_card",
+      "type": ""
+     },
+     {
+      "name": "audio_material_or_link",
+      "type": ""
+     },
+     {
+      "name": "task_status",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_\"poster-design-studio\"_17a1ffab_action_0",
+    "skill": "\"poster-design-studio\"",
+    "desc": "\"将一段活动描述、一张产品照片或品牌参考图，转化为抓人眼球的活动海报、宣传 banner 或社交媒体配图。这款 AI海报设计与制作工具生成图片丰富的海报，搭配清晰视觉层级、按品类匹配的风格和预留文字区域，覆盖活动、音乐节、电影、产品发布和促销场景。你可以把它当作 AI宣传单制作工具来制作促销宣传单，当作活动海报设计工具，当作电影海报生成器，当作音乐节海报设计工具，当作产品发布会海报的 banner",
+    "inputs": [
+     {
+      "name": "activity_description",
+      "type": ""
+     },
+     {
+      "name": "source_photo",
+      "type": ""
+     },
+     {
+      "name": "approved_draft",
+      "type": ""
+     },
+     {
+      "name": "poster_type",
+      "type": ""
+     },
+     {
+      "name": "headline",
+      "type": ""
+     },
+     {
+      "name": "focal_point",
+      "type": ""
+     },
+     {
+      "name": "style_direction",
+      "type": ""
+     },
+     {
+      "name": "canvas",
+      "type": ""
+     },
+     {
+      "name": "text_zone_preference",
+      "type": ""
+     },
+     {
+      "name": "visual_references",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "poster_image",
+      "type": ""
+     },
+     {
+      "name": "task_id",
+      "type": ""
+     },
+     {
+      "name": "billing_info",
+      "type": ""
+     },
+     {
+      "name": "artifact_link",
+      "type": ""
+     },
+     {
+      "name": "dimensions",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+    "skill": "\"ai-logo-maker\"",
+    "desc": "\"输入品牌名称、行业方向或参考图,生成专业 AI Logo、品牌标识和应用图标。这款 AI logo 设计工具从你的品牌简报出发——公司名、行业气质、配色偏好——先探索多个设计方向,再用精确品牌色、简洁几何和可缩放构图精修最强概念。制作企业 logo、创业公司标志、字母标、徽章和组合标识,从网站 favicon 到门头招牌都清晰可辨。从文字描述出发,将已有草图和品牌素材转化为精致标识,或在已认可草",
+    "inputs": [
+     {
+      "name": "brand_name",
+      "type": ""
+     },
+     {
+      "name": "industry_clue",
+      "type": ""
+     },
+     {
+      "name": "style_preference",
+      "type": ""
+     },
+     {
+      "name": "color_hex",
+      "type": ""
+     },
+     {
+      "name": "reference_images",
+      "type": ""
+     },
+     {
+      "name": "usage_context",
+      "type": ""
+     },
+     {
+      "name": "count",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "logo_images",
+      "type": ""
+     },
+     {
+      "name": "task_id",
+      "type": ""
+     },
+     {
+      "name": "billing_info",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM55-skillhub_s2-7",
+  "config": "TM55",
+  "scenario": "skillhub_s2",
+  "hop": 4,
+  "skills": [
+   "'中文 AI 去痕工具'",
+   "wechat-ai-publisher",
+   "微信公众号写作工具",
+   "降AI率 · 去AI味 · 中文专用优化"
+  ],
+  "steps": [
+   {
+    "action": "skill_wechat-ai-publisher_af60d307_action_0",
+    "skill": "wechat-ai-publisher",
+    "desc": "微信公众号内容的采集、选题、撰写、去AI味、排版、发布全链路 skill。附 8 句可直接复制的开场白，复制一句话就能开始，不用记参数和流程。输入素材/选题/链接，输出一篇能直接进草稿箱的排版好的文章：素材采集 → 四维选题打分 → 按模板撰写 → 去AI味 → 标题优化 → 配图压缩上传 → 排版 → 自动建草稿 → 归档。内置 4 套写作模板（资讯速递/深度解读/工具实测/观点专栏）、四维选题",
+    "inputs": [
+     {
+      "name": "app_id",
+      "type": ""
+     },
+     {
+      "name": "app_secret",
+      "type": ""
+     },
+     {
+      "name": "markdown_converter",
+      "type": ""
+     },
+     {
+      "name": "markdown_theme",
+      "type": ""
+     },
+     {
+      "name": "source_material",
+      "type": ""
+     },
+     {
+      "name": "topic",
+      "type": ""
+     },
+     {
+      "name": "url",
+      "type": ""
+     },
+     {
+      "name": "template",
+      "type": ""
+     },
+     {
+      "name": "target_audience",
+      "type": ""
+     },
+     {
+      "name": "word_count",
+      "type": ""
+     },
+     {
+      "name": "cover_image",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "draft_article",
+      "type": ""
+     },
+     {
+      "name": "title_options",
+      "type": ""
+     },
+     {
+      "name": "topic_scores",
+      "type": ""
+     },
+     {
+      "name": "ai_detection_results",
+      "type": ""
+     },
+     {
+      "name": "quality_check_results",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_微信公众号写作工具_660a195b_action_0",
+    "skill": "微信公众号写作工具",
+    "desc": "微信公众号财经投资类文章写作。输出1500-2000字财经公众号文章，采用财新网文章风格——以新闻专业主义为根基，独立、理性、客观、中立，以数据驱动深度叙事，用冷静克制的正式书面语体呈现高信息密度的财经分析。先审视选题再写作，优化手机阅读体验，去AI味。核心特性：五条品质底线（真实性/合理性/诚实性/专业性/可读性）、推断纪律、反向验证、财新网文章风格规范。触发词：写公众号、公众号文章、财经文章、",
+    "inputs": [
+     {
+      "name": "topic",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "article",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+    "skill": "降AI率 · 去AI味 · 中文专用优化",
+    "desc": "采用五层爆破法和多轮迭代策略有效降AI率、去AI味，同时保留原意、事实准确性和逻辑完整性。给出优化结果同时输出改造日志和五项量化自评分。",
+    "inputs": [
+     {
+      "name": "original_text",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "optimized_text",
+      "type": ""
+     },
+     {
+      "name": "transformation_log",
+      "type": ""
+     },
+     {
+      "name": "quantitative_scores",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_'中文 AI 去痕工具'_021ec964_action_0",
+    "skill": "'中文 AI 去痕工具'",
+    "desc": "中文AI文本去痕Skill。去除文本中的AI生成痕迹，让内容听起来更自然、更像人类书写。\n\n基于维基百科\"AI写作特征\"指南，检测并修复24种AI写作模式。\n\n\n\n**触发场景**（满足任一即触发）：\n\n1. 用户需要编辑或审阅文本，去除AI写作痕迹\n\n2. 文本包含夸大的象征意义、宣传性语言\n\n3. 文本有破折号过度使用、三段式法则等AI特征\n\n4. 用户希望让AI生成的中文内容更口语化\n\n5.",
+    "inputs": [
+     {
+      "name": "text",
+      "type": ""
+     },
+     {
+      "name": "tone",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "humanized_text",
+      "type": ""
+     },
+     {
+      "name": "score",
+      "type": ""
+     },
+     {
+      "name": "comparison",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM61-skillhub_s2-0",
+  "config": "TM61",
+  "scenario": "skillhub_s2",
+  "hop": 3,
+  "skills": [
+   "'中文 AI 去痕工具'",
+   "humanizer",
+   "libai-skill"
+  ],
+  "steps": [
+   {
+    "action": "skill_'中文 AI 去痕工具'_021ec964_action_0",
+    "skill": "'中文 AI 去痕工具'",
+    "desc": "中文AI文本去痕Skill。去除文本中的AI生成痕迹，让内容听起来更自然、更像人类书写。\n\n基于维基百科\"AI写作特征\"指南，检测并修复24种AI写作模式。\n\n\n\n**触发场景**（满足任一即触发）：\n\n1. 用户需要编辑或审阅文本，去除AI写作痕迹\n\n2. 文本包含夸大的象征意义、宣传性语言\n\n3. 文本有破折号过度使用、三段式法则等AI特征\n\n4. 用户希望让AI生成的中文内容更口语化\n\n5.",
+    "inputs": [
+     {
+      "name": "text",
+      "type": ""
+     },
+     {
+      "name": "tone",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "humanized_text",
+      "type": ""
+     },
+     {
+      "name": "score",
+      "type": ""
+     },
+     {
+      "name": "comparison",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_libai-skill_b43aa702_action_0",
+    "skill": "libai-skill",
+    "desc": "李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写和质控流水线，确保最终文本通过人工审查。",
+    "inputs": [
+     {
+      "name": "text",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "processed_text",
+      "type": ""
+     },
+     {
+      "name": "diagnosis_report",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_humanizer_65ad01d6_action_0",
+    "skill": "humanizer",
+    "desc": "\"去除文本中的AI写作痕迹，让文字读起来更像人类写作。当用户要求'去AI味'、'降AI味'、'让回复更像人话'、'润色'、'改写得更自然'时使用。检测并修复：AI高频词汇、过度结构化、虚假客观性、机械化连接词、完美主义陷阱、公式化结尾、过度修饰、情感缺失、'不是而是'假靶子/同义替换、莫名其妙的比喻、高频堆叠副词等问题。\"",
+    "inputs": [
+     {
+      "name": "text",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "humanized_text",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "cycle_id": "TM61-skillhub_s2-1",
+  "config": "TM61",
+  "scenario": "skillhub_s2",
+  "hop": 3,
+  "skills": [
+   "'中文 AI 去痕工具'",
+   "humanizer",
+   "libai-skill"
+  ],
+  "steps": [
+   {
+    "action": "skill_'中文 AI 去痕工具'_021ec964_action_0",
+    "skill": "'中文 AI 去痕工具'",
+    "desc": "中文AI文本去痕Skill。去除文本中的AI生成痕迹，让内容听起来更自然、更像人类书写。\n\n基于维基百科\"AI写作特征\"指南，检测并修复24种AI写作模式。\n\n\n\n**触发场景**（满足任一即触发）：\n\n1. 用户需要编辑或审阅文本，去除AI写作痕迹\n\n2. 文本包含夸大的象征意义、宣传性语言\n\n3. 文本有破折号过度使用、三段式法则等AI特征\n\n4. 用户希望让AI生成的中文内容更口语化\n\n5.",
+    "inputs": [
+     {
+      "name": "text",
+      "type": ""
+     },
+     {
+      "name": "tone",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "humanized_text",
+      "type": ""
+     },
+     {
+      "name": "score",
+      "type": ""
+     },
+     {
+      "name": "comparison",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_humanizer_65ad01d6_action_0",
+    "skill": "humanizer",
+    "desc": "\"去除文本中的AI写作痕迹，让文字读起来更像人类写作。当用户要求'去AI味'、'降AI味'、'让回复更像人话'、'润色'、'改写得更自然'时使用。检测并修复：AI高频词汇、过度结构化、虚假客观性、机械化连接词、完美主义陷阱、公式化结尾、过度修饰、情感缺失、'不是而是'假靶子/同义替换、莫名其妙的比喻、高频堆叠副词等问题。\"",
+    "inputs": [
+     {
+      "name": "text",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "humanized_text",
+      "type": ""
+     }
+    ]
+   },
+   {
+    "action": "skill_libai-skill_b43aa702_action_0",
+    "skill": "libai-skill",
+    "desc": "李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写和质控流水线，确保最终文本通过人工审查。",
+    "inputs": [
+     {
+      "name": "text",
+      "type": ""
+     }
+    ],
+    "outputs": [
+     {
+      "name": "processed_text",
+      "type": ""
+     },
+     {
+      "name": "diagnosis_report",
+      "type": ""
+     }
+    ]
+   }
+  ]
+ }
+]

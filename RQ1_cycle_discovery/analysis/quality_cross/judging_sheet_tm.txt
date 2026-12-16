@@ -1,0 +1,549 @@
+### TM55-clawhub_s1-1 hop=3
+skills: caldav-calendar, email-daily-summary, meeting-to-action
+ 1. [meeting-to-action] skill_meeting-to-action_189f2911
+    Convert meeting notes or transcripts into clear summaries, decisions, and action items with owners and due dates. Use when a user 
+    IN: transcript_or_notes,participant_list_and_roles,preferred_due_date_format_and_timezone,audience_for_recap
+    OUT: short_summary_and_key_decisions,action_items,open_questions_or_risks,draft_follow_up_message_or_email
+ 2. [email-daily-summary] skill_email-daily-summary_a1864f39
+    Automatically logs into email accounts (Gmail, Outlook, QQ Mail, etc.) and generates daily email summaries. Use when the user want
+    IN: email_account,email_input_index,password_input_index,next_button_index,login_button_index,browser_mode
+    OUT: emails_list,email_summary,screenshot
+ 3. [caldav-calendar] skill_caldav-calendar_0c0df50d
+    Sync and query CalDAV calendars (iCloud, Google, Fastmail, Nextcloud, etc.) using vdirsyncer + khal. Works on Linux.
+    IN: command,date_range,search_term,event_details,calendar_name,format
+    OUT: event_list,sync_status,search_results
+
+### TM55-clawhub_s1-2 hop=3
+skills: email-daily-summary, email-gmail-outlook, meeting-to-action
+ 1. [meeting-to-action] skill_meeting-to-action_189f2911
+    Convert meeting notes or transcripts into clear summaries, decisions, and action items with owners and due dates. Use when a user 
+    IN: transcript_or_notes,participant_list_and_roles,preferred_due_date_format_and_timezone,audience_for_recap
+    OUT: short_summary_and_key_decisions,action_items,open_questions_or_risks,draft_follow_up_message_or_email
+ 2. [email-gmail-outlook] skill_email-gmail-outlook_a6e8811d
+    Email Management - Secure Gmail, Outlook & Exchange - multi account support. Read, search, or triage inbox/email; send, reply, for
+    IN: emailId,threadId,from,to,subject,label,q,after,before,unread,has-attachment,include-body,all,profile
+    OUT: email,thread,messages
+ 3. [email-daily-summary] skill_email-daily-summary_a1864f39
+    Automatically logs into email accounts (Gmail, Outlook, QQ Mail, etc.) and generates daily email summaries. Use when the user want
+    IN: email_account,email_input_index,password_input_index,next_button_index,login_button_index,browser_mode
+    OUT: emails_list,email_summary,screenshot
+
+### TM55-clawhub_s1-4 hop=4
+skills: caldav-calendar, email-daily-summary, email-gmail-outlook, meeting-to-action
+ 1. [meeting-to-action] skill_meeting-to-action_189f2911
+    Convert meeting notes or transcripts into clear summaries, decisions, and action items with owners and due dates. Use when a user 
+    IN: transcript_or_notes,participant_list_and_roles,preferred_due_date_format_and_timezone,audience_for_recap
+    OUT: short_summary_and_key_decisions,action_items,open_questions_or_risks,draft_follow_up_message_or_email
+ 2. [email-gmail-outlook] skill_email-gmail-outlook_a6e8811d
+    Email Management - Secure Gmail, Outlook & Exchange - multi account support. Read, search, or triage inbox/email; send, reply, for
+    IN: emailId,threadId,from,to,subject,label,q,after,before,unread,has-attachment,include-body,all,profile
+    OUT: email,thread,messages
+ 3. [email-daily-summary] skill_email-daily-summary_a1864f39
+    Automatically logs into email accounts (Gmail, Outlook, QQ Mail, etc.) and generates daily email summaries. Use when the user want
+    IN: email_account,email_input_index,password_input_index,next_button_index,login_button_index,browser_mode
+    OUT: emails_list,email_summary,screenshot
+ 4. [caldav-calendar] skill_caldav-calendar_0c0df50d
+    Sync and query CalDAV calendars (iCloud, Google, Fastmail, Nextcloud, etc.) using vdirsyncer + khal. Works on Linux.
+    IN: command,date_range,search_term,event_details,calendar_name,format
+    OUT: event_list,sync_status,search_results
+
+### TM55-clawhub_s2-0 hop=4
+skills: Summarizer, copywriting, image-generation-cellcog, video-subtitles
+ 1. [Summarizer] skill_Summarizer_cb990b7e
+    'Summarizes any source without losing the claim: documents, meetings, papers, threads, transcripts, data, and code changes. Use wh
+    IN: source,config_paths
+    OUT: summary,memory_updates
+ 2. [video-subtitles] skill_video-subtitles_fe4c7031
+    Generate SRT subtitles from video/audio with translation support. Transcribes Hebrew (ivrit.ai) and English (whisper), translates 
+    IN: video_file,srt,burn,embed,translate,lang,output_path
+    OUT: text_transcript,srt_file,burned_video
+ 3. [copywriting] skill_copywriting_8e59f99c
+    Write persuasive copy for landing pages, emails, ads, sales pages, and marketing materials. Use when you need to write headlines, 
+    IN: copy_type,target_audience,product_details,framework_preference,tone
+    OUT: copy_result,headline_options,cta_options
+ 4. [image-generation-cellcog] skill_image-generation-cellcog_564492b6
+    "AI image generation and photo editing powered by CellCog. Text-to-image, image-to-image, consistent characters, product photograp
+    IN: prompt,notify_session_key,task_label,chat_mode,chat_tier
+    OUT: message
+
+### TM55-clawhub_s2-1 hop=4
+skills: Summarizer, canvas-design, content-writer, copywriting
+ 1. [Summarizer] skill_Summarizer_cb990b7e
+    'Summarizes any source without losing the claim: documents, meetings, papers, threads, transcripts, data, and code changes. Use wh
+    IN: source,config_paths
+    OUT: summary,memory_updates
+ 2. [content-writer] skill_content-writer_0fa32d5c
+    "Multi-platform content generator for Chinese social media. Produces publish-ready posts for 小红书, 知乎, 公众号, and 抖音 with platform-na
+    IN: topic_title,target_platform,word_count,style,image_suggestions_needed
+    OUT: generated_content,image_suggestions
+ 3. [canvas-design] skill_canvas-design_89876195
+    Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to cr
+    IN: user_instructions
+    OUT: design_philosophy,manifesto,visual_art
+ 4. [copywriting] skill_copywriting_8e59f99c
+    Write persuasive copy for landing pages, emails, ads, sales pages, and marketing materials. Use when you need to write headlines, 
+    IN: copy_type,target_audience,product_details,framework_preference,tone
+    OUT: copy_result,headline_options,cta_options
+
+### TM55-clawhub_s2-2 hop=4
+skills: blog-writer, content-writer, copywriting, image-generation-cellcog
+ 1. [image-generation-cellcog] skill_image-generation-cellcog_564492b6
+    "AI image generation and photo editing powered by CellCog. Text-to-image, image-to-image, consistent characters, product photograp
+    IN: prompt,notify_session_key,task_label,chat_mode,chat_tier
+    OUT: message
+ 2. [content-writer] skill_content-writer_0fa32d5c
+    "Multi-platform content generator for Chinese social media. Produces publish-ready posts for 小红书, 知乎, 公众号, and 抖音 with platform-na
+    IN: topic_title,target_platform,word_count,style,image_suggestions_needed
+    OUT: generated_content,image_suggestions
+ 3. [blog-writer] skill_blog-writer_2392cd6e
+    This skill should be used when writing blog posts, articles, or long-form content in the writer's distinctive writing style. It pr
+    IN: topic,angle_or_thesis,research_materials,target_length
+    OUT: blog_post,notion_publication
+ 4. [copywriting] skill_copywriting_8e59f99c
+    Write persuasive copy for landing pages, emails, ads, sales pages, and marketing materials. Use when you need to write headlines, 
+    IN: copy_type,target_audience,product_details,framework_preference,tone
+    OUT: copy_result,headline_options,cta_options
+
+### TM55-clawhub_s2-3 hop=4
+skills: Summarizer, blog-writer, canvas-design, image-generation-cellcog
+ 1. [Summarizer] skill_Summarizer_cb990b7e
+    'Summarizes any source without losing the claim: documents, meetings, papers, threads, transcripts, data, and code changes. Use wh
+    IN: source,config_paths
+    OUT: summary,memory_updates
+ 2. [blog-writer] skill_blog-writer_2392cd6e
+    This skill should be used when writing blog posts, articles, or long-form content in the writer's distinctive writing style. It pr
+    IN: topic,angle_or_thesis,research_materials,target_length
+    OUT: blog_post,notion_publication
+ 3. [image-generation-cellcog] skill_image-generation-cellcog_564492b6
+    "AI image generation and photo editing powered by CellCog. Text-to-image, image-to-image, consistent characters, product photograp
+    IN: prompt,notify_session_key,task_label,chat_mode,chat_tier
+    OUT: message
+ 4. [canvas-design] skill_canvas-design_89876195
+    Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to cr
+    IN: user_instructions
+    OUT: design_philosophy,manifesto,visual_art
+
+### TM55-clawhub_s2-4 hop=4
+skills: Summarizer, blog-writer, content-writer, video-subtitles
+ 1. [Summarizer] skill_Summarizer_cb990b7e
+    'Summarizes any source without losing the claim: documents, meetings, papers, threads, transcripts, data, and code changes. Use wh
+    IN: source,config_paths
+    OUT: summary,memory_updates
+ 2. [video-subtitles] skill_video-subtitles_fe4c7031
+    Generate SRT subtitles from video/audio with translation support. Transcribes Hebrew (ivrit.ai) and English (whisper), translates 
+    IN: video_file,srt,burn,embed,translate,lang,output_path
+    OUT: text_transcript,srt_file,burned_video
+ 3. [content-writer] skill_content-writer_0fa32d5c
+    "Multi-platform content generator for Chinese social media. Produces publish-ready posts for 小红书, 知乎, 公众号, and 抖音 with platform-na
+    IN: topic_title,target_platform,word_count,style,image_suggestions_needed
+    OUT: generated_content,image_suggestions
+ 4. [blog-writer] skill_blog-writer_2392cd6e
+    This skill should be used when writing blog posts, articles, or long-form content in the writer's distinctive writing style. It pr
+    IN: topic,angle_or_thesis,research_materials,target_length
+    OUT: blog_post,notion_publication
+
+### TM55-clawhub_s2-5 hop=4
+skills: Summarizer, blog-writer, canvas-design, copywriting
+ 1. [Summarizer] skill_Summarizer_cb990b7e
+    'Summarizes any source without losing the claim: documents, meetings, papers, threads, transcripts, data, and code changes. Use wh
+    IN: source,config_paths
+    OUT: summary,memory_updates
+ 2. [copywriting] skill_copywriting_8e59f99c
+    Write persuasive copy for landing pages, emails, ads, sales pages, and marketing materials. Use when you need to write headlines, 
+    IN: copy_type,target_audience,product_details,framework_preference,tone
+    OUT: copy_result,headline_options,cta_options
+ 3. [canvas-design] skill_canvas-design_89876195
+    Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to cr
+    IN: user_instructions
+    OUT: design_philosophy,manifesto,visual_art
+ 4. [blog-writer] skill_blog-writer_2392cd6e
+    This skill should be used when writing blog posts, articles, or long-form content in the writer's distinctive writing style. It pr
+    IN: topic,angle_or_thesis,research_materials,target_length
+    OUT: blog_post,notion_publication
+
+### TM55-clawhub_s2-6 hop=4
+skills: FFmpeg Video Editor, Summarizer, content-writer, image-generation-cellcog
+ 1. [Summarizer] skill_Summarizer_cb990b7e
+    'Summarizes any source without losing the claim: documents, meetings, papers, threads, transcripts, data, and code changes. Use wh
+    IN: source,config_paths
+    OUT: summary,memory_updates
+ 2. [FFmpeg Video Editor] skill_FFmpeg Video Editor_2edb00cc
+    Generate FFmpeg commands from natural language video editing requests - cut, trim, convert, compress, change aspect ratio, extract
+    IN: input_file,operation,start_time,end_time,output_format,aspect_ratio,output_filename
+    OUT: ffmpeg_command,output_file
+ 3. [content-writer] skill_content-writer_0fa32d5c
+    "Multi-platform content generator for Chinese social media. Produces publish-ready posts for 小红书, 知乎, 公众号, and 抖音 with platform-na
+    IN: topic_title,target_platform,word_count,style,image_suggestions_needed
+    OUT: generated_content,image_suggestions
+ 4. [image-generation-cellcog] skill_image-generation-cellcog_564492b6
+    "AI image generation and photo editing powered by CellCog. Text-to-image, image-to-image, consistent characters, product photograp
+    IN: prompt,notify_session_key,task_label,chat_mode,chat_tier
+    OUT: message
+
+### TM55-clawhub_s2-7 hop=4
+skills: canvas-design, content-writer, copywriting, image-generation-cellcog
+ 1. [image-generation-cellcog] skill_image-generation-cellcog_564492b6
+    "AI image generation and photo editing powered by CellCog. Text-to-image, image-to-image, consistent characters, product photograp
+    IN: prompt,notify_session_key,task_label,chat_mode,chat_tier
+    OUT: message
+ 2. [canvas-design] skill_canvas-design_89876195
+    Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to cr
+    IN: user_instructions
+    OUT: design_philosophy,manifesto,visual_art
+ 3. [copywriting] skill_copywriting_8e59f99c
+    Write persuasive copy for landing pages, emails, ads, sales pages, and marketing materials. Use when you need to write headlines, 
+    IN: copy_type,target_audience,product_details,framework_preference,tone
+    OUT: copy_result,headline_options,cta_options
+ 4. [content-writer] skill_content-writer_0fa32d5c
+    "Multi-platform content generator for Chinese social media. Produces publish-ready posts for 小红书, 知乎, 公众号, and 抖音 with platform-na
+    IN: topic_title,target_platform,word_count,style,image_suggestions_needed
+    OUT: generated_content,image_suggestions
+
+### TM55-clawhub_s3-0 hop=4
+skills: csv-pipeline, dashboard-web-app-cellcog, sql-toolkit, stock-analysis-cellcog
+ 1. [stock-analysis-cellcog] skill_stock-analysis-cellcog_d7dc82c9
+    "AI financial analysis and stock research powered by CellCog. Stock analysis, valuation models, portfolio optimization, earnings b
+    IN: prompt,notify_session_key,task_label,chat_mode
+    OUT: message
+ 2. [dashboard-web-app-cellcog] skill_dashboard-web-app-cellcog_b0e69f92
+    "AI dashboard and web app generation powered by CellCog. Interactive dashboards, KPI trackers, data visualization, charts, analyti
+    IN: prompt,notify_session_key,task_label,chat_mode,agent_provider
+    OUT: message
+ 3. [sql-toolkit] skill_sql-toolkit_90507dd2
+    Query, design, migrate, and optimize SQL databases. Use when working with SQLite, PostgreSQL, or MySQL — schema design, writing qu
+    IN: database_type,query,schema_operations,connection_details,file_path
+    OUT: query_results,schema_info,exported_data,status
+ 4. [csv-pipeline] skill_csv-pipeline_efa4bf86
+    Process, transform, analyze, and report on CSV and JSON data files. Use when the user needs to filter rows, join datasets, compute
+    IN: data_file,delimiter,operations
+    OUT: processed_data,summary_report
+
+### TM55-clawhub_s3-1 hop=4
+skills: excel-spreadsheet-cellcog, excel-weekly-dashboard, sql-toolkit, stock-analysis-cellcog
+ 1. [stock-analysis-cellcog] skill_stock-analysis-cellcog_d7dc82c9
+    "AI financial analysis and stock research powered by CellCog. Stock analysis, valuation models, portfolio optimization, earnings b
+    IN: prompt,notify_session_key,task_label,chat_mode
+    OUT: message
+ 2. [sql-toolkit] skill_sql-toolkit_90507dd2
+    Query, design, migrate, and optimize SQL databases. Use when working with SQLite, PostgreSQL, or MySQL — schema design, writing qu
+    IN: database_type,query,schema_operations,connection_details,file_path
+    OUT: query_results,schema_info,exported_data,status
+ 3. [excel-spreadsheet-cellcog] skill_excel-spreadsheet-cellcog_f2fe4902
+    "AI Excel spreadsheet generation powered by CellCog. Financial models, budget templates, data trackers, projections, pivot tables,
+    IN: prompt,notify_session_key,task_label,chat_mode,chat_tier,agent_provider
+    OUT: message,spreadsheet
+ 4. [excel-weekly-dashboard] skill_excel-weekly-dashboard_dd63b4a0
+    Designs refreshable Excel dashboards (Power Query + structured tables + validation + pivot reporting). Use when you need a repeata
+    IN: source_data_files,week_definition,data_dictionary,bad_data_patterns,existing_workbook
+    OUT: build_plan,workbook_spec,power_query_steps,refresh_checklist
+
+### TM55-clawhub_s3-2 hop=4
+skills: csv-pipeline, excel-spreadsheet-cellcog, sql-toolkit, stock-analysis-cellcog
+ 1. [stock-analysis-cellcog] skill_stock-analysis-cellcog_d7dc82c9
+    "AI financial analysis and stock research powered by CellCog. Stock analysis, valuation models, portfolio optimization, earnings b
+    IN: prompt,notify_session_key,task_label,chat_mode
+    OUT: message
+ 2. [excel-spreadsheet-cellcog] skill_excel-spreadsheet-cellcog_f2fe4902
+    "AI Excel spreadsheet generation powered by CellCog. Financial models, budget templates, data trackers, projections, pivot tables,
+    IN: prompt,notify_session_key,task_label,chat_mode,chat_tier,agent_provider
+    OUT: message,spreadsheet
+ 3. [csv-pipeline] skill_csv-pipeline_efa4bf86
+    Process, transform, analyze, and report on CSV and JSON data files. Use when the user needs to filter rows, join datasets, compute
+    IN: data_file,delimiter,operations
+    OUT: processed_data,summary_report
+ 4. [sql-toolkit] skill_sql-toolkit_90507dd2
+    Query, design, migrate, and optimize SQL databases. Use when working with SQLite, PostgreSQL, or MySQL — schema design, writing qu
+    IN: database_type,query,schema_operations,connection_details,file_path
+    OUT: query_results,schema_info,exported_data,status
+
+### TM55-clawhub_s3-3 hop=4
+skills: csv-pipeline, excel-spreadsheet-cellcog, mx-macro-data, sql-toolkit
+ 1. [mx-macro-data] skill_mx-macro-data_fd5accde
+    基于东方财富数据库，支持自然语言查询全球宏观经济数据，涵盖国民经济核算、价格指数、货币金融、财政收支、对外贸易、就业民生、产业运行等多个领域，适配各类宏观经济研究、市场分析、政策解读等多元专业场景需求。返回结果包含数据说明及 csv 文件。Natural la
+    IN: query,EM_API_KEY
+    OUT: csv_files,description_file
+ 2. [csv-pipeline] skill_csv-pipeline_efa4bf86
+    Process, transform, analyze, and report on CSV and JSON data files. Use when the user needs to filter rows, join datasets, compute
+    IN: data_file,delimiter,operations
+    OUT: processed_data,summary_report
+ 3. [sql-toolkit] skill_sql-toolkit_90507dd2
+    Query, design, migrate, and optimize SQL databases. Use when working with SQLite, PostgreSQL, or MySQL — schema design, writing qu
+    IN: database_type,query,schema_operations,connection_details,file_path
+    OUT: query_results,schema_info,exported_data,status
+ 4. [excel-spreadsheet-cellcog] skill_excel-spreadsheet-cellcog_f2fe4902
+    "AI Excel spreadsheet generation powered by CellCog. Financial models, budget templates, data trackers, projections, pivot tables,
+    IN: prompt,notify_session_key,task_label,chat_mode,chat_tier,agent_provider
+    OUT: message,spreadsheet
+
+### TM55-clawhub_s3-4 hop=4
+skills: csv-pipeline, excel-spreadsheet-cellcog, sql-toolkit, stock-analysis-cellcog
+ 1. [stock-analysis-cellcog] skill_stock-analysis-cellcog_d7dc82c9
+    "AI financial analysis and stock research powered by CellCog. Stock analysis, valuation models, portfolio optimization, earnings b
+    IN: prompt,notify_session_key,task_label,chat_mode
+    OUT: message
+ 2. [sql-toolkit] skill_sql-toolkit_90507dd2
+    Query, design, migrate, and optimize SQL databases. Use when working with SQLite, PostgreSQL, or MySQL — schema design, writing qu
+    IN: database_type,query,schema_operations,connection_details,file_path
+    OUT: query_results,schema_info,exported_data,status
+ 3. [csv-pipeline] skill_csv-pipeline_efa4bf86
+    Process, transform, analyze, and report on CSV and JSON data files. Use when the user needs to filter rows, join datasets, compute
+    IN: data_file,delimiter,operations
+    OUT: processed_data,summary_report
+ 4. [excel-spreadsheet-cellcog] skill_excel-spreadsheet-cellcog_f2fe4902
+    "AI Excel spreadsheet generation powered by CellCog. Financial models, budget templates, data trackers, projections, pivot tables,
+    IN: prompt,notify_session_key,task_label,chat_mode,chat_tier,agent_provider
+    OUT: message,spreadsheet
+
+### TM55-clawhub_s3-5 hop=4
+skills: excel-spreadsheet-cellcog, excel-weekly-dashboard, sql-toolkit, stock-analysis-cellcog
+ 1. [stock-analysis-cellcog] skill_stock-analysis-cellcog_d7dc82c9
+    "AI financial analysis and stock research powered by CellCog. Stock analysis, valuation models, portfolio optimization, earnings b
+    IN: prompt,notify_session_key,task_label,chat_mode
+    OUT: message
+ 2. [sql-toolkit] skill_sql-toolkit_90507dd2
+    Query, design, migrate, and optimize SQL databases. Use when working with SQLite, PostgreSQL, or MySQL — schema design, writing qu
+    IN: database_type,query,schema_operations,connection_details,file_path
+    OUT: query_results,schema_info,exported_data,status
+ 3. [excel-weekly-dashboard] skill_excel-weekly-dashboard_dd63b4a0
+    Designs refreshable Excel dashboards (Power Query + structured tables + validation + pivot reporting). Use when you need a repeata
+    IN: source_data_files,week_definition,data_dictionary,bad_data_patterns,existing_workbook
+    OUT: build_plan,workbook_spec,power_query_steps,refresh_checklist
+ 4. [excel-spreadsheet-cellcog] skill_excel-spreadsheet-cellcog_f2fe4902
+    "AI Excel spreadsheet generation powered by CellCog. Financial models, budget templates, data trackers, projections, pivot tables,
+    IN: prompt,notify_session_key,task_label,chat_mode,chat_tier,agent_provider
+    OUT: message,spreadsheet
+
+### TM55-clawhub_s3-7 hop=4
+skills: dashboard-web-app-cellcog, excel-spreadsheet-cellcog, excel-weekly-dashboard, sql-toolkit
+ 1. [excel-weekly-dashboard] skill_excel-weekly-dashboard_dd63b4a0
+    Designs refreshable Excel dashboards (Power Query + structured tables + validation + pivot reporting). Use when you need a repeata
+    IN: source_data_files,week_definition,data_dictionary,bad_data_patterns,existing_workbook
+    OUT: build_plan,workbook_spec,power_query_steps,refresh_checklist
+ 2. [dashboard-web-app-cellcog] skill_dashboard-web-app-cellcog_b0e69f92
+    "AI dashboard and web app generation powered by CellCog. Interactive dashboards, KPI trackers, data visualization, charts, analyti
+    IN: prompt,notify_session_key,task_label,chat_mode,agent_provider
+    OUT: message
+ 3. [excel-spreadsheet-cellcog] skill_excel-spreadsheet-cellcog_f2fe4902
+    "AI Excel spreadsheet generation powered by CellCog. Financial models, budget templates, data trackers, projections, pivot tables,
+    IN: prompt,notify_session_key,task_label,chat_mode,chat_tier,agent_provider
+    OUT: message,spreadsheet
+ 4. [sql-toolkit] skill_sql-toolkit_90507dd2
+    Query, design, migrate, and optimize SQL databases. Use when working with SQLite, PostgreSQL, or MySQL — schema design, writing qu
+    IN: database_type,query,schema_operations,connection_details,file_path
+    OUT: query_results,schema_info,exported_data,status
+
+### TM55-skillhub_s2-0 hop=3
+skills: "ai-logo-maker", "poster-design-studio", "suno-lyrics-to-song"
+ 1. ["ai-logo-maker"] skill_"ai-logo-maker"_b4933b7f
+    "输入品牌名称、行业方向或参考图,生成专业 AI Logo、品牌标识和应用图标。这款 AI logo 设计工具从你的品牌简报出发——公司名、行业气质、配色偏好——先探索多个设计方向,再用精确品牌色、简洁几何和可缩放构图精修最强概念。制作企业 logo、创业公司
+    IN: brand_name,industry_clue,style_preference,color_hex,reference_images,usage_context,count
+    OUT: logo_images,task_id,billing_info
+ 2. ["suno-lyrics-to-song"] skill_"suno-lyrics-to-song"_891c6e09
+    "输入完整歌词、歌词草稿、零散歌词行或一个 hook，把歌词变成歌。这个 Suno 歌词成曲流程可选择保留模式完整保留原词，也可选择优化模式改善措辞、节奏、押韵、hook 和演唱流畅度；再整理主歌、副歌、桥段与重复结构，确定曲风、情绪、编曲和人声方向，用 Su
+    IN: lyrics,mode,title,prompt,vocal_gender
+    OUT: clips,task_id,billing_info
+ 3. ["poster-design-studio"] skill_"poster-design-studio"_17a1ffab
+    "将一段活动描述、一张产品照片或品牌参考图，转化为抓人眼球的活动海报、宣传 banner 或社交媒体配图。这款 AI海报设计与制作工具生成图片丰富的海报，搭配清晰视觉层级、按品类匹配的风格和预留文字区域，覆盖活动、音乐节、电影、产品发布和促销场景。你可以把它当
+    IN: activity_description,source_photo,approved_draft,poster_type,headline,focal_point,style_direction,canvas,text_zone_preference,visual_references
+    OUT: poster_image,task_id,billing_info,artifact_link,dimensions
+
+### TM55-skillhub_s2-1 hop=4
+skills: '中文 AI 去痕工具', wechat-ai-publisher, 微信公众号写作工具, 降AI率 · 去AI味 · 中文专用优化
+ 1. [wechat-ai-publisher] skill_wechat-ai-publisher_af60d307
+    微信公众号内容的采集、选题、撰写、去AI味、排版、发布全链路 skill。附 8 句可直接复制的开场白，复制一句话就能开始，不用记参数和流程。输入素材/选题/链接，输出一篇能直接进草稿箱的排版好的文章：素材采集 → 四维选题打分 → 按模板撰写 → 去AI味 
+    IN: app_id,app_secret,markdown_converter,markdown_theme,source_material,topic,url,template,target_audience,word_count,cover_image
+    OUT: draft_article,title_options,topic_scores,ai_detection_results,quality_check_results
+ 2. [微信公众号写作工具] skill_微信公众号写作工具_660a195b
+    微信公众号财经投资类文章写作。输出1500-2000字财经公众号文章，采用财新网文章风格——以新闻专业主义为根基，独立、理性、客观、中立，以数据驱动深度叙事，用冷静克制的正式书面语体呈现高信息密度的财经分析。先审视选题再写作，优化手机阅读体验，去AI味。核心特
+    IN: topic
+    OUT: article
+ 3. ['中文 AI 去痕工具'] skill_'中文 AI 去痕工具'_021ec964
+    中文AI文本去痕Skill。去除文本中的AI生成痕迹，让内容听起来更自然、更像人类书写。
+
+基于维基百科"AI写作特征"指南，检测并修复24种AI写作模式。
+
+
+
+**触发场景**（满足任一即触发）：
+
+1. 用户需要编辑或审阅文本，去除AI写作痕迹
+
+2. 
+    IN: text,tone
+    OUT: humanized_text,score,comparison
+ 4. [降AI率 · 去AI味 · 中文专用优化] skill_降AI率 · 去AI味 · 中文专用优化_33f2d736
+    采用五层爆破法和多轮迭代策略有效降AI率、去AI味，同时保留原意、事实准确性和逻辑完整性。给出优化结果同时输出改造日志和五项量化自评分。
+    IN: original_text
+    OUT: optimized_text,transformation_log,quantitative_scores
+
+### TM55-skillhub_s2-2 hop=4
+skills: "ai-logo-maker", "personalized-song-maker", "suno-lyrics-to-song", official-document-skill
+ 1. ["personalized-song-maker"] skill_"personalized-song-maker"_ac867648
+    "把一个人的故事、场合和必须写进歌里的细节，变成原创歌词和一首全新生成的歌曲。这个 AI 定制歌曲制作和专属歌曲生成器工作流会先收集收件人、关系、场合、回忆和必须包含的细节，起草标题、歌词、段落结构、曲风和情绪供你确认，然后生成一首完整的原创歌曲，并在交付后检
+    IN: occasion,recipient,story_details,required_names_or_phrases,language,emotional_direction,privacy_details_to_omit
+    OUT: title,lyrics,production_card,audio_material_or_link,task_status
+ 2. ["ai-logo-maker"] skill_"ai-logo-maker"_b4933b7f
+    "输入品牌名称、行业方向或参考图,生成专业 AI Logo、品牌标识和应用图标。这款 AI logo 设计工具从你的品牌简报出发——公司名、行业气质、配色偏好——先探索多个设计方向,再用精确品牌色、简洁几何和可缩放构图精修最强概念。制作企业 logo、创业公司
+    IN: brand_name,industry_clue,style_preference,color_hex,reference_images,usage_context,count
+    OUT: logo_images,task_id,billing_info
+ 3. ["suno-lyrics-to-song"] skill_"suno-lyrics-to-song"_891c6e09
+    "输入完整歌词、歌词草稿、零散歌词行或一个 hook，把歌词变成歌。这个 Suno 歌词成曲流程可选择保留模式完整保留原词，也可选择优化模式改善措辞、节奏、押韵、hook 和演唱流畅度；再整理主歌、副歌、桥段与重复结构，确定曲风、情绪、编曲和人声方向，用 Su
+    IN: lyrics,mode,title,prompt,vocal_gender
+    OUT: clips,task_id,billing_info
+ 4. [official-document-skill] skill_official-document-skill_29ba76dd
+    Draft, revise, polish, humanize, and quality-check Chinese official documents and government-style practical writing (公文、党政机关公文、事务
+    IN: document_type,content,scenario_details,facts
+    OUT: draft_document,format_checks,ai_flavor_reduction
+
+### TM55-skillhub_s2-3 hop=3
+skills: "ai-logo-maker", "personalized-song-maker", official-document-skill
+ 1. ["personalized-song-maker"] skill_"personalized-song-maker"_ac867648
+    "把一个人的故事、场合和必须写进歌里的细节，变成原创歌词和一首全新生成的歌曲。这个 AI 定制歌曲制作和专属歌曲生成器工作流会先收集收件人、关系、场合、回忆和必须包含的细节，起草标题、歌词、段落结构、曲风和情绪供你确认，然后生成一首完整的原创歌曲，并在交付后检
+    IN: occasion,recipient,story_details,required_names_or_phrases,language,emotional_direction,privacy_details_to_omit
+    OUT: title,lyrics,production_card,audio_material_or_link,task_status
+ 2. [official-document-skill] skill_official-document-skill_29ba76dd
+    Draft, revise, polish, humanize, and quality-check Chinese official documents and government-style practical writing (公文、党政机关公文、事务
+    IN: document_type,content,scenario_details,facts
+    OUT: draft_document,format_checks,ai_flavor_reduction
+ 3. ["ai-logo-maker"] skill_"ai-logo-maker"_b4933b7f
+    "输入品牌名称、行业方向或参考图,生成专业 AI Logo、品牌标识和应用图标。这款 AI logo 设计工具从你的品牌简报出发——公司名、行业气质、配色偏好——先探索多个设计方向,再用精确品牌色、简洁几何和可缩放构图精修最强概念。制作企业 logo、创业公司
+    IN: brand_name,industry_clue,style_preference,color_hex,reference_images,usage_context,count
+    OUT: logo_images,task_id,billing_info
+
+### TM55-skillhub_s2-4 hop=3
+skills: '中文 AI 去痕工具', libai-skill, 降AI率 · 去AI味 · 中文专用优化
+ 1. [降AI率 · 去AI味 · 中文专用优化] skill_降AI率 · 去AI味 · 中文专用优化_33f2d736
+    采用五层爆破法和多轮迭代策略有效降AI率、去AI味，同时保留原意、事实准确性和逻辑完整性。给出优化结果同时输出改造日志和五项量化自评分。
+    IN: original_text
+    OUT: optimized_text,transformation_log,quantitative_scores
+ 2. [libai-skill] skill_libai-skill_b43aa702
+    李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写和质控流水线，确保最终文本通过人工审查。
+    IN: text
+    OUT: processed_text,diagnosis_report
+ 3. ['中文 AI 去痕工具'] skill_'中文 AI 去痕工具'_021ec964
+    中文AI文本去痕Skill。去除文本中的AI生成痕迹，让内容听起来更自然、更像人类书写。
+
+基于维基百科"AI写作特征"指南，检测并修复24种AI写作模式。
+
+
+
+**触发场景**（满足任一即触发）：
+
+1. 用户需要编辑或审阅文本，去除AI写作痕迹
+
+2. 
+    IN: text,tone
+    OUT: humanized_text,score,comparison
+
+### TM55-skillhub_s2-5 hop=4
+skills: "personalized-song-maker", "poster-design-studio", "suno-lyrics-to-song", official-document-skill
+ 1. ["personalized-song-maker"] skill_"personalized-song-maker"_ac867648
+    "把一个人的故事、场合和必须写进歌里的细节，变成原创歌词和一首全新生成的歌曲。这个 AI 定制歌曲制作和专属歌曲生成器工作流会先收集收件人、关系、场合、回忆和必须包含的细节，起草标题、歌词、段落结构、曲风和情绪供你确认，然后生成一首完整的原创歌曲，并在交付后检
+    IN: occasion,recipient,story_details,required_names_or_phrases,language,emotional_direction,privacy_details_to_omit
+    OUT: title,lyrics,production_card,audio_material_or_link,task_status
+ 2. ["poster-design-studio"] skill_"poster-design-studio"_17a1ffab
+    "将一段活动描述、一张产品照片或品牌参考图，转化为抓人眼球的活动海报、宣传 banner 或社交媒体配图。这款 AI海报设计与制作工具生成图片丰富的海报，搭配清晰视觉层级、按品类匹配的风格和预留文字区域，覆盖活动、音乐节、电影、产品发布和促销场景。你可以把它当
+    IN: activity_description,source_photo,approved_draft,poster_type,headline,focal_point,style_direction,canvas,text_zone_preference,visual_references
+    OUT: poster_image,task_id,billing_info,artifact_link,dimensions
+ 3. [official-document-skill] skill_official-document-skill_29ba76dd
+    Draft, revise, polish, humanize, and quality-check Chinese official documents and government-style practical writing (公文、党政机关公文、事务
+    IN: document_type,content,scenario_details,facts
+    OUT: draft_document,format_checks,ai_flavor_reduction
+ 4. ["suno-lyrics-to-song"] skill_"suno-lyrics-to-song"_891c6e09
+    "输入完整歌词、歌词草稿、零散歌词行或一个 hook，把歌词变成歌。这个 Suno 歌词成曲流程可选择保留模式完整保留原词，也可选择优化模式改善措辞、节奏、押韵、hook 和演唱流畅度；再整理主歌、副歌、桥段与重复结构，确定曲风、情绪、编曲和人声方向，用 Su
+    IN: lyrics,mode,title,prompt,vocal_gender
+    OUT: clips,task_id,billing_info
+
+### TM55-skillhub_s2-6 hop=3
+skills: "ai-logo-maker", "personalized-song-maker", "poster-design-studio"
+ 1. ["personalized-song-maker"] skill_"personalized-song-maker"_ac867648
+    "把一个人的故事、场合和必须写进歌里的细节，变成原创歌词和一首全新生成的歌曲。这个 AI 定制歌曲制作和专属歌曲生成器工作流会先收集收件人、关系、场合、回忆和必须包含的细节，起草标题、歌词、段落结构、曲风和情绪供你确认，然后生成一首完整的原创歌曲，并在交付后检
+    IN: occasion,recipient,story_details,required_names_or_phrases,language,emotional_direction,privacy_details_to_omit
+    OUT: title,lyrics,production_card,audio_material_or_link,task_status
+ 2. ["poster-design-studio"] skill_"poster-design-studio"_17a1ffab
+    "将一段活动描述、一张产品照片或品牌参考图，转化为抓人眼球的活动海报、宣传 banner 或社交媒体配图。这款 AI海报设计与制作工具生成图片丰富的海报，搭配清晰视觉层级、按品类匹配的风格和预留文字区域，覆盖活动、音乐节、电影、产品发布和促销场景。你可以把它当
+    IN: activity_description,source_photo,approved_draft,poster_type,headline,focal_point,style_direction,canvas,text_zone_preference,visual_references
+    OUT: poster_image,task_id,billing_info,artifact_link,dimensions
+ 3. ["ai-logo-maker"] skill_"ai-logo-maker"_b4933b7f
+    "输入品牌名称、行业方向或参考图,生成专业 AI Logo、品牌标识和应用图标。这款 AI logo 设计工具从你的品牌简报出发——公司名、行业气质、配色偏好——先探索多个设计方向,再用精确品牌色、简洁几何和可缩放构图精修最强概念。制作企业 logo、创业公司
+    IN: brand_name,industry_clue,style_preference,color_hex,reference_images,usage_context,count
+    OUT: logo_images,task_id,billing_info
+
+### TM55-skillhub_s2-7 hop=4
+skills: '中文 AI 去痕工具', wechat-ai-publisher, 微信公众号写作工具, 降AI率 · 去AI味 · 中文专用优化
+ 1. [wechat-ai-publisher] skill_wechat-ai-publisher_af60d307
+    微信公众号内容的采集、选题、撰写、去AI味、排版、发布全链路 skill。附 8 句可直接复制的开场白，复制一句话就能开始，不用记参数和流程。输入素材/选题/链接，输出一篇能直接进草稿箱的排版好的文章：素材采集 → 四维选题打分 → 按模板撰写 → 去AI味 
+    IN: app_id,app_secret,markdown_converter,markdown_theme,source_material,topic,url,template,target_audience,word_count,cover_image
+    OUT: draft_article,title_options,topic_scores,ai_detection_results,quality_check_results
+ 2. [微信公众号写作工具] skill_微信公众号写作工具_660a195b
+    微信公众号财经投资类文章写作。输出1500-2000字财经公众号文章，采用财新网文章风格——以新闻专业主义为根基，独立、理性、客观、中立，以数据驱动深度叙事，用冷静克制的正式书面语体呈现高信息密度的财经分析。先审视选题再写作，优化手机阅读体验，去AI味。核心特
+    IN: topic
+    OUT: article
+ 3. [降AI率 · 去AI味 · 中文专用优化] skill_降AI率 · 去AI味 · 中文专用优化_33f2d736
+    采用五层爆破法和多轮迭代策略有效降AI率、去AI味，同时保留原意、事实准确性和逻辑完整性。给出优化结果同时输出改造日志和五项量化自评分。
+    IN: original_text
+    OUT: optimized_text,transformation_log,quantitative_scores
+ 4. ['中文 AI 去痕工具'] skill_'中文 AI 去痕工具'_021ec964
+    中文AI文本去痕Skill。去除文本中的AI生成痕迹，让内容听起来更自然、更像人类书写。
+
+基于维基百科"AI写作特征"指南，检测并修复24种AI写作模式。
+
+
+
+**触发场景**（满足任一即触发）：
+
+1. 用户需要编辑或审阅文本，去除AI写作痕迹
+
+2. 
+    IN: text,tone
+    OUT: humanized_text,score,comparison
+
+### TM61-skillhub_s2-0 hop=3
+skills: '中文 AI 去痕工具', humanizer, libai-skill
+ 1. ['中文 AI 去痕工具'] skill_'中文 AI 去痕工具'_021ec964
+    中文AI文本去痕Skill。去除文本中的AI生成痕迹，让内容听起来更自然、更像人类书写。
+
+基于维基百科"AI写作特征"指南，检测并修复24种AI写作模式。
+
+
+
+**触发场景**（满足任一即触发）：
+
+1. 用户需要编辑或审阅文本，去除AI写作痕迹
+
+2. 
+    IN: text,tone
+    OUT: humanized_text,score,comparison
+ 2. [libai-skill] skill_libai-skill_b43aa702
+    李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写和质控流水线，确保最终文本通过人工审查。
+    IN: text
+    OUT: processed_text,diagnosis_report
+ 3. [humanizer] skill_humanizer_65ad01d6
+    "去除文本中的AI写作痕迹，让文字读起来更像人类写作。当用户要求'去AI味'、'降AI味'、'让回复更像人话'、'润色'、'改写得更自然'时使用。检测并修复：AI高频词汇、过度结构化、虚假客观性、机械化连接词、完美主义陷阱、公式化结尾、过度修饰、情感缺失、'不
+    IN: text
+    OUT: humanized_text
+
+### TM61-skillhub_s2-1 hop=3
+skills: '中文 AI 去痕工具', humanizer, libai-skill
+ 1. ['中文 AI 去痕工具'] skill_'中文 AI 去痕工具'_021ec964
+    中文AI文本去痕Skill。去除文本中的AI生成痕迹，让内容听起来更自然、更像人类书写。
+
+基于维基百科"AI写作特征"指南，检测并修复24种AI写作模式。
+
+
+
+**触发场景**（满足任一即触发）：
+
+1. 用户需要编辑或审阅文本，去除AI写作痕迹
+
+2. 
+    IN: text,tone
+    OUT: humanized_text,score,comparison
+ 2. [humanizer] skill_humanizer_65ad01d6
+    "去除文本中的AI写作痕迹，让文字读起来更像人类写作。当用户要求'去AI味'、'降AI味'、'让回复更像人话'、'润色'、'改写得更自然'时使用。检测并修复：AI高频词汇、过度结构化、虚假客观性、机械化连接词、完美主义陷阱、公式化结尾、过度修饰、情感缺失、'不
+    IN: text
+    OUT: humanized_text
+ 3. [libai-skill] skill_libai-skill_b43aa702
+    李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写和质控流水线，确保最终文本通过人工审查。
+    IN: text
+    OUT: processed_text,diagnosis_report

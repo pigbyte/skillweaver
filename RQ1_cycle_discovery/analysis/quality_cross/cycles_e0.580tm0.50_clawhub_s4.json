@@ -1,0 +1,191 @@
+{
+ "cell": {
+  "eta": 0.58,
+  "tau_m": 0.5,
+  "scenario": "clawhub_s4",
+  "edges": 17,
+  "raw_cycles": 2,
+  "kept_cycles": 2,
+  "capped": false,
+  "sampled": 2,
+  "elapsed_s": 0.3
+ },
+ "records": [
+  {
+   "cycle_id": "e0.580tm0.50-clawhub_s4-0",
+   "config": "e0.580tm0.50",
+   "scenario": "clawhub_s4",
+   "hop": 3,
+   "skills": [
+    "apollo-sales",
+    "freshdesk-support",
+    "hubspot-ops"
+   ],
+   "steps": [
+    {
+     "action": "skill_hubspot-ops_7e52ec9d_action_0",
+     "skill": "hubspot-ops",
+     "desc": "HubSpot CRM API integration with managed OAuth. Manage contacts, companies, deals, pipelines, tickets, products, line items, marketing emails, and workflows. Use this skill when users want to work wit",
+     "inputs": [
+      {
+       "name": "limit",
+       "type": ""
+      },
+      {
+       "name": "query",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "contacts",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_apollo-sales_55afff68_action_0",
+     "skill": "apollo-sales",
+     "desc": "Search prospects, accounts, contacts, and outreach data in Apollo.io via the Apollo API. Use this skill when users want to find leads, enrich company and contact data, manage sales sequences, or updat",
+     "inputs": [
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "person_titles",
+       "type": ""
+      },
+      {
+       "name": "email",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "search_results",
+       "type": ""
+      },
+      {
+       "name": "enriched_data",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_freshdesk-support_6f03affb_action_0",
+     "skill": "freshdesk-support",
+     "desc": "Manage Freshdesk tickets, notes, watchers, conversations, and support workflows via the Freshdesk API. Use this skill when users want to search and inspect tickets, add notes and replies, manage ticke",
+     "inputs": [
+      {
+       "name": "ticket_id",
+       "type": ""
+      },
+      {
+       "name": "params",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "tickets",
+       "type": ""
+      },
+      {
+       "name": "ticket_details",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "e0.580tm0.50-clawhub_s4-1",
+   "config": "e0.580tm0.50",
+   "scenario": "clawhub_s4",
+   "hop": 3,
+   "skills": [
+    "apollo-sales",
+    "freshdesk-support",
+    "hubspot-ops"
+   ],
+   "steps": [
+    {
+     "action": "skill_hubspot-ops_7e52ec9d_action_0",
+     "skill": "hubspot-ops",
+     "desc": "HubSpot CRM API integration with managed OAuth. Manage contacts, companies, deals, pipelines, tickets, products, line items, marketing emails, and workflows. Use this skill when users want to work wit",
+     "inputs": [
+      {
+       "name": "limit",
+       "type": ""
+      },
+      {
+       "name": "query",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "contacts",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_freshdesk-support_6f03affb_action_0",
+     "skill": "freshdesk-support",
+     "desc": "Manage Freshdesk tickets, notes, watchers, conversations, and support workflows via the Freshdesk API. Use this skill when users want to search and inspect tickets, add notes and replies, manage ticke",
+     "inputs": [
+      {
+       "name": "ticket_id",
+       "type": ""
+      },
+      {
+       "name": "params",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "tickets",
+       "type": ""
+      },
+      {
+       "name": "ticket_details",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_apollo-sales_55afff68_action_0",
+     "skill": "apollo-sales",
+     "desc": "Search prospects, accounts, contacts, and outreach data in Apollo.io via the Apollo API. Use this skill when users want to find leads, enrich company and contact data, manage sales sequences, or updat",
+     "inputs": [
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "person_titles",
+       "type": ""
+      },
+      {
+       "name": "email",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "search_results",
+       "type": ""
+      },
+      {
+       "name": "enriched_data",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

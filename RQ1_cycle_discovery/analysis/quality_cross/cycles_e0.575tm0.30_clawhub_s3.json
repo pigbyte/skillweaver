@@ -1,0 +1,247 @@
+{
+ "cell": {
+  "eta": 0.575,
+  "tau_m": 0.3,
+  "scenario": "clawhub_s3",
+  "edges": 30,
+  "raw_cycles": 2,
+  "kept_cycles": 2,
+  "capped": false,
+  "sampled": 2,
+  "elapsed_s": 0.3
+ },
+ "records": [
+  {
+   "cycle_id": "e0.575tm0.30-clawhub_s3-0",
+   "config": "e0.575tm0.30",
+   "scenario": "clawhub_s3",
+   "hop": 3,
+   "skills": [
+    "dashboard-web-app-cellcog",
+    "excel-spreadsheet-cellcog",
+    "stock-analysis-cellcog"
+   ],
+   "steps": [
+    {
+     "action": "skill_stock-analysis-cellcog_d7dc82c9_action_0",
+     "skill": "stock-analysis-cellcog",
+     "desc": "\"AI financial analysis and stock research powered by CellCog. Stock analysis, valuation models, portfolio optimization, earnings breakdowns, investment research, financial statements, tax planning, DC",
+     "inputs": [
+      {
+       "name": "prompt",
+       "type": ""
+      },
+      {
+       "name": "notify_session_key",
+       "type": ""
+      },
+      {
+       "name": "task_label",
+       "type": ""
+      },
+      {
+       "name": "chat_mode",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "message",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_dashboard-web-app-cellcog_b0e69f92_action_0",
+     "skill": "dashboard-web-app-cellcog",
+     "desc": "\"AI dashboard and web app generation powered by CellCog. Interactive dashboards, KPI trackers, data visualization, charts, analytics apps, data explorers, calculators, games. Responsive HTML apps with",
+     "inputs": [
+      {
+       "name": "prompt",
+       "type": ""
+      },
+      {
+       "name": "notify_session_key",
+       "type": ""
+      },
+      {
+       "name": "task_label",
+       "type": ""
+      },
+      {
+       "name": "chat_mode",
+       "type": ""
+      },
+      {
+       "name": "agent_provider",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "message",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_excel-spreadsheet-cellcog_f2fe4902_action_0",
+     "skill": "excel-spreadsheet-cellcog",
+     "desc": "\"AI Excel spreadsheet generation powered by CellCog. Financial models, budget templates, data trackers, projections, pivot tables, complex formulas — XLSX output. Data manipulation, analysis, charts, ",
+     "inputs": [
+      {
+       "name": "prompt",
+       "type": ""
+      },
+      {
+       "name": "notify_session_key",
+       "type": ""
+      },
+      {
+       "name": "task_label",
+       "type": ""
+      },
+      {
+       "name": "chat_mode",
+       "type": ""
+      },
+      {
+       "name": "chat_tier",
+       "type": ""
+      },
+      {
+       "name": "agent_provider",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "message",
+       "type": ""
+      },
+      {
+       "name": "spreadsheet",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "e0.575tm0.30-clawhub_s3-1",
+   "config": "e0.575tm0.30",
+   "scenario": "clawhub_s3",
+   "hop": 3,
+   "skills": [
+    "dashboard-web-app-cellcog",
+    "excel-spreadsheet-cellcog",
+    "stock-analysis-cellcog"
+   ],
+   "steps": [
+    {
+     "action": "skill_stock-analysis-cellcog_d7dc82c9_action_0",
+     "skill": "stock-analysis-cellcog",
+     "desc": "\"AI financial analysis and stock research powered by CellCog. Stock analysis, valuation models, portfolio optimization, earnings breakdowns, investment research, financial statements, tax planning, DC",
+     "inputs": [
+      {
+       "name": "prompt",
+       "type": ""
+      },
+      {
+       "name": "notify_session_key",
+       "type": ""
+      },
+      {
+       "name": "task_label",
+       "type": ""
+      },
+      {
+       "name": "chat_mode",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "message",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_excel-spreadsheet-cellcog_f2fe4902_action_0",
+     "skill": "excel-spreadsheet-cellcog",
+     "desc": "\"AI Excel spreadsheet generation powered by CellCog. Financial models, budget templates, data trackers, projections, pivot tables, complex formulas — XLSX output. Data manipulation, analysis, charts, ",
+     "inputs": [
+      {
+       "name": "prompt",
+       "type": ""
+      },
+      {
+       "name": "notify_session_key",
+       "type": ""
+      },
+      {
+       "name": "task_label",
+       "type": ""
+      },
+      {
+       "name": "chat_mode",
+       "type": ""
+      },
+      {
+       "name": "chat_tier",
+       "type": ""
+      },
+      {
+       "name": "agent_provider",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "message",
+       "type": ""
+      },
+      {
+       "name": "spreadsheet",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_dashboard-web-app-cellcog_b0e69f92_action_0",
+     "skill": "dashboard-web-app-cellcog",
+     "desc": "\"AI dashboard and web app generation powered by CellCog. Interactive dashboards, KPI trackers, data visualization, charts, analytics apps, data explorers, calculators, games. Responsive HTML apps with",
+     "inputs": [
+      {
+       "name": "prompt",
+       "type": ""
+      },
+      {
+       "name": "notify_session_key",
+       "type": ""
+      },
+      {
+       "name": "task_label",
+       "type": ""
+      },
+      {
+       "name": "chat_mode",
+       "type": ""
+      },
+      {
+       "name": "agent_provider",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "message",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

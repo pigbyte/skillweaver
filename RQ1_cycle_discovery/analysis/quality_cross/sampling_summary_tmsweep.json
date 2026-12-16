@@ -1,0 +1,642 @@
+[
+ {
+  "config": "TM30",
+  "scenario": "skillhub_s1",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.3
+  },
+  "edges": 238,
+  "raw_cycles": 2,
+  "kept_cycles": 2,
+  "capped": false,
+  "sampled": 2,
+  "elapsed_s": 1.3
+ },
+ {
+  "config": "TM30",
+  "scenario": "skillhub_s2",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.3
+  },
+  "edges": 103,
+  "raw_cycles": 266,
+  "kept_cycles": 107,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "TM30",
+  "scenario": "skillhub_s3",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.3
+  },
+  "edges": 100,
+  "raw_cycles": 51,
+  "kept_cycles": 26,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.5
+ },
+ {
+  "config": "TM30",
+  "scenario": "skillhub_s4",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.3
+  },
+  "edges": 19,
+  "raw_cycles": 2,
+  "kept_cycles": 2,
+  "capped": false,
+  "sampled": 2,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "TM30",
+  "scenario": "clawhub_s1",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.3
+  },
+  "edges": 110,
+  "raw_cycles": 107,
+  "kept_cycles": 49,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "TM30",
+  "scenario": "clawhub_s2",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.3
+  },
+  "edges": 125,
+  "raw_cycles": 16114,
+  "kept_cycles": 994,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.4
+ },
+ {
+  "config": "TM30",
+  "scenario": "clawhub_s3",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.3
+  },
+  "edges": 156,
+  "raw_cycles": 2865,
+  "kept_cycles": 344,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "TM30",
+  "scenario": "clawhub_s4",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.3
+  },
+  "edges": 61,
+  "raw_cycles": 653,
+  "kept_cycles": 128,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "TM50",
+  "scenario": "skillhub_s1",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.5
+  },
+  "edges": 140,
+  "raw_cycles": 0,
+  "kept_cycles": 0,
+  "capped": false,
+  "sampled": 0,
+  "elapsed_s": 1.2
+ },
+ {
+  "config": "TM50",
+  "scenario": "skillhub_s2",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.5
+  },
+  "edges": 103,
+  "raw_cycles": 266,
+  "kept_cycles": 107,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "TM50",
+  "scenario": "skillhub_s3",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.5
+  },
+  "edges": 61,
+  "raw_cycles": 0,
+  "kept_cycles": 0,
+  "capped": false,
+  "sampled": 0,
+  "elapsed_s": 0.5
+ },
+ {
+  "config": "TM50",
+  "scenario": "skillhub_s4",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.5
+  },
+  "edges": 19,
+  "raw_cycles": 2,
+  "kept_cycles": 2,
+  "capped": false,
+  "sampled": 2,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "TM50",
+  "scenario": "clawhub_s1",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.5
+  },
+  "edges": 84,
+  "raw_cycles": 67,
+  "kept_cycles": 36,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.4
+ },
+ {
+  "config": "TM50",
+  "scenario": "clawhub_s2",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.5
+  },
+  "edges": 95,
+  "raw_cycles": 2692,
+  "kept_cycles": 317,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "TM50",
+  "scenario": "clawhub_s3",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.5
+  },
+  "edges": 132,
+  "raw_cycles": 1205,
+  "kept_cycles": 197,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.4
+ },
+ {
+  "config": "TM50",
+  "scenario": "clawhub_s4",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.5
+  },
+  "edges": 58,
+  "raw_cycles": 547,
+  "kept_cycles": 121,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "TM55",
+  "scenario": "skillhub_s1",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.55
+  },
+  "edges": 140,
+  "raw_cycles": 0,
+  "kept_cycles": 0,
+  "capped": false,
+  "sampled": 0,
+  "elapsed_s": 1.0
+ },
+ {
+  "config": "TM55",
+  "scenario": "skillhub_s2",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.55
+  },
+  "edges": 101,
+  "raw_cycles": 197,
+  "kept_cycles": 93,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "TM55",
+  "scenario": "skillhub_s3",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.55
+  },
+  "edges": 60,
+  "raw_cycles": 0,
+  "kept_cycles": 0,
+  "capped": false,
+  "sampled": 0,
+  "elapsed_s": 0.5
+ },
+ {
+  "config": "TM55",
+  "scenario": "skillhub_s4",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.55
+  },
+  "edges": 19,
+  "raw_cycles": 2,
+  "kept_cycles": 2,
+  "capped": false,
+  "sampled": 2,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "TM55",
+  "scenario": "clawhub_s1",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.55
+  },
+  "edges": 74,
+  "raw_cycles": 5,
+  "kept_cycles": 5,
+  "capped": false,
+  "sampled": 5,
+  "elapsed_s": 0.4
+ },
+ {
+  "config": "TM55",
+  "scenario": "clawhub_s2",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.55
+  },
+  "edges": 93,
+  "raw_cycles": 2692,
+  "kept_cycles": 317,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "TM55",
+  "scenario": "clawhub_s3",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.55
+  },
+  "edges": 127,
+  "raw_cycles": 625,
+  "kept_cycles": 137,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "TM55",
+  "scenario": "clawhub_s4",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.55
+  },
+  "edges": 18,
+  "raw_cycles": 0,
+  "kept_cycles": 0,
+  "capped": false,
+  "sampled": 0,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "TM61",
+  "scenario": "skillhub_s1",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.61
+  },
+  "edges": 21,
+  "raw_cycles": 0,
+  "kept_cycles": 0,
+  "capped": false,
+  "sampled": 0,
+  "elapsed_s": 1.1
+ },
+ {
+  "config": "TM61",
+  "scenario": "skillhub_s2",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.61
+  },
+  "edges": 14,
+  "raw_cycles": 2,
+  "kept_cycles": 2,
+  "capped": false,
+  "sampled": 2,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "TM61",
+  "scenario": "skillhub_s3",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.61
+  },
+  "edges": 33,
+  "raw_cycles": 0,
+  "kept_cycles": 0,
+  "capped": false,
+  "sampled": 0,
+  "elapsed_s": 0.5
+ },
+ {
+  "config": "TM61",
+  "scenario": "skillhub_s4",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.61
+  },
+  "edges": 12,
+  "raw_cycles": 1,
+  "kept_cycles": 1,
+  "capped": false,
+  "sampled": 1,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "TM61",
+  "scenario": "clawhub_s1",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.61
+  },
+  "edges": 1,
+  "raw_cycles": 0,
+  "kept_cycles": 0,
+  "capped": false,
+  "sampled": 0,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "TM61",
+  "scenario": "clawhub_s2",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.61
+  },
+  "edges": 44,
+  "raw_cycles": 0,
+  "kept_cycles": 0,
+  "capped": false,
+  "sampled": 0,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "TM61",
+  "scenario": "clawhub_s3",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.61
+  },
+  "edges": 8,
+  "raw_cycles": 0,
+  "kept_cycles": 0,
+  "capped": false,
+  "sampled": 0,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "TM61",
+  "scenario": "clawhub_s4",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.61
+  },
+  "edges": 8,
+  "raw_cycles": 0,
+  "kept_cycles": 0,
+  "capped": false,
+  "sampled": 0,
+  "elapsed_s": 0.3
+ }
+]

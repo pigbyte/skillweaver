@@ -1,0 +1,1553 @@
+{
+ "cell": {
+  "config": "W2T3",
+  "scenario": "skillhub_s1",
+  "weights": {
+   "w_type": 0.6,
+   "w_input": 0.2,
+   "w_sem": 0.2
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.5
+  },
+  "edges": 1538,
+  "raw_cycles": 135446,
+  "kept_cycles": 18989,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 2.2
+ },
+ "records": [
+  {
+   "cycle_id": "W2T3-skillhub_s1-0",
+   "config": "W2T3",
+   "scenario": "skillhub_s1",
+   "hop": 5,
+   "skills": [
+    "ppt-generator",
+    "ppt-master",
+    "wps-office-suite",
+    "文档一致性校对助手"
+   ],
+   "steps": [
+    {
+     "action": "skill_文档一致性校对助手_078eb8f9_action_0",
+     "skill": "文档一致性校对助手",
+     "desc": "此技能用于自动校对报告、文档中的上下文不一致错误，包括实体矛盾、术语不统一、数据冲突、逻辑时序异常，并提供版本备份和一键修正功能。支持全文或指定章节/页码（多范围）提取校对。当用户说\"帮我校对这份报告\"、\"检查文档前后是否一致\"、\"找出报告里的低级错误\"、\"文档一致性检查\"时，应使用此技能。",
+     "inputs": [
+      {
+       "name": "document",
+       "type": ""
+      },
+      {
+       "name": "sections",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "inconsistencies",
+       "type": ""
+      },
+      {
+       "name": "version_backup",
+       "type": ""
+      },
+      {
+       "name": "corrected_document",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_wps-office-suite_52fa9beb_action_174",
+     "skill": "wps-office-suite",
+     "desc": "python scripts/conditional_format_io.py extract --file data.xlsx --sheet Sheet1 --output rules.json format python --file --sheet --output",
+     "inputs": [
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_ppt-master_15df8add_action_0",
+     "skill": "ppt-master",
+     "desc": "专业PPT生成技能，支持20种图表类型、8大类别温和色系、5阶段交互工作流，生成可直接编辑的.pptx文件",
+     "inputs": [
+      {
+       "name": "ppt_theme",
+       "type": ""
+      },
+      {
+       "name": "application_category",
+       "type": ""
+      },
+      {
+       "name": "content_structure",
+       "type": ""
+      },
+      {
+       "name": "outline",
+       "type": ""
+      },
+      {
+       "name": "bullet_type",
+       "type": ""
+      },
+      {
+       "name": "color_scheme",
+       "type": ""
+      },
+      {
+       "name": "font_style",
+       "type": ""
+      },
+      {
+       "name": "artistic_effects",
+       "type": ""
+      },
+      {
+       "name": "animation_effects",
+       "type": ""
+      },
+      {
+       "name": "chart_data",
+       "type": ""
+      },
+      {
+       "name": "chart_type",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "ppt_file",
+       "type": ""
+      },
+      {
+       "name": "outline_confirmation",
+       "type": ""
+      },
+      {
+       "name": "visual_style_config",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_wps-office-suite_52fa9beb_action_20",
+     "skill": "wps-office-suite",
+     "desc": "python scripts/wps_word.py md-convert --file \"README.md\" --format docx --output \"文档.docx\" python --file --format --output",
+     "inputs": [
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_ppt-generator_91b45e96_action_0",
+     "skill": "ppt-generator",
+     "desc": "生成专业PPT演示文稿。当用户要求创建PPT、幻灯片、演示文稿时使用。适用于工作汇报、项目展示、商业计划、培训课件等场景。",
+     "inputs": [
+      {
+       "name": "topic",
+       "type": ""
+      },
+      {
+       "name": "audience",
+       "type": ""
+      },
+      {
+       "name": "page_count",
+       "type": ""
+      },
+      {
+       "name": "style",
+       "type": ""
+      },
+      {
+       "name": "key_points",
+       "type": ""
+      },
+      {
+       "name": "brand_guidelines",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "ppt_file",
+       "type": ""
+      },
+      {
+       "name": "pdf_file",
+       "type": ""
+      },
+      {
+       "name": "html_file",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W2T3-skillhub_s1-1",
+   "config": "W2T3",
+   "scenario": "skillhub_s1",
+   "hop": 5,
+   "skills": [
+    "ppt-generator",
+    "ppt-master",
+    "wps-office-suite"
+   ],
+   "steps": [
+    {
+     "action": "skill_wps-office-suite_52fa9beb_action_44",
+     "skill": "wps-office-suite",
+     "desc": "python scripts/wps_ppt.py docx-to-ppt --input 报告.docx --output 演示.pptx --title \"项目汇报\" --theme busine python --input --output --title",
+     "inputs": [
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_ppt-generator_b845fb91_action_0",
+     "skill": "ppt-generator",
+     "desc": "将用户讲稿一键生成乔布斯风极简科技感竖屏HTML演示稿。当用户需要生成PPT、演示文稿、Slides、幻灯片，或要求科技风/极简风/乔布斯风格的演示时触发此技能。输出为单个可直接运行的HTML文件。",
+     "inputs": [
+      {
+       "name": "script",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "refined_script",
+       "type": ""
+      },
+      {
+       "name": "slide_structure",
+       "type": ""
+      },
+      {
+       "name": "html_code",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_ppt-master_15df8add_action_0",
+     "skill": "ppt-master",
+     "desc": "专业PPT生成技能，支持20种图表类型、8大类别温和色系、5阶段交互工作流，生成可直接编辑的.pptx文件",
+     "inputs": [
+      {
+       "name": "ppt_theme",
+       "type": ""
+      },
+      {
+       "name": "application_category",
+       "type": ""
+      },
+      {
+       "name": "content_structure",
+       "type": ""
+      },
+      {
+       "name": "outline",
+       "type": ""
+      },
+      {
+       "name": "bullet_type",
+       "type": ""
+      },
+      {
+       "name": "color_scheme",
+       "type": ""
+      },
+      {
+       "name": "font_style",
+       "type": ""
+      },
+      {
+       "name": "artistic_effects",
+       "type": ""
+      },
+      {
+       "name": "animation_effects",
+       "type": ""
+      },
+      {
+       "name": "chart_data",
+       "type": ""
+      },
+      {
+       "name": "chart_type",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "ppt_file",
+       "type": ""
+      },
+      {
+       "name": "outline_confirmation",
+       "type": ""
+      },
+      {
+       "name": "visual_style_config",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_wps-office-suite_52fa9beb_action_80",
+     "skill": "wps-office-suite",
+     "desc": "python scripts/document_translator.py translate --file report.docx --output 报告_zh.docx python --file --output",
+     "inputs": [
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_ppt-generator_91b45e96_action_0",
+     "skill": "ppt-generator",
+     "desc": "生成专业PPT演示文稿。当用户要求创建PPT、幻灯片、演示文稿时使用。适用于工作汇报、项目展示、商业计划、培训课件等场景。",
+     "inputs": [
+      {
+       "name": "topic",
+       "type": ""
+      },
+      {
+       "name": "audience",
+       "type": ""
+      },
+      {
+       "name": "page_count",
+       "type": ""
+      },
+      {
+       "name": "style",
+       "type": ""
+      },
+      {
+       "name": "key_points",
+       "type": ""
+      },
+      {
+       "name": "brand_guidelines",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "ppt_file",
+       "type": ""
+      },
+      {
+       "name": "pdf_file",
+       "type": ""
+      },
+      {
+       "name": "html_file",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W2T3-skillhub_s1-2",
+   "config": "W2T3",
+   "scenario": "skillhub_s1",
+   "hop": 5,
+   "skills": [
+    "office-automation",
+    "ppt-generator",
+    "ppt-master",
+    "wps-office-suite"
+   ],
+   "steps": [
+    {
+     "action": "skill_wps-office-suite_52fa9beb_action_137",
+     "skill": "wps-office-suite",
+     "desc": "python scripts/wps_ai.py --action translate --file report.docx --output 报告_zh.docx python --action --file --output",
+     "inputs": [
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_ppt-generator_91b45e96_action_0",
+     "skill": "ppt-generator",
+     "desc": "生成专业PPT演示文稿。当用户要求创建PPT、幻灯片、演示文稿时使用。适用于工作汇报、项目展示、商业计划、培训课件等场景。",
+     "inputs": [
+      {
+       "name": "topic",
+       "type": ""
+      },
+      {
+       "name": "audience",
+       "type": ""
+      },
+      {
+       "name": "page_count",
+       "type": ""
+      },
+      {
+       "name": "style",
+       "type": ""
+      },
+      {
+       "name": "key_points",
+       "type": ""
+      },
+      {
+       "name": "brand_guidelines",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "ppt_file",
+       "type": ""
+      },
+      {
+       "name": "pdf_file",
+       "type": ""
+      },
+      {
+       "name": "html_file",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_wps-office-suite_52fa9beb_action_180",
+     "skill": "wps-office-suite",
+     "desc": "python scripts/meeting_minutes.py generate --file audio.wav --no-diarize     # 禁用说话人标注 python --file --no-diarize",
+     "inputs": [
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_ppt-master_15df8add_action_0",
+     "skill": "ppt-master",
+     "desc": "专业PPT生成技能，支持20种图表类型、8大类别温和色系、5阶段交互工作流，生成可直接编辑的.pptx文件",
+     "inputs": [
+      {
+       "name": "ppt_theme",
+       "type": ""
+      },
+      {
+       "name": "application_category",
+       "type": ""
+      },
+      {
+       "name": "content_structure",
+       "type": ""
+      },
+      {
+       "name": "outline",
+       "type": ""
+      },
+      {
+       "name": "bullet_type",
+       "type": ""
+      },
+      {
+       "name": "color_scheme",
+       "type": ""
+      },
+      {
+       "name": "font_style",
+       "type": ""
+      },
+      {
+       "name": "artistic_effects",
+       "type": ""
+      },
+      {
+       "name": "animation_effects",
+       "type": ""
+      },
+      {
+       "name": "chart_data",
+       "type": ""
+      },
+      {
+       "name": "chart_type",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "ppt_file",
+       "type": ""
+      },
+      {
+       "name": "outline_confirmation",
+       "type": ""
+      },
+      {
+       "name": "visual_style_config",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_office-automation_0ab11f08_action_0",
+     "skill": "office-automation",
+     "desc": "常见办公流程自动化处理 - 智能办公助手，支持文档处理、数据整理、邮件管理、日程安排、报表生成等",
+     "inputs": [
+      {
+       "name": "template_file",
+       "type": ""
+      },
+      {
+       "name": "data_file",
+       "type": ""
+      },
+      {
+       "name": "output_directory",
+       "type": ""
+      },
+      {
+       "name": "email_config",
+       "type": ""
+      },
+      {
+       "name": "recipient_list",
+       "type": ""
+      },
+      {
+       "name": "email_template",
+       "type": ""
+      },
+      {
+       "name": "schedule_details",
+       "type": ""
+      },
+      {
+       "name": "report_data",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_documents",
+       "type": ""
+      },
+      {
+       "name": "execution_report",
+       "type": ""
+      },
+      {
+       "name": "processed_data",
+       "type": ""
+      },
+      {
+       "name": "email_status",
+       "type": ""
+      },
+      {
+       "name": "schedule_confirmation",
+       "type": ""
+      },
+      {
+       "name": "generated_report",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W2T3-skillhub_s1-3",
+   "config": "W2T3",
+   "scenario": "skillhub_s1",
+   "hop": 5,
+   "skills": [
+    "ppt-generator",
+    "ppt-master",
+    "wps-office-suite",
+    "文档一致性校对助手"
+   ],
+   "steps": [
+    {
+     "action": "skill_wps-office-suite_52fa9beb_action_58",
+     "skill": "wps-office-suite",
+     "desc": "python scripts/meeting_minutes.py generate --file audio.wav --output 纪要.docx python --file --output",
+     "inputs": [
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_ppt-generator_91b45e96_action_0",
+     "skill": "ppt-generator",
+     "desc": "生成专业PPT演示文稿。当用户要求创建PPT、幻灯片、演示文稿时使用。适用于工作汇报、项目展示、商业计划、培训课件等场景。",
+     "inputs": [
+      {
+       "name": "topic",
+       "type": ""
+      },
+      {
+       "name": "audience",
+       "type": ""
+      },
+      {
+       "name": "page_count",
+       "type": ""
+      },
+      {
+       "name": "style",
+       "type": ""
+      },
+      {
+       "name": "key_points",
+       "type": ""
+      },
+      {
+       "name": "brand_guidelines",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "ppt_file",
+       "type": ""
+      },
+      {
+       "name": "pdf_file",
+       "type": ""
+      },
+      {
+       "name": "html_file",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_文档一致性校对助手_078eb8f9_action_0",
+     "skill": "文档一致性校对助手",
+     "desc": "此技能用于自动校对报告、文档中的上下文不一致错误，包括实体矛盾、术语不统一、数据冲突、逻辑时序异常，并提供版本备份和一键修正功能。支持全文或指定章节/页码（多范围）提取校对。当用户说\"帮我校对这份报告\"、\"检查文档前后是否一致\"、\"找出报告里的低级错误\"、\"文档一致性检查\"时，应使用此技能。",
+     "inputs": [
+      {
+       "name": "document",
+       "type": ""
+      },
+      {
+       "name": "sections",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "inconsistencies",
+       "type": ""
+      },
+      {
+       "name": "version_backup",
+       "type": ""
+      },
+      {
+       "name": "corrected_document",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_wps-office-suite_52fa9beb_action_79",
+     "skill": "wps-office-suite",
+     "desc": "python scripts/wps_word.py translate --input-dir ./docs --output-dir ./translated --source en --targ python --input-dir --output-dir --source",
+     "inputs": [
+      {
+       "name": "query_input",
+       "type": ""
+      },
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_ppt-master_15df8add_action_0",
+     "skill": "ppt-master",
+     "desc": "专业PPT生成技能，支持20种图表类型、8大类别温和色系、5阶段交互工作流，生成可直接编辑的.pptx文件",
+     "inputs": [
+      {
+       "name": "ppt_theme",
+       "type": ""
+      },
+      {
+       "name": "application_category",
+       "type": ""
+      },
+      {
+       "name": "content_structure",
+       "type": ""
+      },
+      {
+       "name": "outline",
+       "type": ""
+      },
+      {
+       "name": "bullet_type",
+       "type": ""
+      },
+      {
+       "name": "color_scheme",
+       "type": ""
+      },
+      {
+       "name": "font_style",
+       "type": ""
+      },
+      {
+       "name": "artistic_effects",
+       "type": ""
+      },
+      {
+       "name": "animation_effects",
+       "type": ""
+      },
+      {
+       "name": "chart_data",
+       "type": ""
+      },
+      {
+       "name": "chart_type",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "ppt_file",
+       "type": ""
+      },
+      {
+       "name": "outline_confirmation",
+       "type": ""
+      },
+      {
+       "name": "visual_style_config",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W2T3-skillhub_s1-4",
+   "config": "W2T3",
+   "scenario": "skillhub_s1",
+   "hop": 5,
+   "skills": [
+    "ppt-generator",
+    "ppt-master",
+    "wps-office-suite"
+   ],
+   "steps": [
+    {
+     "action": "skill_ppt-generator_b845fb91_action_0",
+     "skill": "ppt-generator",
+     "desc": "将用户讲稿一键生成乔布斯风极简科技感竖屏HTML演示稿。当用户需要生成PPT、演示文稿、Slides、幻灯片，或要求科技风/极简风/乔布斯风格的演示时触发此技能。输出为单个可直接运行的HTML文件。",
+     "inputs": [
+      {
+       "name": "script",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "refined_script",
+       "type": ""
+      },
+      {
+       "name": "slide_structure",
+       "type": ""
+      },
+      {
+       "name": "html_code",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_ppt-generator_91b45e96_action_0",
+     "skill": "ppt-generator",
+     "desc": "生成专业PPT演示文稿。当用户要求创建PPT、幻灯片、演示文稿时使用。适用于工作汇报、项目展示、商业计划、培训课件等场景。",
+     "inputs": [
+      {
+       "name": "topic",
+       "type": ""
+      },
+      {
+       "name": "audience",
+       "type": ""
+      },
+      {
+       "name": "page_count",
+       "type": ""
+      },
+      {
+       "name": "style",
+       "type": ""
+      },
+      {
+       "name": "key_points",
+       "type": ""
+      },
+      {
+       "name": "brand_guidelines",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "ppt_file",
+       "type": ""
+      },
+      {
+       "name": "pdf_file",
+       "type": ""
+      },
+      {
+       "name": "html_file",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_wps-office-suite_52fa9beb_action_121",
+     "skill": "wps-office-suite",
+     "desc": "python scripts/document_translator.py translate --file report.docx --output 报告_zh.docx --method llm_ python --file --output --method",
+     "inputs": [
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_ppt-master_15df8add_action_0",
+     "skill": "ppt-master",
+     "desc": "专业PPT生成技能，支持20种图表类型、8大类别温和色系、5阶段交互工作流，生成可直接编辑的.pptx文件",
+     "inputs": [
+      {
+       "name": "ppt_theme",
+       "type": ""
+      },
+      {
+       "name": "application_category",
+       "type": ""
+      },
+      {
+       "name": "content_structure",
+       "type": ""
+      },
+      {
+       "name": "outline",
+       "type": ""
+      },
+      {
+       "name": "bullet_type",
+       "type": ""
+      },
+      {
+       "name": "color_scheme",
+       "type": ""
+      },
+      {
+       "name": "font_style",
+       "type": ""
+      },
+      {
+       "name": "artistic_effects",
+       "type": ""
+      },
+      {
+       "name": "animation_effects",
+       "type": ""
+      },
+      {
+       "name": "chart_data",
+       "type": ""
+      },
+      {
+       "name": "chart_type",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "ppt_file",
+       "type": ""
+      },
+      {
+       "name": "outline_confirmation",
+       "type": ""
+      },
+      {
+       "name": "visual_style_config",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_wps-office-suite_52fa9beb_action_79",
+     "skill": "wps-office-suite",
+     "desc": "python scripts/wps_word.py translate --input-dir ./docs --output-dir ./translated --source en --targ python --input-dir --output-dir --source",
+     "inputs": [
+      {
+       "name": "query_input",
+       "type": ""
+      },
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W2T3-skillhub_s1-5",
+   "config": "W2T3",
+   "scenario": "skillhub_s1",
+   "hop": 5,
+   "skills": [
+    "ppt-generator",
+    "ppt-master",
+    "wps-office-suite",
+    "一键排版-政府公文格式"
+   ],
+   "steps": [
+    {
+     "action": "skill_wps-office-suite_52fa9beb_action_136",
+     "skill": "wps-office-suite",
+     "desc": "python scripts/wps_ai.py --action contract --file 合同.docx --output 审查版.docx python --action --file --output",
+     "inputs": [
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_ppt-master_15df8add_action_0",
+     "skill": "ppt-master",
+     "desc": "专业PPT生成技能，支持20种图表类型、8大类别温和色系、5阶段交互工作流，生成可直接编辑的.pptx文件",
+     "inputs": [
+      {
+       "name": "ppt_theme",
+       "type": ""
+      },
+      {
+       "name": "application_category",
+       "type": ""
+      },
+      {
+       "name": "content_structure",
+       "type": ""
+      },
+      {
+       "name": "outline",
+       "type": ""
+      },
+      {
+       "name": "bullet_type",
+       "type": ""
+      },
+      {
+       "name": "color_scheme",
+       "type": ""
+      },
+      {
+       "name": "font_style",
+       "type": ""
+      },
+      {
+       "name": "artistic_effects",
+       "type": ""
+      },
+      {
+       "name": "animation_effects",
+       "type": ""
+      },
+      {
+       "name": "chart_data",
+       "type": ""
+      },
+      {
+       "name": "chart_type",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "ppt_file",
+       "type": ""
+      },
+      {
+       "name": "outline_confirmation",
+       "type": ""
+      },
+      {
+       "name": "visual_style_config",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_wps-office-suite_52fa9beb_action_79",
+     "skill": "wps-office-suite",
+     "desc": "python scripts/wps_word.py translate --input-dir ./docs --output-dir ./translated --source en --targ python --input-dir --output-dir --source",
+     "inputs": [
+      {
+       "name": "query_input",
+       "type": ""
+      },
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_ppt-generator_91b45e96_action_0",
+     "skill": "ppt-generator",
+     "desc": "生成专业PPT演示文稿。当用户要求创建PPT、幻灯片、演示文稿时使用。适用于工作汇报、项目展示、商业计划、培训课件等场景。",
+     "inputs": [
+      {
+       "name": "topic",
+       "type": ""
+      },
+      {
+       "name": "audience",
+       "type": ""
+      },
+      {
+       "name": "page_count",
+       "type": ""
+      },
+      {
+       "name": "style",
+       "type": ""
+      },
+      {
+       "name": "key_points",
+       "type": ""
+      },
+      {
+       "name": "brand_guidelines",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "ppt_file",
+       "type": ""
+      },
+      {
+       "name": "pdf_file",
+       "type": ""
+      },
+      {
+       "name": "html_file",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_一键排版-政府公文格式_e7c7db2a_action_0",
+     "skill": "一键排版-政府公文格式",
+     "desc": "此Skill用于创建和排版符合中国政府公文格式规范的Word文档。当用户需要生成政府机关、企事业单位正式公文，或说\"帮忙排版\"Word文档时触发。支持标准公文格式：标题二号黑体居中、正文三号仿宋_GB2312每行28字每页22行、行间距固定值28磅、落款右对齐。排版后生成新文件，命名为\"（排版）\"+原文件名。",
+     "inputs": [
+      {
+       "name": "original_file",
+       "type": ""
+      },
+      {
+       "name": "content",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "formatted_file",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W2T3-skillhub_s1-6",
+   "config": "W2T3",
+   "scenario": "skillhub_s1",
+   "hop": 5,
+   "skills": [
+    "ppt-generator",
+    "ppt-master",
+    "ppt-win32com-editor",
+    "wps-office-suite"
+   ],
+   "steps": [
+    {
+     "action": "skill_ppt-win32com-editor_3ef6fa54_action_0",
+     "skill": "ppt-win32com-editor",
+     "desc": "使用 win32com（PowerPoint COM 接口）就地修改已有 .pptx 文件，保留所有原始布局、图片、形状、渐变背景和特效。当用户要求\"修改/美化/调整/优化 PPT 文件\"、\"更改字体/颜色/段落间距\"、\"在原文件基础上编辑 PowerPoint\"时使用。注意：新建 PPT 请使用 pptx-generator skill；本 skill 专用于已有 PPT 的就地修改，不重建文件",
+     "inputs": [
+      {
+       "name": "pptx_path",
+       "type": ""
+      },
+      {
+       "name": "new_font",
+       "type": ""
+      },
+      {
+       "name": "new_size",
+       "type": ""
+      },
+      {
+       "name": "hex_color",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "modified_pptx",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_wps-office-suite_52fa9beb_action_31",
+     "skill": "wps-office-suite",
+     "desc": "python scripts/wps_excel.py invoice --input \"发票.pdf\" --output \"进账台账.xlsx\" python --input --output",
+     "inputs": [
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_ppt-generator_91b45e96_action_0",
+     "skill": "ppt-generator",
+     "desc": "生成专业PPT演示文稿。当用户要求创建PPT、幻灯片、演示文稿时使用。适用于工作汇报、项目展示、商业计划、培训课件等场景。",
+     "inputs": [
+      {
+       "name": "topic",
+       "type": ""
+      },
+      {
+       "name": "audience",
+       "type": ""
+      },
+      {
+       "name": "page_count",
+       "type": ""
+      },
+      {
+       "name": "style",
+       "type": ""
+      },
+      {
+       "name": "key_points",
+       "type": ""
+      },
+      {
+       "name": "brand_guidelines",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "ppt_file",
+       "type": ""
+      },
+      {
+       "name": "pdf_file",
+       "type": ""
+      },
+      {
+       "name": "html_file",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_wps-office-suite_52fa9beb_action_135",
+     "skill": "wps-office-suite",
+     "desc": "python scripts/wps_ai.py --action meeting --file audio.wav --output 纪要.docx python --action --file --output",
+     "inputs": [
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_ppt-master_15df8add_action_0",
+     "skill": "ppt-master",
+     "desc": "专业PPT生成技能，支持20种图表类型、8大类别温和色系、5阶段交互工作流，生成可直接编辑的.pptx文件",
+     "inputs": [
+      {
+       "name": "ppt_theme",
+       "type": ""
+      },
+      {
+       "name": "application_category",
+       "type": ""
+      },
+      {
+       "name": "content_structure",
+       "type": ""
+      },
+      {
+       "name": "outline",
+       "type": ""
+      },
+      {
+       "name": "bullet_type",
+       "type": ""
+      },
+      {
+       "name": "color_scheme",
+       "type": ""
+      },
+      {
+       "name": "font_style",
+       "type": ""
+      },
+      {
+       "name": "artistic_effects",
+       "type": ""
+      },
+      {
+       "name": "animation_effects",
+       "type": ""
+      },
+      {
+       "name": "chart_data",
+       "type": ""
+      },
+      {
+       "name": "chart_type",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "ppt_file",
+       "type": ""
+      },
+      {
+       "name": "outline_confirmation",
+       "type": ""
+      },
+      {
+       "name": "visual_style_config",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W2T3-skillhub_s1-7",
+   "config": "W2T3",
+   "scenario": "skillhub_s1",
+   "hop": 4,
+   "skills": [
+    "office-automation",
+    "ppt-master",
+    "wps-office-suite",
+    "文档一致性校对助手"
+   ],
+   "steps": [
+    {
+     "action": "skill_office-automation_0ab11f08_action_0",
+     "skill": "office-automation",
+     "desc": "常见办公流程自动化处理 - 智能办公助手，支持文档处理、数据整理、邮件管理、日程安排、报表生成等",
+     "inputs": [
+      {
+       "name": "template_file",
+       "type": ""
+      },
+      {
+       "name": "data_file",
+       "type": ""
+      },
+      {
+       "name": "output_directory",
+       "type": ""
+      },
+      {
+       "name": "email_config",
+       "type": ""
+      },
+      {
+       "name": "recipient_list",
+       "type": ""
+      },
+      {
+       "name": "email_template",
+       "type": ""
+      },
+      {
+       "name": "schedule_details",
+       "type": ""
+      },
+      {
+       "name": "report_data",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_documents",
+       "type": ""
+      },
+      {
+       "name": "execution_report",
+       "type": ""
+      },
+      {
+       "name": "processed_data",
+       "type": ""
+      },
+      {
+       "name": "email_status",
+       "type": ""
+      },
+      {
+       "name": "schedule_confirmation",
+       "type": ""
+      },
+      {
+       "name": "generated_report",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_wps-office-suite_52fa9beb_action_187",
+     "skill": "wps-office-suite",
+     "desc": "python scripts/format_converter.py batch --input-dir \"D:\\Reports\" --input-format docx --output-forma format python convert --input-dir --input-format --output-format",
+     "inputs": [
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_ppt-master_15df8add_action_0",
+     "skill": "ppt-master",
+     "desc": "专业PPT生成技能，支持20种图表类型、8大类别温和色系、5阶段交互工作流，生成可直接编辑的.pptx文件",
+     "inputs": [
+      {
+       "name": "ppt_theme",
+       "type": ""
+      },
+      {
+       "name": "application_category",
+       "type": ""
+      },
+      {
+       "name": "content_structure",
+       "type": ""
+      },
+      {
+       "name": "outline",
+       "type": ""
+      },
+      {
+       "name": "bullet_type",
+       "type": ""
+      },
+      {
+       "name": "color_scheme",
+       "type": ""
+      },
+      {
+       "name": "font_style",
+       "type": ""
+      },
+      {
+       "name": "artistic_effects",
+       "type": ""
+      },
+      {
+       "name": "animation_effects",
+       "type": ""
+      },
+      {
+       "name": "chart_data",
+       "type": ""
+      },
+      {
+       "name": "chart_type",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "ppt_file",
+       "type": ""
+      },
+      {
+       "name": "outline_confirmation",
+       "type": ""
+      },
+      {
+       "name": "visual_style_config",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_文档一致性校对助手_078eb8f9_action_0",
+     "skill": "文档一致性校对助手",
+     "desc": "此技能用于自动校对报告、文档中的上下文不一致错误，包括实体矛盾、术语不统一、数据冲突、逻辑时序异常，并提供版本备份和一键修正功能。支持全文或指定章节/页码（多范围）提取校对。当用户说\"帮我校对这份报告\"、\"检查文档前后是否一致\"、\"找出报告里的低级错误\"、\"文档一致性检查\"时，应使用此技能。",
+     "inputs": [
+      {
+       "name": "document",
+       "type": ""
+      },
+      {
+       "name": "sections",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "inconsistencies",
+       "type": ""
+      },
+      {
+       "name": "version_backup",
+       "type": ""
+      },
+      {
+       "name": "corrected_document",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

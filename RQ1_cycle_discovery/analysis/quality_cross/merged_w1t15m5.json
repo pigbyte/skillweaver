@@ -1,0 +1,90 @@
+{
+ "config": "W1T15m5",
+ "params": {
+  "w_type": 0.35,
+  "w_input": 0.35,
+  "w_sem": 0.3,
+  "eta": 0.55,
+  "tau_t": 0.3,
+  "tau_m": 0.5,
+  "rho": 0.3
+ },
+ "per_scenario": {
+  "skillhub_s1": {
+   "kept": 18923,
+   "capped": false,
+   "edges": 1539,
+   "n": 8,
+   "mean": 1.77,
+   "ge3": 0.0,
+   "src": "merged"
+  },
+  "skillhub_s2": {
+   "kept": 5884,
+   "capped": false,
+   "edges": 466,
+   "n": 5,
+   "mean": 1.43,
+   "ge3": 0.0,
+   "src": "merged"
+  },
+  "skillhub_s3": {
+   "kept": 420,
+   "capped": false,
+   "edges": 479,
+   "n": 8,
+   "mean": 1.79,
+   "ge3": 0.0,
+   "src": "merged"
+  },
+  "skillhub_s4": {
+   "kept": 710,
+   "capped": false,
+   "edges": 164,
+   "n": 8,
+   "mean": 1.69,
+   "ge3": 0.0,
+   "src": "merged"
+  },
+  "clawhub_s1": {
+   "kept": 241,
+   "capped": false,
+   "edges": 172,
+   "n": 8,
+   "mean": 1.85,
+   "ge3": 0.0,
+   "src": "merged"
+  },
+  "clawhub_s2": {
+   "kept": 635,
+   "capped": false,
+   "edges": 184,
+   "n": 8,
+   "mean": 1.81,
+   "ge3": 0.0,
+   "src": "merged"
+  },
+  "clawhub_s3": {
+   "kept": 520,
+   "capped": false,
+   "edges": 240,
+   "n": 8,
+   "mean": 2.19,
+   "ge3": 0.125,
+   "src": "merged"
+  },
+  "clawhub_s4": {
+   "kept": 347,
+   "capped": false,
+   "edges": 81,
+   "n": 8,
+   "mean": 2.1,
+   "ge3": 0.0,
+   "src": "merged"
+  }
+ },
+ "total_kept": 27680,
+ "total_sampled": 61,
+ "total_mean_quality": 1.85,
+ "note": "quality human-only pending DeepSeek (Bailian arrears 2026-10-02)"
+}

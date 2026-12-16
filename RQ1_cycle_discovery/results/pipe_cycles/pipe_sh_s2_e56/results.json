@@ -1,0 +1,24 @@
+{
+  "config": {
+    "skills_dir": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\datasets_v2\\skillhub$s",
+    "skill_count": 0,
+    "action_count": 0,
+    "edge_count": 0,
+    "min_hop": 3,
+    "max_hop": 6,
+    "min_unique_skills": 2,
+    "max_unique_skills": 4,
+    "tau_m": 0.3,
+    "tau_t": 0.3,
+    "rho": 0.3,
+    "eta": 0.56,
+    "use_llm_io": true,
+    "llm_model": "deepseek-v3"
+  },
+  "statistics": {
+    "skills_in_cycles": 0,
+    "total_cycles": 0
+  },
+  "cycles": [],
+  "total_time_seconds": 0.08475971221923828
+}

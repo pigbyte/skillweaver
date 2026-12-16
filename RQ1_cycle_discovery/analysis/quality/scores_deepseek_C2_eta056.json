@@ -1,0 +1,302 @@
+{
+ "C2_eta056-clawhub_s1-0": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作之间逻辑松散，I/O匹配度低，闭环生硬不自然"
+ },
+ "C2_eta056-clawhub_s1-1": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 2,
+  "note": "动作之间缺乏明确的任务关联性，且输入输出类型严重不匹配，闭环显得生硬拼凑。"
+ },
+ "C2_eta056-clawhub_s1-2": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作间逻辑松散，I/O类型匹配度低，闭环人为痕迹明显"
+ },
+ "C2_eta056-clawhub_s1-3": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作之间逻辑关联较弱，I/O匹配不严谨，闭环略显生硬"
+ },
+ "C2_eta056-clawhub_s1-4": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作之间缺乏明确的目标关联，I/O匹配牵强，闭环场景不自然"
+ },
+ "C2_eta056-clawhub_s1-5": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "部分动作间I/O匹配牵强，闭环场景不够自然"
+ },
+ "C2_eta056-clawhub_s1-6": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作序列勉强构成流程，但I/O匹配松散且闭环场景不自然"
+ },
+ "C2_eta056-clawhub_s1-7": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤间逻辑松散，I/O匹配不严谨，闭环人为痕迹明显"
+ },
+ "C2_eta056-clawhub_s2-0": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作间缺乏明确的业务逻辑关联，输入输出匹配牵强"
+ },
+ "C2_eta056-clawhub_s2-1": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤间逻辑跳跃较大，且输入输出匹配不严谨，闭环实用性存疑"
+ },
+ "C2_eta056-clawhub_s2-2": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间逻辑松散，输出输入类型匹配度低，闭环场景牵强"
+ },
+ "C2_eta056-clawhub_s2-3": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作序列缺乏明确的业务目标关联，I/O对接牵强，闭环设计不自然"
+ },
+ "C2_eta056-clawhub_s2-4": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作之间缺乏明确的业务关联，且输入输出匹配牵强"
+ },
+ "C2_eta056-clawhub_s2-5": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "步骤之间缺乏明确逻辑关联，且首尾输入输出无法自然衔接"
+ },
+ "C2_eta056-clawhub_s2-6": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间缺乏直接关联，输入输出匹配牵强，闭环明显硬凑"
+ },
+ "C2_eta056-clawhub_s2-7": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间目标不一致，输入输出类型不匹配，闭环生硬"
+ },
+ "C2_eta056-clawhub_s3-0": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "工作流涉及数据转换和报告生成，但步骤间输入输出匹配不严，且闭环合理性较低，更像拼凑而非自然循环。"
+ },
+ "C2_eta056-clawhub_s3-1": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤间目标关联较弱且I/O匹配松散，闭环像硬凑的报表流程"
+ },
+ "C2_eta056-clawhub_s3-2": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "流程目标（周报仪表盘）与宏观数据查询的衔接牵强，中间数据处理步骤的输入输出匹配不精确"
+ },
+ "C2_eta056-clawhub_s3-3": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "部分动作间I/O不匹配，闭环逻辑勉强但不够自然"
+ },
+ "C2_eta056-clawhub_s3-4": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 3,
+  "note": "动作序列有一定关联性，但I/O匹配度低且闭环实用性存疑"
+ },
+ "C2_eta056-clawhub_s3-5": {
+  "coherence": 4,
+  "io_feasibility": 3,
+  "handoff": 3,
+  "note": "业务流程连贯但I/O对接不够严密，闭环场景合理但略显刻意"
+ },
+ "C2_eta056-clawhub_s3-6": {
+  "coherence": 4,
+  "io_feasibility": 4,
+  "handoff": 3,
+  "note": "业务流程连贯且有明确目标，但闭环合理性稍弱，部分环节略显生硬"
+ },
+ "C2_eta056-clawhub_s3-7": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "流程目标模糊，部分IO类型不匹配，闭环场景牵强"
+ },
+ "C2_eta056-clawhub_s4-0": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 3,
+  "note": "流程目标一致但I/O对接松散，闭环合理性一般"
+ },
+ "C2_eta056-clawhub_s4-1": {
+  "coherence": 4,
+  "io_feasibility": 3,
+  "handoff": 4,
+  "note": "整体流程连贯且符合销售业务逻辑，但部分I/O对接存在模糊性（如lead-researcher输出到attio输入的精确匹配）。闭环设计合理，类似真实销售团队的日常工作循环。"
+ },
+ "C2_eta056-clawhub_s4-2": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤间逻辑松散且I/O匹配不严谨，闭环勉强但缺乏自然业务场景支撑"
+ },
+ "C2_eta056-clawhub_s4-3": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作之间缺乏明确的任务关联性，I/O对接不清晰，闭环显得生硬拼凑。"
+ },
+ "C2_eta056-clawhub_s4-4": {
+  "coherence": 4,
+  "io_feasibility": 3,
+  "handoff": 4,
+  "note": "Sales pipeline tracking and CRM integration are coherent, but some I/O mappings are unclear."
+ },
+ "C2_eta056-clawhub_s4-5": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 3,
+  "note": "流程方向合理但I/O对接松散，闭环场景真实但细节需优化"
+ },
+ "C2_eta056-clawhub_s4-6": {
+  "coherence": 4,
+  "io_feasibility": 3,
+  "handoff": 4,
+  "note": "整体流程连贯且有实际业务意义，但部分I/O对接不够精确。"
+ },
+ "C2_eta056-clawhub_s4-7": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 3,
+  "note": "CRM流程与潜在客户开发有逻辑关联，但I/O匹配松散且闭环略显生硬。"
+ },
+ "C2_eta056-skillhub_s1-0": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作之间缺乏明确的业务逻辑关联，I/O匹配度低，闭环显得生硬"
+ },
+ "C2_eta056-skillhub_s1-1": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "流程涉及公文排版但步骤间输入输出不匹配，闭环勉强"
+ },
+ "C2_eta056-skillhub_s2-1": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "步骤之间缺乏逻辑关联，尤其是官方文档技能与歌曲制作流程明显不匹配"
+ },
+ "C2_eta056-skillhub_s2-2": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1,
+  "note": "技能间任务目标割裂且输入输出完全不匹配，明显为拼凑闭环"
+ },
+ "C2_eta056-skillhub_s2-3": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "技能间缺乏逻辑关联，明显为拼凑闭环"
+ },
+ "C2_eta056-skillhub_s2-5": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "各技能目标差异过大，且无明显逻辑串联，首尾无法自然衔接"
+ },
+ "C2_eta056-skillhub_s2-6": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "动作序列缺乏逻辑关联，拼凑痕迹明显，闭环不自然"
+ },
+ "C2_eta056-skillhub_s2-7": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤间逻辑松散，且海报设计输出无法直接作为歌曲定制输入"
+ },
+ "C2_eta056-skillhub_s3-0": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间目标不一致，I/O类型模糊匹配，闭环场景生硬"
+ },
+ "C2_eta056-skillhub_s3-1": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "动作间缺乏明确业务关联，I/O类型勉强匹配但语义断层，闭环明显为拼凑"
+ },
+ "C2_eta056-skillhub_s3-2": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "技能之间缺乏明确的任务目标关联，且输入输出类型匹配度低，闭环显得生硬拼凑。"
+ },
+ "C2_eta056-skillhub_s3-3": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "财务分析到文档处理再到扫描的流程缺乏明确业务目标，I/O匹配勉强但语义不连贯，闭环生硬不自然"
+ },
+ "C2_eta056-skillhub_s3-4": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间目标松散，I/O匹配牵强，闭环为拼凑而非自然需求"
+ },
+ "C2_eta056-skillhub_s3-5": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间任务目标不一致，I/O类型匹配度低，闭环人为拼凑痕迹明显"
+ },
+ "C2_eta056-skillhub_s3-6": {
+  "coherence": 2,
+  "io_feasibility": 3,
+  "handoff": 2,
+  "note": "技能间目标不一致且闭环生硬，仅部分I/O类型匹配"
+ },
+ "C2_eta056-skillhub_s3-7": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "财务分析到文档处理的流程有一定连贯性，但I/O匹配松散且闭环使用场景不自然"
+ },
+ "C2_eta056-skillhub_s4-0": {
+  "coherence": 4,
+  "io_feasibility": 3,
+  "handoff": 4,
+  "note": "工作流围绕短视频脚本拆解与生成展开，任务连贯性较好，但部分I/O对接存在语义模糊（如'human_like_shooting_advice'与'voiceover_script'的匹配度），闭环场景符合短视频运营需求"
+ },
+ "C2_eta056-skillhub_s4-1": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间任务目标不一致，跨境电商与短视频脚本生成无逻辑关联，I/O对接生硬"
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "e0.55_m0.61/skillhub_s1": {
+  "edges": 1065,
+  "kept": 0,
+  "capped": false
+ },
+ "e0.55_m0.61/skillhub_s2": {
+  "edges": 66,
+  "kept": 2,
+  "capped": false
+ },
+ "e0.55_m0.61/skillhub_s3": {
+  "edges": 365,
+  "kept": 8,
+  "capped": false
+ },
+ "e0.55_m0.61/skillhub_s4": {
+  "edges": 51,
+  "kept": 13,
+  "capped": false
+ },
+ "e0.55_m0.61/clawhub_s1": {
+  "edges": 1,
+  "kept": 0,
+  "capped": false
+ },
+ "e0.55_m0.61/clawhub_s2": {
+  "edges": 68,
+  "kept": 1,
+  "capped": false
+ },
+ "e0.55_m0.61/clawhub_s3": {
+  "edges": 17,
+  "kept": 0,
+  "capped": false
+ },
+ "e0.55_m0.61/clawhub_s4": {
+  "edges": 11,
+  "kept": 0,
+  "capped": false
+ },
+ "e0.55_m0.62/skillhub_s1": {
+  "edges": 1065,
+  "kept": 0,
+  "capped": false
+ },
+ "e0.55_m0.62/skillhub_s2": {
+  "edges": 66,
+  "kept": 2,
+  "capped": false
+ },
+ "e0.55_m0.62/skillhub_s3": {
+  "edges": 365,
+  "kept": 8,
+  "capped": false
+ },
+ "e0.55_m0.62/skillhub_s4": {
+  "edges": 51,
+  "kept": 13,
+  "capped": false
+ },
+ "e0.55_m0.62/clawhub_s1": {
+  "edges": 1,
+  "kept": 0,
+  "capped": false
+ },
+ "e0.55_m0.62/clawhub_s2": {
+  "edges": 68,
+  "kept": 1,
+  "capped": false
+ },
+ "e0.55_m0.62/clawhub_s3": {
+  "edges": 17,
+  "kept": 0,
+  "capped": false
+ },
+ "e0.55_m0.62/clawhub_s4": {
+  "edges": 11,
+  "kept": 0,
+  "capped": false
+ },
+ "e0.55_m0.63/skillhub_s1": {
+  "edges": 1064,
+  "kept": 0,
+  "capped": false
+ },
+ "e0.55_m0.63/skillhub_s2": {
+  "edges": 66,
+  "kept": 2,
+  "capped": false
+ },
+ "e0.55_m0.63/skillhub_s3": {
+  "edges": 365,
+  "kept": 8,
+  "capped": false
+ },
+ "e0.55_m0.63/skillhub_s4": {
+  "edges": 51,
+  "kept": 13,
+  "capped": false
+ },
+ "e0.55_m0.63/clawhub_s1": {
+  "edges": 1,
+  "kept": 0,
+  "capped": false
+ },
+ "e0.55_m0.63/clawhub_s2": {
+  "edges": 68,
+  "kept": 1,
+  "capped": false
+ },
+ "e0.55_m0.63/clawhub_s3": {
+  "edges": 17,
+  "kept": 0,
+  "capped": false
+ },
+ "e0.55_m0.63/clawhub_s4": {
+  "edges": 11,
+  "kept": 0,
+  "capped": false
+ },
+ "e0.55_m0.64/skillhub_s1": {
+  "edges": 1064,
+  "kept": 0,
+  "capped": false
+ },
+ "e0.55_m0.64/skillhub_s2": {
+  "edges": 66,
+  "kept": 2,
+  "capped": false
+ },
+ "e0.55_m0.64/skillhub_s3": {
+  "edges": 365,
+  "kept": 8,
+  "capped": false
+ },
+ "e0.55_m0.64/skillhub_s4": {
+  "edges": 51,
+  "kept": 13,
+  "capped": false
+ },
+ "e0.55_m0.64/clawhub_s1": {
+  "edges": 1,
+  "kept": 0,
+  "capped": false
+ },
+ "e0.55_m0.64/clawhub_s2": {
+  "edges": 68,
+  "kept": 1,
+  "capped": false
+ },
+ "e0.55_m0.64/clawhub_s3": {
+  "edges": 17,
+  "kept": 0,
+  "capped": false
+ },
+ "e0.55_m0.64/clawhub_s4": {
+  "edges": 11,
+  "kept": 0,
+  "capped": false
+ },
+ "e0.552_m0.62/skillhub_s1": {
+  "edges": 1063,
+  "kept": 0,
+  "capped": false
+ },
+ "e0.552_m0.62/skillhub_s2": {
+  "edges": 66,
+  "kept": 2,
+  "capped": false
+ },
+ "e0.552_m0.62/skillhub_s3": {
+  "edges": 365,
+  "kept": 8,
+  "capped": false
+ },
+ "e0.552_m0.62/skillhub_s4": {
+  "edges": 51,
+  "kept": 13,
+  "capped": false
+ },
+ "e0.552_m0.62/clawhub_s1": {
+  "edges": 1,
+  "kept": 0,
+  "capped": false
+ },
+ "e0.552_m0.62/clawhub_s2": {
+  "edges": 68,
+  "kept": 1,
+  "capped": false
+ },
+ "e0.552_m0.62/clawhub_s3": {
+  "edges": 17,
+  "kept": 0,
+  "capped": false
+ },
+ "e0.552_m0.62/clawhub_s4": {
+  "edges": 10,
+  "kept": 0,
+  "capped": false
+ },
+ "e0.552_m0.63/skillhub_s1": {
+  "edges": 1062,
+  "kept": 0,
+  "capped": false
+ },
+ "e0.552_m0.63/skillhub_s2": {
+  "edges": 66,
+  "kept": 2,
+  "capped": false
+ },
+ "e0.552_m0.63/skillhub_s3": {
+  "edges": 365,
+  "kept": 8,
+  "capped": false
+ },
+ "e0.552_m0.63/skillhub_s4": {
+  "edges": 51,
+  "kept": 13,
+  "capped": false
+ },
+ "e0.552_m0.63/clawhub_s1": {
+  "edges": 1,
+  "kept": 0,
+  "capped": false
+ },
+ "e0.552_m0.63/clawhub_s2": {
+  "edges": 68,
+  "kept": 1,
+  "capped": false
+ },
+ "e0.552_m0.63/clawhub_s3": {
+  "edges": 17,
+  "kept": 0,
+  "capped": false
+ },
+ "e0.552_m0.63/clawhub_s4": {
+  "edges": 10,
+  "kept": 0,
+  "capped": false
+ }
+}

@@ -1,0 +1,577 @@
+{
+ "cell": {
+  "eta": 0.57,
+  "tau_m": 0.5,
+  "scenario": "clawhub_s2",
+  "edges": 40,
+  "raw_cycles": 25,
+  "kept_cycles": 14,
+  "capped": false,
+  "sampled": 4,
+  "elapsed_s": 0.3
+ },
+ "records": [
+  {
+   "cycle_id": "e0.570tm0.50-clawhub_s2-0",
+   "config": "e0.570tm0.50",
+   "scenario": "clawhub_s2",
+   "hop": 4,
+   "skills": [
+    "Summarizer",
+    "blog-writer",
+    "canvas-design",
+    "copywriting"
+   ],
+   "steps": [
+    {
+     "action": "skill_Summarizer_cb990b7e_action_0",
+     "skill": "Summarizer",
+     "desc": "'Summarizes any source without losing the claim: documents, meetings, papers, threads, transcripts, data, and code changes. Use when asked to summarize, condense, shorten, recap, distill, or write a T",
+     "inputs": [
+      {
+       "name": "source",
+       "type": ""
+      },
+      {
+       "name": "config_paths",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "summary",
+       "type": ""
+      },
+      {
+       "name": "memory_updates",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_canvas-design_89876195_action_0",
+     "skill": "canvas-design",
+     "desc": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create ori",
+     "inputs": [
+      {
+       "name": "user_instructions",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "design_philosophy",
+       "type": ""
+      },
+      {
+       "name": "manifesto",
+       "type": ""
+      },
+      {
+       "name": "visual_art",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_blog-writer_2392cd6e_action_0",
+     "skill": "blog-writer",
+     "desc": "This skill should be used when writing blog posts, articles, or long-form content in the writer's distinctive writing style. It produces authentic, opinionated content that matches the writer's voice—",
+     "inputs": [
+      {
+       "name": "topic",
+       "type": ""
+      },
+      {
+       "name": "angle_or_thesis",
+       "type": ""
+      },
+      {
+       "name": "research_materials",
+       "type": ""
+      },
+      {
+       "name": "target_length",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "blog_post",
+       "type": ""
+      },
+      {
+       "name": "notion_publication",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_copywriting_8e59f99c_action_0",
+     "skill": "copywriting",
+     "desc": "Write persuasive copy for landing pages, emails, ads, sales pages, and marketing materials. Use when you need to write headlines, CTAs, product descriptions, ad copy, email sequences, or any text mean",
+     "inputs": [
+      {
+       "name": "copy_type",
+       "type": ""
+      },
+      {
+       "name": "target_audience",
+       "type": ""
+      },
+      {
+       "name": "product_details",
+       "type": ""
+      },
+      {
+       "name": "framework_preference",
+       "type": ""
+      },
+      {
+       "name": "tone",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "copy_result",
+       "type": ""
+      },
+      {
+       "name": "headline_options",
+       "type": ""
+      },
+      {
+       "name": "cta_options",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "e0.570tm0.50-clawhub_s2-1",
+   "config": "e0.570tm0.50",
+   "scenario": "clawhub_s2",
+   "hop": 3,
+   "skills": [
+    "Summarizer",
+    "blog-writer",
+    "copywriting"
+   ],
+   "steps": [
+    {
+     "action": "skill_Summarizer_cb990b7e_action_0",
+     "skill": "Summarizer",
+     "desc": "'Summarizes any source without losing the claim: documents, meetings, papers, threads, transcripts, data, and code changes. Use when asked to summarize, condense, shorten, recap, distill, or write a T",
+     "inputs": [
+      {
+       "name": "source",
+       "type": ""
+      },
+      {
+       "name": "config_paths",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "summary",
+       "type": ""
+      },
+      {
+       "name": "memory_updates",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_copywriting_8e59f99c_action_0",
+     "skill": "copywriting",
+     "desc": "Write persuasive copy for landing pages, emails, ads, sales pages, and marketing materials. Use when you need to write headlines, CTAs, product descriptions, ad copy, email sequences, or any text mean",
+     "inputs": [
+      {
+       "name": "copy_type",
+       "type": ""
+      },
+      {
+       "name": "target_audience",
+       "type": ""
+      },
+      {
+       "name": "product_details",
+       "type": ""
+      },
+      {
+       "name": "framework_preference",
+       "type": ""
+      },
+      {
+       "name": "tone",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "copy_result",
+       "type": ""
+      },
+      {
+       "name": "headline_options",
+       "type": ""
+      },
+      {
+       "name": "cta_options",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_blog-writer_2392cd6e_action_0",
+     "skill": "blog-writer",
+     "desc": "This skill should be used when writing blog posts, articles, or long-form content in the writer's distinctive writing style. It produces authentic, opinionated content that matches the writer's voice—",
+     "inputs": [
+      {
+       "name": "topic",
+       "type": ""
+      },
+      {
+       "name": "angle_or_thesis",
+       "type": ""
+      },
+      {
+       "name": "research_materials",
+       "type": ""
+      },
+      {
+       "name": "target_length",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "blog_post",
+       "type": ""
+      },
+      {
+       "name": "notion_publication",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "e0.570tm0.50-clawhub_s2-2",
+   "config": "e0.570tm0.50",
+   "scenario": "clawhub_s2",
+   "hop": 4,
+   "skills": [
+    "Summarizer",
+    "blog-writer",
+    "content-writer",
+    "video-subtitles"
+   ],
+   "steps": [
+    {
+     "action": "skill_Summarizer_cb990b7e_action_0",
+     "skill": "Summarizer",
+     "desc": "'Summarizes any source without losing the claim: documents, meetings, papers, threads, transcripts, data, and code changes. Use when asked to summarize, condense, shorten, recap, distill, or write a T",
+     "inputs": [
+      {
+       "name": "source",
+       "type": ""
+      },
+      {
+       "name": "config_paths",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "summary",
+       "type": ""
+      },
+      {
+       "name": "memory_updates",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_video-subtitles_fe4c7031_action_0",
+     "skill": "video-subtitles",
+     "desc": "Generate SRT subtitles from video/audio with translation support. Transcribes Hebrew (ivrit.ai) and English (whisper), translates between languages, burns subtitles into video. Use for creating captio",
+     "inputs": [
+      {
+       "name": "video_file",
+       "type": ""
+      },
+      {
+       "name": "srt",
+       "type": ""
+      },
+      {
+       "name": "burn",
+       "type": ""
+      },
+      {
+       "name": "embed",
+       "type": ""
+      },
+      {
+       "name": "translate",
+       "type": ""
+      },
+      {
+       "name": "lang",
+       "type": ""
+      },
+      {
+       "name": "output_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "text_transcript",
+       "type": ""
+      },
+      {
+       "name": "srt_file",
+       "type": ""
+      },
+      {
+       "name": "burned_video",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_content-writer_0fa32d5c_action_0",
+     "skill": "content-writer",
+     "desc": "\"Multi-platform content generator for Chinese social media. Produces publish-ready posts for 小红书, 知乎, 公众号, and 抖音 with platform-native formatting, hooks, and CTAs.\"",
+     "inputs": [
+      {
+       "name": "topic_title",
+       "type": ""
+      },
+      {
+       "name": "target_platform",
+       "type": ""
+      },
+      {
+       "name": "word_count",
+       "type": ""
+      },
+      {
+       "name": "style",
+       "type": ""
+      },
+      {
+       "name": "image_suggestions_needed",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_content",
+       "type": ""
+      },
+      {
+       "name": "image_suggestions",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_blog-writer_2392cd6e_action_0",
+     "skill": "blog-writer",
+     "desc": "This skill should be used when writing blog posts, articles, or long-form content in the writer's distinctive writing style. It produces authentic, opinionated content that matches the writer's voice—",
+     "inputs": [
+      {
+       "name": "topic",
+       "type": ""
+      },
+      {
+       "name": "angle_or_thesis",
+       "type": ""
+      },
+      {
+       "name": "research_materials",
+       "type": ""
+      },
+      {
+       "name": "target_length",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "blog_post",
+       "type": ""
+      },
+      {
+       "name": "notion_publication",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "e0.570tm0.50-clawhub_s2-3",
+   "config": "e0.570tm0.50",
+   "scenario": "clawhub_s2",
+   "hop": 4,
+   "skills": [
+    "Summarizer",
+    "blog-writer",
+    "canvas-design",
+    "video-transcript-downloader"
+   ],
+   "steps": [
+    {
+     "action": "skill_Summarizer_cb990b7e_action_0",
+     "skill": "Summarizer",
+     "desc": "'Summarizes any source without losing the claim: documents, meetings, papers, threads, transcripts, data, and code changes. Use when asked to summarize, condense, shorten, recap, distill, or write a T",
+     "inputs": [
+      {
+       "name": "source",
+       "type": ""
+      },
+      {
+       "name": "config_paths",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "summary",
+       "type": ""
+      },
+      {
+       "name": "memory_updates",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_blog-writer_2392cd6e_action_0",
+     "skill": "blog-writer",
+     "desc": "This skill should be used when writing blog posts, articles, or long-form content in the writer's distinctive writing style. It produces authentic, opinionated content that matches the writer's voice—",
+     "inputs": [
+      {
+       "name": "topic",
+       "type": ""
+      },
+      {
+       "name": "angle_or_thesis",
+       "type": ""
+      },
+      {
+       "name": "research_materials",
+       "type": ""
+      },
+      {
+       "name": "target_length",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "blog_post",
+       "type": ""
+      },
+      {
+       "name": "notion_publication",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_video-transcript-downloader_1557bc8a_action_0",
+     "skill": "video-transcript-downloader",
+     "desc": "Download videos, audio, subtitles, and clean paragraph-style transcripts from YouTube and any other yt-dlp supported site. Use when asked to “download this video”, “save this clip”, “rip audio”, “get ",
+     "inputs": [
+      {
+       "name": "url",
+       "type": ""
+      },
+      {
+       "name": "lang",
+       "type": ""
+      },
+      {
+       "name": "timestamps",
+       "type": ""
+      },
+      {
+       "name": "keep-brackets",
+       "type": ""
+      },
+      {
+       "name": "output-dir",
+       "type": ""
+      },
+      {
+       "name": "format",
+       "type": ""
+      },
+      {
+       "name": "remux-video",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "transcript",
+       "type": ""
+      },
+      {
+       "name": "video",
+       "type": ""
+      },
+      {
+       "name": "audio",
+       "type": ""
+      },
+      {
+       "name": "subtitles",
+       "type": ""
+      },
+      {
+       "name": "formats",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_canvas-design_89876195_action_0",
+     "skill": "canvas-design",
+     "desc": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create ori",
+     "inputs": [
+      {
+       "name": "user_instructions",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "design_philosophy",
+       "type": ""
+      },
+      {
+       "name": "manifesto",
+       "type": ""
+      },
+      {
+       "name": "visual_art",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

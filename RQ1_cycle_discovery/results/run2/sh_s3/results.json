@@ -1,0 +1,311 @@
+{
+  "config": {
+    "skills_dir": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\datasets_v2\\skillhub\\s3-data-analysis",
+    "skill_count": 25,
+    "action_count": 141,
+    "edge_count": 100,
+    "min_hop": 3,
+    "max_hop": 6,
+    "min_unique_skills": 2,
+    "max_unique_skills": 4,
+    "tau_m": 0.3,
+    "tau_t": 0.3,
+    "rho": 0.3,
+    "eta": 0.56,
+    "use_llm_io": true,
+    "llm_model": "deepseek-v3"
+  },
+  "statistics": {
+    "skills_in_cycles": 8,
+    "total_cycles": 10
+  },
+  "cycles": [
+    {
+      "cycle_id": "cycle_0",
+      "skill_sequence": [
+        "skill_\"camscanner\"_6489194e",
+        "skill_financial-report-ai-pro_049a9df4",
+        "skill_smart-office-guardian_f1b67dcd"
+      ],
+      "skill_names": [
+        "\"camscanner\"",
+        "financial-report-ai-pro",
+        "smart-office-guardian"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.6958922609308895,
+      "avg_semantic_sim": 0.01765806770098843,
+      "cycle_nodes": [
+        "skill_\"camscanner\"_6489194e_action_0",
+        "skill_financial-report-ai-pro_049a9df4_action_0",
+        "skill_smart-office-guardian_f1b67dcd_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"camscanner\"_6489194e",
+        "skill_financial-report-ai-pro_049a9df4",
+        "skill_smart-office-guardian_f1b67dcd"
+      ]
+    },
+    {
+      "cycle_id": "cycle_2",
+      "skill_sequence": [
+        "skill_\"camscanner\"_6489194e",
+        "skill_summarize_380ca3a7",
+        "skill_smart-office-guardian_f1b67dcd"
+      ],
+      "skill_names": [
+        "\"camscanner\"",
+        "summarize",
+        "smart-office-guardian"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8065778107369173,
+      "avg_semantic_sim": 0.016197567485463762,
+      "cycle_nodes": [
+        "skill_\"camscanner\"_6489194e_action_0",
+        "skill_summarize_380ca3a7_action_0",
+        "skill_smart-office-guardian_f1b67dcd_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"camscanner\"_6489194e",
+        "skill_smart-office-guardian_f1b67dcd",
+        "skill_summarize_380ca3a7"
+      ]
+    },
+    {
+      "cycle_id": "cycle_3",
+      "skill_sequence": [
+        "skill_Excel数据清洗大师_7412eedf",
+        "skill_summarize_380ca3a7",
+        "skill_excel-data-wizard_0864d703"
+      ],
+      "skill_names": [
+        "Excel数据清洗大师",
+        "summarize",
+        "excel-data-wizard"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.912003763700894,
+      "avg_semantic_sim": 0.008893070778771347,
+      "cycle_nodes": [
+        "skill_Excel数据清洗大师_7412eedf_action_0",
+        "skill_summarize_380ca3a7_action_0",
+        "skill_excel-data-wizard_0864d703_action_0"
+      ],
+      "unique_skills": [
+        "skill_Excel数据清洗大师_7412eedf",
+        "skill_excel-data-wizard_0864d703",
+        "skill_summarize_380ca3a7"
+      ]
+    },
+    {
+      "cycle_id": "cycle_4",
+      "skill_sequence": [
+        "skill_summarize_380ca3a7",
+        "skill_smart-office-guardian_f1b67dcd",
+        "skill_excel-data-wizard_0864d703"
+      ],
+      "skill_names": [
+        "summarize",
+        "smart-office-guardian",
+        "excel-data-wizard"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8689811017136748,
+      "avg_semantic_sim": 0.007756779681861142,
+      "cycle_nodes": [
+        "skill_summarize_380ca3a7_action_0",
+        "skill_smart-office-guardian_f1b67dcd_action_0",
+        "skill_excel-data-wizard_0864d703_action_0"
+      ],
+      "unique_skills": [
+        "skill_excel-data-wizard_0864d703",
+        "skill_smart-office-guardian_f1b67dcd",
+        "skill_summarize_380ca3a7"
+      ]
+    },
+    {
+      "cycle_id": "cycle_5",
+      "skill_sequence": [
+        "skill_summarize_380ca3a7",
+        "skill_smart-office-guardian_f1b67dcd",
+        "skill_excel-merge_4b46bf50"
+      ],
+      "skill_names": [
+        "summarize",
+        "smart-office-guardian",
+        "excel-merge"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8033669265676855,
+      "avg_semantic_sim": 0.012629918408539527,
+      "cycle_nodes": [
+        "skill_summarize_380ca3a7_action_0",
+        "skill_smart-office-guardian_f1b67dcd_action_0",
+        "skill_excel-merge_4b46bf50_action_0"
+      ],
+      "unique_skills": [
+        "skill_excel-merge_4b46bf50",
+        "skill_smart-office-guardian_f1b67dcd",
+        "skill_summarize_380ca3a7"
+      ]
+    },
+    {
+      "cycle_id": "cycle_6",
+      "skill_sequence": [
+        "skill_summarize_380ca3a7",
+        "skill_smart-office-guardian_f1b67dcd",
+        "skill_voicescope-voc-insight_3730849b"
+      ],
+      "skill_names": [
+        "summarize",
+        "smart-office-guardian",
+        "voicescope-voc-insight"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.801237880565542,
+      "avg_semantic_sim": 0.010264311739491452,
+      "cycle_nodes": [
+        "skill_summarize_380ca3a7_action_0",
+        "skill_smart-office-guardian_f1b67dcd_action_0",
+        "skill_voicescope-voc-insight_3730849b_action_11"
+      ],
+      "unique_skills": [
+        "skill_smart-office-guardian_f1b67dcd",
+        "skill_summarize_380ca3a7",
+        "skill_voicescope-voc-insight_3730849b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_7",
+      "skill_sequence": [
+        "skill_\"camscanner\"_6489194e",
+        "skill_excel-data-wizard_0864d703",
+        "skill_summarize_380ca3a7",
+        "skill_smart-office-guardian_f1b67dcd"
+      ],
+      "skill_names": [
+        "\"camscanner\"",
+        "excel-data-wizard",
+        "summarize",
+        "smart-office-guardian"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.478577810736917,
+      "avg_semantic_sim": 0.012148175614097822,
+      "cycle_nodes": [
+        "skill_\"camscanner\"_6489194e_action_0",
+        "skill_excel-data-wizard_0864d703_action_0",
+        "skill_summarize_380ca3a7_action_0",
+        "skill_smart-office-guardian_f1b67dcd_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"camscanner\"_6489194e",
+        "skill_excel-data-wizard_0864d703",
+        "skill_smart-office-guardian_f1b67dcd",
+        "skill_summarize_380ca3a7"
+      ]
+    },
+    {
+      "cycle_id": "cycle_8",
+      "skill_sequence": [
+        "skill_\"camscanner\"_6489194e",
+        "skill_summarize_380ca3a7",
+        "skill_smart-office-guardian_f1b67dcd",
+        "skill_financial-report-ai-pro_049a9df4"
+      ],
+      "skill_names": [
+        "\"camscanner\"",
+        "summarize",
+        "smart-office-guardian",
+        "financial-report-ai-pro"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.367276653621322,
+      "avg_semantic_sim": 0.012730544684435212,
+      "cycle_nodes": [
+        "skill_\"camscanner\"_6489194e_action_0",
+        "skill_summarize_380ca3a7_action_0",
+        "skill_smart-office-guardian_f1b67dcd_action_0",
+        "skill_financial-report-ai-pro_049a9df4_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"camscanner\"_6489194e",
+        "skill_financial-report-ai-pro_049a9df4",
+        "skill_smart-office-guardian_f1b67dcd",
+        "skill_summarize_380ca3a7"
+      ]
+    },
+    {
+      "cycle_id": "cycle_9",
+      "skill_sequence": [
+        "skill_Excel数据清洗大师_7412eedf",
+        "skill_summarize_380ca3a7",
+        "skill_smart-office-guardian_f1b67dcd",
+        "skill_excel-data-wizard_0864d703"
+      ],
+      "skill_names": [
+        "Excel数据清洗大师",
+        "summarize",
+        "smart-office-guardian",
+        "excel-data-wizard"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.436984865414569,
+      "avg_semantic_sim": 0.012487387845474367,
+      "cycle_nodes": [
+        "skill_Excel数据清洗大师_7412eedf_action_0",
+        "skill_summarize_380ca3a7_action_0",
+        "skill_smart-office-guardian_f1b67dcd_action_0",
+        "skill_excel-data-wizard_0864d703_action_0"
+      ],
+      "unique_skills": [
+        "skill_Excel数据清洗大师_7412eedf",
+        "skill_excel-data-wizard_0864d703",
+        "skill_smart-office-guardian_f1b67dcd",
+        "skill_summarize_380ca3a7"
+      ]
+    },
+    {
+      "cycle_id": "cycle_10",
+      "skill_sequence": [
+        "skill_summarize_380ca3a7",
+        "skill_smart-office-guardian_f1b67dcd",
+        "skill_financial-report-ai-pro_049a9df4",
+        "skill_excel-data-wizard_0864d703"
+      ],
+      "skill_names": [
+        "summarize",
+        "smart-office-guardian",
+        "financial-report-ai-pro",
+        "excel-data-wizard"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.4515300005764455,
+      "avg_semantic_sim": 0.007108333813704548,
+      "cycle_nodes": [
+        "skill_summarize_380ca3a7_action_0",
+        "skill_smart-office-guardian_f1b67dcd_action_0",
+        "skill_financial-report-ai-pro_049a9df4_action_0",
+        "skill_excel-data-wizard_0864d703_action_0"
+      ],
+      "unique_skills": [
+        "skill_excel-data-wizard_0864d703",
+        "skill_financial-report-ai-pro_049a9df4",
+        "skill_smart-office-guardian_f1b67dcd",
+        "skill_summarize_380ca3a7"
+      ]
+    }
+  ],
+  "total_time_seconds": 102.30068969726562
+}

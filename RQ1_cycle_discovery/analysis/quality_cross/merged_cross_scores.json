@@ -1,0 +1,6329 @@
+{
+ "C1_eta054-clawhub_s1-0": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s1-1": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "overall": 2.0,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s1-2": {
+  "human": [
+   3,
+   2,
+   3
+  ],
+  "deepseek": [
+   3,
+   2,
+   3
+  ],
+  "avg": [
+   3.0,
+   2.0,
+   3.0
+  ],
+  "overall": 2.6666666666666665,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s1-3": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s1-4": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "overall": 2.0,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s1-5": {
+  "human": [
+   2,
+   3,
+   2
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.5,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s1-6": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   2,
+   1,
+   1
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s1-7": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s2-0": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s2-1": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   1,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.0,
+   1.0
+  ],
+  "overall": 1.1666666666666667,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s2-2": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s2-3": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s2-4": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   1,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.0,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s2-5": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   1,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.0,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s2-6": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s2-7": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.0,
+   2.0
+  ],
+  "overall": 2.3333333333333335,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s3-0": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s3-1": {
+  "human": [
+   3,
+   3,
+   3
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.5,
+   2.5
+  ],
+  "overall": 2.6666666666666665,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s3-2": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s3-3": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s3-4": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   4,
+   3,
+   3
+  ],
+  "avg": [
+   3.5,
+   2.5,
+   2.5
+  ],
+  "overall": 2.8333333333333335,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s3-5": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s3-6": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.0,
+   2.0
+  ],
+  "overall": 2.3333333333333335,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s3-7": {
+  "human": [
+   3,
+   3,
+   3
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.5,
+   2.5
+  ],
+  "overall": 2.6666666666666665,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s4-0": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s4-1": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.0,
+   2.0
+  ],
+  "overall": 2.3333333333333335,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s4-2": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s4-3": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s4-4": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   4,
+   3,
+   4
+  ],
+  "avg": [
+   3.0,
+   2.5,
+   3.0
+  ],
+  "overall": 2.8333333333333335,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s4-5": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "overall": 2.0,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s4-6": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "overall": 2.0,
+  "source": "round1_reused"
+ },
+ "C1_eta054-clawhub_s4-7": {
+  "human": [
+   3,
+   3,
+   3
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.5,
+   2.5
+  ],
+  "overall": 2.6666666666666665,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s1-0": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s1-1": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s1-2": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   3,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s1-3": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.0
+  ],
+  "overall": 1.5,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s1-4": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.0
+  ],
+  "overall": 1.5,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s1-5": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.0
+  ],
+  "overall": 1.5,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s1-6": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.0
+  ],
+  "overall": 1.6666666666666667,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s1-7": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s2-1": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.0
+  ],
+  "overall": 1.5,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s2-4": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s2-6": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   1,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.0,
+   1.0
+  ],
+  "overall": 1.1666666666666667,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s2-7": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s3-0": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s3-1": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s3-2": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   1.5
+  ],
+  "overall": 2.0,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s3-3": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s3-4": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s3-5": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   1.5
+  ],
+  "overall": 2.0,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s3-6": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.0
+  ],
+  "overall": 1.6666666666666667,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s3-7": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s4-0": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   1,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.0,
+   1.0
+  ],
+  "overall": 1.1666666666666667,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s4-1": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s4-2": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s4-3": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s4-4": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s4-5": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s4-6": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "round1_reused"
+ },
+ "C1_eta054-skillhub_s4-7": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   3
+  ],
+  "avg": [
+   2.5,
+   1.5,
+   2.0
+  ],
+  "overall": 2.0,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s1-0": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s1-1": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   1,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s1-2": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   3
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.5
+  ],
+  "overall": 2.3333333333333335,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s1-3": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s1-4": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s1-5": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.0,
+   2.0
+  ],
+  "overall": 2.3333333333333335,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s1-6": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s1-7": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s2-0": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s2-1": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s2-2": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   1.5
+  ],
+  "overall": 2.0,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s2-3": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s2-4": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s2-5": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s2-6": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s2-7": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s3-0": {
+  "human": [
+   3,
+   3,
+   3
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.5,
+   2.5
+  ],
+  "overall": 2.6666666666666665,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s3-1": {
+  "human": [
+   3,
+   3,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.5,
+   2.0
+  ],
+  "overall": 2.5,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s3-2": {
+  "human": [
+   3,
+   3,
+   3
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.5,
+   2.5
+  ],
+  "overall": 2.6666666666666665,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s3-3": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   1.5
+  ],
+  "overall": 2.0,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s3-4": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   3
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s3-5": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   4,
+   3,
+   3
+  ],
+  "avg": [
+   3.0,
+   2.5,
+   2.0
+  ],
+  "overall": 2.5,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s3-6": {
+  "human": [
+   3,
+   3,
+   2
+  ],
+  "deepseek": [
+   4,
+   4,
+   3
+  ],
+  "avg": [
+   3.5,
+   3.5,
+   2.5
+  ],
+  "overall": 3.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s3-7": {
+  "human": [
+   3,
+   3,
+   3
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.5,
+   2.5
+  ],
+  "overall": 2.6666666666666665,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s4-0": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   3
+  ],
+  "avg": [
+   3.0,
+   2.0,
+   2.5
+  ],
+  "overall": 2.5,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s4-1": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   4,
+   3,
+   4
+  ],
+  "avg": [
+   3.5,
+   2.5,
+   3.0
+  ],
+  "overall": 3.0,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s4-2": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s4-3": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s4-4": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   4,
+   3,
+   4
+  ],
+  "avg": [
+   3.0,
+   2.5,
+   3.0
+  ],
+  "overall": 2.8333333333333335,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s4-5": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   3
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.5
+  ],
+  "overall": 2.3333333333333335,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s4-6": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   4,
+   3,
+   4
+  ],
+  "avg": [
+   3.0,
+   2.5,
+   3.0
+  ],
+  "overall": 2.8333333333333335,
+  "source": "round1_reused"
+ },
+ "C2_eta056-clawhub_s4-7": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   3
+  ],
+  "avg": [
+   3.0,
+   2.0,
+   2.5
+  ],
+  "overall": 2.5,
+  "source": "round1_reused"
+ },
+ "C2_eta056-skillhub_s1-0": {
+  "human": [
+   3,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   1.5
+  ],
+  "overall": 2.0,
+  "source": "round1_reused"
+ },
+ "C2_eta056-skillhub_s1-1": {
+  "human": [
+   3,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.0,
+   1.5
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C2_eta056-skillhub_s2-1": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "round1_reused"
+ },
+ "C2_eta056-skillhub_s2-2": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   1,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.0,
+   1.0
+  ],
+  "overall": 1.1666666666666667,
+  "source": "round1_reused"
+ },
+ "C2_eta056-skillhub_s2-3": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "round1_reused"
+ },
+ "C2_eta056-skillhub_s2-5": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "round1_reused"
+ },
+ "C2_eta056-skillhub_s2-6": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "round1_reused"
+ },
+ "C2_eta056-skillhub_s2-7": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   1.5
+  ],
+  "overall": 2.0,
+  "source": "round1_reused"
+ },
+ "C2_eta056-skillhub_s3-0": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "round1_reused"
+ },
+ "C2_eta056-skillhub_s3-1": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "round1_reused"
+ },
+ "C2_eta056-skillhub_s3-2": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.0
+  ],
+  "overall": 1.6666666666666667,
+  "source": "round1_reused"
+ },
+ "C2_eta056-skillhub_s3-3": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "round1_reused"
+ },
+ "C2_eta056-skillhub_s3-4": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "round1_reused"
+ },
+ "C2_eta056-skillhub_s3-5": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   1.5
+  ],
+  "overall": 2.0,
+  "source": "round1_reused"
+ },
+ "C2_eta056-skillhub_s3-6": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   3,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.5,
+   1.5
+  ],
+  "overall": 2.0,
+  "source": "round1_reused"
+ },
+ "C2_eta056-skillhub_s3-7": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "round1_reused"
+ },
+ "C2_eta056-skillhub_s4-0": {
+  "human": [
+   3,
+   2,
+   1
+  ],
+  "deepseek": [
+   4,
+   3,
+   4
+  ],
+  "avg": [
+   3.5,
+   2.5,
+   2.5
+  ],
+  "overall": 2.8333333333333335,
+  "source": "round1_reused"
+ },
+ "C2_eta056-skillhub_s4-1": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s1-0": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   3
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.5
+  ],
+  "overall": 2.3333333333333335,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s1-1": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s1-2": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s1-3": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   3
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s1-4": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   3
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.5
+  ],
+  "overall": 2.3333333333333335,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s1-5": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s1-6": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "overall": 2.0,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s1-7": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s2-0": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   1,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s2-1": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   1.5
+  ],
+  "overall": 2.0,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s2-2": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s2-3": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s2-4": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   1.5
+  ],
+  "overall": 2.0,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s2-5": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s2-6": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s2-7": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s3-0": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s3-1": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   1.5
+  ],
+  "overall": 2.0,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s3-2": {
+  "human": [
+   3,
+   3,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.5,
+   2.0
+  ],
+  "overall": 2.5,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s3-3": {
+  "human": [
+   3,
+   3,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.5,
+   2.0
+  ],
+  "overall": 2.5,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s3-4": {
+  "human": [
+   3,
+   3,
+   3
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.5,
+   2.5
+  ],
+  "overall": 2.6666666666666665,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s3-5": {
+  "human": [
+   3,
+   3,
+   3
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.5,
+   2.5
+  ],
+  "overall": 2.6666666666666665,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s3-6": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   4,
+   3,
+   4
+  ],
+  "avg": [
+   3.0,
+   2.5,
+   2.5
+  ],
+  "overall": 2.6666666666666665,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s3-7": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s4-0": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "overall": 2.0,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s4-1": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s4-2": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s4-3": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s4-4": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s4-5": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   3
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.5
+  ],
+  "overall": 2.3333333333333335,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s4-6": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-clawhub_s4-7": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-skillhub_s2-2": {
+  "human": [
+   3,
+   3,
+   3
+  ],
+  "deepseek": [
+   4,
+   3,
+   4
+  ],
+  "avg": [
+   3.5,
+   3.0,
+   3.5
+  ],
+  "overall": 3.3333333333333335,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-skillhub_s2-3": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-skillhub_s2-4": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-skillhub_s2-6": {
+  "human": [
+   3,
+   3,
+   2
+  ],
+  "deepseek": [
+   4,
+   4,
+   3
+  ],
+  "avg": [
+   3.5,
+   3.5,
+   2.5
+  ],
+  "overall": 3.1666666666666665,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-skillhub_s2-7": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-skillhub_s4-0": {
+  "human": [
+   3,
+   2,
+   1
+  ],
+  "deepseek": [
+   4,
+   3,
+   4
+  ],
+  "avg": [
+   3.5,
+   2.5,
+   2.5
+  ],
+  "overall": 2.8333333333333335,
+  "source": "round1_reused"
+ },
+ "C3_eta056_tm050-skillhub_s4-1": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "round1_reused"
+ },
+ "W2T1-clawhub_s1-0": {
+  "human": [
+   1,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   2.0,
+   1.0
+  ],
+  "overall": 1.5,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s1-1": {
+  "human": [
+   1,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s1-2": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s1-3": {
+  "human": [
+   1,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   1,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s1-4": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "W2T1-clawhub_s1-5": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s1-6": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   1.5
+  ],
+  "overall": 2.0,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s1-7": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s2-0": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s2-1": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s2-2": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s2-3": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s2-4": {
+  "human": [
+   2,
+   1,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   1.5,
+   2.0
+  ],
+  "overall": 2.0,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s2-5": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   1,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.0,
+   1.0
+  ],
+  "overall": 1.1666666666666667,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s2-6": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "round1_reused"
+ },
+ "W2T1-clawhub_s2-7": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s3-0": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s3-1": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.0,
+   2.0
+  ],
+  "overall": 2.3333333333333335,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s3-2": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s3-3": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.0,
+   2.0
+  ],
+  "overall": 2.3333333333333335,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s3-4": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.0,
+   2.0
+  ],
+  "overall": 2.3333333333333335,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s3-5": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s3-6": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.0,
+   2.0
+  ],
+  "overall": 2.3333333333333335,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s3-7": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.0,
+   2.0
+  ],
+  "overall": 2.3333333333333335,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s4-0": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   4,
+   3,
+   4
+  ],
+  "avg": [
+   3.5,
+   2.5,
+   3.0
+  ],
+  "overall": 3.0,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s4-1": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.0,
+   2.0
+  ],
+  "overall": 2.3333333333333335,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s4-2": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.0,
+   2.0
+  ],
+  "overall": 2.3333333333333335,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s4-3": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   3
+  ],
+  "avg": [
+   3.0,
+   2.0,
+   2.5
+  ],
+  "overall": 2.5,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s4-4": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s4-5": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s4-6": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T1-clawhub_s4-7": {
+  "human": [
+   2,
+   1,
+   2
+  ],
+  "deepseek": [
+   4,
+   3,
+   4
+  ],
+  "avg": [
+   3.0,
+   2.0,
+   3.0
+  ],
+  "overall": 2.6666666666666665,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s1-0": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s1-1": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.0
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s1-2": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s1-3": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.0
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s1-4": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s1-5": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.0
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s1-6": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.0
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s1-7": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s2-1": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s2-4": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.0
+  ],
+  "overall": 1.5,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s2-5": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.0
+  ],
+  "overall": 1.5,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s2-6": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s2-7": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s3-0": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s3-1": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   1.5
+  ],
+  "overall": 2.0,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s3-2": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   1.5
+  ],
+  "overall": 2.0,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s3-3": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.0
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s3-4": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "round1_reused"
+ },
+ "W2T1-skillhub_s3-5": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s3-6": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s3-7": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s4-0": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   1.5
+  ],
+  "overall": 2.0,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s4-1": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s4-2": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s4-3": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s4-4": {
+  "human": [
+   2,
+   1,
+   2
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   2.0
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s4-5": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s4-6": {
+  "human": [
+   2,
+   1,
+   2
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   2.0
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T1-skillhub_s4-7": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s1-0": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   3
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "W2T2-clawhub_s1-1": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   1,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s1-2": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   1,
+   1
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.0
+  ],
+  "overall": 1.5,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s1-3": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "W2T2-clawhub_s1-4": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   4,
+   3,
+   4
+  ],
+  "avg": [
+   3.5,
+   2.5,
+   3.0
+  ],
+  "overall": 3.0,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s1-5": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   2,
+   1,
+   1
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s1-6": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   1,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s1-7": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s2-0": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s2-1": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "round1_reused"
+ },
+ "W2T2-clawhub_s2-2": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   3
+  ],
+  "avg": [
+   2.5,
+   1.5,
+   2.0
+  ],
+  "overall": 2.0,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s2-3": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s2-4": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s2-5": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.0
+  ],
+  "overall": 1.5,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s2-6": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s2-7": {
+  "human": [
+   2,
+   1,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   1.5,
+   2.0
+  ],
+  "overall": 2.0,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s3-0": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   2,
+   3,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.5,
+   2.0
+  ],
+  "overall": 2.3333333333333335,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s3-1": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s3-2": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.0,
+   2.0
+  ],
+  "overall": 2.3333333333333335,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s3-3": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s3-4": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   1.5
+  ],
+  "overall": 2.0,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s3-5": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.0,
+   2.0
+  ],
+  "overall": 2.3333333333333335,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s3-6": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s3-7": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s4-0": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   4,
+   3,
+   4
+  ],
+  "avg": [
+   3.0,
+   2.5,
+   3.0
+  ],
+  "overall": 2.8333333333333335,
+  "source": "round1_reused"
+ },
+ "W2T2-clawhub_s4-1": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   4,
+   3,
+   4
+  ],
+  "avg": [
+   3.5,
+   2.5,
+   3.0
+  ],
+  "overall": 3.0,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s4-2": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s4-3": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s4-4": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   4,
+   3,
+   4
+  ],
+  "avg": [
+   3.5,
+   2.5,
+   3.0
+  ],
+  "overall": 3.0,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s4-5": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s4-6": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   3
+  ],
+  "avg": [
+   3.0,
+   2.0,
+   2.5
+  ],
+  "overall": 2.5,
+  "source": "cross_new"
+ },
+ "W2T2-clawhub_s4-7": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "overall": 2.0,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s1-0": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s1-1": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s1-2": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.0
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s1-3": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.0
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s1-4": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s1-5": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s1-6": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s1-7": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s2-0": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s2-1": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s2-2": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s2-5": {
+  "human": [
+   2,
+   1,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   1.5,
+   2.0
+  ],
+  "overall": 2.0,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s2-6": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s2-7": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s3-0": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s3-1": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   1.5
+  ],
+  "overall": 2.0,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s3-2": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   1.5
+  ],
+  "overall": 2.0,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s3-3": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s3-4": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.0
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s3-5": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s3-6": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s3-7": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s4-0": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s4-1": {
+  "human": [
+   2,
+   1,
+   2
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   2.0
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s4-2": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s4-3": {
+  "human": [
+   2,
+   1,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   1.5,
+   2.0
+  ],
+  "overall": 2.0,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s4-4": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s4-5": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s4-6": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T2-skillhub_s4-7": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s1-0": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   1.5
+  ],
+  "overall": 2.0,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s1-1": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s1-2": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   3
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s1-3": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   1.5
+  ],
+  "overall": 2.0,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s1-4": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   1,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s1-5": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   2,
+   1,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   2.0
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s1-6": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   2,
+   1,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   2.0
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s1-7": {
+  "human": [
+   1,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   1,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s2-0": {
+  "human": [
+   2,
+   1,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   1.5,
+   2.0
+  ],
+  "overall": 2.0,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s2-1": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s2-2": {
+  "human": [
+   2,
+   1,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   3
+  ],
+  "avg": [
+   2.5,
+   1.5,
+   2.5
+  ],
+  "overall": 2.1666666666666665,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s2-3": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s2-4": {
+  "human": [
+   2,
+   1,
+   2
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   2.0
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s2-5": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   1,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.0,
+   1.5
+  ],
+  "overall": 1.3333333333333333,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s2-6": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s2-7": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   3
+  ],
+  "avg": [
+   2.5,
+   1.5,
+   2.0
+  ],
+  "overall": 2.0,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s3-0": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s3-1": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s3-2": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.0,
+   2.0
+  ],
+  "overall": 2.3333333333333335,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s3-3": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   1.5
+  ],
+  "overall": 2.0,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s3-4": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   3.0,
+   2.0,
+   2.0
+  ],
+  "overall": 2.3333333333333335,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s3-5": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   3
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s3-6": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s3-7": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s4-0": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   4,
+   3,
+   4
+  ],
+  "avg": [
+   3.0,
+   2.5,
+   3.0
+  ],
+  "overall": 2.8333333333333335,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s4-1": {
+  "human": [
+   2,
+   1,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   1.5,
+   2.0
+  ],
+  "overall": 2.0,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s4-2": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   4,
+   3,
+   4
+  ],
+  "avg": [
+   3.0,
+   2.5,
+   3.0
+  ],
+  "overall": 2.8333333333333335,
+  "source": "round1_reused"
+ },
+ "W2T3-clawhub_s4-3": {
+  "human": [
+   2,
+   1,
+   2
+  ],
+  "deepseek": [
+   4,
+   3,
+   4
+  ],
+  "avg": [
+   3.0,
+   2.0,
+   3.0
+  ],
+  "overall": 2.6666666666666665,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s4-4": {
+  "human": [
+   3,
+   2,
+   2
+  ],
+  "deepseek": [
+   4,
+   3,
+   4
+  ],
+  "avg": [
+   3.5,
+   2.5,
+   3.0
+  ],
+  "overall": 3.0,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s4-5": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   3
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.5
+  ],
+  "overall": 2.3333333333333335,
+  "source": "cross_new"
+ },
+ "W2T3-clawhub_s4-6": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.0
+  ],
+  "overall": 2.1666666666666665,
+  "source": "round1_reused"
+ },
+ "W2T3-clawhub_s4-7": {
+  "human": [
+   2,
+   2,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   3
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   2.5
+  ],
+  "overall": 2.3333333333333335,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s1-0": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.0
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s1-1": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s1-2": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.0
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s1-3": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s1-4": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.0
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s1-5": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.0
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s1-6": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   1,
+   1
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.0
+  ],
+  "overall": 1.5,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s1-7": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s2-0": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s2-1": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s2-2": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s2-5": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s2-6": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s3-0": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   2.0,
+   1.5
+  ],
+  "overall": 2.0,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s3-1": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s3-2": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "overall": 1.3333333333333333,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s3-3": {
+  "human": [
+   2,
+   2,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s3-4": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s3-5": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   1,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.0,
+   1.0
+  ],
+  "overall": 1.1666666666666667,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s3-6": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s3-7": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s4-0": {
+  "human": [
+   2,
+   1,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   1.5,
+   2.0
+  ],
+  "overall": 2.0,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s4-1": {
+  "human": [
+   2,
+   1,
+   2
+  ],
+  "deepseek": [
+   2,
+   1,
+   2
+  ],
+  "avg": [
+   2.0,
+   1.0,
+   2.0
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s4-2": {
+  "human": [
+   2,
+   1,
+   2
+  ],
+  "deepseek": [
+   2,
+   2,
+   1
+  ],
+  "avg": [
+   2.0,
+   1.5,
+   1.5
+  ],
+  "overall": 1.6666666666666667,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s4-3": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s4-4": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   2,
+   2
+  ],
+  "avg": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.5,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s4-5": {
+  "human": [
+   1,
+   1,
+   1
+  ],
+  "deepseek": [
+   2,
+   1,
+   1
+  ],
+  "avg": [
+   1.5,
+   1.0,
+   1.0
+  ],
+  "overall": 1.1666666666666667,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s4-6": {
+  "human": [
+   2,
+   1,
+   2
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   1.5,
+   2.0
+  ],
+  "overall": 2.0,
+  "source": "cross_new"
+ },
+ "W2T3-skillhub_s4-7": {
+  "human": [
+   2,
+   1,
+   1
+  ],
+  "deepseek": [
+   3,
+   2,
+   2
+  ],
+  "avg": [
+   2.5,
+   1.5,
+   1.5
+  ],
+  "overall": 1.8333333333333333,
+  "source": "cross_new"
+ }
+}

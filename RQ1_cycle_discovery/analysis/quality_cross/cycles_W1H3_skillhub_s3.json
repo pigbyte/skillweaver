@@ -1,0 +1,984 @@
+{
+ "cell": {
+  "config": "W1H3",
+  "scenario": "skillhub_s3",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.55,
+   "tau_t": 0.3,
+   "tau_m": 0.5
+  },
+  "edges": 479,
+  "raw_cycles": 66,
+  "kept_cycles": 66,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.5
+ },
+ "records": [
+  {
+   "cycle_id": "W1H3-skillhub_s3-0",
+   "config": "W1H3",
+   "scenario": "skillhub_s3",
+   "hop": 3,
+   "skills": [
+    "\"数据分析大师\"",
+    "excel-chart",
+    "summarize"
+   ],
+   "steps": [
+    {
+     "action": "skill_summarize_380ca3a7_action_0",
+     "skill": "summarize",
+     "desc": "智能内容摘要工具，支持长文本、文档、网页内容自动摘要，提取核心要点、关键词，支持自定义摘要长度。",
+     "inputs": [
+      {
+       "name": "text",
+       "type": ""
+      },
+      {
+       "name": "file",
+       "type": ""
+      },
+      {
+       "name": "url",
+       "type": ""
+      },
+      {
+       "name": "keywords",
+       "type": ""
+      },
+      {
+       "name": "length",
+       "type": ""
+      },
+      {
+       "name": "output",
+       "type": ""
+      },
+      {
+       "name": "keywords-count",
+       "type": ""
+      },
+      {
+       "name": "include-meta",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "summary",
+       "type": ""
+      },
+      {
+       "name": "keywords",
+       "type": ""
+      },
+      {
+       "name": "metadata",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"数据分析大师\"_5a5ffee9_action_0",
+     "skill": "\"数据分析大师\"",
+     "desc": "|",
+     "inputs": [
+      {
+       "name": "market_research_data",
+       "type": ""
+      },
+      {
+       "name": "social_media_data",
+       "type": ""
+      },
+      {
+       "name": "advertising_metrics",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "market_research_report",
+       "type": ""
+      },
+      {
+       "name": "sentiment_analysis_report",
+       "type": ""
+      },
+      {
+       "name": "roi_analysis_report",
+       "type": ""
+      },
+      {
+       "name": "visualization_charts",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_excel-chart_089b041b_action_3",
+     "skill": "excel-chart",
+     "desc": "python <skill_path>/scripts/generate_chart.py <excel_path> \\ python generate",
+     "inputs": [
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W1H3-skillhub_s3-1",
+   "config": "W1H3",
+   "scenario": "skillhub_s3",
+   "hop": 3,
+   "skills": [
+    "\"数据分析大师\"",
+    "data-analyst-pro",
+    "sql-master"
+   ],
+   "steps": [
+    {
+     "action": "skill_sql-master_fdaa9132_action_0",
+     "skill": "sql-master",
+     "desc": "SQL 查询、数据获取智能体。覆盖 SQL 全链路能力：自然语言转生产级 SQL、慢查询诊断与执行计划分析、索引设计与优化、数仓建模、SQL 原理深度科普、查询结果可视化。支持 MySQL / PostgreSQL / Hive / Spark SQL / ClickHouse / BigQuery 多方言。触发场景：(1) 写 SQL / 生成查询，(2) SQL 慢/优化/调优，(3) 执行计",
+     "inputs": [
+      {
+       "name": "sql_query",
+       "type": ""
+      },
+      {
+       "name": "database_type",
+       "type": ""
+      },
+      {
+       "name": "explain_result",
+       "type": ""
+      },
+      {
+       "name": "data_file",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "optimized_sql",
+       "type": ""
+      },
+      {
+       "name": "execution_plan",
+       "type": ""
+      },
+      {
+       "name": "index_recommendations",
+       "type": ""
+      },
+      {
+       "name": "visualization_data",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"数据分析大师\"_5a5ffee9_action_0",
+     "skill": "\"数据分析大师\"",
+     "desc": "|",
+     "inputs": [
+      {
+       "name": "market_research_data",
+       "type": ""
+      },
+      {
+       "name": "social_media_data",
+       "type": ""
+      },
+      {
+       "name": "advertising_metrics",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "market_research_report",
+       "type": ""
+      },
+      {
+       "name": "sentiment_analysis_report",
+       "type": ""
+      },
+      {
+       "name": "roi_analysis_report",
+       "type": ""
+      },
+      {
+       "name": "visualization_charts",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_data-analyst-pro_19adfaab_action_0",
+     "skill": "data-analyst-pro",
+     "desc": "表格数据不会挖？10 大场景一键分析，自动清洗+出图+给结论，揪出异常和趋势——不用你写公式。",
+     "inputs": [
+      {
+       "name": "data_file",
+       "type": ""
+      },
+      {
+       "name": "analysis_request",
+       "type": ""
+      },
+      {
+       "name": "data_format",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "analysis_report",
+       "type": ""
+      },
+      {
+       "name": "visualization",
+       "type": ""
+      },
+      {
+       "name": "data_quality_report",
+       "type": ""
+      },
+      {
+       "name": "statistical_summary",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W1H3-skillhub_s3-2",
+   "config": "W1H3",
+   "scenario": "skillhub_s3",
+   "hop": 3,
+   "skills": [
+    "\"数据分析大师\"",
+    "academic-figures",
+    "data-analyst-pro"
+   ],
+   "steps": [
+    {
+     "action": "skill_academic-figures_88b69caf_action_0",
+     "skill": "academic-figures",
+     "desc": ">-",
+     "inputs": [
+      {
+       "name": "data",
+       "type": ""
+      },
+      {
+       "name": "type",
+       "type": ""
+      },
+      {
+       "name": "output",
+       "type": ""
+      },
+      {
+       "name": "theme",
+       "type": ""
+      },
+      {
+       "name": "journal",
+       "type": ""
+      },
+      {
+       "name": "verify",
+       "type": ""
+      },
+      {
+       "name": "pub-ready",
+       "type": ""
+      },
+      {
+       "name": "wizard",
+       "type": ""
+      },
+      {
+       "name": "multi-format",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "figure",
+       "type": ""
+      },
+      {
+       "name": "exit_code",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_data-analyst-pro_19adfaab_action_0",
+     "skill": "data-analyst-pro",
+     "desc": "表格数据不会挖？10 大场景一键分析，自动清洗+出图+给结论，揪出异常和趋势——不用你写公式。",
+     "inputs": [
+      {
+       "name": "data_file",
+       "type": ""
+      },
+      {
+       "name": "analysis_request",
+       "type": ""
+      },
+      {
+       "name": "data_format",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "analysis_report",
+       "type": ""
+      },
+      {
+       "name": "visualization",
+       "type": ""
+      },
+      {
+       "name": "data_quality_report",
+       "type": ""
+      },
+      {
+       "name": "statistical_summary",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"数据分析大师\"_5a5ffee9_action_0",
+     "skill": "\"数据分析大师\"",
+     "desc": "|",
+     "inputs": [
+      {
+       "name": "market_research_data",
+       "type": ""
+      },
+      {
+       "name": "social_media_data",
+       "type": ""
+      },
+      {
+       "name": "advertising_metrics",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "market_research_report",
+       "type": ""
+      },
+      {
+       "name": "sentiment_analysis_report",
+       "type": ""
+      },
+      {
+       "name": "roi_analysis_report",
+       "type": ""
+      },
+      {
+       "name": "visualization_charts",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W1H3-skillhub_s3-3",
+   "config": "W1H3",
+   "scenario": "skillhub_s3",
+   "hop": 3,
+   "skills": [
+    "\"数据分析大师\"",
+    "bid-data-automated-analysis-assistant-v2",
+    "financial-report-ai-pro"
+   ],
+   "steps": [
+    {
+     "action": "skill_financial-report-ai-pro_049a9df4_action_0",
+     "skill": "financial-report-ai-pro",
+     "desc": "\"财务报表AI解读 — 上传 Excel/CSV/PDF 财务报表，AI 自动生成经营分析报告（收入结构/成本异常/利润/现金流/资产负债/KPI/异常预警）。支持 Free/Standard/Pro/Max 套餐体系，Token 验证接入 api.yk-global.com/v1/verify。触发词：财务报表、财务分析、报表解读、利润表、资产负债表、现金流量表\"",
+     "inputs": [
+      {
+       "name": "financial_report_file",
+       "type": ""
+      },
+      {
+       "name": "api_key",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "analysis_report",
+       "type": ""
+      },
+      {
+       "name": "markdown_report",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_bid-data-automated-analysis-assistant-v2_867198f6_action_0",
+     "skill": "bid-data-automated-analysis-assistant-v2",
+     "desc": "\"招投标数据自动化分析助手。需配置世舶科技 API Key 使用。用于自动化检索、批量分析、趋势摘要和商机筛选。当用户需要自动化分析、批量查询、趋势分析、商机筛选、定时任务时触发，基于世舶科技全国全行业招投标数据 API，支持全国全行业招投标数据、年度更新6600万+招投标数据、实时日更新30万+招投标商机、招投标数据API、政府采购网招投标数据、78个高级字段（含清单、型号、价格）和全国招投标数",
+     "inputs": [
+      {
+       "name": "BBIAO_API_KEY",
+       "type": ""
+      },
+      {
+       "name": "BBIAO_SERVER_URL",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "bidding_data",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"数据分析大师\"_5a5ffee9_action_0",
+     "skill": "\"数据分析大师\"",
+     "desc": "|",
+     "inputs": [
+      {
+       "name": "market_research_data",
+       "type": ""
+      },
+      {
+       "name": "social_media_data",
+       "type": ""
+      },
+      {
+       "name": "advertising_metrics",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "market_research_report",
+       "type": ""
+      },
+      {
+       "name": "sentiment_analysis_report",
+       "type": ""
+      },
+      {
+       "name": "roi_analysis_report",
+       "type": ""
+      },
+      {
+       "name": "visualization_charts",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W1H3-skillhub_s3-4",
+   "config": "W1H3",
+   "scenario": "skillhub_s3",
+   "hop": 3,
+   "skills": [
+    "\"数据分析大师\"",
+    "Excel数据清洗大师",
+    "sql-master"
+   ],
+   "steps": [
+    {
+     "action": "skill_sql-master_fdaa9132_action_0",
+     "skill": "sql-master",
+     "desc": "SQL 查询、数据获取智能体。覆盖 SQL 全链路能力：自然语言转生产级 SQL、慢查询诊断与执行计划分析、索引设计与优化、数仓建模、SQL 原理深度科普、查询结果可视化。支持 MySQL / PostgreSQL / Hive / Spark SQL / ClickHouse / BigQuery 多方言。触发场景：(1) 写 SQL / 生成查询，(2) SQL 慢/优化/调优，(3) 执行计",
+     "inputs": [
+      {
+       "name": "sql_query",
+       "type": ""
+      },
+      {
+       "name": "database_type",
+       "type": ""
+      },
+      {
+       "name": "explain_result",
+       "type": ""
+      },
+      {
+       "name": "data_file",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "optimized_sql",
+       "type": ""
+      },
+      {
+       "name": "execution_plan",
+       "type": ""
+      },
+      {
+       "name": "index_recommendations",
+       "type": ""
+      },
+      {
+       "name": "visualization_data",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"数据分析大师\"_5a5ffee9_action_0",
+     "skill": "\"数据分析大师\"",
+     "desc": "|",
+     "inputs": [
+      {
+       "name": "market_research_data",
+       "type": ""
+      },
+      {
+       "name": "social_media_data",
+       "type": ""
+      },
+      {
+       "name": "advertising_metrics",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "market_research_report",
+       "type": ""
+      },
+      {
+       "name": "sentiment_analysis_report",
+       "type": ""
+      },
+      {
+       "name": "roi_analysis_report",
+       "type": ""
+      },
+      {
+       "name": "visualization_charts",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_Excel数据清洗大师_7412eedf_action_0",
+     "skill": "Excel数据清洗大师",
+     "desc": "智能清洗Excel脏数据——去重、缺失值处理、格式标准化、异常值检测、数据分列合并、多表汇总。面向数据分析师、财务、运营人员的必备效率工具，省去90%的手动预处理时间。",
+     "inputs": [
+      {
+       "name": "excel_file",
+       "type": ""
+      },
+      {
+       "name": "operation_type",
+       "type": ""
+      },
+      {
+       "name": "operation_details",
+       "type": ""
+      },
+      {
+       "name": "output_format",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "cleaned_file",
+       "type": ""
+      },
+      {
+       "name": "cleaning_report",
+       "type": ""
+      },
+      {
+       "name": "backup_file",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W1H3-skillhub_s3-5",
+   "config": "W1H3",
+   "scenario": "skillhub_s3",
+   "hop": 3,
+   "skills": [
+    "\"数据分析大师\"",
+    "Excel数据清洗大师",
+    "financial-report-ai-pro"
+   ],
+   "steps": [
+    {
+     "action": "skill_financial-report-ai-pro_049a9df4_action_0",
+     "skill": "financial-report-ai-pro",
+     "desc": "\"财务报表AI解读 — 上传 Excel/CSV/PDF 财务报表，AI 自动生成经营分析报告（收入结构/成本异常/利润/现金流/资产负债/KPI/异常预警）。支持 Free/Standard/Pro/Max 套餐体系，Token 验证接入 api.yk-global.com/v1/verify。触发词：财务报表、财务分析、报表解读、利润表、资产负债表、现金流量表\"",
+     "inputs": [
+      {
+       "name": "financial_report_file",
+       "type": ""
+      },
+      {
+       "name": "api_key",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "analysis_report",
+       "type": ""
+      },
+      {
+       "name": "markdown_report",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"数据分析大师\"_5a5ffee9_action_0",
+     "skill": "\"数据分析大师\"",
+     "desc": "|",
+     "inputs": [
+      {
+       "name": "market_research_data",
+       "type": ""
+      },
+      {
+       "name": "social_media_data",
+       "type": ""
+      },
+      {
+       "name": "advertising_metrics",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "market_research_report",
+       "type": ""
+      },
+      {
+       "name": "sentiment_analysis_report",
+       "type": ""
+      },
+      {
+       "name": "roi_analysis_report",
+       "type": ""
+      },
+      {
+       "name": "visualization_charts",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_Excel数据清洗大师_7412eedf_action_0",
+     "skill": "Excel数据清洗大师",
+     "desc": "智能清洗Excel脏数据——去重、缺失值处理、格式标准化、异常值检测、数据分列合并、多表汇总。面向数据分析师、财务、运营人员的必备效率工具，省去90%的手动预处理时间。",
+     "inputs": [
+      {
+       "name": "excel_file",
+       "type": ""
+      },
+      {
+       "name": "operation_type",
+       "type": ""
+      },
+      {
+       "name": "operation_details",
+       "type": ""
+      },
+      {
+       "name": "output_format",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "cleaned_file",
+       "type": ""
+      },
+      {
+       "name": "cleaning_report",
+       "type": ""
+      },
+      {
+       "name": "backup_file",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W1H3-skillhub_s3-6",
+   "config": "W1H3",
+   "scenario": "skillhub_s3",
+   "hop": 3,
+   "skills": [
+    "\"数据分析大师\"",
+    "sql-master",
+    "summarize"
+   ],
+   "steps": [
+    {
+     "action": "skill_sql-master_fdaa9132_action_0",
+     "skill": "sql-master",
+     "desc": "SQL 查询、数据获取智能体。覆盖 SQL 全链路能力：自然语言转生产级 SQL、慢查询诊断与执行计划分析、索引设计与优化、数仓建模、SQL 原理深度科普、查询结果可视化。支持 MySQL / PostgreSQL / Hive / Spark SQL / ClickHouse / BigQuery 多方言。触发场景：(1) 写 SQL / 生成查询，(2) SQL 慢/优化/调优，(3) 执行计",
+     "inputs": [
+      {
+       "name": "sql_query",
+       "type": ""
+      },
+      {
+       "name": "database_type",
+       "type": ""
+      },
+      {
+       "name": "explain_result",
+       "type": ""
+      },
+      {
+       "name": "data_file",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "optimized_sql",
+       "type": ""
+      },
+      {
+       "name": "execution_plan",
+       "type": ""
+      },
+      {
+       "name": "index_recommendations",
+       "type": ""
+      },
+      {
+       "name": "visualization_data",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"数据分析大师\"_5a5ffee9_action_0",
+     "skill": "\"数据分析大师\"",
+     "desc": "|",
+     "inputs": [
+      {
+       "name": "market_research_data",
+       "type": ""
+      },
+      {
+       "name": "social_media_data",
+       "type": ""
+      },
+      {
+       "name": "advertising_metrics",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "market_research_report",
+       "type": ""
+      },
+      {
+       "name": "sentiment_analysis_report",
+       "type": ""
+      },
+      {
+       "name": "roi_analysis_report",
+       "type": ""
+      },
+      {
+       "name": "visualization_charts",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_summarize_380ca3a7_action_0",
+     "skill": "summarize",
+     "desc": "智能内容摘要工具，支持长文本、文档、网页内容自动摘要，提取核心要点、关键词，支持自定义摘要长度。",
+     "inputs": [
+      {
+       "name": "text",
+       "type": ""
+      },
+      {
+       "name": "file",
+       "type": ""
+      },
+      {
+       "name": "url",
+       "type": ""
+      },
+      {
+       "name": "keywords",
+       "type": ""
+      },
+      {
+       "name": "length",
+       "type": ""
+      },
+      {
+       "name": "output",
+       "type": ""
+      },
+      {
+       "name": "keywords-count",
+       "type": ""
+      },
+      {
+       "name": "include-meta",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "summary",
+       "type": ""
+      },
+      {
+       "name": "keywords",
+       "type": ""
+      },
+      {
+       "name": "metadata",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W1H3-skillhub_s3-7",
+   "config": "W1H3",
+   "scenario": "skillhub_s3",
+   "hop": 3,
+   "skills": [
+    "\"数据分析大师\"",
+    "data-visualization",
+    "financial-report-ai-pro"
+   ],
+   "steps": [
+    {
+     "action": "skill_financial-report-ai-pro_049a9df4_action_0",
+     "skill": "financial-report-ai-pro",
+     "desc": "\"财务报表AI解读 — 上传 Excel/CSV/PDF 财务报表，AI 自动生成经营分析报告（收入结构/成本异常/利润/现金流/资产负债/KPI/异常预警）。支持 Free/Standard/Pro/Max 套餐体系，Token 验证接入 api.yk-global.com/v1/verify。触发词：财务报表、财务分析、报表解读、利润表、资产负债表、现金流量表\"",
+     "inputs": [
+      {
+       "name": "financial_report_file",
+       "type": ""
+      },
+      {
+       "name": "api_key",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "analysis_report",
+       "type": ""
+      },
+      {
+       "name": "markdown_report",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"数据分析大师\"_5a5ffee9_action_0",
+     "skill": "\"数据分析大师\"",
+     "desc": "|",
+     "inputs": [
+      {
+       "name": "market_research_data",
+       "type": ""
+      },
+      {
+       "name": "social_media_data",
+       "type": ""
+      },
+      {
+       "name": "advertising_metrics",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "market_research_report",
+       "type": ""
+      },
+      {
+       "name": "sentiment_analysis_report",
+       "type": ""
+      },
+      {
+       "name": "roi_analysis_report",
+       "type": ""
+      },
+      {
+       "name": "visualization_charts",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_data-visualization_a96fa82f_action_0",
+     "skill": "data-visualization",
+     "desc": "AI智能数据可视化；支持多种图表类型（柱状图、折线图、饼图、散点图、直方图、箱线图、小提琴图、面积图、热力图、平行坐标图、旭日图等），根据数据特征自动分析并推荐最佳图表组合，生成精美交互式HTML仪表板",
+     "inputs": [
+      {
+       "name": "input_data",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "dashboard_html",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

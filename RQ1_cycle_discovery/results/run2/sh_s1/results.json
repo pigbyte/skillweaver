@@ -1,0 +1,284 @@
+{
+  "config": {
+    "skills_dir": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\datasets_v2\\skillhub\\s1-office-collaboration",
+    "skill_count": 25,
+    "action_count": 252,
+    "edge_count": 251,
+    "min_hop": 3,
+    "max_hop": 6,
+    "min_unique_skills": 2,
+    "max_unique_skills": 4,
+    "tau_m": 0.3,
+    "tau_t": 0.3,
+    "rho": 0.3,
+    "eta": 0.56,
+    "use_llm_io": true,
+    "llm_model": "deepseek-v3"
+  },
+  "statistics": {
+    "skills_in_cycles": 7,
+    "total_cycles": 9
+  },
+  "cycles": [
+    {
+      "cycle_id": "cycle_0",
+      "skill_sequence": [
+        "skill_wps-office-suite_52fa9beb",
+        "skill_gongwenformat-pro_cf5c4ec1",
+        "skill_一键排版-政府公文格式_e7c7db2a"
+      ],
+      "skill_names": [
+        "wps-office-suite",
+        "gongwenformat-pro",
+        "一键排版-政府公文格式"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7247866401015548,
+      "avg_semantic_sim": 0.018651822335061203,
+      "cycle_nodes": [
+        "skill_wps-office-suite_52fa9beb_action_96",
+        "skill_gongwenformat-pro_cf5c4ec1_action_0",
+        "skill_一键排版-政府公文格式_e7c7db2a_action_0"
+      ],
+      "unique_skills": [
+        "skill_gongwenformat-pro_cf5c4ec1",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_一键排版-政府公文格式_e7c7db2a"
+      ]
+    },
+    {
+      "cycle_id": "cycle_2",
+      "skill_sequence": [
+        "skill_ppt-win32com-editor_3ef6fa54",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_kdocs_b39e9bb7"
+      ],
+      "skill_names": [
+        "ppt-win32com-editor",
+        "wps-office-suite",
+        "kdocs"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7019648498399795,
+      "avg_semantic_sim": 0.02440538871108865,
+      "cycle_nodes": [
+        "skill_ppt-win32com-editor_3ef6fa54_action_0",
+        "skill_wps-office-suite_52fa9beb_action_44",
+        "skill_kdocs_b39e9bb7_action_0"
+      ],
+      "unique_skills": [
+        "skill_kdocs_b39e9bb7",
+        "skill_ppt-win32com-editor_3ef6fa54",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_3",
+      "skill_sequence": [
+        "skill_kdocs_b39e9bb7",
+        "skill_doc-snapshot_64f135db",
+        "skill_pdf-image-text-extractor_e627d56d"
+      ],
+      "skill_names": [
+        "kdocs",
+        "doc-snapshot",
+        "pdf-image-text-extractor"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.695733565637454,
+      "avg_semantic_sim": 0.017481739597171423,
+      "cycle_nodes": [
+        "skill_kdocs_b39e9bb7_action_0",
+        "skill_doc-snapshot_64f135db_action_0",
+        "skill_pdf-image-text-extractor_e627d56d_action_0"
+      ],
+      "unique_skills": [
+        "skill_doc-snapshot_64f135db",
+        "skill_kdocs_b39e9bb7",
+        "skill_pdf-image-text-extractor_e627d56d"
+      ]
+    },
+    {
+      "cycle_id": "cycle_5",
+      "skill_sequence": [
+        "skill_kdocs_b39e9bb7",
+        "skill_pdf-image-text-extractor_e627d56d",
+        "skill_wps-office-suite_52fa9beb"
+      ],
+      "skill_names": [
+        "kdocs",
+        "pdf-image-text-extractor",
+        "wps-office-suite"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.6975322354471887,
+      "avg_semantic_sim": 0.01948026160798766,
+      "cycle_nodes": [
+        "skill_kdocs_b39e9bb7_action_0",
+        "skill_pdf-image-text-extractor_e627d56d_action_0",
+        "skill_wps-office-suite_52fa9beb_action_8"
+      ],
+      "unique_skills": [
+        "skill_kdocs_b39e9bb7",
+        "skill_pdf-image-text-extractor_e627d56d",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_6",
+      "skill_sequence": [
+        "skill_kdocs_b39e9bb7",
+        "skill_pdf-image-text-extractor_e627d56d",
+        "skill_wps-office-suite_52fa9beb"
+      ],
+      "skill_names": [
+        "kdocs",
+        "pdf-image-text-extractor",
+        "wps-office-suite"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7070980995179212,
+      "avg_semantic_sim": 0.030108999464357206,
+      "cycle_nodes": [
+        "skill_kdocs_b39e9bb7_action_0",
+        "skill_pdf-image-text-extractor_e627d56d_action_0",
+        "skill_wps-office-suite_52fa9beb_action_31"
+      ],
+      "unique_skills": [
+        "skill_kdocs_b39e9bb7",
+        "skill_pdf-image-text-extractor_e627d56d",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_7",
+      "skill_sequence": [
+        "skill_ppt-win32com-editor_3ef6fa54",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_kdocs_b39e9bb7",
+        "skill_doc-snapshot_64f135db"
+      ],
+      "skill_names": [
+        "ppt-win32com-editor",
+        "wps-office-suite",
+        "kdocs",
+        "doc-snapshot"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2631882131344443,
+      "avg_semantic_sim": 0.019323510945370274,
+      "cycle_nodes": [
+        "skill_ppt-win32com-editor_3ef6fa54_action_0",
+        "skill_wps-office-suite_52fa9beb_action_44",
+        "skill_kdocs_b39e9bb7_action_0",
+        "skill_doc-snapshot_64f135db_action_0"
+      ],
+      "unique_skills": [
+        "skill_doc-snapshot_64f135db",
+        "skill_kdocs_b39e9bb7",
+        "skill_ppt-win32com-editor_3ef6fa54",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_8",
+      "skill_sequence": [
+        "skill_ppt-win32com-editor_3ef6fa54",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_kdocs_b39e9bb7",
+        "skill_pdf-image-text-extractor_e627d56d"
+      ],
+      "skill_names": [
+        "ppt-win32com-editor",
+        "wps-office-suite",
+        "kdocs",
+        "pdf-image-text-extractor"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.265677508670491,
+      "avg_semantic_sim": 0.02139792389207574,
+      "cycle_nodes": [
+        "skill_ppt-win32com-editor_3ef6fa54_action_0",
+        "skill_wps-office-suite_52fa9beb_action_44",
+        "skill_kdocs_b39e9bb7_action_0",
+        "skill_pdf-image-text-extractor_e627d56d_action_0"
+      ],
+      "unique_skills": [
+        "skill_kdocs_b39e9bb7",
+        "skill_pdf-image-text-extractor_e627d56d",
+        "skill_ppt-win32com-editor_3ef6fa54",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_9",
+      "skill_sequence": [
+        "skill_kdocs_b39e9bb7",
+        "skill_doc-snapshot_64f135db",
+        "skill_pdf-image-text-extractor_e627d56d",
+        "skill_wps-office-suite_52fa9beb"
+      ],
+      "skill_names": [
+        "kdocs",
+        "doc-snapshot",
+        "pdf-image-text-extractor",
+        "wps-office-suite"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2601073128612867,
+      "avg_semantic_sim": 0.016756094051072395,
+      "cycle_nodes": [
+        "skill_kdocs_b39e9bb7_action_0",
+        "skill_doc-snapshot_64f135db_action_0",
+        "skill_pdf-image-text-extractor_e627d56d_action_0",
+        "skill_wps-office-suite_52fa9beb_action_8"
+      ],
+      "unique_skills": [
+        "skill_doc-snapshot_64f135db",
+        "skill_kdocs_b39e9bb7",
+        "skill_pdf-image-text-extractor_e627d56d",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_10",
+      "skill_sequence": [
+        "skill_kdocs_b39e9bb7",
+        "skill_doc-snapshot_64f135db",
+        "skill_pdf-image-text-extractor_e627d56d",
+        "skill_wps-office-suite_52fa9beb"
+      ],
+      "skill_names": [
+        "kdocs",
+        "doc-snapshot",
+        "pdf-image-text-extractor",
+        "wps-office-suite"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2696731769320193,
+      "avg_semantic_sim": 0.024727647443349557,
+      "cycle_nodes": [
+        "skill_kdocs_b39e9bb7_action_0",
+        "skill_doc-snapshot_64f135db_action_0",
+        "skill_pdf-image-text-extractor_e627d56d_action_0",
+        "skill_wps-office-suite_52fa9beb_action_31"
+      ],
+      "unique_skills": [
+        "skill_doc-snapshot_64f135db",
+        "skill_kdocs_b39e9bb7",
+        "skill_pdf-image-text-extractor_e627d56d",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    }
+  ],
+  "total_time_seconds": 108.23392724990845
+}

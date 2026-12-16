@@ -1,0 +1,162 @@
+[
+  {
+    "config": "W1H3",
+    "scenario": "skillhub_s1",
+    "weights": {
+      "w_type": 0.35,
+      "w_input": 0.35,
+      "w_sem": 0.3
+    },
+    "thresholds": {
+      "eta": 0.55,
+      "tau_t": 0.3,
+      "tau_m": 0.5
+    },
+    "edges": 1539,
+    "raw_cycles": 446,
+    "kept_cycles": 446,
+    "capped": false,
+    "sampled": 8,
+    "elapsed_s": 1.1
+  },
+  {
+    "config": "W1H3",
+    "scenario": "skillhub_s2",
+    "weights": {
+      "w_type": 0.35,
+      "w_input": 0.35,
+      "w_sem": 0.3
+    },
+    "thresholds": {
+      "eta": 0.55,
+      "tau_t": 0.3,
+      "tau_m": 0.5
+    },
+    "edges": 465,
+    "raw_cycles": 644,
+    "kept_cycles": 644,
+    "capped": false,
+    "sampled": 8,
+    "elapsed_s": 0.3
+  },
+  {
+    "config": "W1H3",
+    "scenario": "skillhub_s3",
+    "weights": {
+      "w_type": 0.35,
+      "w_input": 0.35,
+      "w_sem": 0.3
+    },
+    "thresholds": {
+      "eta": 0.55,
+      "tau_t": 0.3,
+      "tau_m": 0.5
+    },
+    "edges": 479,
+    "raw_cycles": 66,
+    "kept_cycles": 66,
+    "capped": false,
+    "sampled": 8,
+    "elapsed_s": 0.5
+  },
+  {
+    "config": "W1H3",
+    "scenario": "skillhub_s4",
+    "weights": {
+      "w_type": 0.35,
+      "w_input": 0.35,
+      "w_sem": 0.3
+    },
+    "thresholds": {
+      "eta": 0.55,
+      "tau_t": 0.3,
+      "tau_m": 0.5
+    },
+    "edges": 164,
+    "raw_cycles": 133,
+    "kept_cycles": 133,
+    "capped": false,
+    "sampled": 8,
+    "elapsed_s": 0.3
+  },
+  {
+    "config": "W1H3",
+    "scenario": "clawhub_s1",
+    "weights": {
+      "w_type": 0.35,
+      "w_input": 0.35,
+      "w_sem": 0.3
+    },
+    "thresholds": {
+      "eta": 0.55,
+      "tau_t": 0.3,
+      "tau_m": 0.5
+    },
+    "edges": 172,
+    "raw_cycles": 60,
+    "kept_cycles": 60,
+    "capped": false,
+    "sampled": 8,
+    "elapsed_s": 0.3
+  },
+  {
+    "config": "W1H3",
+    "scenario": "clawhub_s2",
+    "weights": {
+      "w_type": 0.35,
+      "w_input": 0.35,
+      "w_sem": 0.3
+    },
+    "thresholds": {
+      "eta": 0.55,
+      "tau_t": 0.3,
+      "tau_m": 0.5
+    },
+    "edges": 184,
+    "raw_cycles": 124,
+    "kept_cycles": 124,
+    "capped": false,
+    "sampled": 8,
+    "elapsed_s": 0.3
+  },
+  {
+    "config": "W1H3",
+    "scenario": "clawhub_s3",
+    "weights": {
+      "w_type": 0.35,
+      "w_input": 0.35,
+      "w_sem": 0.3
+    },
+    "thresholds": {
+      "eta": 0.55,
+      "tau_t": 0.3,
+      "tau_m": 0.5
+    },
+    "edges": 240,
+    "raw_cycles": 105,
+    "kept_cycles": 105,
+    "capped": false,
+    "sampled": 8,
+    "elapsed_s": 0.3
+  },
+  {
+    "config": "W1H3",
+    "scenario": "clawhub_s4",
+    "weights": {
+      "w_type": 0.35,
+      "w_input": 0.35,
+      "w_sem": 0.3
+    },
+    "thresholds": {
+      "eta": 0.55,
+      "tau_t": 0.3,
+      "tau_m": 0.5
+    },
+    "edges": 81,
+    "raw_cycles": 78,
+    "kept_cycles": 78,
+    "capped": false,
+    "sampled": 8,
+    "elapsed_s": 0.3
+  }
+]

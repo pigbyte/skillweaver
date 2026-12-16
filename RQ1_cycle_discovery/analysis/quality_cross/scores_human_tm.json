@@ -1,0 +1,142 @@
+{
+ "f9bd1f4996c7": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "568ff4a90819": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2
+ },
+ "8418ced25d27": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2
+ },
+ "9e2d241de5a7": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 2
+ },
+ "a64f2e94d546": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2
+ },
+ "0568e9d9b695": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2
+ },
+ "2ec40ab85a73": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2
+ },
+ "256689503ea4": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2
+ },
+ "e93ffd1546f3": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2
+ },
+ "c7d28de4ac5e": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 2
+ },
+ "fce66869667c": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2
+ },
+ "9054e8fb8d05": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2
+ },
+ "707bde3750fa": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2
+ },
+ "6fd08af56938": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2
+ },
+ "05e815251515": {
+  "coherence": 3,
+  "io_feasibility": 3,
+  "handoff": 2
+ },
+ "520508ffeb70": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2
+ },
+ "1f874c40c2dc": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2
+ },
+ "aa234b0ec510": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2
+ },
+ "eb6c010e8da9": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "bf04581b212e": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2
+ },
+ "21edea5c155e": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "8b2f1222b636": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "b4b7672e78f4": {
+  "coherence": 2,
+  "io_feasibility": 3,
+  "handoff": 2
+ },
+ "8b39eabb0f86": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "ffaf9af70b74": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 2
+ },
+ "c52db202f679": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2
+ },
+ "2211a23df894": {
+  "coherence": 2,
+  "io_feasibility": 3,
+  "handoff": 2
+ },
+ "4ee9a2431c80": {
+  "coherence": 2,
+  "io_feasibility": 3,
+  "handoff": 2
+ }
+}

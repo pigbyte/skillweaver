@@ -1,0 +1,1318 @@
+{
+ "cell": {
+  "config": "W2T2",
+  "scenario": "skillhub_s3",
+  "weights": {
+   "w_type": 0.6,
+   "w_input": 0.2,
+   "w_sem": 0.2
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.3
+  },
+  "edges": 636,
+  "raw_cycles": 486802,
+  "kept_cycles": 9538,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 2.7
+ },
+ "records": [
+  {
+   "cycle_id": "W2T2-skillhub_s3-0",
+   "config": "W2T2",
+   "scenario": "skillhub_s3",
+   "hop": 4,
+   "skills": [
+    "\"camscanner\"",
+    "financial-report-ai-pro",
+    "smart-office-guardian",
+    "summarize"
+   ],
+   "steps": [
+    {
+     "action": "skill_summarize_380ca3a7_action_0",
+     "skill": "summarize",
+     "desc": "智能内容摘要工具，支持长文本、文档、网页内容自动摘要，提取核心要点、关键词，支持自定义摘要长度。",
+     "inputs": [
+      {
+       "name": "text",
+       "type": ""
+      },
+      {
+       "name": "file",
+       "type": ""
+      },
+      {
+       "name": "url",
+       "type": ""
+      },
+      {
+       "name": "keywords",
+       "type": ""
+      },
+      {
+       "name": "length",
+       "type": ""
+      },
+      {
+       "name": "output",
+       "type": ""
+      },
+      {
+       "name": "keywords-count",
+       "type": ""
+      },
+      {
+       "name": "include-meta",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "summary",
+       "type": ""
+      },
+      {
+       "name": "keywords",
+       "type": ""
+      },
+      {
+       "name": "metadata",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_smart-office-guardian_f1b67dcd_action_0",
+     "skill": "smart-office-guardian",
+     "desc": "覆盖WPS和Office全家桶（Word/文档、Excel/表格、PowerPoint/演示）的智能高效办公守护技能。基于\"万物互爱安好\"哲学体系，将五维安全框架（法思僭越、诗心荒漠化、和的想象力缺失、神-物固化、聚合-舒展节律）深度融入文档创建、编辑、格式化、转换与管理的全流程。此技能应在以下场景被触发：(1) 用户要求创建、编辑、格式化或转换本地Office/WPS文件（doc/docx/wp",
+     "inputs": [
+      {
+       "name": "file",
+       "type": ""
+      },
+      {
+       "name": "operation_type",
+       "type": ""
+      },
+      {
+       "name": "content_type",
+       "type": ""
+      },
+      {
+       "name": "format",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_file",
+       "type": ""
+      },
+      {
+       "name": "security_audit",
+       "type": ""
+      },
+      {
+       "name": "efficiency_report",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_financial-report-ai-pro_049a9df4_action_0",
+     "skill": "financial-report-ai-pro",
+     "desc": "\"财务报表AI解读 — 上传 Excel/CSV/PDF 财务报表，AI 自动生成经营分析报告（收入结构/成本异常/利润/现金流/资产负债/KPI/异常预警）。支持 Free/Standard/Pro/Max 套餐体系，Token 验证接入 api.yk-global.com/v1/verify。触发词：财务报表、财务分析、报表解读、利润表、资产负债表、现金流量表\"",
+     "inputs": [
+      {
+       "name": "financial_report_file",
+       "type": ""
+      },
+      {
+       "name": "api_key",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "analysis_report",
+       "type": ""
+      },
+      {
+       "name": "markdown_report",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"camscanner\"_6489194e_action_0",
+     "skill": "\"camscanner\"",
+     "desc": "\"扫描全能王 文档处理 —【CamScanner 官方 Skill】。当用户提到扫描全能王、CamScanner、文档转换、图片/PDF转Word/Excel/Markdown、Word/Excel/PPT转PDF、Office文档格式转换、图片增强、高清化、照片修复、OCR、图片翻译、公式提取、水印、多张图片生成PDF/Word/Excel、文档扫描与编辑、发票/票据识别、云文档搜索/下载/移动",
+     "inputs": [
+      {
+       "name": "files",
+       "type": ""
+      },
+      {
+       "name": "operation_type",
+       "type": ""
+      },
+      {
+       "name": "output_format",
+       "type": ""
+      },
+      {
+       "name": "auth_token",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_files",
+       "type": ""
+      },
+      {
+       "name": "ocr_text",
+       "type": ""
+      },
+      {
+       "name": "enhanced_images",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W2T2-skillhub_s3-1",
+   "config": "W2T2",
+   "scenario": "skillhub_s3",
+   "hop": 4,
+   "skills": [
+    "\"camscanner\"",
+    "chat2duckdb",
+    "excel-auto-zh",
+    "excel-data-wizard"
+   ],
+   "steps": [
+    {
+     "action": "skill_excel-data-wizard_0864d703_action_0",
+     "skill": "excel-data-wizard",
+     "desc": "\"Excel数据处理神器。读取、分析、合并、拆分、格式化Excel/CSV文件，支持批量操作、数据透视、公式计算、图表生成、多表合并、条件筛选、去重、格式转换。当用户需要处理Excel/CSV数据、做数据分析、合并多个表格、筛选特定数据、生成数据报表时触发。\"",
+     "inputs": [
+      {
+       "name": "input_file",
+       "type": ""
+      },
+      {
+       "name": "sheet",
+       "type": ""
+      },
+      {
+       "name": "limit",
+       "type": ""
+      },
+      {
+       "name": "dedup",
+       "type": ""
+      },
+      {
+       "name": "fill_na",
+       "type": ""
+      },
+      {
+       "name": "strip_whitespace",
+       "type": ""
+      },
+      {
+       "name": "mode",
+       "type": ""
+      },
+      {
+       "name": "where",
+       "type": ""
+      },
+      {
+       "name": "group_by",
+       "type": ""
+      },
+      {
+       "name": "agg",
+       "type": ""
+      },
+      {
+       "name": "type",
+       "type": ""
+      },
+      {
+       "name": "x",
+       "type": ""
+      },
+      {
+       "name": "y",
+       "type": ""
+      },
+      {
+       "name": "to",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "output_file",
+       "type": ""
+      },
+      {
+       "name": "chart_image",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"camscanner\"_6489194e_action_0",
+     "skill": "\"camscanner\"",
+     "desc": "\"扫描全能王 文档处理 —【CamScanner 官方 Skill】。当用户提到扫描全能王、CamScanner、文档转换、图片/PDF转Word/Excel/Markdown、Word/Excel/PPT转PDF、Office文档格式转换、图片增强、高清化、照片修复、OCR、图片翻译、公式提取、水印、多张图片生成PDF/Word/Excel、文档扫描与编辑、发票/票据识别、云文档搜索/下载/移动",
+     "inputs": [
+      {
+       "name": "files",
+       "type": ""
+      },
+      {
+       "name": "operation_type",
+       "type": ""
+      },
+      {
+       "name": "output_format",
+       "type": ""
+      },
+      {
+       "name": "auth_token",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_files",
+       "type": ""
+      },
+      {
+       "name": "ocr_text",
+       "type": ""
+      },
+      {
+       "name": "enhanced_images",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_excel-auto-zh_60934a67_action_0",
+     "skill": "excel-auto-zh",
+     "desc": ">",
+     "inputs": [
+      {
+       "name": "excel_file",
+       "type": ""
+      },
+      {
+       "name": "format_instructions",
+       "type": ""
+      },
+      {
+       "name": "merge_instructions",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_file",
+       "type": ""
+      },
+      {
+       "name": "python_script",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_chat2duckdb_5f6d4ece_action_2",
+     "skill": "chat2duckdb",
+     "desc": "python scripts/duckdb_analyzer.py --file_path ./data.csv --mode describe --output report.json analyze python --file_path --mode --output",
+     "inputs": [
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W2T2-skillhub_s3-2",
+   "config": "W2T2",
+   "scenario": "skillhub_s3",
+   "hop": 4,
+   "skills": [
+    "Excel数据清洗大师",
+    "chat2duckdb",
+    "excel-auto-zh",
+    "smart-office-guardian"
+   ],
+   "steps": [
+    {
+     "action": "skill_chat2duckdb_5f6d4ece_action_2",
+     "skill": "chat2duckdb",
+     "desc": "python scripts/duckdb_analyzer.py --file_path ./data.csv --mode describe --output report.json analyze python --file_path --mode --output",
+     "inputs": [
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_Excel数据清洗大师_7412eedf_action_0",
+     "skill": "Excel数据清洗大师",
+     "desc": "智能清洗Excel脏数据——去重、缺失值处理、格式标准化、异常值检测、数据分列合并、多表汇总。面向数据分析师、财务、运营人员的必备效率工具，省去90%的手动预处理时间。",
+     "inputs": [
+      {
+       "name": "excel_file",
+       "type": ""
+      },
+      {
+       "name": "operation_type",
+       "type": ""
+      },
+      {
+       "name": "operation_details",
+       "type": ""
+      },
+      {
+       "name": "output_format",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "cleaned_file",
+       "type": ""
+      },
+      {
+       "name": "cleaning_report",
+       "type": ""
+      },
+      {
+       "name": "backup_file",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_smart-office-guardian_f1b67dcd_action_0",
+     "skill": "smart-office-guardian",
+     "desc": "覆盖WPS和Office全家桶（Word/文档、Excel/表格、PowerPoint/演示）的智能高效办公守护技能。基于\"万物互爱安好\"哲学体系，将五维安全框架（法思僭越、诗心荒漠化、和的想象力缺失、神-物固化、聚合-舒展节律）深度融入文档创建、编辑、格式化、转换与管理的全流程。此技能应在以下场景被触发：(1) 用户要求创建、编辑、格式化或转换本地Office/WPS文件（doc/docx/wp",
+     "inputs": [
+      {
+       "name": "file",
+       "type": ""
+      },
+      {
+       "name": "operation_type",
+       "type": ""
+      },
+      {
+       "name": "content_type",
+       "type": ""
+      },
+      {
+       "name": "format",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_file",
+       "type": ""
+      },
+      {
+       "name": "security_audit",
+       "type": ""
+      },
+      {
+       "name": "efficiency_report",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_excel-auto-zh_60934a67_action_0",
+     "skill": "excel-auto-zh",
+     "desc": ">",
+     "inputs": [
+      {
+       "name": "excel_file",
+       "type": ""
+      },
+      {
+       "name": "format_instructions",
+       "type": ""
+      },
+      {
+       "name": "merge_instructions",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_file",
+       "type": ""
+      },
+      {
+       "name": "python_script",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W2T2-skillhub_s3-3",
+   "config": "W2T2",
+   "scenario": "skillhub_s3",
+   "hop": 5,
+   "skills": [
+    "\"camscanner\"",
+    "Excel数据清洗大师",
+    "excel-auto-zh",
+    "onequant-backtest"
+   ],
+   "steps": [
+    {
+     "action": "skill_onequant-backtest_e771b6ed_action_27",
+     "skill": "onequant-backtest",
+     "desc": "python scripts/batch_backtest.py --input watchlist --strategy ma --output report.md python --input --strategy --output",
+     "inputs": [
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"camscanner\"_6489194e_action_0",
+     "skill": "\"camscanner\"",
+     "desc": "\"扫描全能王 文档处理 —【CamScanner 官方 Skill】。当用户提到扫描全能王、CamScanner、文档转换、图片/PDF转Word/Excel/Markdown、Word/Excel/PPT转PDF、Office文档格式转换、图片增强、高清化、照片修复、OCR、图片翻译、公式提取、水印、多张图片生成PDF/Word/Excel、文档扫描与编辑、发票/票据识别、云文档搜索/下载/移动",
+     "inputs": [
+      {
+       "name": "files",
+       "type": ""
+      },
+      {
+       "name": "operation_type",
+       "type": ""
+      },
+      {
+       "name": "output_format",
+       "type": ""
+      },
+      {
+       "name": "auth_token",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_files",
+       "type": ""
+      },
+      {
+       "name": "ocr_text",
+       "type": ""
+      },
+      {
+       "name": "enhanced_images",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_onequant-backtest_e771b6ed_action_28",
+     "skill": "onequant-backtest",
+     "desc": "python scripts/batch_backtest.py --input 600519,000858,601012 --strategy rsi --output results.json python --input --strategy --output",
+     "inputs": [
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_excel-auto-zh_60934a67_action_0",
+     "skill": "excel-auto-zh",
+     "desc": ">",
+     "inputs": [
+      {
+       "name": "excel_file",
+       "type": ""
+      },
+      {
+       "name": "format_instructions",
+       "type": ""
+      },
+      {
+       "name": "merge_instructions",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_file",
+       "type": ""
+      },
+      {
+       "name": "python_script",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_Excel数据清洗大师_7412eedf_action_0",
+     "skill": "Excel数据清洗大师",
+     "desc": "智能清洗Excel脏数据——去重、缺失值处理、格式标准化、异常值检测、数据分列合并、多表汇总。面向数据分析师、财务、运营人员的必备效率工具，省去90%的手动预处理时间。",
+     "inputs": [
+      {
+       "name": "excel_file",
+       "type": ""
+      },
+      {
+       "name": "operation_type",
+       "type": ""
+      },
+      {
+       "name": "operation_details",
+       "type": ""
+      },
+      {
+       "name": "output_format",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "cleaned_file",
+       "type": ""
+      },
+      {
+       "name": "cleaning_report",
+       "type": ""
+      },
+      {
+       "name": "backup_file",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W2T2-skillhub_s3-4",
+   "config": "W2T2",
+   "scenario": "skillhub_s3",
+   "hop": 5,
+   "skills": [
+    "\"camscanner\"",
+    "excel-auto-zh",
+    "excel-data-wizard",
+    "onequant-backtest"
+   ],
+   "steps": [
+    {
+     "action": "skill_onequant-backtest_e771b6ed_action_27",
+     "skill": "onequant-backtest",
+     "desc": "python scripts/batch_backtest.py --input watchlist --strategy ma --output report.md python --input --strategy --output",
+     "inputs": [
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_excel-auto-zh_60934a67_action_0",
+     "skill": "excel-auto-zh",
+     "desc": ">",
+     "inputs": [
+      {
+       "name": "excel_file",
+       "type": ""
+      },
+      {
+       "name": "format_instructions",
+       "type": ""
+      },
+      {
+       "name": "merge_instructions",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_file",
+       "type": ""
+      },
+      {
+       "name": "python_script",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_onequant-backtest_e771b6ed_action_28",
+     "skill": "onequant-backtest",
+     "desc": "python scripts/batch_backtest.py --input 600519,000858,601012 --strategy rsi --output results.json python --input --strategy --output",
+     "inputs": [
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"camscanner\"_6489194e_action_0",
+     "skill": "\"camscanner\"",
+     "desc": "\"扫描全能王 文档处理 —【CamScanner 官方 Skill】。当用户提到扫描全能王、CamScanner、文档转换、图片/PDF转Word/Excel/Markdown、Word/Excel/PPT转PDF、Office文档格式转换、图片增强、高清化、照片修复、OCR、图片翻译、公式提取、水印、多张图片生成PDF/Word/Excel、文档扫描与编辑、发票/票据识别、云文档搜索/下载/移动",
+     "inputs": [
+      {
+       "name": "files",
+       "type": ""
+      },
+      {
+       "name": "operation_type",
+       "type": ""
+      },
+      {
+       "name": "output_format",
+       "type": ""
+      },
+      {
+       "name": "auth_token",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_files",
+       "type": ""
+      },
+      {
+       "name": "ocr_text",
+       "type": ""
+      },
+      {
+       "name": "enhanced_images",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_excel-data-wizard_0864d703_action_0",
+     "skill": "excel-data-wizard",
+     "desc": "\"Excel数据处理神器。读取、分析、合并、拆分、格式化Excel/CSV文件，支持批量操作、数据透视、公式计算、图表生成、多表合并、条件筛选、去重、格式转换。当用户需要处理Excel/CSV数据、做数据分析、合并多个表格、筛选特定数据、生成数据报表时触发。\"",
+     "inputs": [
+      {
+       "name": "input_file",
+       "type": ""
+      },
+      {
+       "name": "sheet",
+       "type": ""
+      },
+      {
+       "name": "limit",
+       "type": ""
+      },
+      {
+       "name": "dedup",
+       "type": ""
+      },
+      {
+       "name": "fill_na",
+       "type": ""
+      },
+      {
+       "name": "strip_whitespace",
+       "type": ""
+      },
+      {
+       "name": "mode",
+       "type": ""
+      },
+      {
+       "name": "where",
+       "type": ""
+      },
+      {
+       "name": "group_by",
+       "type": ""
+      },
+      {
+       "name": "agg",
+       "type": ""
+      },
+      {
+       "name": "type",
+       "type": ""
+      },
+      {
+       "name": "x",
+       "type": ""
+      },
+      {
+       "name": "y",
+       "type": ""
+      },
+      {
+       "name": "to",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "output_file",
+       "type": ""
+      },
+      {
+       "name": "chart_image",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W2T2-skillhub_s3-5",
+   "config": "W2T2",
+   "scenario": "skillhub_s3",
+   "hop": 4,
+   "skills": [
+    "\"camscanner\"",
+    "excel-data-wizard",
+    "smart-office-guardian",
+    "voicescope-voc-insight"
+   ],
+   "steps": [
+    {
+     "action": "skill_excel-data-wizard_0864d703_action_0",
+     "skill": "excel-data-wizard",
+     "desc": "\"Excel数据处理神器。读取、分析、合并、拆分、格式化Excel/CSV文件，支持批量操作、数据透视、公式计算、图表生成、多表合并、条件筛选、去重、格式转换。当用户需要处理Excel/CSV数据、做数据分析、合并多个表格、筛选特定数据、生成数据报表时触发。\"",
+     "inputs": [
+      {
+       "name": "input_file",
+       "type": ""
+      },
+      {
+       "name": "sheet",
+       "type": ""
+      },
+      {
+       "name": "limit",
+       "type": ""
+      },
+      {
+       "name": "dedup",
+       "type": ""
+      },
+      {
+       "name": "fill_na",
+       "type": ""
+      },
+      {
+       "name": "strip_whitespace",
+       "type": ""
+      },
+      {
+       "name": "mode",
+       "type": ""
+      },
+      {
+       "name": "where",
+       "type": ""
+      },
+      {
+       "name": "group_by",
+       "type": ""
+      },
+      {
+       "name": "agg",
+       "type": ""
+      },
+      {
+       "name": "type",
+       "type": ""
+      },
+      {
+       "name": "x",
+       "type": ""
+      },
+      {
+       "name": "y",
+       "type": ""
+      },
+      {
+       "name": "to",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "output_file",
+       "type": ""
+      },
+      {
+       "name": "chart_image",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_voicescope-voc-insight_3730849b_action_11",
+     "skill": "voicescope-voc-insight",
+     "desc": "python scripts/vs_api.py generate --file 用户的文件.xlsx --text-column 用户原声 python --file --text-column",
+     "inputs": [
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"camscanner\"_6489194e_action_0",
+     "skill": "\"camscanner\"",
+     "desc": "\"扫描全能王 文档处理 —【CamScanner 官方 Skill】。当用户提到扫描全能王、CamScanner、文档转换、图片/PDF转Word/Excel/Markdown、Word/Excel/PPT转PDF、Office文档格式转换、图片增强、高清化、照片修复、OCR、图片翻译、公式提取、水印、多张图片生成PDF/Word/Excel、文档扫描与编辑、发票/票据识别、云文档搜索/下载/移动",
+     "inputs": [
+      {
+       "name": "files",
+       "type": ""
+      },
+      {
+       "name": "operation_type",
+       "type": ""
+      },
+      {
+       "name": "output_format",
+       "type": ""
+      },
+      {
+       "name": "auth_token",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_files",
+       "type": ""
+      },
+      {
+       "name": "ocr_text",
+       "type": ""
+      },
+      {
+       "name": "enhanced_images",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_smart-office-guardian_f1b67dcd_action_0",
+     "skill": "smart-office-guardian",
+     "desc": "覆盖WPS和Office全家桶（Word/文档、Excel/表格、PowerPoint/演示）的智能高效办公守护技能。基于\"万物互爱安好\"哲学体系，将五维安全框架（法思僭越、诗心荒漠化、和的想象力缺失、神-物固化、聚合-舒展节律）深度融入文档创建、编辑、格式化、转换与管理的全流程。此技能应在以下场景被触发：(1) 用户要求创建、编辑、格式化或转换本地Office/WPS文件（doc/docx/wp",
+     "inputs": [
+      {
+       "name": "file",
+       "type": ""
+      },
+      {
+       "name": "operation_type",
+       "type": ""
+      },
+      {
+       "name": "content_type",
+       "type": ""
+      },
+      {
+       "name": "format",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_file",
+       "type": ""
+      },
+      {
+       "name": "security_audit",
+       "type": ""
+      },
+      {
+       "name": "efficiency_report",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W2T2-skillhub_s3-6",
+   "config": "W2T2",
+   "scenario": "skillhub_s3",
+   "hop": 4,
+   "skills": [
+    "\"camscanner\"",
+    "excel-merge",
+    "onequant-backtest",
+    "smart-office-guardian"
+   ],
+   "steps": [
+    {
+     "action": "skill_excel-merge_4b46bf50_action_0",
+     "skill": "excel-merge",
+     "desc": "python scripts/merge.py --files <file1.xlsx> <file2.xlsx> --output <output.xlsx> merge python --files --output",
+     "inputs": [
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_smart-office-guardian_f1b67dcd_action_0",
+     "skill": "smart-office-guardian",
+     "desc": "覆盖WPS和Office全家桶（Word/文档、Excel/表格、PowerPoint/演示）的智能高效办公守护技能。基于\"万物互爱安好\"哲学体系，将五维安全框架（法思僭越、诗心荒漠化、和的想象力缺失、神-物固化、聚合-舒展节律）深度融入文档创建、编辑、格式化、转换与管理的全流程。此技能应在以下场景被触发：(1) 用户要求创建、编辑、格式化或转换本地Office/WPS文件（doc/docx/wp",
+     "inputs": [
+      {
+       "name": "file",
+       "type": ""
+      },
+      {
+       "name": "operation_type",
+       "type": ""
+      },
+      {
+       "name": "content_type",
+       "type": ""
+      },
+      {
+       "name": "format",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_file",
+       "type": ""
+      },
+      {
+       "name": "security_audit",
+       "type": ""
+      },
+      {
+       "name": "efficiency_report",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_onequant-backtest_e771b6ed_action_28",
+     "skill": "onequant-backtest",
+     "desc": "python scripts/batch_backtest.py --input 600519,000858,601012 --strategy rsi --output results.json python --input --strategy --output",
+     "inputs": [
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"camscanner\"_6489194e_action_0",
+     "skill": "\"camscanner\"",
+     "desc": "\"扫描全能王 文档处理 —【CamScanner 官方 Skill】。当用户提到扫描全能王、CamScanner、文档转换、图片/PDF转Word/Excel/Markdown、Word/Excel/PPT转PDF、Office文档格式转换、图片增强、高清化、照片修复、OCR、图片翻译、公式提取、水印、多张图片生成PDF/Word/Excel、文档扫描与编辑、发票/票据识别、云文档搜索/下载/移动",
+     "inputs": [
+      {
+       "name": "files",
+       "type": ""
+      },
+      {
+       "name": "operation_type",
+       "type": ""
+      },
+      {
+       "name": "output_format",
+       "type": ""
+      },
+      {
+       "name": "auth_token",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_files",
+       "type": ""
+      },
+      {
+       "name": "ocr_text",
+       "type": ""
+      },
+      {
+       "name": "enhanced_images",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W2T2-skillhub_s3-7",
+   "config": "W2T2",
+   "scenario": "skillhub_s3",
+   "hop": 4,
+   "skills": [
+    "academic-figures",
+    "excel-auto-zh",
+    "excel-data-wizard",
+    "onequant-backtest"
+   ],
+   "steps": [
+    {
+     "action": "skill_onequant-backtest_e771b6ed_action_27",
+     "skill": "onequant-backtest",
+     "desc": "python scripts/batch_backtest.py --input watchlist --strategy ma --output report.md python --input --strategy --output",
+     "inputs": [
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_output",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_excel-data-wizard_0864d703_action_0",
+     "skill": "excel-data-wizard",
+     "desc": "\"Excel数据处理神器。读取、分析、合并、拆分、格式化Excel/CSV文件，支持批量操作、数据透视、公式计算、图表生成、多表合并、条件筛选、去重、格式转换。当用户需要处理Excel/CSV数据、做数据分析、合并多个表格、筛选特定数据、生成数据报表时触发。\"",
+     "inputs": [
+      {
+       "name": "input_file",
+       "type": ""
+      },
+      {
+       "name": "sheet",
+       "type": ""
+      },
+      {
+       "name": "limit",
+       "type": ""
+      },
+      {
+       "name": "dedup",
+       "type": ""
+      },
+      {
+       "name": "fill_na",
+       "type": ""
+      },
+      {
+       "name": "strip_whitespace",
+       "type": ""
+      },
+      {
+       "name": "mode",
+       "type": ""
+      },
+      {
+       "name": "where",
+       "type": ""
+      },
+      {
+       "name": "group_by",
+       "type": ""
+      },
+      {
+       "name": "agg",
+       "type": ""
+      },
+      {
+       "name": "type",
+       "type": ""
+      },
+      {
+       "name": "x",
+       "type": ""
+      },
+      {
+       "name": "y",
+       "type": ""
+      },
+      {
+       "name": "to",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "output_file",
+       "type": ""
+      },
+      {
+       "name": "chart_image",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_academic-figures_88b69caf_action_0",
+     "skill": "academic-figures",
+     "desc": ">-",
+     "inputs": [
+      {
+       "name": "data",
+       "type": ""
+      },
+      {
+       "name": "type",
+       "type": ""
+      },
+      {
+       "name": "output",
+       "type": ""
+      },
+      {
+       "name": "theme",
+       "type": ""
+      },
+      {
+       "name": "journal",
+       "type": ""
+      },
+      {
+       "name": "verify",
+       "type": ""
+      },
+      {
+       "name": "pub-ready",
+       "type": ""
+      },
+      {
+       "name": "wizard",
+       "type": ""
+      },
+      {
+       "name": "multi-format",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "figure",
+       "type": ""
+      },
+      {
+       "name": "exit_code",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_excel-auto-zh_60934a67_action_0",
+     "skill": "excel-auto-zh",
+     "desc": ">",
+     "inputs": [
+      {
+       "name": "excel_file",
+       "type": ""
+      },
+      {
+       "name": "format_instructions",
+       "type": ""
+      },
+      {
+       "name": "merge_instructions",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_file",
+       "type": ""
+      },
+      {
+       "name": "python_script",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

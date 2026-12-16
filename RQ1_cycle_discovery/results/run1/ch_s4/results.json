@@ -1,0 +1,2919 @@
+{
+  "config": {
+    "skills_dir": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\datasets_v2\\clawhub\\s4-customer-service",
+    "skill_count": 25,
+    "action_count": 72,
+    "edge_count": 63,
+    "min_hop": 3,
+    "max_hop": 6,
+    "min_unique_skills": 2,
+    "max_unique_skills": 4,
+    "tau_m": 0.3,
+    "tau_t": 0.3,
+    "rho": 0.3,
+    "eta": 0.56,
+    "use_llm_io": true,
+    "llm_model": "deepseek-v3"
+  },
+  "statistics": {
+    "skills_in_cycles": 12,
+    "total_cycles": 98
+  },
+  "cycles": [
+    {
+      "cycle_id": "cycle_0",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "apollo-sales",
+        "attio"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.825293862089548,
+      "avg_semantic_sim": 0.08365984676616445,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_1",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_apollo-sales_55afff68",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "apollo-sales",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8385835519284015,
+      "avg_semantic_sim": 0.12175950214266851,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_2",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_apollo-sales_55afff68",
+        "skill_salesforce-ops_562b148b"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "apollo-sales",
+        "salesforce-ops"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8123419046280378,
+      "avg_semantic_sim": 0.09260211625337551,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_salesforce-ops_562b148b_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_salesforce-dx_ce68cf07",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_4",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_attio_81166887",
+        "skill_CRM Manager_11375f85"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "attio",
+        "CRM Manager"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.9119218853571014,
+      "avg_semantic_sim": 0.055468761507890464,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_CRM Manager_11375f85_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_attio_81166887",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_5",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_attio_81166887",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "attio",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.820543999054983,
+      "avg_semantic_sim": 0.10171555450553689,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_attio_81166887",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_6",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_attio_81166887",
+        "skill_salesforce-ops_562b148b"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "attio",
+        "salesforce-ops"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.81488783553205,
+      "avg_semantic_sim": 0.09543092836894455,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_salesforce-ops_562b148b_action_0"
+      ],
+      "unique_skills": [
+        "skill_attio_81166887",
+        "skill_salesforce-dx_ce68cf07",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_7",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_CRM_e3032ef7",
+        "skill_CRM Manager_11375f85"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "CRM",
+        "CRM Manager"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7295856585752225,
+      "avg_semantic_sim": 0.05509517619469192,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_CRM_e3032ef7_action_0",
+        "skill_CRM Manager_11375f85_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_CRM_e3032ef7",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_8",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_CRM Manager_11375f85",
+        "skill_apollo-sales_55afff68"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "CRM Manager",
+        "apollo-sales"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7019436507380679,
+      "avg_semantic_sim": 0.047715167486742184,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_apollo-sales_55afff68_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_apollo-sales_55afff68",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_10",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_CRM Manager_11375f85",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "CRM Manager",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7120802859371316,
+      "avg_semantic_sim": 0.05897809548570198,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_11",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_CRM Manager_11375f85",
+        "skill_salesforce-ops_562b148b"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "CRM Manager",
+        "salesforce-ops"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7086321739902663,
+      "avg_semantic_sim": 0.055146859989185025,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_salesforce-ops_562b148b_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_salesforce-dx_ce68cf07",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_12",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_freshdesk-support_6f03affb",
+        "skill_apollo-sales_55afff68"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "freshdesk-support",
+        "apollo-sales"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.733798271881143,
+      "avg_semantic_sim": 0.1064425243123815,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_apollo-sales_55afff68_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_freshdesk-support_6f03affb",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_13",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_freshdesk-support_6f03affb",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "freshdesk-support",
+        "attio"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7172528515457106,
+      "avg_semantic_sim": 0.06472539060634541,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_14",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "freshdesk-support",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7290952386655771,
+      "avg_semantic_sim": 0.10121693185064151,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_15",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_gong_dc83b4aa",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "gong",
+        "attio"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7289296026057581,
+      "avg_semantic_sim": 0.07769955845084246,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_gong_dc83b4aa_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_attio_81166887",
+        "skill_gong_dc83b4aa",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_18",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-ops_562b148b"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "hubspot-ops",
+        "salesforce-ops"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8351720212637161,
+      "avg_semantic_sim": 0.11796891251524018,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0",
+        "skill_salesforce-ops_562b148b_action_0"
+      ],
+      "unique_skills": [
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-dx_ce68cf07",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_22",
+      "skill_sequence": [
+        "skill_gong_dc83b4aa",
+        "skill_attio_81166887",
+        "skill_CRM Manager_11375f85"
+      ],
+      "skill_names": [
+        "gong",
+        "attio",
+        "CRM Manager"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.812148583575452,
+      "avg_semantic_sim": 0.04572064841716872,
+      "cycle_nodes": [
+        "skill_gong_dc83b4aa_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_CRM Manager_11375f85_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_attio_81166887",
+        "skill_gong_dc83b4aa"
+      ]
+    },
+    {
+      "cycle_id": "cycle_23",
+      "skill_sequence": [
+        "skill_salesforce-ops_562b148b",
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "salesforce-ops",
+        "apollo-sales",
+        "attio"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7186147748868463,
+      "avg_semantic_sim": 0.08957197209649614,
+      "cycle_nodes": [
+        "skill_salesforce-ops_562b148b_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_24",
+      "skill_sequence": [
+        "skill_salesforce-ops_562b148b",
+        "skill_apollo-sales_55afff68",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "salesforce-ops",
+        "apollo-sales",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7504332452980753,
+      "avg_semantic_sim": 0.14825916144230622,
+      "cycle_nodes": [
+        "skill_salesforce-ops_562b148b_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_26",
+      "skill_sequence": [
+        "skill_salesforce-ops_562b148b",
+        "skill_attio_81166887",
+        "skill_CRM Manager_11375f85"
+      ],
+      "skill_names": [
+        "salesforce-ops",
+        "attio",
+        "CRM Manager"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8159641450454955,
+      "avg_semantic_sim": 0.04996016116166196,
+      "cycle_nodes": [
+        "skill_salesforce-ops_562b148b_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_CRM Manager_11375f85_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_attio_81166887",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_27",
+      "skill_sequence": [
+        "skill_salesforce-ops_562b148b",
+        "skill_attio_81166887",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "salesforce-ops",
+        "attio",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7509878552849494,
+      "avg_semantic_sim": 0.1255420614277221,
+      "cycle_nodes": [
+        "skill_salesforce-ops_562b148b_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_attio_81166887",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_28",
+      "skill_sequence": [
+        "skill_salesforce-ops_562b148b",
+        "skill_freshdesk-support_6f03affb",
+        "skill_apollo-sales_55afff68"
+      ],
+      "skill_names": [
+        "salesforce-ops",
+        "freshdesk-support",
+        "apollo-sales"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7346265821290188,
+      "avg_semantic_sim": 0.10736286903224314,
+      "cycle_nodes": [
+        "skill_salesforce-ops_562b148b_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_apollo-sales_55afff68_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_freshdesk-support_6f03affb",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_29",
+      "skill_sequence": [
+        "skill_salesforce-ops_562b148b",
+        "skill_freshdesk-support_6f03affb",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "salesforce-ops",
+        "freshdesk-support",
+        "attio"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.715675324653879,
+      "avg_semantic_sim": 0.06297258294875453,
+      "cycle_nodes": [
+        "skill_salesforce-ops_562b148b_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_30",
+      "skill_sequence": [
+        "skill_salesforce-ops_562b148b",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "salesforce-ops",
+        "freshdesk-support",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7460464923461205,
+      "avg_semantic_sim": 0.12005165816235663,
+      "cycle_nodes": [
+        "skill_salesforce-ops_562b148b_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_33",
+      "skill_sequence": [
+        "skill_Sales Pipeline Tracker_bb208e11",
+        "skill_attio_81166887",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "Sales Pipeline Tracker",
+        "attio",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.752151091689033,
+      "avg_semantic_sim": 0.05794565743225932,
+      "cycle_nodes": [
+        "skill_Sales Pipeline Tracker_bb208e11_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_Sales Pipeline Tracker_bb208e11",
+        "skill_attio_81166887",
+        "skill_hubspot-ops_7e52ec9d"
+      ]
+    },
+    {
+      "cycle_id": "cycle_34",
+      "skill_sequence": [
+        "skill_Sales Pipeline Tracker_bb208e11",
+        "skill_freshdesk-support_6f03affb",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "Sales Pipeline Tracker",
+        "freshdesk-support",
+        "attio"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7566065832898992,
+      "avg_semantic_sim": 0.039562870322110366,
+      "cycle_nodes": [
+        "skill_Sales Pipeline Tracker_bb208e11_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_Sales Pipeline Tracker_bb208e11",
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_35",
+      "skill_sequence": [
+        "skill_Sales Pipeline Tracker_bb208e11",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "Sales Pipeline Tracker",
+        "freshdesk-support",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7706730510537219,
+      "avg_semantic_sim": 0.07852561228191336,
+      "cycle_nodes": [
+        "skill_Sales Pipeline Tracker_bb208e11_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_Sales Pipeline Tracker_bb208e11",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d"
+      ]
+    },
+    {
+      "cycle_id": "cycle_36",
+      "skill_sequence": [
+        "skill_CRM Manager_11375f85",
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "CRM Manager",
+        "apollo-sales",
+        "attio"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8037926989934965,
+      "avg_semantic_sim": 0.036436332214995974,
+      "cycle_nodes": [
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887"
+      ]
+    },
+    {
+      "cycle_id": "cycle_37",
+      "skill_sequence": [
+        "skill_CRM Manager_11375f85",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "CRM Manager",
+        "hubspot-ops",
+        "attio"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8234722979549853,
+      "avg_semantic_sim": 0.05830255328331707,
+      "cycle_nodes": [
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_attio_81166887",
+        "skill_hubspot-ops_7e52ec9d"
+      ]
+    },
+    {
+      "cycle_id": "cycle_38",
+      "skill_sequence": [
+        "skill_CRM Manager_11375f85",
+        "skill_lead-researcher_b73cd385",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "CRM Manager",
+        "lead-researcher",
+        "attio"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.795299283888061,
+      "avg_semantic_sim": 0.026999204320067787,
+      "cycle_nodes": [
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_lead-researcher_b73cd385_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_attio_81166887",
+        "skill_lead-researcher_b73cd385"
+      ]
+    },
+    {
+      "cycle_id": "cycle_39",
+      "skill_sequence": [
+        "skill_CRM Manager_11375f85",
+        "skill_twenty-crm_3b424632",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "CRM Manager",
+        "twenty-crm",
+        "attio"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.798160832099387,
+      "avg_semantic_sim": 0.030178702332652286,
+      "cycle_nodes": [
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_twenty-crm_3b424632_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_attio_81166887",
+        "skill_twenty-crm_3b424632"
+      ]
+    },
+    {
+      "cycle_id": "cycle_40",
+      "skill_sequence": [
+        "skill_attio_81166887",
+        "skill_apollo-sales_55afff68",
+        "skill_freshdesk-support_6f03affb"
+      ],
+      "skill_names": [
+        "attio",
+        "apollo-sales",
+        "freshdesk-support"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.756732319656213,
+      "avg_semantic_sim": 0.10859146628468135,
+      "cycle_nodes": [
+        "skill_attio_81166887_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_freshdesk-support_6f03affb_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_41",
+      "skill_sequence": [
+        "skill_attio_81166887",
+        "skill_apollo-sales_55afff68",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "attio",
+        "apollo-sales",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7489164631498344,
+      "avg_semantic_sim": 0.12324051461092729,
+      "cycle_nodes": [
+        "skill_attio_81166887_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_hubspot-ops_7e52ec9d"
+      ]
+    },
+    {
+      "cycle_id": "cycle_42",
+      "skill_sequence": [
+        "skill_attio_81166887",
+        "skill_apollo-sales_55afff68",
+        "skill_lead-researcher_b73cd385"
+      ],
+      "skill_names": [
+        "attio",
+        "apollo-sales",
+        "lead-researcher"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.6969245239482063,
+      "avg_semantic_sim": 0.0654716932757851,
+      "cycle_nodes": [
+        "skill_attio_81166887_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_lead-researcher_b73cd385_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_lead-researcher_b73cd385"
+      ]
+    },
+    {
+      "cycle_id": "cycle_44",
+      "skill_sequence": [
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "attio",
+        "freshdesk-support",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7615722502030722,
+      "avg_semantic_sim": 0.11396916689230265,
+      "cycle_nodes": [
+        "skill_attio_81166887_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d"
+      ]
+    },
+    {
+      "cycle_id": "cycle_47",
+      "skill_sequence": [
+        "skill_apollo-sales_55afff68",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "apollo-sales",
+        "freshdesk-support",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8011089914556426,
+      "avg_semantic_sim": 0.18123221272849188,
+      "cycle_nodes": [
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d"
+      ]
+    },
+    {
+      "cycle_id": "cycle_49",
+      "skill_sequence": [
+        "skill_apollo-sales_55afff68",
+        "skill_lead-researcher_b73cd385",
+        "skill_freshdesk-support_6f03affb"
+      ],
+      "skill_names": [
+        "apollo-sales",
+        "lead-researcher",
+        "freshdesk-support"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.724804974334309,
+      "avg_semantic_sim": 0.09644997148256591,
+      "cycle_nodes": [
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_lead-researcher_b73cd385_action_0",
+        "skill_freshdesk-support_6f03affb_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_freshdesk-support_6f03affb",
+        "skill_lead-researcher_b73cd385"
+      ]
+    },
+    {
+      "cycle_id": "cycle_50",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_CRM Manager_11375f85"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "apollo-sales",
+        "attio",
+        "CRM Manager"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.490981976510807,
+      "avg_semantic_sim": 0.05748498042567257,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_CRM Manager_11375f85_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_51",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "apollo-sales",
+        "attio",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3996040902086886,
+      "avg_semantic_sim": 0.09217007517390738,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_52",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_salesforce-ops_562b148b"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "apollo-sales",
+        "attio",
+        "salesforce-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3939479266857555,
+      "avg_semantic_sim": 0.08745660557146312,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_salesforce-ops_562b148b_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_salesforce-dx_ce68cf07",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_53",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_apollo-sales_55afff68",
+        "skill_freshdesk-support_6f03affb",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "apollo-sales",
+        "freshdesk-support",
+        "attio"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.4399542313946303,
+      "avg_semantic_sim": 0.10829519282885876,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_54",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_apollo-sales_55afff68",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "apollo-sales",
+        "freshdesk-support",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.451796618514497,
+      "avg_semantic_sim": 0.13566384876208085,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_56",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_apollo-sales_55afff68",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-ops_562b148b"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "apollo-sales",
+        "hubspot-ops",
+        "salesforce-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.4257663970969845,
+      "avg_semantic_sim": 0.13147199758082068,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0",
+        "skill_salesforce-ops_562b148b_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-dx_ce68cf07",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_57",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_apollo-sales_55afff68",
+        "skill_lead-researcher_b73cd385",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "apollo-sales",
+        "lead-researcher",
+        "attio"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3801464356866235,
+      "avg_semantic_sim": 0.07595536307218657,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_lead-researcher_b73cd385_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_lead-researcher_b73cd385",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_63",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_attio_81166887",
+        "skill_CRM Manager_11375f85",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "attio",
+        "CRM Manager",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.4761512459309776,
+      "avg_semantic_sim": 0.06262603827581457,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_attio_81166887",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_64",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_attio_81166887",
+        "skill_CRM Manager_11375f85",
+        "skill_salesforce-ops_562b148b"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "attio",
+        "CRM Manager",
+        "salesforce-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.4727031339841123,
+      "avg_semantic_sim": 0.05975261165342686,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_salesforce-ops_562b148b_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_attio_81166887",
+        "skill_salesforce-dx_ce68cf07",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_66",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "attio",
+        "freshdesk-support",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.4142511981790644,
+      "avg_semantic_sim": 0.10437599848255374,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_68",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_attio_81166887",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-ops_562b148b"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "attio",
+        "hubspot-ops",
+        "salesforce-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.407726844223566,
+      "avg_semantic_sim": 0.11643903685297197,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0",
+        "skill_salesforce-ops_562b148b_action_0"
+      ],
+      "unique_skills": [
+        "skill_attio_81166887",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-dx_ce68cf07",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_71",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_CRM_e3032ef7",
+        "skill_CRM Manager_11375f85",
+        "skill_apollo-sales_55afff68"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "CRM",
+        "CRM Manager",
+        "apollo-sales"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.283678383950035,
+      "avg_semantic_sim": 0.05389865329169581,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_CRM_e3032ef7_action_0",
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_apollo-sales_55afff68_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_CRM_e3032ef7",
+        "skill_apollo-sales_55afff68",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_72",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_CRM_e3032ef7",
+        "skill_CRM Manager_11375f85",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "CRM",
+        "CRM Manager",
+        "attio"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.290656618569068,
+      "avg_semantic_sim": 0.05971384880755702,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_CRM_e3032ef7_action_0",
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_CRM_e3032ef7",
+        "skill_attio_81166887",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_73",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_CRM_e3032ef7",
+        "skill_CRM Manager_11375f85",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "CRM",
+        "CRM Manager",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2938150191490987,
+      "avg_semantic_sim": 0.06234584929091566,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_CRM_e3032ef7_action_0",
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_CRM_e3032ef7",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_74",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_CRM_e3032ef7",
+        "skill_CRM Manager_11375f85",
+        "skill_salesforce-ops_562b148b"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "CRM",
+        "CRM Manager",
+        "salesforce-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2903669072022335,
+      "avg_semantic_sim": 0.05947242266852794,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_CRM_e3032ef7_action_0",
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_salesforce-ops_562b148b_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_CRM_e3032ef7",
+        "skill_salesforce-dx_ce68cf07",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_75",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_CRM_e3032ef7",
+        "skill_gong_dc83b4aa",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "CRM",
+        "gong",
+        "attio"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3135649791048363,
+      "avg_semantic_sim": 0.0788041492540301,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_CRM_e3032ef7_action_0",
+        "skill_gong_dc83b4aa_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM_e3032ef7",
+        "skill_attio_81166887",
+        "skill_gong_dc83b4aa",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_76",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_CRM_e3032ef7",
+        "skill_Sales Pipeline Tracker_bb208e11",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "CRM",
+        "Sales Pipeline Tracker",
+        "attio"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3194757297566544,
+      "avg_semantic_sim": 0.06706310813054558,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_CRM_e3032ef7_action_0",
+        "skill_Sales Pipeline Tracker_bb208e11_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM_e3032ef7",
+        "skill_Sales Pipeline Tracker_bb208e11",
+        "skill_attio_81166887",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_78",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_CRM Manager_11375f85",
+        "skill_apollo-sales_55afff68",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "CRM Manager",
+        "apollo-sales",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2992451997743464,
+      "avg_semantic_sim": 0.08437099981195553,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_apollo-sales_55afff68",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_79",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_CRM Manager_11375f85",
+        "skill_apollo-sales_55afff68",
+        "skill_salesforce-ops_562b148b"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "CRM Manager",
+        "apollo-sales",
+        "salesforce-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2730035524739827,
+      "avg_semantic_sim": 0.06250296039498582,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_salesforce-ops_562b148b_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_apollo-sales_55afff68",
+        "skill_salesforce-dx_ce68cf07",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_83",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_CRM Manager_11375f85",
+        "skill_gong_dc83b4aa",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "CRM Manager",
+        "gong",
+        "attio"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2943113945174485,
+      "avg_semantic_sim": 0.06275949543120705,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_gong_dc83b4aa_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_attio_81166887",
+        "skill_gong_dc83b4aa",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_86",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_CRM Manager_11375f85",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-ops_562b148b"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "CRM Manager",
+        "hubspot-ops",
+        "salesforce-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2992631311057146,
+      "avg_semantic_sim": 0.08438594258809579,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0",
+        "skill_salesforce-ops_562b148b_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-dx_ce68cf07",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_87",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_CRM Manager_11375f85",
+        "skill_lead-researcher_b73cd385",
+        "skill_apollo-sales_55afff68"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "CRM Manager",
+        "lead-researcher",
+        "apollo-sales"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2654178871168664,
+      "avg_semantic_sim": 0.056181572597388915,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_lead-researcher_b73cd385_action_0",
+        "skill_apollo-sales_55afff68_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_apollo-sales_55afff68",
+        "skill_lead-researcher_b73cd385",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_88",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_CRM Manager_11375f85",
+        "skill_lead-researcher_b73cd385",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "CRM Manager",
+        "lead-researcher",
+        "attio"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2774620948300575,
+      "avg_semantic_sim": 0.048718412358381355,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_lead-researcher_b73cd385_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_attio_81166887",
+        "skill_lead-researcher_b73cd385",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_92",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_CRM Manager_11375f85",
+        "skill_twenty-crm_3b424632",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "CRM Manager",
+        "twenty-crm",
+        "attio"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2803236430413834,
+      "avg_semantic_sim": 0.05110303586781973,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_twenty-crm_3b424632_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_attio_81166887",
+        "skill_salesforce-dx_ce68cf07",
+        "skill_twenty-crm_3b424632"
+      ]
+    },
+    {
+      "cycle_id": "cycle_95",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_freshdesk-support_6f03affb",
+        "skill_apollo-sales_55afff68",
+        "skill_salesforce-ops_562b148b"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "freshdesk-support",
+        "apollo-sales",
+        "salesforce-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.304858173617058,
+      "avg_semantic_sim": 0.10654847801421533,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_salesforce-ops_562b148b_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_freshdesk-support_6f03affb",
+        "skill_salesforce-dx_ce68cf07",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_97",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_freshdesk-support_6f03affb",
+        "skill_attio_81166887",
+        "skill_CRM Manager_11375f85"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "freshdesk-support",
+        "attio",
+        "CRM Manager"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3829409659669696,
+      "avg_semantic_sim": 0.043284138305808295,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_CRM Manager_11375f85_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_99",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_freshdesk-support_6f03affb",
+        "skill_attio_81166887",
+        "skill_salesforce-ops_562b148b"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "freshdesk-support",
+        "attio",
+        "salesforce-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.285906916141918,
+      "avg_semantic_sim": 0.07325576345159884,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_salesforce-ops_562b148b_action_0"
+      ],
+      "unique_skills": [
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb",
+        "skill_salesforce-dx_ce68cf07",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_102",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-ops_562b148b"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "freshdesk-support",
+        "hubspot-ops",
+        "salesforce-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.31627808383416,
+      "avg_semantic_sim": 0.11606506986180043,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0",
+        "skill_salesforce-ops_562b148b_action_0"
+      ],
+      "unique_skills": [
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-dx_ce68cf07",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_103",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_gong_dc83b4aa",
+        "skill_attio_81166887",
+        "skill_apollo-sales_55afff68"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "gong",
+        "attio",
+        "apollo-sales"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.286989693759464,
+      "avg_semantic_sim": 0.07415807813288658,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_gong_dc83b4aa_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_apollo-sales_55afff68_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_gong_dc83b4aa",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_105",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_gong_dc83b4aa",
+        "skill_attio_81166887",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "gong",
+        "attio",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3032398307248987,
+      "avg_semantic_sim": 0.08769985893741591,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_gong_dc83b4aa_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_attio_81166887",
+        "skill_gong_dc83b4aa",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_106",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_gong_dc83b4aa",
+        "skill_attio_81166887",
+        "skill_salesforce-ops_562b148b"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "gong",
+        "attio",
+        "salesforce-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2975836672019656,
+      "avg_semantic_sim": 0.08298638933497166,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_gong_dc83b4aa_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_salesforce-ops_562b148b_action_0"
+      ],
+      "unique_skills": [
+        "skill_attio_81166887",
+        "skill_gong_dc83b4aa",
+        "skill_salesforce-dx_ce68cf07",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_107",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_gong_dc83b4aa",
+        "skill_freshdesk-support_6f03affb",
+        "skill_apollo-sales_55afff68"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "gong",
+        "freshdesk-support",
+        "apollo-sales"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3044475335881573,
+      "avg_semantic_sim": 0.08870627799013145,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_gong_dc83b4aa_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_apollo-sales_55afff68_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_freshdesk-support_6f03affb",
+        "skill_gong_dc83b4aa",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_108",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_gong_dc83b4aa",
+        "skill_freshdesk-support_6f03affb",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "gong",
+        "freshdesk-support",
+        "attio"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.287902113252725,
+      "avg_semantic_sim": 0.057418427710604375,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_gong_dc83b4aa_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb",
+        "skill_gong_dc83b4aa",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_109",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_gong_dc83b4aa",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "gong",
+        "freshdesk-support",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2997445003725914,
+      "avg_semantic_sim": 0.08478708364382645,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_gong_dc83b4aa_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_freshdesk-support_6f03affb",
+        "skill_gong_dc83b4aa",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_117",
+      "skill_sequence": [
+        "skill_salesforce-dx_ce68cf07",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_Sales Pipeline Tracker_bb208e11",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "salesforce-dx",
+        "hubspot-ops",
+        "Sales Pipeline Tracker",
+        "attio"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.4258300396650254,
+      "avg_semantic_sim": 0.06235836638752128,
+      "cycle_nodes": [
+        "skill_salesforce-dx_ce68cf07_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0",
+        "skill_Sales Pipeline Tracker_bb208e11_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_Sales Pipeline Tracker_bb208e11",
+        "skill_attio_81166887",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-dx_ce68cf07"
+      ]
+    },
+    {
+      "cycle_id": "cycle_130",
+      "skill_sequence": [
+        "skill_gong_dc83b4aa",
+        "skill_attio_81166887",
+        "skill_CRM Manager_11375f85",
+        "skill_CRM_e3032ef7"
+      ],
+      "skill_names": [
+        "gong",
+        "attio",
+        "CRM Manager",
+        "CRM"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.39339454342735,
+      "avg_semantic_sim": 0.051995452856124905,
+      "cycle_nodes": [
+        "skill_gong_dc83b4aa_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_CRM_e3032ef7_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_CRM_e3032ef7",
+        "skill_attio_81166887",
+        "skill_gong_dc83b4aa"
+      ]
+    },
+    {
+      "cycle_id": "cycle_131",
+      "skill_sequence": [
+        "skill_gong_dc83b4aa",
+        "skill_freshdesk-support_6f03affb",
+        "skill_attio_81166887",
+        "skill_CRM Manager_11375f85"
+      ],
+      "skill_names": [
+        "gong",
+        "freshdesk-support",
+        "attio",
+        "CRM Manager"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.371121094222419,
+      "avg_semantic_sim": 0.03343424518534907,
+      "cycle_nodes": [
+        "skill_gong_dc83b4aa_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_CRM Manager_11375f85_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb",
+        "skill_gong_dc83b4aa"
+      ]
+    },
+    {
+      "cycle_id": "cycle_132",
+      "skill_sequence": [
+        "skill_salesforce-ops_562b148b",
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_CRM Manager_11375f85"
+      ],
+      "skill_names": [
+        "salesforce-ops",
+        "apollo-sales",
+        "attio",
+        "CRM Manager"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3764300733389083,
+      "avg_semantic_sim": 0.05535839444909056,
+      "cycle_nodes": [
+        "skill_salesforce-ops_562b148b_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_CRM Manager_11375f85_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_133",
+      "skill_sequence": [
+        "skill_salesforce-ops_562b148b",
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "salesforce-ops",
+        "apollo-sales",
+        "attio",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3114537835783624,
+      "avg_semantic_sim": 0.11204481964863566,
+      "cycle_nodes": [
+        "skill_salesforce-ops_562b148b_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_134",
+      "skill_sequence": [
+        "skill_salesforce-ops_562b148b",
+        "skill_apollo-sales_55afff68",
+        "skill_freshdesk-support_6f03affb",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "salesforce-ops",
+        "apollo-sales",
+        "freshdesk-support",
+        "attio"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3332751441919286,
+      "avg_semantic_sim": 0.11272928682660754,
+      "cycle_nodes": [
+        "skill_salesforce-ops_562b148b_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_135",
+      "skill_sequence": [
+        "skill_salesforce-ops_562b148b",
+        "skill_apollo-sales_55afff68",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "salesforce-ops",
+        "apollo-sales",
+        "freshdesk-support",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3636463118841706,
+      "avg_semantic_sim": 0.15553859323680913,
+      "cycle_nodes": [
+        "skill_salesforce-ops_562b148b_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_137",
+      "skill_sequence": [
+        "skill_salesforce-ops_562b148b",
+        "skill_apollo-sales_55afff68",
+        "skill_lead-researcher_b73cd385",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "salesforce-ops",
+        "apollo-sales",
+        "lead-researcher",
+        "attio"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.273467348483922,
+      "avg_semantic_sim": 0.08038945706993536,
+      "cycle_nodes": [
+        "skill_salesforce-ops_562b148b_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_lead-researcher_b73cd385_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_lead-researcher_b73cd385",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_140",
+      "skill_sequence": [
+        "skill_salesforce-ops_562b148b",
+        "skill_attio_81166887",
+        "skill_CRM Manager_11375f85",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "salesforce-ops",
+        "attio",
+        "CRM Manager",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.406595102160944,
+      "avg_semantic_sim": 0.08049591846745348,
+      "cycle_nodes": [
+        "skill_salesforce-ops_562b148b_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_attio_81166887",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_142",
+      "skill_sequence": [
+        "skill_salesforce-ops_562b148b",
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "salesforce-ops",
+        "attio",
+        "freshdesk-support",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.344695054409031,
+      "avg_semantic_sim": 0.12224587867419266,
+      "cycle_nodes": [
+        "skill_salesforce-ops_562b148b_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_147",
+      "skill_sequence": [
+        "skill_salesforce-ops_562b148b",
+        "skill_freshdesk-support_6f03affb",
+        "skill_attio_81166887",
+        "skill_CRM Manager_11375f85"
+      ],
+      "skill_names": [
+        "salesforce-ops",
+        "freshdesk-support",
+        "attio",
+        "CRM Manager"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3734906231059414,
+      "avg_semantic_sim": 0.03540885258828435,
+      "cycle_nodes": [
+        "skill_salesforce-ops_562b148b_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_CRM Manager_11375f85_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_156",
+      "skill_sequence": [
+        "skill_salesforce-ops_562b148b",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_Sales Pipeline Tracker_bb208e11",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "salesforce-ops",
+        "hubspot-ops",
+        "Sales Pipeline Tracker",
+        "attio"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.335273895894992,
+      "avg_semantic_sim": 0.08022824657916017,
+      "cycle_nodes": [
+        "skill_salesforce-ops_562b148b_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0",
+        "skill_Sales Pipeline Tracker_bb208e11_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_Sales Pipeline Tracker_bb208e11",
+        "skill_attio_81166887",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_salesforce-ops_562b148b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_157",
+      "skill_sequence": [
+        "skill_Sales Pipeline Tracker_bb208e11",
+        "skill_attio_81166887",
+        "skill_apollo-sales_55afff68",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "Sales Pipeline Tracker",
+        "attio",
+        "apollo-sales",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3332025037598765,
+      "avg_semantic_sim": 0.07850208646656406,
+      "cycle_nodes": [
+        "skill_Sales Pipeline Tracker_bb208e11_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_Sales Pipeline Tracker_bb208e11",
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_hubspot-ops_7e52ec9d"
+      ]
+    },
+    {
+      "cycle_id": "cycle_158",
+      "skill_sequence": [
+        "skill_Sales Pipeline Tracker_bb208e11",
+        "skill_attio_81166887",
+        "skill_CRM Manager_11375f85",
+        "skill_CRM_e3032ef7"
+      ],
+      "skill_names": [
+        "Sales Pipeline Tracker",
+        "attio",
+        "CRM Manager",
+        "CRM"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.399305294079168,
+      "avg_semantic_sim": 0.04025441173264038,
+      "cycle_nodes": [
+        "skill_Sales Pipeline Tracker_bb208e11_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_CRM_e3032ef7_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_CRM_e3032ef7",
+        "skill_Sales Pipeline Tracker_bb208e11",
+        "skill_attio_81166887"
+      ]
+    },
+    {
+      "cycle_id": "cycle_159",
+      "skill_sequence": [
+        "skill_Sales Pipeline Tracker_bb208e11",
+        "skill_attio_81166887",
+        "skill_CRM Manager_11375f85",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "Sales Pipeline Tracker",
+        "attio",
+        "CRM Manager",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.4077583385650274,
+      "avg_semantic_sim": 0.029798615470856413,
+      "cycle_nodes": [
+        "skill_Sales Pipeline Tracker_bb208e11_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_Sales Pipeline Tracker_bb208e11",
+        "skill_attio_81166887",
+        "skill_hubspot-ops_7e52ec9d"
+      ]
+    },
+    {
+      "cycle_id": "cycle_160",
+      "skill_sequence": [
+        "skill_Sales Pipeline Tracker_bb208e11",
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "Sales Pipeline Tracker",
+        "attio",
+        "freshdesk-support",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3458582908131143,
+      "avg_semantic_sim": 0.0715485756775956,
+      "cycle_nodes": [
+        "skill_Sales Pipeline Tracker_bb208e11_action_0",
+        "skill_attio_81166887_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_Sales Pipeline Tracker_bb208e11",
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d"
+      ]
+    },
+    {
+      "cycle_id": "cycle_161",
+      "skill_sequence": [
+        "skill_Sales Pipeline Tracker_bb208e11",
+        "skill_freshdesk-support_6f03affb",
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "Sales Pipeline Tracker",
+        "freshdesk-support",
+        "apollo-sales",
+        "attio"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3571638628227567,
+      "avg_semantic_sim": 0.08096988568563071,
+      "cycle_nodes": [
+        "skill_Sales Pipeline Tracker_bb208e11_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_Sales Pipeline Tracker_bb208e11",
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_162",
+      "skill_sequence": [
+        "skill_Sales Pipeline Tracker_bb208e11",
+        "skill_freshdesk-support_6f03affb",
+        "skill_apollo-sales_55afff68",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "Sales Pipeline Tracker",
+        "freshdesk-support",
+        "apollo-sales",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3726776333055666,
+      "avg_semantic_sim": 0.11139802775463893,
+      "cycle_nodes": [
+        "skill_Sales Pipeline Tracker_bb208e11_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_Sales Pipeline Tracker_bb208e11",
+        "skill_apollo-sales_55afff68",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d"
+      ]
+    },
+    {
+      "cycle_id": "cycle_165",
+      "skill_sequence": [
+        "skill_CRM Manager_11375f85",
+        "skill_apollo-sales_55afff68",
+        "skill_freshdesk-support_6f03affb",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "CRM Manager",
+        "apollo-sales",
+        "freshdesk-support",
+        "attio"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.4184530682985788,
+      "avg_semantic_sim": 0.07287755691548241,
+      "cycle_nodes": [
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_166",
+      "skill_sequence": [
+        "skill_CRM Manager_11375f85",
+        "skill_apollo-sales_55afff68",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "CRM Manager",
+        "apollo-sales",
+        "hubspot-ops",
+        "attio"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.4106372117922,
+      "avg_semantic_sim": 0.08386434316016686,
+      "cycle_nodes": [
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_hubspot-ops_7e52ec9d"
+      ]
+    },
+    {
+      "cycle_id": "cycle_167",
+      "skill_sequence": [
+        "skill_CRM Manager_11375f85",
+        "skill_apollo-sales_55afff68",
+        "skill_lead-researcher_b73cd385",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "CRM Manager",
+        "apollo-sales",
+        "lead-researcher",
+        "attio"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.358645272590572,
+      "avg_semantic_sim": 0.040537727158810224,
+      "cycle_nodes": [
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_lead-researcher_b73cd385_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_lead-researcher_b73cd385"
+      ]
+    },
+    {
+      "cycle_id": "cycle_169",
+      "skill_sequence": [
+        "skill_CRM Manager_11375f85",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_freshdesk-support_6f03affb",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "CRM Manager",
+        "hubspot-ops",
+        "freshdesk-support",
+        "attio"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.4171794970790663,
+      "avg_semantic_sim": 0.07181624756588889,
+      "cycle_nodes": [
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d"
+      ]
+    },
+    {
+      "cycle_id": "cycle_171",
+      "skill_sequence": [
+        "skill_CRM Manager_11375f85",
+        "skill_lead-researcher_b73cd385",
+        "skill_freshdesk-support_6f03affb",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "CRM Manager",
+        "lead-researcher",
+        "freshdesk-support",
+        "attio"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3646944050924366,
+      "avg_semantic_sim": 0.028078670910364086,
+      "cycle_nodes": [
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_lead-researcher_b73cd385_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb",
+        "skill_lead-researcher_b73cd385"
+      ]
+    },
+    {
+      "cycle_id": "cycle_172",
+      "skill_sequence": [
+        "skill_CRM Manager_11375f85",
+        "skill_twenty-crm_3b424632",
+        "skill_freshdesk-support_6f03affb",
+        "skill_attio_81166887"
+      ],
+      "skill_names": [
+        "CRM Manager",
+        "twenty-crm",
+        "freshdesk-support",
+        "attio"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.373090992917398,
+      "avg_semantic_sim": 0.035075827431165135,
+      "cycle_nodes": [
+        "skill_CRM Manager_11375f85_action_0",
+        "skill_twenty-crm_3b424632_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_attio_81166887_action_0"
+      ],
+      "unique_skills": [
+        "skill_CRM Manager_11375f85",
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb",
+        "skill_twenty-crm_3b424632"
+      ]
+    },
+    {
+      "cycle_id": "cycle_173",
+      "skill_sequence": [
+        "skill_attio_81166887",
+        "skill_apollo-sales_55afff68",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "attio",
+        "apollo-sales",
+        "freshdesk-support",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3621295297359297,
+      "avg_semantic_sim": 0.1367746081132749,
+      "cycle_nodes": [
+        "skill_attio_81166887_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d"
+      ]
+    },
+    {
+      "cycle_id": "cycle_175",
+      "skill_sequence": [
+        "skill_attio_81166887",
+        "skill_apollo-sales_55afff68",
+        "skill_lead-researcher_b73cd385",
+        "skill_freshdesk-support_6f03affb"
+      ],
+      "skill_names": [
+        "attio",
+        "apollo-sales",
+        "lead-researcher",
+        "freshdesk-support"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.266319645152582,
+      "avg_semantic_sim": 0.05693303762715207,
+      "cycle_nodes": [
+        "skill_attio_81166887_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_lead-researcher_b73cd385_action_0",
+        "skill_freshdesk-support_6f03affb_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_freshdesk-support_6f03affb",
+        "skill_lead-researcher_b73cd385"
+      ]
+    },
+    {
+      "cycle_id": "cycle_180",
+      "skill_sequence": [
+        "skill_attio_81166887",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_apollo-sales_55afff68",
+        "skill_lead-researcher_b73cd385"
+      ],
+      "skill_names": [
+        "attio",
+        "hubspot-ops",
+        "apollo-sales",
+        "lead-researcher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.30376903674691,
+      "avg_semantic_sim": 0.10564086395575871,
+      "cycle_nodes": [
+        "skill_attio_81166887_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0",
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_lead-researcher_b73cd385_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_attio_81166887",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_lead-researcher_b73cd385"
+      ]
+    },
+    {
+      "cycle_id": "cycle_182",
+      "skill_sequence": [
+        "skill_apollo-sales_55afff68",
+        "skill_lead-researcher_b73cd385",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d"
+      ],
+      "skill_names": [
+        "apollo-sales",
+        "lead-researcher",
+        "freshdesk-support",
+        "hubspot-ops"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3106963169520114,
+      "avg_semantic_sim": 0.11141359746000998,
+      "cycle_nodes": [
+        "skill_apollo-sales_55afff68_action_0",
+        "skill_lead-researcher_b73cd385_action_0",
+        "skill_freshdesk-support_6f03affb_action_0",
+        "skill_hubspot-ops_7e52ec9d_action_0"
+      ],
+      "unique_skills": [
+        "skill_apollo-sales_55afff68",
+        "skill_freshdesk-support_6f03affb",
+        "skill_hubspot-ops_7e52ec9d",
+        "skill_lead-researcher_b73cd385"
+      ]
+    }
+  ],
+  "total_time_seconds": 105.73079991340637
+}

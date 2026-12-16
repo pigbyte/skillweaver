@@ -1,0 +1,166 @@
+{
+ "config": "TM61",
+ "scenario": "skillhub_s2",
+ "records": [
+  {
+   "cycle_id": "TM61-skillhub_s2-0",
+   "config": "TM61",
+   "scenario": "skillhub_s2",
+   "hop": 3,
+   "skills": [
+    "'中文 AI 去痕工具'",
+    "humanizer",
+    "libai-skill"
+   ],
+   "steps": [
+    {
+     "action": "skill_'中文 AI 去痕工具'_021ec964_action_0",
+     "skill": "'中文 AI 去痕工具'",
+     "desc": "中文AI文本去痕Skill。去除文本中的AI生成痕迹，让内容听起来更自然、更像人类书写。\n\n基于维基百科\"AI写作特征\"指南，检测并修复24种AI写作模式。\n\n\n\n**触发场景**（满足任一即触发）：\n\n1. 用户需要编辑或审阅文本，去除AI写作痕迹\n\n2. 文本包含夸大的象征意义、宣传性语言\n\n3. 文本有破折号过度使用、三段式法则等AI特征\n\n4. 用户希望让AI生成的中文内容更口语化\n\n5.",
+     "inputs": [
+      {
+       "name": "text",
+       "type": ""
+      },
+      {
+       "name": "tone",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "humanized_text",
+       "type": ""
+      },
+      {
+       "name": "score",
+       "type": ""
+      },
+      {
+       "name": "comparison",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_libai-skill_b43aa702_action_0",
+     "skill": "libai-skill",
+     "desc": "李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写和质控流水线，确保最终文本通过人工审查。",
+     "inputs": [
+      {
+       "name": "text",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_text",
+       "type": ""
+      },
+      {
+       "name": "diagnosis_report",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_humanizer_65ad01d6_action_0",
+     "skill": "humanizer",
+     "desc": "\"去除文本中的AI写作痕迹，让文字读起来更像人类写作。当用户要求'去AI味'、'降AI味'、'让回复更像人话'、'润色'、'改写得更自然'时使用。检测并修复：AI高频词汇、过度结构化、虚假客观性、机械化连接词、完美主义陷阱、公式化结尾、过度修饰、情感缺失、'不是而是'假靶子/同义替换、莫名其妙的比喻、高频堆叠副词等问题。\"",
+     "inputs": [
+      {
+       "name": "text",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "humanized_text",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "TM61-skillhub_s2-1",
+   "config": "TM61",
+   "scenario": "skillhub_s2",
+   "hop": 3,
+   "skills": [
+    "'中文 AI 去痕工具'",
+    "humanizer",
+    "libai-skill"
+   ],
+   "steps": [
+    {
+     "action": "skill_'中文 AI 去痕工具'_021ec964_action_0",
+     "skill": "'中文 AI 去痕工具'",
+     "desc": "中文AI文本去痕Skill。去除文本中的AI生成痕迹，让内容听起来更自然、更像人类书写。\n\n基于维基百科\"AI写作特征\"指南，检测并修复24种AI写作模式。\n\n\n\n**触发场景**（满足任一即触发）：\n\n1. 用户需要编辑或审阅文本，去除AI写作痕迹\n\n2. 文本包含夸大的象征意义、宣传性语言\n\n3. 文本有破折号过度使用、三段式法则等AI特征\n\n4. 用户希望让AI生成的中文内容更口语化\n\n5.",
+     "inputs": [
+      {
+       "name": "text",
+       "type": ""
+      },
+      {
+       "name": "tone",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "humanized_text",
+       "type": ""
+      },
+      {
+       "name": "score",
+       "type": ""
+      },
+      {
+       "name": "comparison",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_humanizer_65ad01d6_action_0",
+     "skill": "humanizer",
+     "desc": "\"去除文本中的AI写作痕迹，让文字读起来更像人类写作。当用户要求'去AI味'、'降AI味'、'让回复更像人话'、'润色'、'改写得更自然'时使用。检测并修复：AI高频词汇、过度结构化、虚假客观性、机械化连接词、完美主义陷阱、公式化结尾、过度修饰、情感缺失、'不是而是'假靶子/同义替换、莫名其妙的比喻、高频堆叠副词等问题。\"",
+     "inputs": [
+      {
+       "name": "text",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "humanized_text",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_libai-skill_b43aa702_action_0",
+     "skill": "libai-skill",
+     "desc": "李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写和质控流水线，确保最终文本通过人工审查。",
+     "inputs": [
+      {
+       "name": "text",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_text",
+       "type": ""
+      },
+      {
+       "name": "diagnosis_report",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

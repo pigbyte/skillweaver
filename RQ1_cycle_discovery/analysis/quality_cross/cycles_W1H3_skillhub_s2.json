@@ -1,0 +1,640 @@
+{
+ "cell": {
+  "config": "W1H3",
+  "scenario": "skillhub_s2",
+  "weights": {
+   "w_type": 0.35,
+   "w_input": 0.35,
+   "w_sem": 0.3
+  },
+  "thresholds": {
+   "eta": 0.55,
+   "tau_t": 0.3,
+   "tau_m": 0.5
+  },
+  "edges": 465,
+  "raw_cycles": 644,
+  "kept_cycles": 644,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.3
+ },
+ "records": [
+  {
+   "cycle_id": "W1H3-skillhub_s2-0",
+   "config": "W1H3",
+   "scenario": "skillhub_s2",
+   "hop": 3,
+   "skills": [
+    "AI Video Generation",
+    "official-document-skill",
+    "wechat-write"
+   ],
+   "steps": [
+    {
+     "action": "skill_AI Video Generation_2ba28cba_action_0",
+     "skill": "AI Video Generation",
+     "desc": "Create AI videos with Sora 2, Veo 3, Seedance, Runway, and modern APIs using reliable prompt and rendering workflows.",
+     "inputs": [
+      {
+       "name": "prompt",
+       "type": ""
+      },
+      {
+       "name": "model_alias",
+       "type": ""
+      },
+      {
+       "name": "duration",
+       "type": ""
+      },
+      {
+       "name": "start_frame",
+       "type": ""
+      },
+      {
+       "name": "end_frame",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "video",
+       "type": ""
+      },
+      {
+       "name": "metadata",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_official-document-skill_29ba76dd_action_0",
+     "skill": "official-document-skill",
+     "desc": "Draft, revise, polish, humanize, and quality-check Chinese official documents and government-style practical writing (公文、党政机关公文、事务文书、申论应用文、人民日报风格政务表达), producing deliverable drafts with correct docume",
+     "inputs": [
+      {
+       "name": "document_type",
+       "type": ""
+      },
+      {
+       "name": "content",
+       "type": ""
+      },
+      {
+       "name": "scenario_details",
+       "type": ""
+      },
+      {
+       "name": "facts",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "draft_document",
+       "type": ""
+      },
+      {
+       "name": "format_checks",
+       "type": ""
+      },
+      {
+       "name": "ai_flavor_reduction",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_wechat-write_6b0c5310_action_0",
+     "skill": "wechat-write",
+     "desc": "公众号文案创作工具。基于红狐数据公众号爆款雷达每日收录的热门文章，按关键词检索爆款、分析流量规律、生成可发布的完整文章。当用户写公众号文章、生成公众号文案、查找爆款文章、分析爆款规律时使用。触发词：公众号文案、公众号爆款、爆款文章、公众号写作、公众号文章生成。",
+     "inputs": [
+      {
+       "name": "keyword",
+       "type": ""
+      },
+      {
+       "name": "max_items",
+       "type": ""
+      },
+      {
+       "name": "start_date",
+       "type": ""
+      },
+      {
+       "name": "user_style_reference",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_article",
+       "type": ""
+      },
+      {
+       "name": "trend_analysis",
+       "type": ""
+      },
+      {
+       "name": "differentiation_advantages",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W1H3-skillhub_s2-1",
+   "config": "W1H3",
+   "scenario": "skillhub_s2",
+   "hop": 3,
+   "skills": [
+    "\"personalized-song-maker\"",
+    "libai-skill",
+    "降AI率 · 去AI味 · 中文专用优化"
+   ],
+   "steps": [
+    {
+     "action": "skill_libai-skill_b43aa702_action_0",
+     "skill": "libai-skill",
+     "desc": "李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写和质控流水线，确保最终文本通过人工审查。",
+     "inputs": [
+      {
+       "name": "text",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_text",
+       "type": ""
+      },
+      {
+       "name": "diagnosis_report",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"personalized-song-maker\"_ac867648_action_0",
+     "skill": "\"personalized-song-maker\"",
+     "desc": "\"把一个人的故事、场合和必须写进歌里的细节，变成原创歌词和一首全新生成的歌曲。这个 AI 定制歌曲制作和专属歌曲生成器工作流会先收集收件人、关系、场合、回忆和必须包含的细节，起草标题、歌词、段落结构、曲风和情绪供你确认，然后生成一首完整的原创歌曲，并在交付后检查故事准确度、名字发音、副歌、歌词呈现和演唱效果。适合定制生日歌、婚礼歌曲、纪念日歌曲、表白求婚歌曲、家庭纪念歌曲以及企业或团队司歌，每次只",
+     "inputs": [
+      {
+       "name": "occasion",
+       "type": ""
+      },
+      {
+       "name": "recipient",
+       "type": ""
+      },
+      {
+       "name": "story_details",
+       "type": ""
+      },
+      {
+       "name": "required_names_or_phrases",
+       "type": ""
+      },
+      {
+       "name": "language",
+       "type": ""
+      },
+      {
+       "name": "emotional_direction",
+       "type": ""
+      },
+      {
+       "name": "privacy_details_to_omit",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "title",
+       "type": ""
+      },
+      {
+       "name": "lyrics",
+       "type": ""
+      },
+      {
+       "name": "production_card",
+       "type": ""
+      },
+      {
+       "name": "audio_material_or_link",
+       "type": ""
+      },
+      {
+       "name": "task_status",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+     "skill": "降AI率 · 去AI味 · 中文专用优化",
+     "desc": "采用五层爆破法和多轮迭代策略有效降AI率、去AI味，同时保留原意、事实准确性和逻辑完整性。给出优化结果同时输出改造日志和五项量化自评分。",
+     "inputs": [
+      {
+       "name": "original_text",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "optimized_text",
+       "type": ""
+      },
+      {
+       "name": "transformation_log",
+       "type": ""
+      },
+      {
+       "name": "quantitative_scores",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W1H3-skillhub_s2-2",
+   "config": "W1H3",
+   "scenario": "skillhub_s2",
+   "hop": 3,
+   "skills": [
+    "\"ai-logo-maker\"",
+    "official-document-skill",
+    "wechat-write"
+   ],
+   "steps": [
+    {
+     "action": "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+     "skill": "\"ai-logo-maker\"",
+     "desc": "\"输入品牌名称、行业方向或参考图,生成专业 AI Logo、品牌标识和应用图标。这款 AI logo 设计工具从你的品牌简报出发——公司名、行业气质、配色偏好——先探索多个设计方向,再用精确品牌色、简洁几何和可缩放构图精修最强概念。制作企业 logo、创业公司标志、字母标、徽章和组合标识,从网站 favicon 到门头招牌都清晰可辨。从文字描述出发,将已有草图和品牌素材转化为精致标识,或在已认可草",
+     "inputs": [
+      {
+       "name": "brand_name",
+       "type": ""
+      },
+      {
+       "name": "industry_clue",
+       "type": ""
+      },
+      {
+       "name": "style_preference",
+       "type": ""
+      },
+      {
+       "name": "color_hex",
+       "type": ""
+      },
+      {
+       "name": "reference_images",
+       "type": ""
+      },
+      {
+       "name": "usage_context",
+       "type": ""
+      },
+      {
+       "name": "count",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "logo_images",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      },
+      {
+       "name": "billing_info",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_wechat-write_6b0c5310_action_0",
+     "skill": "wechat-write",
+     "desc": "公众号文案创作工具。基于红狐数据公众号爆款雷达每日收录的热门文章，按关键词检索爆款、分析流量规律、生成可发布的完整文章。当用户写公众号文章、生成公众号文案、查找爆款文章、分析爆款规律时使用。触发词：公众号文案、公众号爆款、爆款文章、公众号写作、公众号文章生成。",
+     "inputs": [
+      {
+       "name": "keyword",
+       "type": ""
+      },
+      {
+       "name": "max_items",
+       "type": ""
+      },
+      {
+       "name": "start_date",
+       "type": ""
+      },
+      {
+       "name": "user_style_reference",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_article",
+       "type": ""
+      },
+      {
+       "name": "trend_analysis",
+       "type": ""
+      },
+      {
+       "name": "differentiation_advantages",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_official-document-skill_29ba76dd_action_0",
+     "skill": "official-document-skill",
+     "desc": "Draft, revise, polish, humanize, and quality-check Chinese official documents and government-style practical writing (公文、党政机关公文、事务文书、申论应用文、人民日报风格政务表达), producing deliverable drafts with correct docume",
+     "inputs": [
+      {
+       "name": "document_type",
+       "type": ""
+      },
+      {
+       "name": "content",
+       "type": ""
+      },
+      {
+       "name": "scenario_details",
+       "type": ""
+      },
+      {
+       "name": "facts",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "draft_document",
+       "type": ""
+      },
+      {
+       "name": "format_checks",
+       "type": ""
+      },
+      {
+       "name": "ai_flavor_reduction",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W1H3-skillhub_s2-3",
+   "config": "W1H3",
+   "scenario": "skillhub_s2",
+   "hop": 3,
+   "skills": [
+    "\"wechat-cover-maker\"",
+    "humanizer",
+    "微信公众号写作工具"
+   ],
+   "steps": [
+    {
+     "action": "skill_\"wechat-cover-maker\"_b72459b8_action_0",
+     "skill": "\"wechat-cover-maker\"",
+     "desc": "\"输入文章标题、主题、摘要或参考图，生成公众号封面、微信公众号封面图、微信文章封面、文章首图、公众号头图和公众号推文封面，也可作为公众号图片生成器，为文章制作主题一致的公众号图片与配图。面向公众号运营、自媒体和品牌内容，用 AI封面生成与公众号封面设计把文章重点转成清晰视觉钩子，可制作标题入图的公众号爆款封面，也可生成无字背景并预留标题安全区；支持 Logo、人物、商品和品牌参考，继续精修构图、焦",
+     "inputs": [
+      {
+       "name": "title",
+       "type": ""
+      },
+      {
+       "name": "theme",
+       "type": ""
+      },
+      {
+       "name": "summary",
+       "type": ""
+      },
+      {
+       "name": "reference_images",
+       "type": ""
+      },
+      {
+       "name": "draft_image",
+       "type": ""
+      },
+      {
+       "name": "canvas_size",
+       "type": ""
+      },
+      {
+       "name": "title_strategy",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "cover_image",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      },
+      {
+       "name": "billing_details",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_humanizer_65ad01d6_action_0",
+     "skill": "humanizer",
+     "desc": "\"去除文本中的AI写作痕迹，让文字读起来更像人类写作。当用户要求'去AI味'、'降AI味'、'让回复更像人话'、'润色'、'改写得更自然'时使用。检测并修复：AI高频词汇、过度结构化、虚假客观性、机械化连接词、完美主义陷阱、公式化结尾、过度修饰、情感缺失、'不是而是'假靶子/同义替换、莫名其妙的比喻、高频堆叠副词等问题。\"",
+     "inputs": [
+      {
+       "name": "text",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "humanized_text",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_微信公众号写作工具_660a195b_action_0",
+     "skill": "微信公众号写作工具",
+     "desc": "微信公众号财经投资类文章写作。输出1500-2000字财经公众号文章，采用财新网文章风格——以新闻专业主义为根基，独立、理性、客观、中立，以数据驱动深度叙事，用冷静克制的正式书面语体呈现高信息密度的财经分析。先审视选题再写作，优化手机阅读体验，去AI味。核心特性：五条品质底线（真实性/合理性/诚实性/专业性/可读性）、推断纪律、反向验证、财新网文章风格规范。触发词：写公众号、公众号文章、财经文章、",
+     "inputs": [
+      {
+       "name": "topic",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "article",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "W1H3-skillhub_s2-6",
+   "config": "W1H3",
+   "scenario": "skillhub_s2",
+   "hop": 3,
+   "skills": [
+    "\"poster-design-studio\"",
+    "official-document-skill",
+    "降AI率 · 去AI味 · 中文专用优化"
+   ],
+   "steps": [
+    {
+     "action": "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+     "skill": "降AI率 · 去AI味 · 中文专用优化",
+     "desc": "采用五层爆破法和多轮迭代策略有效降AI率、去AI味，同时保留原意、事实准确性和逻辑完整性。给出优化结果同时输出改造日志和五项量化自评分。",
+     "inputs": [
+      {
+       "name": "original_text",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "optimized_text",
+       "type": ""
+      },
+      {
+       "name": "transformation_log",
+       "type": ""
+      },
+      {
+       "name": "quantitative_scores",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_official-document-skill_29ba76dd_action_0",
+     "skill": "official-document-skill",
+     "desc": "Draft, revise, polish, humanize, and quality-check Chinese official documents and government-style practical writing (公文、党政机关公文、事务文书、申论应用文、人民日报风格政务表达), producing deliverable drafts with correct docume",
+     "inputs": [
+      {
+       "name": "document_type",
+       "type": ""
+      },
+      {
+       "name": "content",
+       "type": ""
+      },
+      {
+       "name": "scenario_details",
+       "type": ""
+      },
+      {
+       "name": "facts",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "draft_document",
+       "type": ""
+      },
+      {
+       "name": "format_checks",
+       "type": ""
+      },
+      {
+       "name": "ai_flavor_reduction",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"poster-design-studio\"_17a1ffab_action_0",
+     "skill": "\"poster-design-studio\"",
+     "desc": "\"将一段活动描述、一张产品照片或品牌参考图，转化为抓人眼球的活动海报、宣传 banner 或社交媒体配图。这款 AI海报设计与制作工具生成图片丰富的海报，搭配清晰视觉层级、按品类匹配的风格和预留文字区域，覆盖活动、音乐节、电影、产品发布和促销场景。你可以把它当作 AI宣传单制作工具来制作促销宣传单，当作活动海报设计工具，当作电影海报生成器，当作音乐节海报设计工具，当作产品发布会海报的 banner",
+     "inputs": [
+      {
+       "name": "activity_description",
+       "type": ""
+      },
+      {
+       "name": "source_photo",
+       "type": ""
+      },
+      {
+       "name": "approved_draft",
+       "type": ""
+      },
+      {
+       "name": "poster_type",
+       "type": ""
+      },
+      {
+       "name": "headline",
+       "type": ""
+      },
+      {
+       "name": "focal_point",
+       "type": ""
+      },
+      {
+       "name": "style_direction",
+       "type": ""
+      },
+      {
+       "name": "canvas",
+       "type": ""
+      },
+      {
+       "name": "text_zone_preference",
+       "type": ""
+      },
+      {
+       "name": "visual_references",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "poster_image",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      },
+      {
+       "name": "billing_info",
+       "type": ""
+      },
+      {
+       "name": "artifact_link",
+       "type": ""
+      },
+      {
+       "name": "dimensions",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

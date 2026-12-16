@@ -1,0 +1,83 @@
+{
+  "config": {
+    "skills_dir": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\datasets_v2\\skillhub\\s4-customer-service",
+    "skill_count": 25,
+    "action_count": 37,
+    "edge_count": 15,
+    "min_hop": 3,
+    "max_hop": 6,
+    "min_unique_skills": 2,
+    "max_unique_skills": 4,
+    "tau_m": 0.3,
+    "tau_t": 0.3,
+    "rho": 0.3,
+    "eta": 0.56,
+    "use_llm_io": true,
+    "llm_model": "deepseek-v3"
+  },
+  "statistics": {
+    "skills_in_cycles": 4,
+    "total_cycles": 2
+  },
+  "cycles": [
+    {
+      "cycle_id": "cycle_0",
+      "skill_sequence": [
+        "skill_\"short-video-script-gen\"_dd89f934",
+        "skill_\"short-video-script-cn\"_f8a4398c",
+        "skill_video-script-dissect_d3b5cb61"
+      ],
+      "skill_names": [
+        "\"short-video-script-gen\"",
+        "\"short-video-script-cn\"",
+        "video-script-dissect"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8016807877000185,
+      "avg_semantic_sim": 0.05742309744446528,
+      "cycle_nodes": [
+        "skill_\"short-video-script-gen\"_dd89f934_action_0",
+        "skill_\"short-video-script-cn\"_f8a4398c_action_0",
+        "skill_video-script-dissect_d3b5cb61_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"short-video-script-cn\"_f8a4398c",
+        "skill_\"short-video-script-gen\"_dd89f934",
+        "skill_video-script-dissect_d3b5cb61"
+      ]
+    },
+    {
+      "cycle_id": "cycle_1",
+      "skill_sequence": [
+        "skill_\"short-video-script-gen\"_dd89f934",
+        "skill_\"short-video-script-cn\"_f8a4398c",
+        "skill_video-script-dissect_d3b5cb61",
+        "skill_kuajing-master_e814d26f"
+      ],
+      "skill_names": [
+        "\"short-video-script-gen\"",
+        "\"short-video-script-cn\"",
+        "video-script-dissect",
+        "kuajing-master"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3620407941371337,
+      "avg_semantic_sim": 0.043367328447611674,
+      "cycle_nodes": [
+        "skill_\"short-video-script-gen\"_dd89f934_action_0",
+        "skill_\"short-video-script-cn\"_f8a4398c_action_0",
+        "skill_video-script-dissect_d3b5cb61_action_0",
+        "skill_kuajing-master_e814d26f_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"short-video-script-cn\"_f8a4398c",
+        "skill_\"short-video-script-gen\"_dd89f934",
+        "skill_kuajing-master_e814d26f",
+        "skill_video-script-dissect_d3b5cb61"
+      ]
+    }
+  ],
+  "total_time_seconds": 173.6440691947937
+}

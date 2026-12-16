@@ -1,0 +1,226 @@
+{
+  "skillhub_s1": {
+    "graph": {
+      "actions": 252,
+      "edges": 238,
+      "t_mean": 0.6364705882352938,
+      "c_mean": 1.0,
+      "s_mean": 0.011271770910639634,
+      "phi_mean": 0.5761462371555448
+    },
+    "candidates": {
+      "pairs": 2500,
+      "t_pass_rate": 0.5588,
+      "c_pass_rate": 0.5552,
+      "phi_pass_rate": 0.0224,
+      "all_pass_rate": 0.0224,
+      "t_mean": 0.383,
+      "c_mean": 0.534,
+      "s_mean": 0.003
+    },
+    "io": {
+      "actions": 252,
+      "actions_with_io": 252,
+      "avg_inputs": 1.45,
+      "avg_outputs": 1.19,
+      "unknown_in_share": 0.0,
+      "unknown_out_share": 0.0
+    }
+  },
+  "skillhub_s2": {
+    "graph": {
+      "actions": 37,
+      "edges": 104,
+      "t_mean": 0.6363461538461539,
+      "c_mean": 1.0,
+      "s_mean": 0.03418586140330378,
+      "phi_mean": 0.5829769122671449
+    },
+    "candidates": {
+      "pairs": 2500,
+      "t_pass_rate": 0.6572,
+      "c_pass_rate": 0.6672,
+      "phi_pass_rate": 0.1212,
+      "all_pass_rate": 0.1212,
+      "t_mean": 0.454,
+      "c_mean": 0.667,
+      "s_mean": 0.006
+    },
+    "io": {
+      "actions": 37,
+      "actions_with_io": 37,
+      "avg_inputs": 3.08,
+      "avg_outputs": 1.97,
+      "unknown_in_share": 0.0,
+      "unknown_out_share": 0.0
+    }
+  },
+  "skillhub_s3": {
+    "graph": {
+      "actions": 141,
+      "edges": 100,
+      "t_mean": 0.7182,
+      "c_mean": 1.0,
+      "s_mean": 0.01537022591356645,
+      "phi_mean": 0.6059810677740698
+    },
+    "candidates": {
+      "pairs": 2500,
+      "t_pass_rate": 0.57,
+      "c_pass_rate": 0.6328,
+      "phi_pass_rate": 0.0928,
+      "all_pass_rate": 0.0928,
+      "t_mean": 0.408,
+      "c_mean": 0.612,
+      "s_mean": 0.008
+    },
+    "io": {
+      "actions": 141,
+      "actions_with_io": 141,
+      "avg_inputs": 1.36,
+      "avg_outputs": 1.15,
+      "unknown_in_share": 0.0,
+      "unknown_out_share": 0.0
+    }
+  },
+  "skillhub_s4": {
+    "graph": {
+      "actions": 37,
+      "edges": 19,
+      "t_mean": 0.6747368421052631,
+      "c_mean": 1.0,
+      "s_mean": 0.02277958597238349,
+      "phi_mean": 0.592991770528557
+    },
+    "candidates": {
+      "pairs": 2500,
+      "t_pass_rate": 0.5644,
+      "c_pass_rate": 0.5936,
+      "phi_pass_rate": 0.028,
+      "all_pass_rate": 0.028,
+      "t_mean": 0.397,
+      "c_mean": 0.592,
+      "s_mean": 0.003
+    },
+    "io": {
+      "actions": 37,
+      "actions_with_io": 37,
+      "avg_inputs": 2.7,
+      "avg_outputs": 2.65,
+      "unknown_in_share": 0.0,
+      "unknown_out_share": 0.0
+    }
+  },
+  "clawhub_s1": {
+    "graph": {
+      "actions": 69,
+      "edges": 110,
+      "t_mean": 0.563090909090909,
+      "c_mean": 0.990909090909091,
+      "s_mean": 0.1570891584791571,
+      "phi_mean": 0.5910267475437471
+    },
+    "candidates": {
+      "pairs": 2500,
+      "t_pass_rate": 0.5576,
+      "c_pass_rate": 0.4704,
+      "phi_pass_rate": 0.0624,
+      "all_pass_rate": 0.0624,
+      "t_mean": 0.351,
+      "c_mean": 0.43,
+      "s_mean": 0.032
+    },
+    "io": {
+      "actions": 69,
+      "actions_with_io": 69,
+      "avg_inputs": 2.48,
+      "avg_outputs": 1.36,
+      "unknown_in_share": 0.0,
+      "unknown_out_share": 0.0
+    }
+  },
+  "clawhub_s2": {
+    "graph": {
+      "actions": 34,
+      "edges": 125,
+      "t_mean": 0.5766399999999996,
+      "c_mean": 1.0,
+      "s_mean": 0.06635470121067673,
+      "phi_mean": 0.5717304103632029
+    },
+    "candidates": {
+      "pairs": 2500,
+      "t_pass_rate": 0.4884,
+      "c_pass_rate": 0.584,
+      "phi_pass_rate": 0.1964,
+      "all_pass_rate": 0.1964,
+      "t_mean": 0.362,
+      "c_mean": 0.571,
+      "s_mean": 0.023
+    },
+    "io": {
+      "actions": 34,
+      "actions_with_io": 34,
+      "avg_inputs": 2.5,
+      "avg_outputs": 1.68,
+      "unknown_in_share": 0.0,
+      "unknown_out_share": 0.0
+    }
+  },
+  "clawhub_s3": {
+    "graph": {
+      "actions": 55,
+      "edges": 156,
+      "t_mean": 0.6215384615384615,
+      "c_mean": 1.0,
+      "s_mean": 0.035137012053875726,
+      "phi_mean": 0.5780795651546242
+    },
+    "candidates": {
+      "pairs": 2500,
+      "t_pass_rate": 0.5068,
+      "c_pass_rate": 0.4956,
+      "phi_pass_rate": 0.1436,
+      "all_pass_rate": 0.1436,
+      "t_mean": 0.371,
+      "c_mean": 0.468,
+      "s_mean": 0.022
+    },
+    "io": {
+      "actions": 55,
+      "actions_with_io": 55,
+      "avg_inputs": 1.91,
+      "avg_outputs": 1.49,
+      "unknown_in_share": 0.0,
+      "unknown_out_share": 0.0
+    }
+  },
+  "clawhub_s4": {
+    "graph": {
+      "actions": 72,
+      "edges": 61,
+      "t_mean": 0.6088524590163934,
+      "c_mean": 0.9953161592505855,
+      "s_mean": 0.06821664346989442,
+      "phi_mean": 0.5819240094344109
+    },
+    "candidates": {
+      "pairs": 2500,
+      "t_pass_rate": 0.4468,
+      "c_pass_rate": 0.5936,
+      "phi_pass_rate": 0.1136,
+      "all_pass_rate": 0.1136,
+      "t_mean": 0.342,
+      "c_mean": 0.576,
+      "s_mean": 0.032
+    },
+    "io": {
+      "actions": 72,
+      "actions_with_io": 72,
+      "avg_inputs": 2.0,
+      "avg_outputs": 1.28,
+      "unknown_in_share": 0.0,
+      "unknown_out_share": 0.0
+    }
+  }
+}

@@ -1,0 +1,482 @@
+{
+ "tt0.3_r0.4/skillhub_s1": {
+  "edges": 1539,
+  "kept": 18923,
+  "capped": false
+ },
+ "tt0.3_r0.4/skillhub_s2": {
+  "edges": 465,
+  "kept": 5735,
+  "capped": false
+ },
+ "tt0.3_r0.4/skillhub_s3": {
+  "edges": 479,
+  "kept": 420,
+  "capped": false
+ },
+ "tt0.3_r0.4/skillhub_s4": {
+  "edges": 164,
+  "kept": 710,
+  "capped": false
+ },
+ "tt0.3_r0.4/clawhub_s1": {
+  "edges": 172,
+  "kept": 241,
+  "capped": false
+ },
+ "tt0.3_r0.4/clawhub_s2": {
+  "edges": 184,
+  "kept": 635,
+  "capped": false
+ },
+ "tt0.3_r0.4/clawhub_s3": {
+  "edges": 240,
+  "kept": 520,
+  "capped": false
+ },
+ "tt0.3_r0.4/clawhub_s4": {
+  "edges": 81,
+  "kept": 347,
+  "capped": false
+ },
+ "tt0.3_r0.5/skillhub_s1": {
+  "edges": 1539,
+  "kept": 18923,
+  "capped": false
+ },
+ "tt0.3_r0.5/skillhub_s2": {
+  "edges": 465,
+  "kept": 5735,
+  "capped": false
+ },
+ "tt0.3_r0.5/skillhub_s3": {
+  "edges": 479,
+  "kept": 420,
+  "capped": false
+ },
+ "tt0.3_r0.5/skillhub_s4": {
+  "edges": 164,
+  "kept": 710,
+  "capped": false
+ },
+ "tt0.3_r0.5/clawhub_s1": {
+  "edges": 172,
+  "kept": 241,
+  "capped": false
+ },
+ "tt0.3_r0.5/clawhub_s2": {
+  "edges": 184,
+  "kept": 635,
+  "capped": false
+ },
+ "tt0.3_r0.5/clawhub_s3": {
+  "edges": 240,
+  "kept": 520,
+  "capped": false
+ },
+ "tt0.3_r0.5/clawhub_s4": {
+  "edges": 81,
+  "kept": 347,
+  "capped": false
+ },
+ "tt0.3_r0.6/skillhub_s1": {
+  "edges": 1539,
+  "kept": 18923,
+  "capped": false
+ },
+ "tt0.3_r0.6/skillhub_s2": {
+  "edges": 465,
+  "kept": 5735,
+  "capped": false
+ },
+ "tt0.3_r0.6/skillhub_s3": {
+  "edges": 479,
+  "kept": 420,
+  "capped": false
+ },
+ "tt0.3_r0.6/skillhub_s4": {
+  "edges": 164,
+  "kept": 710,
+  "capped": false
+ },
+ "tt0.3_r0.6/clawhub_s1": {
+  "edges": 172,
+  "kept": 241,
+  "capped": false
+ },
+ "tt0.3_r0.6/clawhub_s2": {
+  "edges": 184,
+  "kept": 635,
+  "capped": false
+ },
+ "tt0.3_r0.6/clawhub_s3": {
+  "edges": 240,
+  "kept": 520,
+  "capped": false
+ },
+ "tt0.3_r0.6/clawhub_s4": {
+  "edges": 81,
+  "kept": 347,
+  "capped": false
+ },
+ "tt0.3_r0.7/skillhub_s1": {
+  "edges": 1539,
+  "kept": 18923,
+  "capped": false
+ },
+ "tt0.3_r0.7/skillhub_s2": {
+  "edges": 465,
+  "kept": 5735,
+  "capped": false
+ },
+ "tt0.3_r0.7/skillhub_s3": {
+  "edges": 478,
+  "kept": 413,
+  "capped": false
+ },
+ "tt0.3_r0.7/skillhub_s4": {
+  "edges": 164,
+  "kept": 710,
+  "capped": false
+ },
+ "tt0.3_r0.7/clawhub_s1": {
+  "edges": 172,
+  "kept": 241,
+  "capped": false
+ },
+ "tt0.3_r0.7/clawhub_s2": {
+  "edges": 184,
+  "kept": 635,
+  "capped": false
+ },
+ "tt0.3_r0.7/clawhub_s3": {
+  "edges": 240,
+  "kept": 520,
+  "capped": false
+ },
+ "tt0.3_r0.7/clawhub_s4": {
+  "edges": 81,
+  "kept": 347,
+  "capped": false
+ },
+ "tt0.3_r0.8/skillhub_s1": {
+  "edges": 1539,
+  "kept": 18923,
+  "capped": false
+ },
+ "tt0.3_r0.8/skillhub_s2": {
+  "edges": 465,
+  "kept": 5735,
+  "capped": false
+ },
+ "tt0.3_r0.8/skillhub_s3": {
+  "edges": 478,
+  "kept": 413,
+  "capped": false
+ },
+ "tt0.3_r0.8/skillhub_s4": {
+  "edges": 164,
+  "kept": 710,
+  "capped": false
+ },
+ "tt0.3_r0.8/clawhub_s1": {
+  "edges": 172,
+  "kept": 241,
+  "capped": false
+ },
+ "tt0.3_r0.8/clawhub_s2": {
+  "edges": 184,
+  "kept": 635,
+  "capped": false
+ },
+ "tt0.3_r0.8/clawhub_s3": {
+  "edges": 240,
+  "kept": 520,
+  "capped": false
+ },
+ "tt0.3_r0.8/clawhub_s4": {
+  "edges": 81,
+  "kept": 347,
+  "capped": false
+ },
+ "tt0.3_r0.9/skillhub_s1": {
+  "edges": 1539,
+  "kept": 18923,
+  "capped": false
+ },
+ "tt0.3_r0.9/skillhub_s2": {
+  "edges": 465,
+  "kept": 5735,
+  "capped": false
+ },
+ "tt0.3_r0.9/skillhub_s3": {
+  "edges": 478,
+  "kept": 413,
+  "capped": false
+ },
+ "tt0.3_r0.9/skillhub_s4": {
+  "edges": 164,
+  "kept": 710,
+  "capped": false
+ },
+ "tt0.3_r0.9/clawhub_s1": {
+  "edges": 172,
+  "kept": 241,
+  "capped": false
+ },
+ "tt0.3_r0.9/clawhub_s2": {
+  "edges": 184,
+  "kept": 635,
+  "capped": false
+ },
+ "tt0.3_r0.9/clawhub_s3": {
+  "edges": 240,
+  "kept": 520,
+  "capped": false
+ },
+ "tt0.3_r0.9/clawhub_s4": {
+  "edges": 79,
+  "kept": 272,
+  "capped": false
+ },
+ "tt0.3_r1.0/skillhub_s1": {
+  "edges": 1539,
+  "kept": 18923,
+  "capped": false
+ },
+ "tt0.3_r1.0/skillhub_s2": {
+  "edges": 465,
+  "kept": 5735,
+  "capped": false
+ },
+ "tt0.3_r1.0/skillhub_s3": {
+  "edges": 478,
+  "kept": 413,
+  "capped": false
+ },
+ "tt0.3_r1.0/skillhub_s4": {
+  "edges": 164,
+  "kept": 710,
+  "capped": false
+ },
+ "tt0.3_r1.0/clawhub_s1": {
+  "edges": 172,
+  "kept": 241,
+  "capped": false
+ },
+ "tt0.3_r1.0/clawhub_s2": {
+  "edges": 184,
+  "kept": 635,
+  "capped": false
+ },
+ "tt0.3_r1.0/clawhub_s3": {
+  "edges": 240,
+  "kept": 520,
+  "capped": false
+ },
+ "tt0.3_r1.0/clawhub_s4": {
+  "edges": 79,
+  "kept": 272,
+  "capped": false
+ },
+ "tt0.4_r0.3/skillhub_s1": {
+  "edges": 1537,
+  "kept": 18923,
+  "capped": false
+ },
+ "tt0.4_r0.3/skillhub_s2": {
+  "edges": 461,
+  "kept": 5735,
+  "capped": false
+ },
+ "tt0.4_r0.3/skillhub_s3": {
+  "edges": 479,
+  "kept": 420,
+  "capped": false
+ },
+ "tt0.4_r0.3/skillhub_s4": {
+  "edges": 164,
+  "kept": 710,
+  "capped": false
+ },
+ "tt0.4_r0.3/clawhub_s1": {
+  "edges": 172,
+  "kept": 241,
+  "capped": false
+ },
+ "tt0.4_r0.3/clawhub_s2": {
+  "edges": 184,
+  "kept": 635,
+  "capped": false
+ },
+ "tt0.4_r0.3/clawhub_s3": {
+  "edges": 239,
+  "kept": 520,
+  "capped": false
+ },
+ "tt0.4_r0.3/clawhub_s4": {
+  "edges": 81,
+  "kept": 347,
+  "capped": false
+ },
+ "tt0.5_r0.3/skillhub_s1": {
+  "edges": 1537,
+  "kept": 18923,
+  "capped": false
+ },
+ "tt0.5_r0.3/skillhub_s2": {
+  "edges": 461,
+  "kept": 5735,
+  "capped": false
+ },
+ "tt0.5_r0.3/skillhub_s3": {
+  "edges": 479,
+  "kept": 420,
+  "capped": false
+ },
+ "tt0.5_r0.3/skillhub_s4": {
+  "edges": 164,
+  "kept": 710,
+  "capped": false
+ },
+ "tt0.5_r0.3/clawhub_s1": {
+  "edges": 172,
+  "kept": 241,
+  "capped": false
+ },
+ "tt0.5_r0.3/clawhub_s2": {
+  "edges": 184,
+  "kept": 635,
+  "capped": false
+ },
+ "tt0.5_r0.3/clawhub_s3": {
+  "edges": 239,
+  "kept": 520,
+  "capped": false
+ },
+ "tt0.5_r0.3/clawhub_s4": {
+  "edges": 81,
+  "kept": 347,
+  "capped": false
+ },
+ "tt0.55_r0.3/skillhub_s1": {
+  "edges": 1536,
+  "kept": 18923,
+  "capped": false
+ },
+ "tt0.55_r0.3/skillhub_s2": {
+  "edges": 460,
+  "kept": 5586,
+  "capped": false
+ },
+ "tt0.55_r0.3/skillhub_s3": {
+  "edges": 478,
+  "kept": 410,
+  "capped": false
+ },
+ "tt0.55_r0.3/skillhub_s4": {
+  "edges": 159,
+  "kept": 626,
+  "capped": false
+ },
+ "tt0.55_r0.3/clawhub_s1": {
+  "edges": 160,
+  "kept": 127,
+  "capped": false
+ },
+ "tt0.55_r0.3/clawhub_s2": {
+  "edges": 177,
+  "kept": 530,
+  "capped": false
+ },
+ "tt0.55_r0.3/clawhub_s3": {
+  "edges": 235,
+  "kept": 432,
+  "capped": false
+ },
+ "tt0.55_r0.3/clawhub_s4": {
+  "edges": 42,
+  "kept": 24,
+  "capped": false
+ },
+ "tt0.58_r0.3/skillhub_s1": {
+  "edges": 1536,
+  "kept": 18923,
+  "capped": false
+ },
+ "tt0.58_r0.3/skillhub_s2": {
+  "edges": 460,
+  "kept": 5586,
+  "capped": false
+ },
+ "tt0.58_r0.3/skillhub_s3": {
+  "edges": 478,
+  "kept": 410,
+  "capped": false
+ },
+ "tt0.58_r0.3/skillhub_s4": {
+  "edges": 159,
+  "kept": 626,
+  "capped": false
+ },
+ "tt0.58_r0.3/clawhub_s1": {
+  "edges": 160,
+  "kept": 127,
+  "capped": false
+ },
+ "tt0.58_r0.3/clawhub_s2": {
+  "edges": 177,
+  "kept": 530,
+  "capped": false
+ },
+ "tt0.58_r0.3/clawhub_s3": {
+  "edges": 235,
+  "kept": 432,
+  "capped": false
+ },
+ "tt0.58_r0.3/clawhub_s4": {
+  "edges": 42,
+  "kept": 24,
+  "capped": false
+ },
+ "tt0.6_r0.3/skillhub_s1": {
+  "edges": 1536,
+  "kept": 18923,
+  "capped": false
+ },
+ "tt0.6_r0.3/skillhub_s2": {
+  "edges": 460,
+  "kept": 5586,
+  "capped": false
+ },
+ "tt0.6_r0.3/skillhub_s3": {
+  "edges": 478,
+  "kept": 410,
+  "capped": false
+ },
+ "tt0.6_r0.3/skillhub_s4": {
+  "edges": 159,
+  "kept": 626,
+  "capped": false
+ },
+ "tt0.6_r0.3/clawhub_s1": {
+  "edges": 160,
+  "kept": 127,
+  "capped": false
+ },
+ "tt0.6_r0.3/clawhub_s2": {
+  "edges": 177,
+  "kept": 530,
+  "capped": false
+ },
+ "tt0.6_r0.3/clawhub_s3": {
+  "edges": 235,
+  "kept": 432,
+  "capped": false
+ },
+ "tt0.6_r0.3/clawhub_s4": {
+  "edges": 42,
+  "kept": 24,
+  "capped": false
+ }
+}

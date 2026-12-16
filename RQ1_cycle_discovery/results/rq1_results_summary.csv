@@ -1,0 +1,9 @@
+﻿scenario,run1_skills,run1_actions,run1_edges,run1_cycles,run1_avg_hop,run1_avg_skills,run2_skills,run2_actions,run2_edges,run2_cycles,run2_avg_hop,run2_avg_skills
+SkillHub S1 Office,25,252,238,1,3.0,3.0,25,252,251,9,3.44,3.44
+SkillHub S2 Content,25,37,118,94,3.57,3.57,25,37,115,92,3.57,3.57
+SkillHub S3 Data,25,141,101,25,3.48,3.48,25,141,100,10,3.4,3.4
+SkillHub S4 Customer,25,37,15,2,3.5,3.5,25,37,17,1,3.0,3.0
+ClawHub S1 Office,25,69,119,67,3.61,3.61,25,69,118,40,3.58,3.58
+ClawHub S2 Content,25,34,112,217,3.67,3.66,25,34,120,282,3.67,3.67
+ClawHub S3 Data,25,55,177,260,3.66,3.66,25,55,197,315,3.7,3.7
+ClawHub S4 Customer,25,72,63,98,3.63,3.63,25,72,56,68,3.65,3.65

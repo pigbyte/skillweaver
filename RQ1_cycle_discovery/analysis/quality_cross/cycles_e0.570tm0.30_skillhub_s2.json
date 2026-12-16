@@ -1,0 +1,14 @@
+{
+ "cell": {
+  "eta": 0.57,
+  "tau_m": 0.3,
+  "scenario": "skillhub_s2",
+  "edges": 16,
+  "raw_cycles": 2,
+  "kept_cycles": 2,
+  "capped": false,
+  "sampled": 2,
+  "elapsed_s": 0.3
+ },
+ "records": []
+}

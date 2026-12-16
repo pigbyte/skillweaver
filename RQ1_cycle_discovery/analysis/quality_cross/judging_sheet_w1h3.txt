@@ -1,0 +1,161 @@
+### W1H3-clawhub_s1-2 7ba418112bcb hop=3
+outlook/skill_outlook_acd95e79[emails:,attachment:,folders:,stats:,events:,calendars:,availabili:,confirmati:]->[count:,query:,email:,id:,folder:,to:,subj:,body:,start:,end:,location:,time:] | email-dail/skill_email-daily-summ[emails_lis:,email_summ:,screenshot:]->[email_acco:,email_inpu:,password_i:,next_butto:,login_butt:,browser_mo:] | gog-calend/skill_gog-calendar_b74[events:,filtered_c:]->[date_range:,keyword:,excluded_c:,output_for:,no_input:]
+
+### W1H3-clawhub_s1-3 7ca69623c0be hop=3
+tencent-me/skill_tencent-meeting-[time_now_s:,time_yeste:,time_week_:,parsed_tim:]->[TENCENT_ME:,timezone:] | caldav-cal/skill_caldav-calendar_[event_list:,sync_statu:,search_res:]->[command:,date_range:,search_ter:,event_deta:,calendar_n:,format:] | read-word/skill_read-word_2dffe6[generated_:]->[query_inpu:]
+
+### W1H3-clawhub_s1-4 1233d5b0d833 hop=3
+outlook/skill_outlook_acd95e79[emails:,attachment:,folders:,stats:,events:,calendars:,availabili:,confirmati:]->[count:,query:,email:,id:,folder:,to:,subj:,body:,start:,end:,location:,time:] | gog-calend/skill_gog-calendar_b74[events:,filtered_c:]->[date_range:,keyword:,excluded_c:,output_for:,no_input:] | read-word/skill_read-word_2dffe6[generated_:]->[query_inpu:]
+
+### W1H3-clawhub_s1-5 2bf7dc185ca7 hop=3
+tencent-me/skill_tencent-meeting-[time_now_s:,time_yeste:,time_week_:,parsed_tim:]->[TENCENT_ME:,timezone:] | meeting-to/skill_meeting-to-actio[short_summ:,action_ite:,open_quest:,draft_foll:]->[transcript:,participan:,preferred_:,audience_f:] | email-dail/skill_email-daily-summ[emails_lis:,email_summ:,screenshot:]->[email_acco:,email_inpu:,password_i:,next_butto:,login_butt:,browser_mo:]
+
+### W1H3-clawhub_s1-6 76928dc79074 hop=3
+gog-calend/skill_gog-calendar_b74[events:,filtered_c:]->[date_range:,keyword:,excluded_c:,output_for:,no_input:] | meeting-to/skill_meeting-to-actio[short_summ:,action_ite:,open_quest:,draft_foll:]->[transcript:,participan:,preferred_:,audience_f:] | tencent-me/skill_tencent-meeting-[time_now_s:,time_yeste:,time_week_:,parsed_tim:]->[TENCENT_ME:,timezone:]
+
+### W1H3-clawhub_s1-7 568ff4a90819 hop=3
+email-gmai/skill_email-gmail-outl[email:,thread:,messages:]->[emailId:,threadId:,from:,to:,subject:,label:,q:,after:,before:,unread:,has-attach:,include-bo:,all:,profile:] | email-dail/skill_email-daily-summ[emails_lis:,email_summ:,screenshot:]->[email_acco:,email_inpu:,password_i:,next_butto:,login_butt:,browser_mo:] | meeting-to/skill_meeting-to-actio[short_summ:,action_ite:,open_quest:,draft_foll:]->[transcript:,participan:,preferred_:,audience_f:]
+
+### W1H3-clawhub_s2-0 c92ca4b5cf8e hop=3
+Summarizer/skill_Summarizer_cb990[summary:,memory_upd:]->[source:,config_pat:] | content-wr/skill_content-writer_0[generated_:,image_sugg:]->[topic_titl:,target_pla:,word_count:,style:,image_sugg:] | image-gene/skill_image-generation[message:]->[prompt:,notify_ses:,task_label:,chat_mode:,chat_tier:]
+
+### W1H3-clawhub_s2-1 e36c4dc277d6 hop=3
+blog-write/skill_blog-writer_2392[blog_post:,notion_pub:]->[topic:,angle_or_t:,research_m:,target_len:] | canvas-des/skill_canvas-design_89[design_phi:,manifesto:,visual_art:]->[user_instr:] | image-gene/skill_image-generation[message:]->[prompt:,notify_ses:,task_label:,chat_mode:,chat_tier:]
+
+### W1H3-clawhub_s2-2 cb460501c924 hop=3
+Summarizer/skill_Summarizer_cb990[summary:,memory_upd:]->[source:,config_pat:] | content-wr/skill_content-writer_0[generated_:,image_sugg:]->[topic_titl:,target_pla:,word_count:,style:,image_sugg:] | copywritin/skill_copywriting_8e59[copy_resul:,headline_o:,cta_option:]->[copy_type:,target_aud:,product_de:,framework_:,tone:]
+
+### W1H3-clawhub_s2-3 7de19cf5b3f8 hop=3
+content-wr/skill_content-writer_0[generated_:,image_sugg:]->[topic_titl:,target_pla:,word_count:,style:,image_sugg:] | seo-compet/skill_seo-competitor-a[seo_report:]->[target_dom:] | canvas-des/skill_canvas-design_89[design_phi:,manifesto:,visual_art:]->[user_instr:]
+
+### W1H3-clawhub_s2-4 e3772816cb6c hop=3
+FFmpeg Vid/skill_FFmpeg Video Edi[ffmpeg_com:,output_fil:]->[input_file:,operation:,start_time:,end_time:,output_for:,aspect_rat:,output_fil:] | wechat-mp-/skill_wechat-mp-writer[article_dr:,image_sugg:,publish_re:]->[topic_keyw:,writing_st:,existing_d:,publish_de:] | Summarizer/skill_Summarizer_cb990[summary:,memory_upd:]->[source:,config_pat:]
+
+### W1H3-clawhub_s2-5 403594719e2b hop=3
+image-gene/skill_image-generation[message:]->[prompt:,notify_ses:,task_label:,chat_mode:,chat_tier:] | canvas-des/skill_canvas-design_89[design_phi:,manifesto:,visual_art:]->[user_instr:] | video-subt/skill_video-subtitles_[text_trans:,srt_file:,burned_vid:]->[video_file:,srt:,burn:,embed:,translate:,lang:,output_pat:]
+
+### W1H3-clawhub_s2-6 b62ada39034f hop=3
+image-gene/skill_image-generation[message:]->[prompt:,notify_ses:,task_label:,chat_mode:,chat_tier:] | wechat-mp-/skill_wechat-mp-writer[article_dr:,image_sugg:,publish_re:]->[topic_keyw:,writing_st:,existing_d:,publish_de:] | content-wr/skill_content-writer_0[generated_:,image_sugg:]->[topic_titl:,target_pla:,word_count:,style:,image_sugg:]
+
+### W1H3-clawhub_s2-7 9b10aa5d61ae hop=3
+blog-write/skill_blog-writer_2392[blog_post:,notion_pub:]->[topic:,angle_or_t:,research_m:,target_len:] | video-tran/skill_video-transcript[transcript:,video:,audio:,subtitles:,formats:]->[url:,lang:,timestamps:,keep-brack:,output-dir:,format:,remux-vide:] | video-subt/skill_video-subtitles_[text_trans:,srt_file:,burned_vid:]->[video_file:,srt:,burn:,embed:,translate:,lang:,output_pat:]
+
+### W1H3-clawhub_s3-0 b0873c7ca48a hop=3
+sql-toolki/skill_sql-toolkit_9050[query_resu:,schema_inf:,exported_d:,status:]->[database_t:,query:,schema_ope:,connection:,file_path:] | mx-macro-d/skill_mx-macro-data_fd[csv_files:,descriptio:]->[query:,EM_API_KEY:] | data-analy/skill_data-analyst-cn_[analysis_r:,visualizat:,cleaned_da:,statistica:]->[data_file:,analysis_t:,chart_type:]
+
+### W1H3-clawhub_s3-2 112ff2202b4f hop=3
+sql-toolki/skill_sql-toolkit_9050[query_resu:,schema_inf:,exported_d:,status:]->[database_t:,query:,schema_ope:,connection:,file_path:] | excel-week/skill_excel-weekly-das[build_plan:,workbook_s:,power_quer:,refresh_ch:]->[source_dat:,week_defin:,data_dicti:,bad_data_p:,existing_w:] | data-analy/skill_data-analyst-cn_[analysis_r:,visualizat:,cleaned_da:,statistica:]->[data_file:,analysis_t:,chart_type:]
+
+### W1H3-clawhub_s3-3 eb956e23954d hop=3
+duckdb-en/skill_duckdb-en_3e5ca0[query_resu:,converted_:]->[sql_comman:,input_file:,output_for:,readonly_m:,output_fil:] | excel-week/skill_excel-weekly-das[build_plan:,workbook_s:,power_quer:,refresh_ch:]->[source_dat:,week_defin:,data_dicti:,bad_data_p:,existing_w:] | csv-pipeli/skill_csv-pipeline_efa[processed_:,summary_re:]->[data_file:,delimiter:,operations:]
+
+### W1H3-clawhub_s3-4 6aed65ac5da4 hop=3
+csv-pipeli/skill_csv-pipeline_efa[processed_:,summary_re:]->[data_file:,delimiter:,operations:] | sql-toolki/skill_sql-toolkit_9050[query_resu:,schema_inf:,exported_d:,status:]->[database_t:,query:,schema_ope:,connection:,file_path:] | excel-spre/skill_excel-spreadshee[message:,spreadshee:]->[prompt:,notify_ses:,task_label:,chat_mode:,chat_tier:,agent_prov:]
+
+### W1H3-clawhub_s3-5 456998853ea5 hop=3
+sql-toolki/skill_sql-toolkit_9050[query_resu:,schema_inf:,exported_d:,status:]->[database_t:,query:,schema_ope:,connection:,file_path:] | excel-spre/skill_excel-spreadshee[message:,spreadshee:]->[prompt:,notify_ses:,task_label:,chat_mode:,chat_tier:,agent_prov:] | excel-week/skill_excel-weekly-das[build_plan:,workbook_s:,power_quer:,refresh_ch:]->[source_dat:,week_defin:,data_dicti:,bad_data_p:,existing_w:]
+
+### W1H3-clawhub_s3-6 969bd69eb053 hop=3
+sql-toolki/skill_sql-toolkit_9050[query_resu:,schema_inf:,exported_d:,status:]->[database_t:,query:,schema_ope:,connection:,file_path:] | excel-week/skill_excel-weekly-das[build_plan:,workbook_s:,power_quer:,refresh_ch:]->[source_dat:,week_defin:,data_dicti:,bad_data_p:,existing_w:] | excel-spre/skill_excel-spreadshee[message:,spreadshee:]->[prompt:,notify_ses:,task_label:,chat_mode:,chat_tier:,agent_prov:]
+
+### W1H3-clawhub_s3-7 3f44ca245c27 hop=3
+duckdb-en/skill_duckdb-en_3e5ca0[query_resu:,converted_:]->[sql_comman:,input_file:,output_for:,readonly_m:,output_fil:] | data-analy/skill_data-analyst-cn_[analysis_r:,visualizat:,cleaned_da:,statistica:]->[data_file:,analysis_t:,chart_type:] | sql-toolki/skill_sql-toolkit_9050[query_resu:,schema_inf:,exported_d:,status:]->[database_t:,query:,schema_ope:,connection:,file_path:]
+
+### W1H3-clawhub_s4-2 27f101aac236 hop=3
+gong/skill_gong_dc83b4aa_ac[call_metad:,users_list:,calls_list:,transcript:]->[GONG_CREDS:,call_id:,days:,max_pages:] | attio/skill_attio_81166887_a[records:,note:,task:,pipeline_e:]->[ATTIO_API_:,object:,query:,id:,json:,list_slug:,record_id:,title:,content:,deadline:,task_id:] | salesforce/skill_salesforce-dx_ce[query_resu:,csv_export:]->[query:,target_org:,result_for:,bulk:,wait_time:]
+
+### W1H3-clawhub_s4-3 7c3763c0f556 hop=3
+apollo-sal/skill_apollo-sales_55a[search_res:,enriched_d:]->[query:,person_tit:,email:] | freshdesk-/skill_freshdesk-suppor[tickets:,ticket_det:]->[ticket_id:,params:] | hubspot-op/skill_hubspot-ops_7e52[contacts:]->[limit:,query:]
+
+### W1H3-clawhub_s4-4 e87eaf483c14 hop=3
+lead-resea/skill_lead-researcher_[leads:]->[industry:,pain_point:,location:,count:,source:] | salesforce/skill_salesforce-dx_ce[query_resu:,csv_export:]->[query:,target_org:,result_for:,bulk:,wait_time:] | apollo-sal/skill_apollo-sales_55a[search_res:,enriched_d:]->[query:,person_tit:,email:]
+
+### W1H3-clawhub_s4-5 4aec52f42459 hop=3
+lead-resea/skill_lead-researcher_[leads:]->[industry:,pain_point:,location:,count:,source:] | freshdesk-/skill_freshdesk-suppor[tickets:,ticket_det:]->[ticket_id:,params:] | attio/skill_attio_81166887_a[records:,note:,task:,pipeline_e:]->[ATTIO_API_:,object:,query:,id:,json:,list_slug:,record_id:,title:,content:,deadline:,task_id:]
+
+### W1H3-clawhub_s4-7 8dd867196260 hop=3
+lead-resea/skill_lead-researcher_[leads:]->[industry:,pain_point:,location:,count:,source:] | hubspot-op/skill_hubspot-ops_7e52[contacts:]->[limit:,query:] | apollo-sal/skill_apollo-sales_55a[search_res:,enriched_d:]->[query:,person_tit:,email:]
+
+### W1H3-skillhub_s1-0 249453ec51b4 hop=3
+wps-office/skill_wps-office-suite[generated_:]->[file_path:] | ppt-genera/skill_ppt-generator_91[ppt_file:,pdf_file:,html_file:]->[topic:,audience:,page_count:,style:,key_points:,brand_guid:] | office-aut/skill_office-automatio[generated_:,execution_:,processed_:,email_stat:,schedule_c:,generated_:]->[template_f:,data_file:,output_dir:,email_conf:,recipient_:,email_temp:,schedule_d:,report_dat:]
+
+### W1H3-skillhub_s1-1 7418f57dba8f hop=3
+一键排版-政府公文格/skill_一键排版-政府公文格式_e7c7[formatted_:]->[original_f:,content:] | ppt-win32c/skill_ppt-win32com-edi[modified_p:]->[pptx_path:,new_font:,new_size:,hex_color:] | office-aut/skill_office-automatio[generated_:,execution_:,processed_:,email_stat:,schedule_c:,generated_:]->[template_f:,data_file:,output_dir:,email_conf:,recipient_:,email_temp:,schedule_d:,report_dat:]
+
+### W1H3-skillhub_s1-2 ab3415961af3 hop=3
+ppt-genera/skill_ppt-generator_91[ppt_file:,pdf_file:,html_file:]->[topic:,audience:,page_count:,style:,key_points:,brand_guid:] | ppt-win32c/skill_ppt-win32com-edi[modified_p:]->[pptx_path:,new_font:,new_size:,hex_color:] | wps-office/skill_wps-office-suite[generated_:]->[file_path:]
+
+### W1H3-skillhub_s1-3 c67377cb3210 hop=3
+一键排版-政府公文格/skill_一键排版-政府公文格式_e7c7[formatted_:]->[original_f:,content:] | office-aut/skill_office-automatio[generated_:,execution_:,processed_:,email_stat:,schedule_c:,generated_:]->[template_f:,data_file:,output_dir:,email_conf:,recipient_:,email_temp:,schedule_d:,report_dat:] | ppt-master/skill_ppt-master_15df8[ppt_file:,outline_co:,visual_sty:]->[ppt_theme:,applicatio:,content_st:,outline:,bullet_typ:,color_sche:,font_style:,artistic_e:,animation_:,chart_data:,chart_type:]
+
+### W1H3-skillhub_s1-4 e625ccd70442 hop=3
+doc-snapsh/skill_doc-snapshot_64f[snapshot_m:,operation_:]->[target_dir:,platform:,version_na:,descriptio:] | ppt-master/skill_ppt-master_15df8[ppt_file:,outline_co:,visual_sty:]->[ppt_theme:,applicatio:,content_st:,outline:,bullet_typ:,color_sche:,font_style:,artistic_e:,animation_:,chart_data:,chart_type:] | wps-office/skill_wps-office-suite[generated_:]->[file_path:]
+
+### W1H3-skillhub_s1-5 7827e60d2c0f hop=3
+文档一致性校对助手/skill_文档一致性校对助手_078eb8[inconsiste:,version_ba:,corrected_:]->[document:,sections:] | office-aut/skill_office-automatio[generated_:,execution_:,processed_:,email_stat:,schedule_c:,generated_:]->[template_f:,data_file:,output_dir:,email_conf:,recipient_:,email_temp:,schedule_d:,report_dat:] | excel-auto/skill_excel-auto-zh_04[processed_:,python_scr:]->[excel_file:,task_descr:,formatting:]
+
+### W1H3-skillhub_s1-6 bc24a5afe90d hop=3
+文档一致性校对助手/skill_文档一致性校对助手_078eb8[inconsiste:,version_ba:,corrected_:]->[document:,sections:] | wps-office/skill_wps-office-suite[generated_:]->[file_path:] | ppt-genera/skill_ppt-generator_91[ppt_file:,pdf_file:,html_file:]->[topic:,audience:,page_count:,style:,key_points:,brand_guid:]
+
+### W1H3-skillhub_s1-7 5fb00b36b4df hop=3
+office-aut/skill_office-automatio[generated_:,execution_:,processed_:,email_stat:,schedule_c:,generated_:]->[template_f:,data_file:,output_dir:,email_conf:,recipient_:,email_temp:,schedule_d:,report_dat:] | wps-office/skill_wps-office-suite[generated_:]->[file_path:] | ppt-master/skill_ppt-master_15df8[ppt_file:,outline_co:,visual_sty:]->[ppt_theme:,applicatio:,content_st:,outline:,bullet_typ:,color_sche:,font_style:,artistic_e:,animation_:,chart_data:,chart_type:]
+
+### W1H3-skillhub_s2-0 7cce9229abb8 hop=3
+AI Video G/skill_AI Video Generat[video:,metadata:]->[prompt:,model_alia:,duration:,start_fram:,end_frame:] | official-d/skill_official-documen[draft_docu:,format_che:,ai_flavor_:]->[document_t:,content:,scenario_d:,facts:] | wechat-wri/skill_wechat-write_6b0[generated_:,trend_anal:,differenti:]->[keyword:,max_items:,start_date:,user_style:]
+
+### W1H3-skillhub_s2-1 fc4c79f59f63 hop=3
+libai-skil/skill_libai-skill_b43a[processed_:,diagnosis_:]->[text:] | "personali/skill_"personalized-so[title:,lyrics:,production:,audio_mate:,task_statu:]->[occasion:,recipient:,story_deta:,required_n:,language:,emotional_:,privacy_de:] | 降AI率 · 去AI/skill_降AI率 · 去AI味 · 中文[optimized_:,transforma:,quantitati:]->[original_t:]
+
+### W1H3-skillhub_s2-2 67158c4ee271 hop=3
+"ai-logo-m/skill_"ai-logo-maker"_[logo_image:,task_id:,billing_in:]->[brand_name:,industry_c:,style_pref:,color_hex:,reference_:,usage_cont:,count:] | wechat-wri/skill_wechat-write_6b0[generated_:,trend_anal:,differenti:]->[keyword:,max_items:,start_date:,user_style:] | official-d/skill_official-documen[draft_docu:,format_che:,ai_flavor_:]->[document_t:,content:,scenario_d:,facts:]
+
+### W1H3-skillhub_s2-3 4ccb50e4d3f4 hop=3
+"wechat-co/skill_"wechat-cover-ma[cover_imag:,task_id:,billing_de:]->[title:,theme:,summary:,reference_:,draft_imag:,canvas_siz:,title_stra:] | humanizer/skill_humanizer_65ad01[humanized_:]->[text:] | 微信公众号写作工具/skill_微信公众号写作工具_660a19[article:]->[topic:]
+
+### W1H3-skillhub_s2-4 be660a879345 hop=3
+humanizer/skill_humanizer_2807e5[humanized_:]->[text:] | humanizer/skill_humanizer_65ad01[humanized_:]->[text:] | "suno-lyri/skill_"suno-lyrics-to-[clips:,task_id:,billing_in:]->[lyrics:,mode:,title:,prompt:,vocal_gend:]
+
+### W1H3-skillhub_s2-5 d0a84147d053 hop=3
+humanizer/skill_humanizer_2807e5[humanized_:]->[text:] | 降AI率 · 去AI/skill_降AI率 · 去AI味 · 中文[optimized_:,transforma:,quantitati:]->[original_t:] | official-d/skill_official-documen[draft_docu:,format_che:,ai_flavor_:]->[document_t:,content:,scenario_d:,facts:]
+
+### W1H3-skillhub_s2-6 795b17976368 hop=3
+降AI率 · 去AI/skill_降AI率 · 去AI味 · 中文[optimized_:,transforma:,quantitati:]->[original_t:] | official-d/skill_official-documen[draft_docu:,format_che:,ai_flavor_:]->[document_t:,content:,scenario_d:,facts:] | "poster-de/skill_"poster-design-s[poster_ima:,task_id:,billing_in:,artifact_l:,dimensions:]->[activity_d:,source_pho:,approved_d:,poster_typ:,headline:,focal_poin:,style_dire:,canvas:,text_zone_:,visual_ref:]
+
+### W1H3-skillhub_s2-7 4470cba2e9b2 hop=3
+humanizer/skill_humanizer_2807e5[humanized_:]->[text:] | "suno-lyri/skill_"suno-lyrics-to-[clips:,task_id:,billing_in:]->[lyrics:,mode:,title:,prompt:,vocal_gend:] | "personali/skill_"personalized-so[title:,lyrics:,production:,audio_mate:,task_statu:]->[occasion:,recipient:,story_deta:,required_n:,language:,emotional_:,privacy_de:]
+
+### W1H3-skillhub_s3-1 c164759a3d1a hop=3
+sql-master/skill_sql-master_fdaa9[optimized_:,execution_:,index_reco:,visualizat:]->[sql_query:,database_t:,explain_re:,data_file:] | "数据分析大师"/skill_"数据分析大师"_5a5ffee[market_res:,sentiment_:,roi_analys:,visualizat:]->[market_res:,social_med:,advertisin:] | data-analy/skill_data-analyst-pro[analysis_r:,visualizat:,data_quali:,statistica:]->[data_file:,analysis_r:,data_forma:]
+
+### W1H3-skillhub_s3-2 9a08f4cb299e hop=3
+academic-f/skill_academic-figures[figure:,exit_code:]->[data:,type:,output:,theme:,journal:,verify:,pub-ready:,wizard:,multi-form:] | data-analy/skill_data-analyst-pro[analysis_r:,visualizat:,data_quali:,statistica:]->[data_file:,analysis_r:,data_forma:] | "数据分析大师"/skill_"数据分析大师"_5a5ffee[market_res:,sentiment_:,roi_analys:,visualizat:]->[market_res:,social_med:,advertisin:]
+
+### W1H3-skillhub_s3-3 1a56d14bf18f hop=3
+financial-/skill_financial-report[analysis_r:,markdown_r:]->[financial_:,api_key:] | bid-data-a/skill_bid-data-automat[bidding_da:]->[BBIAO_API_:,BBIAO_SERV:] | "数据分析大师"/skill_"数据分析大师"_5a5ffee[market_res:,sentiment_:,roi_analys:,visualizat:]->[market_res:,social_med:,advertisin:]
+
+### W1H3-skillhub_s3-4 a44e08659d75 hop=3
+sql-master/skill_sql-master_fdaa9[optimized_:,execution_:,index_reco:,visualizat:]->[sql_query:,database_t:,explain_re:,data_file:] | "数据分析大师"/skill_"数据分析大师"_5a5ffee[market_res:,sentiment_:,roi_analys:,visualizat:]->[market_res:,social_med:,advertisin:] | Excel数据清洗大/skill_Excel数据清洗大师_7412[cleaned_fi:,cleaning_r:,backup_fil:]->[excel_file:,operation_:,operation_:,output_for:]
+
+### W1H3-skillhub_s3-5 34aa7974d186 hop=3
+financial-/skill_financial-report[analysis_r:,markdown_r:]->[financial_:,api_key:] | "数据分析大师"/skill_"数据分析大师"_5a5ffee[market_res:,sentiment_:,roi_analys:,visualizat:]->[market_res:,social_med:,advertisin:] | Excel数据清洗大/skill_Excel数据清洗大师_7412[cleaned_fi:,cleaning_r:,backup_fil:]->[excel_file:,operation_:,operation_:,output_for:]
+
+### W1H3-skillhub_s3-7 43c3274ac474 hop=3
+financial-/skill_financial-report[analysis_r:,markdown_r:]->[financial_:,api_key:] | "数据分析大师"/skill_"数据分析大师"_5a5ffee[market_res:,sentiment_:,roi_analys:,visualizat:]->[market_res:,social_med:,advertisin:] | data-visua/skill_data-visualizati[dashboard_:]->[input_data:]
+
+### W1H3-skillhub_s4-0 ebea28a23f9c hop=3
+电商多平台比价/skill_电商多平台比价_0233f401[comparison:,best_value:,lowest_pri:,avoid_reco:,data_gaps:,method_det:]->[product_na:,product_ur:,region_pre:,platform_p:,variant_de:] | video-acco/skill_video-account-zh[conclusion:,structured:,execution_:,templates:,checklist:,risk_notic:]->[user_goal:,target_aud:,existing_m:,constraint:,output_for:] | '中文 AI 去痕工/skill_'中文 AI 去痕工具'_765[humanized_:,quality_sc:,before_aft:]->[text:,tone:]
+
+### W1H3-skillhub_s4-2 77fbe5872631 hop=3
+电商运营全能助手/skill_电商运营全能助手_cce401c[optimized_:,main_image:,detail_pag:,promotion_:,customer_s:,video_live:,social_med:]->[product_na:,core_selli:,target_aud:,current_ti:,promotion_:,activity_t:,budget_ran:,available_:] | video-acco/skill_video-account-zh[conclusion:,structured:,execution_:,templates:,checklist:,risk_notic:]->[user_goal:,target_aud:,existing_m:,constraint:,output_for:] | "short-vid/skill_"short-video-scr[script_out:,storyboard:,voiceover_:,title_matr:,cover_text:]->[text_input:,audio_inpu:,file_input:,url_input:]
+
+### W1H3-skillhub_s4-4 8c8aa390138e hop=3
+ecom-detai/skill_ecom-detail-page[informatio:,page_copy:,visual_ins:,acceptance:,evidence_a:,risks_and_:,next_actio:]->[product_da:,target_aud:,brand_mate:,platform_d:,business_g:,fact_bound:,delivery_r:] | ecommerce-/skill_ecommerce-data-z[dashboard_:,execution_:,checklist:,risk_alert:]->[ecommerce_:,user_goal:,time_perio:,constraint:,existing_m:] | "short-vid/skill_"short-video-scr[analysis_r:,script_six:,replicatio:]->[video_link:,voiceover_:,video_desc:,platform:,structure_:]
+
+### W1H3-skillhub_s4-5 182abc954a22 hop=3
+'中文 AI 去痕工/skill_'中文 AI 去痕工具'_765[humanized_:,quality_sc:,before_aft:]->[text:,tone:] | "short-vid/skill_"short-video-scr[script_out:,storyboard:,voiceover_:,title_matr:,cover_text:]->[text_input:,audio_inpu:,file_input:,url_input:] | ecommerce-/skill_ecommerce-data-z[dashboard_:,execution_:,checklist:,risk_alert:]->[ecommerce_:,user_goal:,time_perio:,constraint:,existing_m:]
+
+### W1H3-skillhub_s4-6 22969480d3c3 hop=3
+电商多平台比价/skill_电商多平台比价_0233f401[comparison:,best_value:,lowest_pri:,avoid_reco:,data_gaps:,method_det:]->[product_na:,product_ur:,region_pre:,platform_p:,variant_de:] | 内容策划-学员版/skill_内容策划-学员版_29d9667[topic_map:,shooting_l:]->[event_type:,business_p:,event_deta:] | ecommerce-/skill_ecommerce-data-z[dashboard_:,execution_:,checklist:,risk_alert:]->[ecommerce_:,user_goal:,time_perio:,constraint:,existing_m:]
+
+### W1H3-skillhub_s4-7 4fed3caa2fa5 hop=3
+kuajing-ma/skill_kuajing-master_e[market_ana:,platform_l:,compliance:,localizati:]->[target_mar:,product_ty:,team_size:,startup_bu:,operation_:] | ecommerce-/skill_ecommerce-data-z[dashboard_:,execution_:,checklist:,risk_alert:]->[ecommerce_:,user_goal:,time_perio:,constraint:,existing_m:] | '中文 AI 去痕工/skill_'中文 AI 去痕工具'_765[humanized_:,quality_sc:,before_aft:]->[text:,tone:]

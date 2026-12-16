@@ -1,0 +1,90 @@
+{
+  "skillhub_s1": {
+    "nodes": 252,
+    "edges": 238,
+    "scc_ge3_count": 3,
+    "largest_scc": 4,
+    "nodes_in_scc_ge3": 11,
+    "top3_degree_share": 0.29,
+    "connected_skill_pairs": 34,
+    "avg_inter_degree": 1.89,
+    "density": 0.00376
+  },
+  "skillhub_s2": {
+    "nodes": 37,
+    "edges": 104,
+    "scc_ge3_count": 1,
+    "largest_scc": 15,
+    "nodes_in_scc_ge3": 15,
+    "top3_degree_share": 0.207,
+    "connected_skill_pairs": 84,
+    "avg_inter_degree": 5.62,
+    "density": 0.07808
+  },
+  "skillhub_s3": {
+    "nodes": 141,
+    "edges": 100,
+    "scc_ge3_count": 1,
+    "largest_scc": 10,
+    "nodes_in_scc_ge3": 10,
+    "top3_degree_share": 0.31,
+    "connected_skill_pairs": 74,
+    "avg_inter_degree": 1.42,
+    "density": 0.00507
+  },
+  "skillhub_s4": {
+    "nodes": 37,
+    "edges": 19,
+    "scc_ge3_count": 1,
+    "largest_scc": 5,
+    "nodes_in_scc_ge3": 5,
+    "top3_degree_share": 0.5,
+    "connected_skill_pairs": 19,
+    "avg_inter_degree": 1.03,
+    "density": 0.01426
+  },
+  "clawhub_s1": {
+    "nodes": 69,
+    "edges": 110,
+    "scc_ge3_count": 3,
+    "largest_scc": 9,
+    "nodes_in_scc_ge3": 16,
+    "top3_degree_share": 0.25,
+    "connected_skill_pairs": 56,
+    "avg_inter_degree": 3.19,
+    "density": 0.02344
+  },
+  "clawhub_s2": {
+    "nodes": 34,
+    "edges": 125,
+    "scc_ge3_count": 2,
+    "largest_scc": 10,
+    "nodes_in_scc_ge3": 14,
+    "top3_degree_share": 0.268,
+    "connected_skill_pairs": 119,
+    "avg_inter_degree": 7.35,
+    "density": 0.11141
+  },
+  "clawhub_s3": {
+    "nodes": 55,
+    "edges": 156,
+    "scc_ge3_count": 1,
+    "largest_scc": 9,
+    "nodes_in_scc_ge3": 9,
+    "top3_degree_share": 0.308,
+    "connected_skill_pairs": 91,
+    "avg_inter_degree": 5.67,
+    "density": 0.05253
+  },
+  "clawhub_s4": {
+    "nodes": 72,
+    "edges": 61,
+    "scc_ge3_count": 1,
+    "largest_scc": 11,
+    "nodes_in_scc_ge3": 11,
+    "top3_degree_share": 0.369,
+    "connected_skill_pairs": 61,
+    "avg_inter_degree": 1.69,
+    "density": 0.01193
+  }
+}

@@ -1,0 +1,680 @@
+{
+ "000b3afe2c88": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "步骤之间缺乏逻辑关联，I/O类型不匹配且闭环明显硬凑"
+ },
+ "006fcd4e98e0": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作间逻辑跳跃大，输入输出匹配度低，闭环生硬不自然"
+ },
+ "027630702d3f": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "流程拼凑明显，PPT生成与政府公文排版无逻辑关联"
+ },
+ "04684229b836": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 3,
+  "note": "流程目标模糊，数据流存在断层（如步骤1输出无法直接支撑步骤2输入），但电商运营场景具备自然循环潜力"
+ },
+ "04e56fcae2c1": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作序列缺乏连贯的业务目标，且相邻步骤的输入输出类型不匹配，闭环明显生硬拼凑。"
+ },
+ "06b018af47ce": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "步骤之间缺乏逻辑关联，首尾无法自然衔接"
+ },
+ "0cdd9646fb9f": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间逻辑跳跃且输入输出匹配度低，闭环明显生硬"
+ },
+ "0d9926b0c0bd": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "步骤间缺乏逻辑关联，拼凑痕迹明显，I/O类型完全不匹配"
+ },
+ "14e4189d3591": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "动作序列缺乏明确目标，I/O类型不匹配，闭环明显拼凑"
+ },
+ "1693d561adca": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "技能间目标不一致，公众号封面制作与公文写作无逻辑关联，闭环明显拼凑"
+ },
+ "1cf8bd6c2e54": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作间逻辑松散，I/O匹配牵强，闭环明显拼凑"
+ },
+ "1de0bd42d52e": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作之间逻辑松散，IO对接有明显断层（如图表输出无法直接作为SQL输入），闭环为强行拼凑"
+ },
+ "1fa499ff776a": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤间逻辑松散，电商数据到会议助理的转换生硬，闭环缺乏真实场景支撑"
+ },
+ "208fff97b0b6": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作之间缺乏明确的业务逻辑关联，输入输出匹配牵强，闭环场景不自然"
+ },
+ "22ec19316879": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间关联性弱，输出输入类型不匹配，闭环生硬"
+ },
+ "23f7d2b12afb": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "数据流逻辑存在断层（如股票筛选结果直接跳转SQL分析缺乏衔接），闭环动机牵强（投资分析→Excel周报→突然回到SQL的循环不自然）"
+ },
+ "2547f78e7e4e": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "动作序列缺乏明确目标关联，视频编辑与博客写作之间无合理衔接，闭环明显拼凑"
+ },
+ "27dc15ad2c87": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作之间缺乏明确的任务关联性，输入输出类型不匹配，闭环显得生硬拼凑"
+ },
+ "2bcd4ff7791a": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 2,
+  "note": "动作之间缺乏明确逻辑关联，且相邻动作的输入输出完全不匹配"
+ },
+ "2c31c4bcee7c": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1,
+  "note": "步骤间输入输出完全不匹配，且流程目标混乱无闭环意义"
+ },
+ "2ca009248a1b": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "步骤间缺乏明确的任务关联性，输入输出匹配牵强，闭环设计明显生硬拼凑"
+ },
+ "2e023a49cf66": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 2,
+  "note": "动作间缺乏逻辑关联，I/O类型完全不匹配，闭环生硬不自然"
+ },
+ "2f2544c202ae": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作间关联性弱，输入输出类型匹配度低，闭环明显生硬拼凑"
+ },
+ "30682298fa5d": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "业务目标松散（销售+支持混搭），关键IO断裂（如csv_export无法直接作为linkedin的输入），闭环场景牵强（支持工单如何触发销售查询？）"
+ },
+ "33f5661bdd68": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤间缺乏明确的业务关联，I/O对接牵强，闭环生硬不自然"
+ },
+ "34241abeb8d2": {
+  "coherence": 4,
+  "io_feasibility": 3,
+  "handoff": 4,
+  "note": "整体流程连贯且有实际意义，但csv-pipeline到excel-weekly-dashboard的输入输出对接不够严丝合缝"
+ },
+ "3543dd9cfa2e": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "财务报表分析到SQL查询的过渡生硬，清洗后的Excel数据如何闭环回财务报告缺乏明确路径"
+ },
+ "359446fb264c": {
+  "coherence": 4,
+  "io_feasibility": 3,
+  "handoff": 3,
+  "note": "流程整体连贯但部分I/O衔接不明确，闭环场景稍显刻意"
+ },
+ "361fce2189ae": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "流程拼凑感强，技能间输入输出类型不匹配且缺乏实际业务场景支撑"
+ },
+ "3c32dd2e19e5": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间目标松散，数据流衔接牵强（如Excel输出无法直接作为CSV输入），闭环像硬凑的ETL流程"
+ },
+ "3d30ddd12ae6": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间目标松散，部分I/O类型不匹配，闭环场景生硬"
+ },
+ "3e3482f3087c": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作之间缺乏明确的业务逻辑关联，且输入输出难以自然衔接"
+ },
+ "3f754eb624c8": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤间缺乏明确的任务连贯性，I/O对接牵强，闭环显得生硬拼凑"
+ },
+ "4084c1ff8eaf": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1,
+  "note": "技能之间缺乏逻辑关联，输出输入完全不匹配"
+ },
+ "432e20b0c07b": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作间缺乏明确业务关联，输入输出类型匹配度低，闭环生硬不自然"
+ },
+ "43ba22cb38b2": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作间关联性弱且输入输出不匹配，闭环生硬不自然"
+ },
+ "447a0e6dca13": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤间业务目标松散，电商数据与视频脚本拆解无明显衔接，闭环生硬"
+ },
+ "4888d2a3ec7e": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作间逻辑跳跃大，输出输入类型匹配度低，闭环生硬不自然"
+ },
+ "48bad5046f25": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 2,
+  "note": "动作之间缺乏逻辑关联，输入输出完全不匹配，闭环明显生硬拼凑"
+ },
+ "490b9aa29697": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "财经文章转公文再转图片的流程牵强，且I/O类型匹配度低（如文章与图片生成无明显逻辑衔接）"
+ },
+ "493a10222322": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间逻辑跳跃较大，电商运营与会议助手衔接生硬，比价结果未直接反馈给运营优化"
+ },
+ "4a424c04d727": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作间逻辑跳跃且输入输出类型不匹配，闭环明显硬凑"
+ },
+ "4aee2997773e": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间逻辑勉强成立但输入输出匹配松散，闭环场景牵强"
+ },
+ "4af04b3b6fa3": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "金融分析到数据处理的过渡生硬，且闭环缺乏真实业务场景支撑"
+ },
+ "4ca8e586ac94": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作序列缺乏明确的业务目标关联，相邻动作的输入输出匹配度低，闭环设计生硬不自然"
+ },
+ "4f5b757adf2a": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 3,
+  "note": "流程主题勉强关联但IO对接松散，股票分析到Excel仪表盘的转换缺乏明确数据流"
+ },
+ "50e3ab80f880": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "步骤之间缺乏逻辑关联，输出与输入类型不匹配，闭环明显拼凑"
+ },
+ "53d884f52c49": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作序列缺乏明确的业务目标关联，相邻技能间的输入输出匹配度低，闭环显得生硬拼凑。"
+ },
+ "58c459779748": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作序列勉强构成业务流程，但I/O对接不严密，闭环略显生硬"
+ },
+ "5e25510b872d": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作间逻辑跳跃大，电商比价与短视频脚本生成无明显业务关联，输出输入匹配牵强"
+ },
+ "5ec4b095a0d1": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "动作序列缺乏明确业务目标关联，I/O对接牵强，闭环明显硬凑"
+ },
+ "5fbcff87cba9": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作序列缺乏明确目标关联，I/O类型匹配牵强，闭环场景不自然"
+ },
+ "61e0b4c7cc05": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作序列勉强关联但缺乏明确目标，I/O匹配松散且闭环生硬"
+ },
+ "63d598be9b5e": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤之间缺乏逻辑关联，PPT生成后突然转向文档翻译和排版，闭环生硬不自然"
+ },
+ "67a1fd2214aa": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1,
+  "note": "动作之间缺乏明确的业务逻辑关联，且输入输出完全不匹配"
+ },
+ "6931dd7734ef": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间业务关联薄弱，输入输出匹配度低，闭环明显生硬拼凑"
+ },
+ "6c3805a80e40": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤间缺乏明确业务逻辑关联，输入输出类型匹配牵强"
+ },
+ "6e633de8d9ae": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作之间缺乏明确的业务逻辑关联，输入输出匹配松散，闭环显得生硬"
+ },
+ "6f42b8bb5817": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间逻辑勉强连贯但IO对接不严谨，闭环场景牵强"
+ },
+ "71011247caa8": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 3,
+  "note": "CRM数据流转逻辑勉强成立，但I/O参数匹配松散且闭环场景不够高频"
+ },
+ "7127d4b22cc3": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "动作之间缺乏逻辑关联，输入输出类型不匹配，闭环明显拼凑"
+ },
+ "71417790bc4c": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间目标松散，SQL输出与CSV输入部分匹配，但金融分析环节明显割裂"
+ },
+ "743fccfe5f5d": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "步骤之间缺乏明确逻辑关联，电商比价与视频脚本生成无直接业务联系"
+ },
+ "78d0b8009271": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "电商运营和短视频脚本生成有一定关联，但去痕工具插入显得生硬，I/O对接不明确"
+ },
+ "7d90fe50a829": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作之间缺乏明确的业务逻辑关联，I/O对接牵强，闭环明显拼凑"
+ },
+ "7dbe41b0ef68": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作间逻辑松散，I/O对接不明确，闭环人为痕迹明显"
+ },
+ "809fd9b0e31a": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作序列缺乏明确目标，相邻步骤输入输出类型匹配度低，闭环明显生硬拼凑。"
+ },
+ "82f9679946fd": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤间逻辑跳跃大，I/O类型匹配度低，闭环场景牵强"
+ },
+ "8979365fa1b8": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "动作之间缺乏逻辑关联，I/O类型不匹配，闭环明显拼凑"
+ },
+ "8cd63169384e": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间任务目标松散，电商运营输出与去痕工具输入不匹配，闭环人为拼凑感强"
+ },
+ "8cde054dee09": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "流程逻辑勉强成立但I/O对接松散，视频转录到公众号写作的过渡生硬，闭环动机不自然"
+ },
+ "8f62381d2afe": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤间逻辑松散，输入输出类型不匹配，闭环生硬不自然"
+ },
+ "91d98c855ac7": {
+  "coherence": 4,
+  "io_feasibility": 3,
+  "handoff": 4,
+  "note": "业务流程连贯且有实际意义，但部分步骤的I/O匹配不够精确。"
+ },
+ "920818969b2d": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "动作之间缺乏明确目标关联，I/O对接牵强，闭环明显为拼凑"
+ },
+ "92f795d1af09": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作之间缺乏明确的任务连贯性，I/O对接牵强，闭环明显拼凑"
+ },
+ "9385a7b764f6": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间缺乏明确的业务流程关联，I/O匹配牵强，闭环场景不自然"
+ },
+ "93cef56ebd51": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1,
+  "note": "动作序列缺乏逻辑关联，输入输出完全不匹配，明显为硬凑的闭环"
+ },
+ "953d318833ae": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤间逻辑松散，I/O类型匹配度低，闭环人为痕迹明显"
+ },
+ "969cb643f342": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 3,
+  "note": "业务逻辑勉强连贯但I/O匹配松散，闭环场景较生硬"
+ },
+ "970f4903a67c": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作之间缺乏明确的业务关联，I/O匹配牵强，闭环不自然"
+ },
+ "98f00817623f": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "流程方向合理但I/O对接松散，闭环场景牵强（反复清洗/制图缺乏实际需求）"
+ },
+ "990599816705": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间逻辑跳跃较大，I/O匹配度低，闭环生硬不自然"
+ },
+ "9c12b9a871b3": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "动作之间缺乏逻辑关联，输入输出类型不匹配，闭环明显拼凑"
+ },
+ "9f043851433e": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作间缺乏明确业务关联，I/O对接牵强，闭环生硬不自然"
+ },
+ "a0a6c079469b": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 3,
+  "note": "部分动作间I/O勉强衔接，但闭环场景略显生硬（如邮件→日历→会议→邮件循环的日常必要性不足）"
+ },
+ "a1b9004d9b86": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "部分动作间I/O类型不匹配，闭环流程略显生硬"
+ },
+ "a26b14937c6c": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作间目标松散，I/O匹配牵强，闭环明显硬凑"
+ },
+ "a2f602fb8a27": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 3,
+  "note": "动作序列有一定业务关联性，但I/O对接不够严密，闭环合理性一般"
+ },
+ "a6ddedeae757": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间逻辑关联较弱，I/O类型匹配不严谨，闭环场景较生硬"
+ },
+ "aa65141b2f97": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "工作流目标松散，I/O对接有明显断层（如dashboard输出无法直接作为宏观数据查询输入），闭环场景牵强"
+ },
+ "ac1940fc4610": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "流程目标模糊且I/O对接存在断裂（如spreadsheet到sql_command的转换未定义），闭环场景不自然"
+ },
+ "b438104a58ff": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 3,
+  "note": "流程逻辑勉强成立但IO对接松散，CRM环节输入输出不匹配明显"
+ },
+ "bb82a70de44e": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "短视频脚本生成与电商数据/比价之间缺乏直接关联，I/O对接存在语义断层"
+ },
+ "c287ca375ab0": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "动作之间缺乏明确的业务逻辑关联，输入输出匹配松散，闭环显得生硬拼凑"
+ },
+ "c48d064561de": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作之间缺乏明确的业务关联，I/O匹配牵强，闭环明显硬凑"
+ },
+ "ccedd1857c5d": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "部分动作间逻辑跳跃（如生成图表直接跳财务分析），且输出类型匹配度低（如generated_output无法直接作为financial_report_file）"
+ },
+ "d3380cde8e15": {
+  "coherence": 4,
+  "io_feasibility": 4,
+  "handoff": 3,
+  "note": "业务流程连贯且有目标，但闭环合理性稍弱，像是一个投资分析流程而非日常重复工作流。"
+ },
+ "d4d7f1386b02": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作间逻辑勉强连贯，但I/O匹配度低且闭环场景不自然"
+ },
+ "d88d9eb33824": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "动作序列缺乏明确目标关联，I/O类型匹配勉强，闭环明显为拼凑"
+ },
+ "d8c20f82d7e6": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "步骤间逻辑断裂且输入输出不匹配，明显硬凑闭环"
+ },
+ "d948a74edfa3": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤间逻辑松散，I/O类型不匹配，闭环人为拼凑感强"
+ },
+ "e76287f20d51": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤间逻辑勉强成立，但视频转公众号文章的闭环合理性较弱，且部分IO对接不明确（如summary如何作为video下载的输入）"
+ },
+ "e7d5a5216c5c": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作序列勉强构成销售支持流程，但I/O对接牵强（如Freshdesk输出无法直接作为Salesforce输入），闭环设计生硬"
+ },
+ "e8fab5b98e86": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作序列勉强构成销售支持流程，但相邻技能间I/O匹配松散，闭环人为痕迹明显"
+ },
+ "edaaf950342f": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤间目标松散，I/O类型不匹配，闭环明显硬凑"
+ },
+ "f13731c2bc4a": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作之间缺乏明确业务关联，I/O类型不匹配，闭环明显拼凑"
+ },
+ "f1d7f30b2057": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作间缺乏明确业务关联，I/O对接生硬，闭环场景不自然"
+ },
+ "f507f52e88dc": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作序列缺乏明确的业务目标关联，I/O对接牵强，闭环场景不自然"
+ },
+ "f575e2e4d556": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "技能间目标不一致且I/O明显断裂，电商运营与客户挖掘无逻辑关联"
+ },
+ "f5e1e5c36042": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作序列勉强构成邮件管理流程，但I/O匹配松散且闭环使用场景不自然"
+ },
+ "f5e4910698df": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 3,
+  "note": "Sales pipeline steps are logically connected but I/O transitions are weak (e.g., csv_export to limit/query mismatch), and the loop feels forced for lead generation."
+ },
+ "faf2016d7d0c": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作之间缺乏明确业务关联，输出输入匹配牵强，闭环明显拼凑"
+ },
+ "fb77b36c9dc0": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "步骤间缺乏逻辑关联，从歌词生成到公文写作的跳转极不自然"
+ }
+}

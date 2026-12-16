@@ -1,0 +1,91 @@
+{
+ "config": "W1H3",
+ "params": {
+  "w_type": 0.35,
+  "w_input": 0.35,
+  "w_sem": 0.3,
+  "eta": 0.55,
+  "tau_t": 0.3,
+  "tau_m": 0.5,
+  "rho": 0.3,
+  "hop": 3
+ },
+ "per_scenario": {
+  "skillhub_s1": {
+   "kept": 446,
+   "capped": false,
+   "edges": 1539,
+   "n": 8,
+   "mean": 1.42,
+   "ge3": 0.0,
+   "src": "human_only"
+  },
+  "skillhub_s2": {
+   "kept": 644,
+   "capped": false,
+   "edges": 465,
+   "n": 8,
+   "mean": 1.33,
+   "ge3": 0.0,
+   "src": "human_only"
+  },
+  "skillhub_s3": {
+   "kept": 66,
+   "capped": false,
+   "edges": 479,
+   "n": 8,
+   "mean": 1.4,
+   "ge3": 0.0,
+   "src": "human_only+merged"
+  },
+  "skillhub_s4": {
+   "kept": 133,
+   "capped": false,
+   "edges": 164,
+   "n": 8,
+   "mean": 1.31,
+   "ge3": 0.0,
+   "src": "human_only+merged"
+  },
+  "clawhub_s1": {
+   "kept": 60,
+   "capped": false,
+   "edges": 172,
+   "n": 8,
+   "mean": 1.48,
+   "ge3": 0.0,
+   "src": "human_only+merged"
+  },
+  "clawhub_s2": {
+   "kept": 124,
+   "capped": false,
+   "edges": 184,
+   "n": 8,
+   "mean": 1.33,
+   "ge3": 0.0,
+   "src": "human_only"
+  },
+  "clawhub_s3": {
+   "kept": 105,
+   "capped": false,
+   "edges": 240,
+   "n": 8,
+   "mean": 2.02,
+   "ge3": 0.0,
+   "src": "human_only+merged"
+  },
+  "clawhub_s4": {
+   "kept": 78,
+   "capped": false,
+   "edges": 81,
+   "n": 8,
+   "mean": 1.71,
+   "ge3": 0.0,
+   "src": "human_only+merged"
+  }
+ },
+ "total_kept": 1656,
+ "total_sampled": 64,
+ "total_mean_quality": 1.5,
+ "note": "quality human-only pending DeepSeek (Bailian arrears 2026-10-02)"
+}

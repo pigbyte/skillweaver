@@ -1,0 +1,236 @@
+{
+ "C3_eta056_tm050-clawhub_s1-0": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 3,
+  "note": "动作序列勉强连贯但I/O对接不严谨，闭环合理性一般"
+ },
+ "C3_eta056_tm050-clawhub_s1-1": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作之间缺乏明确的业务逻辑衔接，I/O匹配度低，闭环显得生硬"
+ },
+ "C3_eta056_tm050-clawhub_s1-2": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作间逻辑松散，I/O类型不匹配，闭环人为痕迹明显"
+ },
+ "C3_eta056_tm050-clawhub_s1-3": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 3,
+  "note": "动作序列勉强构成一个流程，但I/O匹配度低且闭环略显生硬"
+ },
+ "C3_eta056_tm050-clawhub_s1-4": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 3,
+  "note": "任务流程有一定逻辑但I/O对接不严谨，闭环场景较勉强"
+ },
+ "C3_eta056_tm050-clawhub_s1-5": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间逻辑跳跃较大，I/O匹配松散，闭环勉强但非自然工作流"
+ },
+ "C3_eta056_tm050-clawhub_s1-6": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作间缺乏明确的业务逻辑关联，输入输出匹配松散，闭环显得生硬"
+ },
+ "C3_eta056_tm050-clawhub_s1-7": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "Steps lack clear semantic connection; email summary doesn't naturally feed into calendar sync, and meeting actions don't loop back to email."
+ },
+ "C3_eta056_tm050-clawhub_s2-0": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 2,
+  "note": "动作之间缺乏明确的业务关联，I/O完全不匹配，闭环生硬不自然"
+ },
+ "C3_eta056_tm050-clawhub_s2-1": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "流程主题跳跃（博客→图像→文案→设计），I/O匹配松散（如blog_post未直接作为image的prompt），闭环生硬（缺乏自然循环动机）"
+ },
+ "C3_eta056_tm050-clawhub_s2-2": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作之间缺乏逻辑关联，输出与输入不匹配，闭环显得生硬拼凑。"
+ },
+ "C3_eta056_tm050-clawhub_s2-3": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤间逻辑跳跃较大，I/O匹配松散，闭环场景牵强"
+ },
+ "C3_eta056_tm050-clawhub_s2-4": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间逻辑跳跃较大，输出输入匹配松散，闭环场景牵强"
+ },
+ "C3_eta056_tm050-clawhub_s2-5": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作间缺乏明确目标关联，输出输入匹配勉强，闭环不自然。"
+ },
+ "C3_eta056_tm050-clawhub_s2-6": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间缺乏逻辑衔接，输入输出类型不匹配，闭环显得生硬"
+ },
+ "C3_eta056_tm050-clawhub_s2-7": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤间逻辑断裂，输入输出类型不匹配，闭环生硬不自然"
+ },
+ "C3_eta056_tm050-clawhub_s3-0": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作序列缺乏明确的业务目标关联，I/O对接牵强，闭环场景不自然"
+ },
+ "C3_eta056_tm050-clawhub_s3-1": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤间逻辑松散，I/O类型不匹配，闭环生硬"
+ },
+ "C3_eta056_tm050-clawhub_s3-2": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "Excel生成与宏观经济数据查询的衔接牵强，csv处理后的闭环路径不清晰"
+ },
+ "C3_eta056_tm050-clawhub_s3-3": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "流程主题松散（从Excel生成到宏观数据查询），且关键IO不匹配（如spreadsheet到query无明确转换逻辑）"
+ },
+ "C3_eta056_tm050-clawhub_s3-4": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤间存在数据流转但语义匹配松散，闭环像硬凑的数据处理链而非自然工作流"
+ },
+ "C3_eta056_tm050-clawhub_s3-5": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "部分步骤间输入输出匹配度低，闭环合理性较弱，像拼凑而成"
+ },
+ "C3_eta056_tm050-clawhub_s3-6": {
+  "coherence": 4,
+  "io_feasibility": 3,
+  "handoff": 4,
+  "note": "整体流程连贯且符合投资分析场景，但部分I/O对接需更明确的语义映射（如excel输出到sql输入）。"
+ },
+ "C3_eta056_tm050-clawhub_s3-7": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作之间缺乏明确的任务逻辑，I/O匹配牵强，闭环显得生硬拼凑"
+ },
+ "C3_eta056_tm050-clawhub_s4-0": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作间逻辑松散，I/O对接生硬，闭环场景不自然"
+ },
+ "C3_eta056_tm050-clawhub_s4-1": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间逻辑松散，I/O匹配不明确，闭环人为痕迹明显"
+ },
+ "C3_eta056_tm050-clawhub_s4-2": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间逻辑勉强相关但闭环衔接生硬，I/O类型匹配度低且缺乏真实用户场景支撑"
+ },
+ "C3_eta056_tm050-clawhub_s4-3": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间有潜在业务关联但I/O对接松散，闭环人为痕迹明显"
+ },
+ "C3_eta056_tm050-clawhub_s4-4": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间逻辑松散，I/O 对接不明确，闭环生硬"
+ },
+ "C3_eta056_tm050-clawhub_s4-5": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 3,
+  "note": "流程逻辑基本连贯，但I/O对接不够严密，闭环合理性一般。"
+ },
+ "C3_eta056_tm050-clawhub_s4-6": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间有一定业务关联但I/O对接松散，闭环更像是拼凑而非自然流程"
+ },
+ "C3_eta056_tm050-clawhub_s4-7": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤间逻辑松散，I/O对接不明确，闭环生硬不自然"
+ },
+ "C3_eta056_tm050-skillhub_s2-2": {
+  "coherence": 4,
+  "io_feasibility": 3,
+  "handoff": 4,
+  "note": "财经文章创作到去AI味再到发布的流程连贯，但部分输入输出参数匹配不够精准"
+ },
+ "C3_eta056_tm050-skillhub_s2-3": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "技能间任务目标差异大，输入输出无法自然衔接，闭环明显生硬拼凑"
+ },
+ "C3_eta056_tm050-skillhub_s2-4": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "步骤间缺乏逻辑关联，输出与输入不匹配，闭环明显拼凑"
+ },
+ "C3_eta056_tm050-skillhub_s2-6": {
+  "coherence": 4,
+  "io_feasibility": 4,
+  "handoff": 3,
+  "note": "流程连贯且I/O匹配良好，但闭环场景略显刻意（人工干预环节缺失）"
+ },
+ "C3_eta056_tm050-skillhub_s2-7": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤间逻辑松散，输入输出匹配度低，闭环生硬不自然"
+ },
+ "C3_eta056_tm050-skillhub_s4-0": {
+  "coherence": 4,
+  "io_feasibility": 3,
+  "handoff": 4,
+  "note": "任务连贯性较好，但部分I/O对接不够严丝合缝，闭环设计符合真实用户需求"
+ },
+ "C3_eta056_tm050-skillhub_s4-1": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "技能间任务目标割裂，跨境电商与短视频脚本生成无逻辑关联，I/O对接牵强"
+ }
+}

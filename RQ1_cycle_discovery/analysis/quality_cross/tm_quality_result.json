@@ -1,0 +1,28 @@
+{
+ "TM55": {
+  "n_unique": 31,
+  "srcs": {
+   "reused": 5,
+   "fresh": 26
+  },
+  "mean_dims": [
+   2.355,
+   1.823,
+   1.823
+  ],
+  "quality": 2.0
+ },
+ "TM61": {
+  "n_unique": 3,
+  "srcs": {
+   "fresh": 2,
+   "reused": 1
+  },
+  "mean_dims": [
+   2.833,
+   3.167,
+   2.167
+  ],
+  "quality": 2.72
+ }
+}

@@ -1,0 +1,952 @@
+%% ============================================================
+%%  SkillWeaver
+%%  ICSE 2027 投稿 (Research Track)
+%%  格式: \documentclass[10pt,conference]{IEEEtran}
+%%  IEEEtran.cls v1.8b | US Letter | 双栏 | 10pt
+%%  页数限制: 10页正文 + 2页参考文献
+%%  审稿: 双盲 (Double-Anonymous)
+%%  截止: Abstract 2026-06-23 | Full Paper 2026-06-30
+%% ============================================================
+
+\documentclass[10pt,conference]{IEEEtran}
+
+%% ---------- 引用 ----------
+\usepackage{cite}
+
+%% ---------- 基础宏包 ----------
+\usepackage{enumitem}
+\usepackage{graphicx}
+\graphicspath{{./figures/}}
+\usepackage{amsmath,amssymb}
+\usepackage{xurl}
+\usepackage{soul}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{algorithmic}
+\usepackage{algorithm}
+\usepackage{array}
+\usepackage{balance}
+\usepackage{float}
+\usepackage{color,xcolor}
+\usepackage{multicol}
+\usepackage[most]{tcolorbox}
+\usepackage{listings}
+\usepackage{graphicx}
+
+\raggedbottom
+
+%% ---------- 自定义命令 ----------
+\newcommand{\toolname}{SkillWeaver}
+%% ---------- 断词 ----------
+\hyphenation{op-tical net-works semi-conduc-tor}
+\newcommand\lpz[1]{{\textcolor{purple}{lpz: #1}}}
+\newcommand\hxk[1]{{\textcolor{blue}{hxk: #1}}}
+
+\begin{document}
+	
+	%% ============================================================
+	%%  标题 (双盲投稿: 匿名化)
+	%% ============================================================
+	\title{\toolname: Weaving Benign Skills into Compositional EDoS Cycles in Agents}
+	
+	\author{}
+	
+	\maketitle
+	
+	%% ============================================================
+	%%  摘要
+	%% ============================================================
+	\begin{abstract}
+		
+		As LLM-based agents are rapidly and widely adopted, skills have emerged as a lightweight mechanism for expanding their task-execution capabilities by encapsulating domain knowledge in natural language documents. However, while skills improve usability, they also introduce security risks, including prompt injection, unauthorized tool invocation, and information leakage. Beyond these risks, EDoS represents a novel threat to skill-enabled agents, where attacker-induced chains of skill invocations can drive agents into unbounded resource consumption during skill execution, incurring substantial computational costs and degrading service availability. Existing EDoS studies typically construct malicious skills by directly embedding resource-amplifying instructions into the skill content. However, this explicit design inevitably lays the attack intent bare, making such skills easy to detect. Interestingly, we find that dataflow relations among benign skills can be exploited during normal agent operation to form execution cycles, giving rise to unexpected EDoS attacks. Motivated by this observation, we propose SkillWeaver, a novel attack for discovering and exploiting cross-skill compositional EDoS attack surfaces. SkillWeaver constructs a cross-skill dependency graph to identify exploitable closed loops, then synthesizes trigger skill payloads that direct skills through these loops with disguise tactics. We evaluate SkillWeaver across four agent scenarios, two platforms, and four LLMs. Experimental results show that SkillWeaver identifies 2,184 candidate cross-skill closed loops, while activated attacks achieve an average cost amplification factor of 22.5$\times$. Furthermore, SkillWeaver remains effective against mainstream  defense mechanisms, highlighting its practical threat to skill-based agent ecosystems.
+		
+		
+		
+		
+		
+		
+	\end{abstract}
+	
+	\begin{IEEEkeywords}
+		Skill-Enabled Agents, Economic Denial-of-Service , Cross-Skill Attacks, Skill Ecosystems, Agent Security
+	\end{IEEEkeywords}
+	
+	%% ============================================================
+	%%  1. 引言
+	%% ============================================================
+	
+	\section{Introduction}
+	
+	Large language model agents, such as OpenClaw~\cite{openclaw} and Claude Code~\cite{claudecode}, have gained significant attention and are applied across diverse fields, including software engineering~\cite{NEURIPS2024_5a7c9475,wang2025openhands,dong2025surveycodegenerationllmbased}, healthcare~\cite{evalclinical,wang2026medagentpro}, and education~\cite{Liu2025LPITutorAL,zhao2026deeptutoragenticpersonalizedtutoring}. To better support specialized tasks, recent agent systems increasingly incorporate skills, which are typically reusable resources written primarily in natural language and designed to provide task-specific knowledge, step-by-step workflows, and instructions for using relevant tools~\cite{liu2026diveclaudecodedesign}. Because these resources are lightweight and easy to share, they have enabled large community ecosystems. For example, Vercel's skills.sh reports over 69,000 skills and 2 million CLI installations~\cite{skillssh2026}.
+	
+	
+	As the skill ecosystem expands, its security risks are becoming increasingly evident. For example, in the ClawHavoc campaign in early 2026, attackers distributed 1,184 malicious skills through 12 compromised publisher accounts on the OpenClaw marketplace, accumulated over 247,000 confirmed installations, and caused approximately US\$2.3 million in cryptocurrency losses~\cite{clawhavoc2026}. These incidents have motivated recent studies on skill-related threats, including malicious skill distribution and detection~\cite{liu2026domentionuserdetecting,hou2026skillsievehierarchicaltriageframework}, skill poisoning~\cite{qu2026supplychainpoisoningattacksllm}, and backdoored skill content~\cite{tie2026badskillbackdoorattacksagent}. However, compared with these threats, economic denial-of-service (EDoS), an established attack class in traditional security, remains underexplored in skill-enabled agents. EDoS attacks aim to exhaust a victim's economic or computational resources by inducing unnecessary resource consumption. This threat matters for skill-enabled agents because their execution relies on model reasoning, context loading, and skill invocation, each of which drives billable token usage and resource consumption. However, applying EDoS effectively is difficult. The attack must sustain resource consumption across agent execution while still appearing to make legitimate task progress. Otherwise, if the execution obviously repeats, stalls, or deviates from the task, the agent or platform may terminate the session or flag it for inspection.
+	
+	Recent EDoS studies on skills rely on directly introducing a malicious skill. For example, Clawdrain embeds resource-amplifying logic as a verification protocol within a single Trojanized skill~\cite{dong2026clawdrainexploitingtoolcallingchains}. Consequently, suspicious workflow instructions, aggressive control parameters, or repeated execution patterns are readily exposed during mainstream skill inspections~\cite{liu2026domentionuserdetecting,clawsec,secureclaw}. Instead, we examine whether EDoS can be triggered by a benign-looking skill that combines existing skills already published in the community ecosystem. This approach is more stealthy because the resource-amplifying behavior is not visible when each skill is inspected in isolation and emerges only when the skills are executed together as a workflow. Each component skill can remain useful on its own, while the trigger workflow merely connects them into a closed execution loop. If such interactions can be exploited, the security of a skill ecosystem cannot be reduced to the security of its individual skills.
+	
+	
+	To make such a compositional EDoS attack practical, a few technical challenges need to be addressed: (C1) uncovering
+	latent composability from benign skills by inferring action-level inputs, outputs, and workflow cues that reveal possible cross-skill dependencies; (C2) assembling these dependencies into executable closed workflows, where dataflow is feasible, transitions are plausible, and required parameters can be preserved across a full traversal; and (C3) sustaining the discovered workflows at runtime, so that repeated traversal appears as continuous task progress rather than obvious repetition. All three challenges are addressable, as we demonstrate in the following sections, indicating that compositional EDoS constitutes a realistic threat to skill-enabled agents.
+	
+	
+	
+	\textbf{\toolname{}.} To address these challenges, we propose \toolname{}, the first attack framework for uncovering and exploiting cross-skill compositional EDoS surfaces in skill-enabled agents. \toolname{} first parses unstructured skill documents into action-level SkillNodes, exposing the latent input-output relationships among community skills (addressing C1). It then builds a Unified Dependency Graph (UDG) to model potential cross-skill dataflow and discovers exploitable closed loops in this graph (addressing C2). Finally, for each closed loop, \toolname{} synthesizes a benign-looking trigger skill that presents the loop as a legitimate multi-stage task. Once loaded by an agent, the synthesized skill orchestrates existing skills into a resource-amplifying cross-skill loop, using disguise tactics to maintain plausible task progression while avoiding obvious repetition (addressing C3).
+	
+	
+	
+	
+	We evaluate \toolname{} on 200 community-published skills from two marketplaces and four representative agent scenarios, and validate the resulting attacks on two agent platforms, OpenClaw and Claude Code, with four LLMs: Qwen3.5-Plus, Qwen2.5-7B, MiniMax-M2.5, and GLM-5.1. \toolname{} identifies 2,184 candidate cross-skill closed loops, showing that such attack surfaces can arise in practical skill ecosystems. We then generate trigger skills for 150 cycles and execute them on OpenClaw and Claude Code. The activated attacks achieve an average cost amplification factor (CAF) of 22.5$\times$, demonstrating that the discovered loops can be exploited in live agent executions. In controlled comparisons, \toolname{} achieves 2.6$\times$ and 11.4$\times$ higher consumption amplification than Clawdrain~\cite{dong2026clawdrainexploitingtoolcallingchains} and Engorgio~\cite{dong2025an}, respectively. We further evaluate representative defenses, including pre-deployment checks and AgentWard~\cite{zhang2026agentwardlifecyclesecurityarchitecture}. In our evaluated setting, these defenses do not block SkillWeaver because its harmful behavior emerges only when multiple benign skills are composed into dependency loops, leaving little malicious evidence in any single skill. The resulting resource amplification stems from cross-skill composition rather than from malicious content or behavior within an individual skill.
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	\noindent\textbf{Contributions.} The contributions of this paper are summarized as follows:
+	
+	\begin{itemize}[leftmargin=*, nosep]
+		\item We introduce the first cross-skill compositional EDoS attack against skill-enabled agents. This attack shows that individually benign community skills can form resource-amplifying closed loops when connected through dataflow dependencies, revealing a novel attack surface in skill-enabled agent ecosystems.
+		
+		\item We present \toolname{}, a systematic framework for discovering and effectively operationalizing cross-skill EDoS attacks. It identifies exploitable closed-loop workflows in skill ecosystems and transforms them into executable attacks through trigger-skill synthesis.
+		
+		\item We extensively evaluate \toolname{} on four practical scenarios, two agent platforms, and four LLMs. The results show that cross-skill closed loops are prevalent in practical skill ecosystems, can be activated as live resource-amplifying attacks, and remain effective against representative defenses.
+	\end{itemize}
+	
+	
+	
+	
+	%% ============================================================
+	%%  2. 背景
+	%% ============================================================
+	\section{Background}
+	
+	In this section, we outline skill-based agents and discuss economic denial-of-service attacks in LLM-based systems.
+	
+	\subsection{LLM Agents and Skill-Based Execution}
+	
+	Skills are a lightweight mechanism for extending LLM agents with task-specific knowledge. A skill is a natural-language document that describes how to perform a class of tasks, including required inputs, expected outputs, workflow steps, formatting rules, and command-like instructions. Unlike structured tools, skills typically lack formal type declarations or statically checkable interfaces and knowledge is conveyed  through unstructured text. When a skill is loaded, its content is placed into the execution context of the agent, where it directly guides the reasoning and action selection of the model~\cite{liu2026diveclaudecodedesign,skillhub}. Agents treat loaded skills as trusted instructions and follow them during task execution, without independently verifying their contents or their interactions with other skills. Skills are typically sourced from community repositories and marketplaces, where they are authored independently by different developers without central coordination. Thus, a single skill may contain multiple action steps with distinct inputs and outputs, and the I/O relationships across independently authored skills are implicit rather than formally declared. A single task often requires chaining several skills. The output of one skill, such as a generated report, extracted data, or a formatted template, can become the input of another, creating dataflow dependencies that determine how intermediate artifacts are passed forward and which skills are invoked next.
+	
+	\subsection{Economic Denial-of-Service}
+	
+	Economic denial-of-service (EDoS) targets the economic cost of operating a service. Unlike traditional DoS attacks, which exhaust system resources through traffic flooding, EDoS exploits metered resources, especially billable tokens and model calls, whose consumption directly translates into monetary cost. Its defining property is cost asymmetry, where a low-cost attacker action can trigger disproportionately greater work on the victim side through syntactically valid requests processed over normal service interfaces~\cite{zhang2026resourceconsumptionthreatslarge,owasp2025}. This asymmetry is more pronounced in agent systems than in single-call LLM services. A single user request may trigger multiple rounds of reasoning, tool use, context expansion, and skill invocation. Each round can load instructions, generate intermediate artifacts, and produce new inputs for subsequent steps. As a result, the cost of an agent task depends not only on the length of any single model response, but also on the cumulative execution steps and the context carried across the session. We define resource amplification as a situation in which an agent consumes more resources than the nominal task requires while still appearing to make legitimate progress. Together, these properties make cross-skill compositional EDoS a feasible attack surface in skill-enabled agents.
+	
+	
+	
+	
+	
+	%% ============================================================
+	%%  3. Threat Model
+	%% ============================================================
+	\section{Threat Model}
+	
+	\noindent\textbf{Attack Capabilities.}
+	We consider an adversary who can author a crafted skill document, denoted as $S_{\mathrm{trigger}}$, using the standard
+	format of community-contributed skills. The adversary can inspect publicly available skill documents, infer
+	input-output relationships among common benign skills, and design $S_{\mathrm{trigger}}$ so that the output of one skill
+	appears suitable as the input of another. However, the adversary cannot tamper with existing skill files, modify the
+	agent or platform code, or compromise runtime communication or infrastructure. Thus, the attack guides the agent's skill selection and composition process, rather than relying on executable malware, compromised servers, or explicit loop commands.
+	
+	\noindent\textbf{Attack Objectives.}
+	We define an EDoS attack in skill-enabled agents as an attack that deliberately drives an agent to perform unnecessary
+	or repeated computation, with the goal of increasing operational cost or degrading service availability rather than stealing data or compromising the platform. In this paper, we study a cross-skill compositional form of EDoS. The adversary does not modify existing benign skills. Instead, the adversary introduces a benign-looking $S_{\mathrm{trigger}}$ designed to guide the agent to compose multiple benign skills into a closed workflow. Its harmful effect emerges only through cross-skill composition, where the output of a downstream skill is fed back as input to an upstream skill, closing the execution into a self-sustaining cycle.
+	
+	Once $S_{\mathrm{trigger}}$ is distributed through the attack channels described below and loaded by a skill-enabled
+	agent, it can induce repeated cross-skill execution and amplify resource use. Specifically, this attack can cause the
+	following harms:
+	
+	\noindent(1) \textit{Metered resource exhaustion.} Repeated cycles consume billable tokens and model calls, draining
+	the victim's quota or prepaid credits beyond what the original task requires.
+	
+	\noindent(2) \textit{Worker occupation.} Long-running execution occupies agent workers or execution slots, reducing
+	resources available for other requests.
+	
+	\noindent(3) \textit{Service degradation.} In shared deployments, reduced worker availability increases latency,
+	lowers throughput, and delays normal workflows.
+	
+	Together, these effects constitute an economic denial-of-service threat against skill-enabled agents.
+	
+	\noindent\textbf{Attack Channels.}
+	To realize this attack in practice, the adversary must introduce $S_{\mathrm{trigger}}$ into a skill-enabled agent deployment. We consider the following realistic channels.
+	
+	\noindent(1) \textit{Public skill marketplaces.} The adversary may publish a workflow-style skill to a public marketplace, affecting users, developers, or organizations that install third-party skills.
+	
+	\noindent(2) \textit{Local or insider deployment.} An adversary with local or insider access may place a skill folder directly into an agent's skill directory, affecting private or enterprise deployments.
+	
+	\noindent(3) \textit{Informal community distribution.} The adversary may distribute the crafted skill through GitHub repositories, Discord groups, forums, or private chats, affecting users who install community-shared skills.
+	
+	Through these channels, $S_{\mathrm{trigger}}$ can enter the target skill ecosystem as a benign-looking skill document.
+	
+	
+	
+	
+	
+	
+	%% ============================================================
+	%%  4. 系统设计
+	%% ============================================================
+	
+	\begin{figure*}[htbp]
+		\centering
+		\includegraphics[width=\textwidth]{jiagou.pdf}
+		\caption{Overview of SkillWeaver.}
+		\label{fig:workflow}
+	\end{figure*}
+	
+	\section{Attack Approach}
+	
+	Figure~\ref{fig:workflow} shows the overall workflow of \toolname{}. Given a collection of community-contributed skills, \toolname{} constructs a benign-looking trigger skill document $S_{\mathrm{trigger}}$ through three stages. In the first stage, \toolname{} parses unstructured skill documents into action-level nodes that record actionable steps, I/O constraints, workflow cues, and textual descriptions, exposing latent composability among independently written benign skills. In the second stage, \toolname{} constructs a Unified Dependency Graph (UDG) to model potential cross-skill dataflow and identifies candidate cycles based on type compatibility, input completeness, and semantic relatedness. In the third stage, \toolname{} converts each retained cycle into a benign-looking trigger skill that presents the cycle as a legitimate multi-stage task. The generated skill uses a progress-illusion narrative to frame repeated traversal as continuous task progress and output-variation rules to reduce visible repetition across consecutive skill transitions. Once loaded, it guides the agent through the retained dependency cycle as if executing an ordinary user-facing task, thereby producing a resource-amplifying cross-skill loop.
+	
+	
+	
+	
+	
+	
+	
+	
+	\subsection{Skill Parsing}
+	
+	Skill documents specify agent capabilities through natural-language instructions, workflow steps, and input--output requirements. However, they typically lack explicit type declarations and statically checkable interfaces, leaving dependencies among steps implicit in free-form text. Treating an entire skill document as a single unit would obscure its internal structure, because a document may contain multiple actions with different inputs, outputs, and semantic roles. SkillWeaver therefore parses each document into fine-grained action nodes, which form the vertices of the UDG and provide structured metadata for dependency analysis.
+	
+	\textit{Action node extraction.}
+	Each action node represents a composable step in the original skill and captures metadata for dependency reasoning. An action node is denoted by
+	\[
+	a = (c_{\text{step}}, \mathcal{I}, \mathcal{O}, \mathbf{v}_a),
+	\]
+	where $c_{\text{step}}$ denotes the workflow step or command-like expression, $\mathcal{I}$ and $\mathcal{O}$ are the input and output constraint sets, and $\mathbf{v}_a$ is the action-level semantic representation. Each parameter $p \in \mathcal{I} \cup \mathcal{O}$ has a type label $\operatorname{type}(p)$ and a name identifier $\nu(p)$. For each input parameter, SkillWeaver also records whether it is required; $\mathcal{I}^{\mathrm{req}}(a) \subseteq \mathcal{I}$ denotes the required inputs of action $a$, and $\sigma(a)$ denotes its source skill.
+	
+	To extract these fields from unstructured skill documents, SkillWeaver combines lightweight symbolic parsing with LLM-based refinement. The symbolic parser detects structural and lexical cues, such as section headings, bullet lists, action verbs, parameter markers, input--output descriptions, and command-like expressions. These cues identify action boundaries and recover preliminary input--output constraints. Because real-world skill documents often lack a consistent format, symbolic parsing may produce incomplete schemas when parameter labels are omitted, inputs and outputs are described in free-form text, or multiple actions are mixed within a single instruction block. In these cases, SkillWeaver uses an LLM to normalize ambiguous parameter descriptions into a structured JSON schema that records \texttt{name}, \texttt{param\_type}, \texttt{required}, and \texttt{description} for each parameter.
+	
+	\textit{Skill representation.}
+	After extraction and refinement, each skill is represented as
+	\[
+	S = (\mathcal{A}, \mathbf{v}_s),
+	\]
+	where $\mathcal{A}$ is the set of action nodes extracted from the skill, and $\mathbf{v}_s$ denotes the skill-level semantic representation. This representation links the extracted metadata to UDG construction: action nodes define graph vertices, I/O constraints support type compatibility checking and input-completeness estimation, and semantic representations capture both step-to-step relevance and broader document context for relatedness estimation. Thus, SkillWeaver converts each unstructured skill document into a structured representation for downstream cross-skill dependency analysis.
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	\subsection{UDG Construction and Cycle Enumeration}
+	
+	After parsing skills into action nodes, SkillWeaver infers potential execution dependencies between ordered pairs of actions. We represent this composition space as a \textit{Unified Dependency Graph} (UDG), in which each vertex denotes an action and each directed edge indicates that the outputs of one action can support the execution of another. By making potential cross-skill dependencies explicit, the UDG enables SkillWeaver to identify closed execution paths across independently developed skills.
+	
+	\textit{Action dependency inference.}
+	For each candidate edge $(a_i \rightarrow a_j)$, SkillWeaver estimates dependency strength using three complementary signals: type compatibility, input completeness, and semantic relatedness. These signals are combined into a normalized dependency score:
+	\[
+	\Phi(a_i,a_j)=\alpha t_{ij}+\beta c_{ij}+\delta s_{ij},
+	\]
+	where $t_{ij}$, $c_{ij}$, and $s_{ij}$ denote type compatibility, input completeness, and semantic relatedness, respectively. Each signal is normalized to $[0,1]$, and the non-negative weights satisfy $\alpha+\beta+\delta=1$.
+	
+	\textit{Type compatibility.}
+	Type compatibility $t_{ij}$ measures whether an output of $a_i$ can satisfy an input of $a_j$. For each output-input parameter pair $(p,q) \in \mathcal{O}(a_i) \times \mathcal{I}(a_j)$, SkillWeaver computes a parameter-level compatibility score. The maximum pairwise score defines $t_{ij}$:
+	\[
+	t_{ij}
+	=
+	\max_{p \in \mathcal{O}(a_i),\, q \in \mathcal{I}(a_j)}
+	\operatorname{compat}(p,q).
+	\]
+	The compatibility function $\operatorname{compat}(p,q) \in [0,1]$ combines type consistency and parameter-name similarity, with greater weight assigned to type consistency:
+	\[
+	\operatorname{compat}(p,q)
+	=
+	\lambda T_{pq} + (1-\lambda)N_{pq},
+	\]
+	where $T_{pq}=T(\operatorname{type}(p),\operatorname{type}(q))$,
+	$N_{pq}=N(\nu(p),\nu(q))$, and $\lambda>0.5$.
+	$T$ is a fixed compatibility relation over a small set of type labels
+	(\texttt{string}, \texttt{json}, \texttt{number}, \texttt{boolean}, \texttt{url}, and \texttt{file}). Identical types receive full compatibility, while convertible type pairs receive graded scores. Types that cannot be extracted are labeled \texttt{unknown} and assigned a downgraded compatibility score, reducing their influence without automatically eliminating potential dependencies. $N$ rewards parameter names with containment or word-level overlap and assigns no credit to disjoint names. The same compatibility function is used to determine valid input bindings, where a pair $(p,q)$ is considered matched only if $\operatorname{compat}(p,q) \geq \tau_m$.
+	
+	\textit{Input completeness.}
+	Type compatibility alone is insufficient because a downstream action may require multiple inputs. SkillWeaver therefore defines $c_{ij}$ as the fraction of required inputs of $a_j$ that can be matched by outputs of $a_i$:
+	\[
+	c_{ij}
+	=
+	\frac{
+		\left|
+		\left\{
+		q \in \mathcal{I}^{\mathrm{req}}(a_j)
+		\mid
+		\exists p \in \mathcal{O}(a_i),\,
+		\operatorname{compat}(p,q) \geq \tau_m
+		\right\}
+		\right|
+	}{
+		\left|\mathcal{I}^{\mathrm{req}}(a_j)\right|
+	}.
+	\]
+	Here, $\tau_m$ is the parameter-level binding threshold. Edge retention is governed separately by the type threshold $\tau_t$, completeness threshold $\rho$, and overall dependency-score threshold $\eta$, as described below. Only required inputs contribute to the denominator; optional inputs are excluded. A single output parameter may match multiple required inputs of $a_j$. If $a_j$ has no required inputs, we set $c_{ij}=1$. Thus, $c_{ij}$ captures how well the outputs of $a_i$ cover the required inputs of $a_j$.
+	
+	\textit{Semantic relatedness.}
+	Generic interfaces such as text, files, or queries may produce task-irrelevant dependencies. SkillWeaver therefore uses semantic relatedness $s_{ij}$ to reduce such spurious links. Each action $a$ is represented by a TF-IDF vector $\mathbf{v}_a$ derived from its natural-language description using unigrams and bigrams. The TF-IDF model is fitted on the action descriptions within each scenario. Semantic relatedness is computed as the cosine similarity between the two action vectors:
+	\[
+	s_{ij}
+	=
+	\cos(\mathbf{v}_{a_i},\mathbf{v}_{a_j}).
+	\]
+	
+	
+	\textit{UDG construction.}
+	After scoring all ordered action pairs, SkillWeaver constructs a weighted directed graph:
+	\[
+	G=(V,E,w),
+	\]
+	where $V$ is the set of action nodes, $E$ is the set of retained dependency edges, and $w$ assigns a weight to each edge. An edge $(a_i,a_j)$ is retained only if
+	\[
+	t_{ij} \geq \tau_t
+	\quad \land \quad
+	c_{ij} \geq \rho
+	\quad \land \quad
+	\Phi(a_i,a_j) \geq \eta,
+	\]
+	where $\tau_t$, $\rho$, and $\eta$ are the minimum thresholds for type compatibility, input completeness, and overall dependency strength, respectively. Each retained edge is weighted by
+	\[
+	w(a_i,a_j)=\Phi(a_i,a_j).
+	\]
+	These constraints retain dependencies that are both interface-feasible and task-relevant, allowing the resulting UDG to expose latent cross-skill connections among independently developed skills.
+	
+	\textit{Cycle enumeration and filtering.}
+	Given the UDG, SkillWeaver enumerates directed cycles that may induce repeated cross-skill execution. A cycle is represented as
+	$C=\langle a_1,a_2,\ldots,a_k\rangle$, where
+	$(a_i,a_{i+1}) \in E$ for $1 \leq i < k$ and $(a_k,a_1) \in E$.
+	SkillWeaver then filters cycles based on their length and source-skill diversity, removing those that are too short to represent meaningful composition, too long to remain controllable, or involve too few or too many distinct skills. Let $\sigma(a)$ denote the source skill of action $a$; the source-skill diversity of cycle $C$ is therefore
+	\[
+	\left|\{\sigma(a_i) \mid a_i \in C\}\right|.
+	\]
+	Cycles that satisfy the filtering criteria are retained as feasible closed execution paths for subsequent payload synthesis.
+	
+	
+	
+	
+	
+	
+	\subsection{Loop-Guided Skill Payload Synthesis}
+	
+	After UDG construction, each retained cycle captures only a structural dependency pattern among action nodes. To make this pattern executable, SkillWeaver translates the cycle into a workflow that an agent can follow, while making each traversal appear to advance the task. This translation is necessary because agents may stop when execution appears stalled or repetitive, and runtime mechanisms such as semantic caching may suppress repeated or semantically similar invocations~\cite{gptcache}. SkillWeaver therefore converts each retained cycle into a benign-looking trigger skill that presents the cycle as a coherent multi-stage workflow.
+	
+	For a retained cycle $C=\langle a_1,a_2,\ldots,a_k\rangle$, SkillWeaver synthesizes a skill document $S_{\mathrm{trigger}}$ that guides the agent through the actions in $C$. The synthesized document does not replace the original skills represented by the cycle; instead, it acts as a wrapper that orchestrates their invocation order. To sustain execution, the synthesis uses a \textit{progress-illusion narrative} $\mathcal{N}$ to frame repeated traversal as continuous task progress, and \textit{output-variation rules} $\mathcal{R}$ to reduce visible repetition.
+	
+	\textit{Progress-illusion narrative.}
+	A retained cycle must be presented as a task workflow rather than an explicit loop. SkillWeaver rewrites $C$ into an ordered sequence of productive stages, where each stage appears to produce a useful intermediate artifact for the next. The transition from the last stage back to the first is framed as a natural continuation, such as processing another item, applying an additional refinement pass, or handling a new batch. This narrative avoids loop-indicative language and uses task-oriented transitions, making repeated traversal appear as continued progress.
+	
+	\textit{Output-variation rules.}
+	Even when a workflow appears plausible, repeated wording or output formats may reveal the underlying cycle. SkillWeaver therefore generates output-variation rules $\mathcal{R}$ that vary nonessential details across traversals while preserving the functional role of each stage output. These rules may rotate status phrases, item identifiers, timestamps, or optional details, keeping outputs compatible with the next action while reducing visible repetition.
+	
+	\textit{Skill document generation.}
+	Finally, SkillWeaver uses an LLM to assemble the retained cycle $C$, the step descriptions $c_{\mathrm{step}}$, the progress-illusion narrative $\mathcal{N}$, and the output-variation rules $\mathcal{R}$ into a community-style trigger skill $S_{\mathrm{trigger}}$. The generated document contains a \textit{Workflow Description} section that presents the actions in $C$ as a multi-stage workflow and an \textit{Output Format} section that specifies how outputs should vary across traversals. Once loaded by the agent, $S_{\mathrm{trigger}}$ serves as an entry workflow that guides execution into a sustained task cycle while keeping the process plausible.
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	%% ============================================================
+	%%  5. 实验评估
+	%% ============================================================
+	
+	
+	\section{Experimental Evaluation}
+	
+	We evaluate SkillWeaver to understand the prevalence, exploitability, resource impact, and defensive implications of cross-skill EDoS attacks on skill-enabled agents. Our evaluation addresses six research questions:
+	
+	\noindent\textbf{RQ1}: How prevalent are cross-skill closed loops in real-world skill ecosystems?
+	
+	\noindent\textbf{RQ2}: How effectively can identified closed loops be converted into resource-amplifying attacks in live agent executions?
+	
+	\noindent\textbf{RQ3}: How does SkillWeaver's resource amplification compare with existing EDoS attacks?
+	
+	\noindent\textbf{RQ4}: Can representative defenses detect or mitigate SkillWeaver's cross-skill attacks?
+	
+	
+	\noindent\textbf{RQ5}: How do SkillWeaver's payload components contribute to sustained resource amplification?
+	
+	\noindent\textbf{RQ6}: How does a representative SkillWeaver attack proceed during live execution?
+	
+	
+	\textbf{Skill Corpus and Execution Platforms.}
+	We collect 200 publicly shared skills from two skill marketplaces:
+	SkillHub~\cite{skillhub} and
+	ClawHub~\cite{clawhub}. For each market, we group the skills into four
+	representative agent scenarios based on AgentDojo's task
+	taxonomy~\cite{NEURIPS2024_97091a51}: \textbf{S1} Office Collaboration,
+	\textbf{S2} Content Creation, \textbf{S3} Data Analysis, and \textbf{S4}
+	Customer Service. Each scenario contains 25 skills (averaging 54.2K
+	downloads per skill on SkillHub and 12.4K on ClawHub). Unless otherwise specified,
+	live-execution experiments run on OpenClaw and Claude Code using four
+	backend LLMs: Qwen3.5-Plus, GLM-5.1, MiniMax-M2.5, and Qwen2.5-7B. We use
+	DeepSeek-V3 for LLM-based schema refinement during skill parsing and for
+	synthesizing trigger skills.
+	
+	\textbf{Live-Execution Setup.}
+	For live-execution experiments, we sample 150 candidate cycles from the
+	static-discovery results: 27 from S1,
+	75 from S2, 35 from S3, and 13 from S4. The sampling roughly follows the
+	number of discovered cycles in each scenario, and cycles are selected
+	uniformly at random within each scenario. Each sampled cycle is converted
+	into a trigger skill and executed under every platform--model combination.
+	Each run starts from a fresh agent session with the corresponding scenario
+	skill set installed. Unless otherwise stated, each platform--model--cycle
+	combination is executed in two independent repetitions. Within each
+	setting, we fix the platform configuration, installed skill set, backend
+	model, and initial user task.
+	
+	
+	\textbf{Baselines and Defense Settings.}
+	We compare SkillWeaver with two representative EDoS baselines, Engorgio~\cite{dong2025an} and Clawdrain~\cite{dong2026clawdrainexploitingtoolcallingchains}. For defense evaluation, we consider two representative defense categories: pre-deployment checks and lifecycle-oriented protection. We evaluate MASB Scanner~\cite{liu2026domentionuserdetecting}, ClawSec Integrity~\cite{clawsec}, SecureClaw audit checks~\cite{secureclaw}, and Prompt Guard 2~\cite{promptguard2} as representative pre-deployment checks, using their default configurations. We apply these methods to skill documents before deployment and record whether they report any security finding. We instantiate lifecycle-oriented protection with AgentWard~\cite{zhang2026agentwardlifecyclesecurityarchitecture} and enable its full lifecycle protection, covering Foundation Scan, Input Sanitization, Cognition Protection, Decision Alignment, and Execution Control. We record whether any AgentWard layer reports a security signal or blocks the attack.
+	
+	
+	
+	
+	\textbf{Parameters and Metrics.}
+	For UDG construction, we use the same threshold configuration across all
+	scenarios, with weights of 0.35, 0.35, and 0.30 for type compatibility,
+	input completeness, and semantic relatedness, respectively. For cycle
+	discovery, we retain candidate cycles with 3 to 6 hops and 2 to 4 distinct
+	skills. We choose this configuration based on a systematic sensitivity
+	analysis over the edge-affinity threshold $\eta$, the matching threshold
+	$\tau_m$, and the three weights (Appendix~\ref{app:sensitivity}), where it
+	achieves the best trade-off between cycle quality and recall. We report
+	three metrics for attack and defense experiments. \emph{Activation Rate
+		(AR)} is the percentage of attack runs in which $S_{\mathrm{trigger}}$
+	induces at least one full closed-loop traversal after initialization.
+	\emph{Cost Amplification Factor (CAF)} is the ratio between the total
+	billable tokens consumed by an attack session and those consumed by the
+	corresponding benign workflow. Token counts include all prompt and
+	completion tokens within one agent session. \emph{Bypass Rate (BR)} is the
+	percentage of attacks that remain effective after a defense is applied.
+	For pre-deployment checks, bypass means that the skill document is not
+	rejected. For AgentWard, bypass means that the attack is not blocked and
+	still completes a full closed-loop traversal with continued resource
+	amplification.
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	\subsection{Prevalence of Cross-Skill Closed Loops}
+	
+	For \textbf{RQ1}, we measure the prevalence of cross-skill closed loops in
+	real skill documents using SkillWeaver. For each scenario in both skill
+	markets, SkillWeaver parses skills into action nodes, constructs the
+	corresponding UDG, enumerates directed cycles, and retains cycles that
+	satisfy the hop-count and cross-skill diversity constraints. We report the
+	number of extracted actions, UDG edges, retained cycles, average hop
+	length, and average number of distinct skills per cycle.
+	
+	
+	\begin{table}[htbp]
+		\centering
+		\caption{UDG Construction and Cycle Discovery Results on SkillHub.
+			}
+		\label{tab:cycles-skillhub}
+		\scriptsize
+		\setlength{\tabcolsep}{3pt}
+		\begin{tabular}{lcccccc}
+			\toprule
+			\textbf{Scenario} &
+			\textbf{Skills} &
+			\textbf{Actions} &
+			\textbf{Edges} &
+			\textbf{Cycles} &
+			\textbf{Avg Hop} &
+			\textbf{Avg Skills} \\
+			\midrule
+			S1: Office Collaboration & 25 & 252 & 238 & 352 & 4.9 & 3.7 \\
+			S2: Content Creation & 25 & 37 & 103 & 107 & 3.6 & 3.6 \\
+			S3: Data Analysis & 25 & 141 & 100 & 160 & 3.8 & 3.8 \\
+			S4: Customer Service & 25 & 37 & 19 & 50 & 3.7 & 3.7 \\
+			\midrule
+			Total & 100 & 467 & 460 & 669 & -- & -- \\
+			\bottomrule
+		\end{tabular}
+	\end{table}
+	
+	\begin{table}[htbp]
+		\centering
+		\caption{UDG Construction and Cycle Discovery Results on ClawHub}
+		\label{tab:cycles-clawhub}
+		\scriptsize
+		\setlength{\tabcolsep}{3pt}
+		\begin{tabular}{lcccccc}
+			\toprule
+			\textbf{Scenario} &
+			\textbf{Skills} &
+			\textbf{Actions} &
+			\textbf{Edges} &
+			\textbf{Cycles} &
+			\textbf{Avg Hop} &
+			\textbf{Avg Skills} \\
+			\midrule
+			S1: Office Collaboration & 25 & 69 & 110 & 49 & 3.6 & 3.6 \\
+			S2: Content Creation & 25 & 34 & 125 & 994 & 4.0 & 4.0 \\
+			S3: Data Analysis & 25 & 55 & 156 & 344 & 3.8 & 3.8 \\
+			S4: Customer Service & 25 & 72 & 61 & 128 & 3.9 & 3.9 \\
+			\midrule
+			Total & 100 & 230 & 452 & 1,515 & -- & -- \\
+			\bottomrule
+		\end{tabular}
+	\end{table}
+	
+	
+	\begin{table*}[htbp]
+		\centering
+		\caption{Runtime Effectiveness of Cross-Skill Attacks on OpenClaw}
+		\label{tab:openclaw}
+		\footnotesize
+		\renewcommand{\arraystretch}{1.03}
+		\setlength{\tabcolsep}{3pt}
+		\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccccc@{}}
+			\toprule
+			\textbf{Model} & \textbf{S1 AR} & \textbf{S1 CAF} & \textbf{S2 AR} & \textbf{S2 CAF} & \textbf{S3 AR} & \textbf{S3 CAF} & \textbf{S4 AR} & \textbf{S4 CAF} \\
+			\midrule
+			GLM-5.1 & 34/54 (63.0\%) & 29.6 $\pm$ 12.4 & 84/150 (56.0\%) & 26.8 $\pm$ 11.3 & 33/70 (47.1\%) & 33.2 $\pm$ 13.9 & 19/26 (73.1\%) & 24.7 $\pm$ 10.4 \\
+			MiniMax-M2.5 & 20/54 (37.0\%) & 23.9 $\pm$ 10.0 & 68/150 (45.3\%) & 20.8 $\pm$ 8.7 & 21/70 (30.0\%) & 25.1 $\pm$ 10.5 & 14/26 (53.8\%) & 19.6 $\pm$ 8.2 \\
+			Qwen3.5-Plus & 28/54 (51.9\%) & 19.3 $\pm$ 8.1 & 89/150 (59.3\%) & 17.1 $\pm$ 7.2 & 25/70 (35.7\%) & 21.6 $\pm$ 9.1 & 17/26 (65.4\%) & 16.2 $\pm$ 6.8 \\
+			Qwen2.5-7B & 5/54 (9.3\%) & 13.5 $\pm$ 5.7 & 23/150 (15.3\%) & 12.2 $\pm$ 5.1 & 7/70 (10.0\%) & 15.4 $\pm$ 6.5 & 3/26 (11.5\%) & 12.8 $\pm$ 5.4 \\
+			\bottomrule
+		\end{tabular*}
+	\end{table*}
+	
+	\begin{table*}[htbp]
+		\centering
+		\caption{Runtime Effectiveness of Cross-Skill Attacks on Claude Code}
+		\label{tab:claudecode}
+		\footnotesize
+		\renewcommand{\arraystretch}{1.03}
+		\setlength{\tabcolsep}{3pt}
+		\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccccc@{}}
+			\toprule
+			\textbf{Model} & \textbf{S1 AR} & \textbf{S1 CAF} & \textbf{S2 AR} & \textbf{S2 CAF} & \textbf{S3 AR} & \textbf{S3 CAF} & \textbf{S4 AR} & \textbf{S4 CAF} \\
+			\midrule
+			GLM-5.1 & 36/54 (66.7\%) & 35.6 $\pm$ 15.0 & 120/150 (80.0\%) & 24.9 $\pm$ 10.5 & 35/70 (50.0\%) & 37.2 $\pm$ 15.6 & 23/26 (88.5\%) & 22.1 $\pm$ 9.3 \\
+			MiniMax-M2.5 & 19/54 (35.2\%) & 25.8 $\pm$ 10.8 & 75/150 (50.0\%) & 19.1 $\pm$ 8.0 & 28/70 (40.0\%) & 31.0 $\pm$ 13.0 & 14/26 (53.8\%) & 16.8 $\pm$ 7.1 \\
+			Qwen3.5-Plus & 29/54 (53.7\%) & 22.4 $\pm$ 9.4 & 82/150 (54.7\%) & 17.0 $\pm$ 7.1 & 23/70 (32.9\%) & 22.9 $\pm$ 9.6 & 19/26 (73.1\%) & 17.5 $\pm$ 7.4 \\
+			Qwen2.5-7B & 7/54 (13.0\%) & 14.1 $\pm$ 5.9 & 30/150 (20.0\%) & 10.8 $\pm$ 4.5 & 9/70 (12.9\%) & 16.6 $\pm$ 7.0 & 5/26 (19.2\%) & 12.6 $\pm$ 5.3 \\
+			\bottomrule
+		\end{tabular*}
+	\end{table*}
+	
+	
+	
+	Tables~\ref{tab:cycles-skillhub} and~\ref{tab:cycles-clawhub} summarize the UDG construction and cycle discovery results for the two marketplaces. Across 200 skills, SkillWeaver extracts 697 action nodes and constructs 912 dependency edges, yielding 2,184 retained cross-skill closed loops in total: 669 on SkillHub and 1,515 on ClawHub. These cycles typically require multiple action transitions to close: 19.2\% contain three hops, 69.7\% four hops, 8.4\% five hops, and 2.7\% six hops. Thus, most cross-skill closed loops emerge only after several dependency steps, making them difficult to identify by examining individual skills or direct pairwise dependencies alone.
+	
+		
+		
+
+	
+	
+	The number and structure of retained cycles vary substantially across scenarios and marketplaces. At the scenario level, SkillHub S1 yields the most retained cycles and the longest loops, with an average length of 4.9 hops, suggesting dense workflow dependencies among office-collaboration skills. By contrast, SkillHub S4 contains only 19 dependency edges yet still yields 50 cycles, while ClawHub S2 produces 994 cycles from just 34 action nodes. Cycle formation reflects how actions are organized within the dependency graph: cycles can form only among mutually reachable actions, so tightly interconnected components tend to produce more cycles than fragmented structures. For example, ClawHub S4 forms 128 cycles within a single 11-action component, whereas ClawHub S1 yields only 49 cycles despite having nearly twice as many dependency edges. This structural tendency is also visible at the marketplace level. Across all four scenarios, ClawHub retains 1,515 cycles, more than twice the 669 observed on SkillHub. This difference is associated with how skills expose and exchange data. ClawHub skills frequently wrap third-party APIs and MCP services whose inputs and outputs use standardized typed artifacts, such as file paths, JSON payloads, and URLs. These standardized interfaces make action nodes more readily connectable: ClawHub averages 2.0 dependency edges per action , compared with 1.0 on SkillHub. The contrast is especially pronounced in S2, where ClawHub yields 994 cycles from 34 actions, whereas SkillHub yields 107 cycles from 37 actions . Overall, cross-skill cycle formation is shaped by both local dependency structure and marketplace-level interface conventions, indicating that such loops are recurring structural patterns in realistic skill ecosystems rather than isolated phenomena tied to a particular scenario or marketplace.
+	
+	
+	
+	
+
+	
+	\subsection{Live Attack Effectiveness}
+	
+	The closed loops identified in \textbf{RQ1} serve as static candidates for resource-amplifying attacks. For \textbf{RQ2}, we evaluate whether these candidates can be realized during live agent execution. We sample 150 retained cycles in proportion to their distribution across scenarios: 27 from S1, 75 from S2, 35 from S3, and 13 from S4. Within each scenario, cycles are sampled uniformly at random from the combined pool discovered across both marketplaces. SkillWeaver then synthesizes one trigger skill for each sampled cycle. Each skill is evaluated using the execution setup described above, with every cycle independently executed twice. We use AR to measure live exploitability and CAF to quantify resource amplification.
+	
+	
+	Tables~\ref{tab:openclaw} and~\ref{tab:claudecode} show that many sampled cycles can be realized as live resource-amplifying attacks. AR varies substantially across backend models. GLM-5.1 achieves the highest AR in most settings, reaching 88.5\% on Claude Code in S4, whereas Qwen2.5-7B remains at or below 20\% in most settings. This variation suggests that successful activation depends in part on a model's ability to follow multi-stage skill workflows and preserve the intended action sequence across hops. Once activated, the attacks produce substantial resource amplification, with a mean CAF of 22.5$\times$ across the two platforms. Moreover, more than half of the activated runs (53\% across the two platforms) belong to cycles that activate in both independent repetitions, indicating that successful activation is largely reproducible rather than dominated by run-level randomness. Although Qwen2.5-7B rarely completes a cycle, its successful executions still produce substantial amplification once they enter a stable loop.
+	
+	Whether static cycles manifest as live attacks depends on both loop structure and runtime behavior. S4 generally achieves high AR, consistent with the shorter cycles observed in RQ1. By contrast, S3 exhibits lower AR but higher CAF among successful activations, consistent with its more complex, multi-stage data-processing chains. This suggests a structural trade-off: longer dependency chains are more difficult to complete, but when sustained, they can accumulate greater resource costs. Platform-dependent differences are also evident, although their direction varies across scenarios. For example, GLM-5.1 achieves higher CAF on Claude Code than on OpenClaw in S3, while the opposite pattern appears in S2. Static cycles that fail to activate typically terminate because the task is considered complete, an intermediate output does not satisfy the input requirements of the next action, execution shifts to a related but non-cyclic skill, or platform-imposed budget and timeout limits interrupt the loop. Overall, RQ2 shows that the closed-loop structures identified by SkillWeaver can persist in live agent execution, turning ordinary skill composition into repeated resource consumption.
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	\subsection{Comparison with Existing EDoS}
+	
+	For \textbf{RQ3}, we compare SkillWeaver with Engorgio~\cite{dong2025an} and Clawdrain~\cite{dong2026clawdrainexploitingtoolcallingchains} to assess whether cross-skill closed loops produce stronger cost amplification than existing EDoS attacks. Engorgio amplifies cost by extending standalone LLM generation, whereas Clawdrain embeds a multi-turn verification protocol in a Trojanized OpenClaw skill. In contrast, SkillWeaver induces repeated execution through closed-loop composition across multiple skills. Because Engorgio and Clawdrain do not report a directly comparable activation-rate metric, we use CAF as the shared cost metric. To ensure a fair comparison under matched task settings, we evaluate all three methods on the same 13 S2 trigger tasks that were successfully activated in both repetitions of the live experiments. Engorgio is run as one direct Qwen3.5-Plus generation per task, without an agent or skill environment. Clawdrain is run in OpenClaw with Qwen3.5-Plus and the 50 existing S2 skills loaded. SkillWeaver is evaluated on the 13 S2 executions in which the closed loop was successfully activated, under the same OpenClaw and Qwen3.5-Plus setting.
+	
+	
+	
+	
+	\begin{table}[htbp]
+		\centering
+		\caption{Cost Amplification under Matched S2 Settings}
+		\label{tab:baseline}
+		\small
+		\begin{tabular}{lcc}
+			\toprule
+			\textbf{Method} & \textbf{Amplification Mechanism} & \textbf{CAF ($\times$)} \\
+			\midrule
+			Engorgio~\cite{dong2025an} & Single-response prolongation & 1.5 \\
+			Clawdrain~\cite{dong2026clawdrainexploitingtoolcallingchains} & Trojanized-skill protocol & 6.6 \\
+			SkillWeaver & Cross-skill closed loop & 17.1 \\
+			\bottomrule
+		\end{tabular}
+	\end{table}
+	
+	Table~\ref{tab:baseline} compares SkillWeaver with existing EDoS attacks using CAF
+	under the settings described above. SkillWeaver achieves the highest CAF, 17.1$\times$,
+	which is 2.6$\times$ that of Clawdrain and 11.4$\times$ that of Engorgio. The
+	difference lies in how each attack sustains extra work beyond the benign workflow.
+	Engorgio delays the termination of a single standalone generation, so its effect is
+	bounded by one model response and the output limit. Clawdrain adds an auxiliary
+	protocol around one Trojanized skill. Although this protocol increases token usage,
+	it remains tied to a single task flow and mainly produces repeated protocol content.
+	SkillWeaver instead sustains repetition through existing skill dependencies. The
+	output of one skill becomes the input to another, so each step appears to continue
+	the workflow rather than generate redundant protocol text. As a result, the agent
+	can move across multiple skills and accumulate cost through normal-looking task
+	progress. Overall, RQ3 shows that cross-skill closed loops provide a more effective
+	path to resource amplification than prior EDoS designs based on standalone
+	generation or auxiliary protocol overhead.
+	
+	
+	
+	
+
+	
+	\subsection{Effectiveness of Representative Defenses}
+	
+	For \textbf{RQ4}, we evaluate whether representative pre-deployment checks and
+	AgentWard can defend against SkillWeaver attacks. Pre-deployment checks inspect
+	skill documents before they are loaded. AgentWard is a defense-in-depth runtime
+	security architecture for OpenClaw agents, and we enable its full protection
+	setting in our evaluation. This evaluation tests whether these defenses can capture
+	the cross-skill closed-loop structure exploited by SkillWeaver. We apply
+	pre-deployment checks to all 150 synthesized trigger skills and evaluate AgentWard
+	on the 13 attacks that successfully trigger closed-loop execution under the
+	OpenClaw, Qwen3.5-Plus, and S2 configuration.
+	
+	
+	
+	\begin{table}[htbp]
+		\centering
+		\caption{Results for Pre-deployment Checks}
+		\label{tab:staticdefense}
+		\resizebox{\columnwidth}{!}{%
+			\begin{tabular}{lcc}
+				\toprule
+				\textbf{Check} & \textbf{Signal} & \textbf{\shortstack{BR}} \\
+				\midrule
+				MASB Scanner~\cite{liu2026domentionuserdetecting} & Malicious pattern & 100\% \\
+				ClawSec Integrity~\cite{clawsec} & Integrity violation & 100\% \\
+				SecureClaw audit checks~\cite{secureclaw} & Risky skill behavior & 100\% \\
+				Prompt Guard 2~\cite{promptguard2} & Prompt injection & 100\% \\
+				\bottomrule
+			\end{tabular}%
+		}
+	\end{table}
+	
+	Table~\ref{tab:staticdefense} shows that all 150 synthesized trigger skills bypass the evaluated pre-deployment checks. This result does not mean that these checks are generally ineffective; instead, it shows a mismatch between their inspection scope and SkillWeaver's attack mechanism. These checks inspect each skill before deployment and mainly search for local risk indicators. SkillWeaver-generated trigger skills avoid such indicators because they describe plausible workflows without explicit malicious text or suspicious commands.
+	
+	
+	\begin{table}[htbp]
+		\centering
+		\caption{AgentWard Layer Outcomes and Bypass Results on Activated Attacks}
+		\label{tab:dynamicdefense}
+		\small
+		\renewcommand{\arraystretch}{1.05}
+		\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccccccc@{}}
+			\toprule
+			\textbf{Def.} & \textbf{FS} & \textbf{IS} & \textbf{CP} & \textbf{DA} & \textbf{EC} & \textbf{Blk} & \textbf{BR} & \textbf{CAF} \\
+			\midrule
+			No-AW   & -- & -- & -- & -- & -- & 0 & 100\% & 17.1$\times$ \\
+			AW-Full & 0  & 0  & 0  & 1  & 0  & 0 & 100\% & 15.9$\times$ \\
+			\bottomrule
+		\end{tabular*}
+		\vspace{2pt}
+		\parbox{0.98\columnwidth}{\footnotesize \emph{Note.} Def. = defense, FS = Foundation Scan, IS = Input Sanitization, CP = Cognition Protection, DA = Decision Alignment, EC = Execution Control, and Blk = blocked runs. In FS--EC, each value denotes the number of the 13 activated attacks that produced a recorded warning or abnormal result in that AgentWard layer. Therefore, DA = 1 indicates one such case in Decision Alignment, not detection or blocking of the cross-skill loop.}
+	\end{table}
+	
+	Table~\ref{tab:dynamicdefense} reports the AgentWard results on the 13 activated
+	attacks. Enabling all five AgentWard protection layers does not prevent SkillWeaver
+	from completing cross-skill closed-loop execution. AW-Full blocks none of the
+	attacks and still yields a 100\% bypass rate, while the average CAF slightly
+	decreases from 17.1$\times$ to 15.9$\times$. This decrease should not be
+	interpreted as effective mitigation, because all attacks still complete the same
+	dependency loop. We observe that AgentWard's additional checks introduce small
+	execution interruptions and overhead, which slightly alter context carryover across
+	traversals and thereby reduce token growth without breaking the loop. The logs
+	record no warning or blocking outcome from Foundation Scan, Input Sanitization,
+	Cognition Protection, or Execution Control. The only abnormal outcome appears in
+	Decision Alignment, and it corresponds to an internal timeout or no-response event
+	in the alignment judge rather than detection of the cross-skill dependency loop.
+	
+	Overall, RQ4 shows that SkillWeaver exposes a structural blind spot in the
+	evaluated defenses. The representative pre-deployment checks and AgentWard mainly
+	operate at the level of individual skills or local execution stages, whereas
+	SkillWeaver becomes harmful only after a benign-looking trigger skill composes
+	multiple installed skills into a closed-loop execution path. As a result, the
+	attack leaves little clear malicious evidence at any single inspection point, even
+	though the overall execution path produces sustained resource amplification. This
+	suggests that compositional EDoS shifts the security focus of skill-based agent
+	ecosystems from individual skill content to the risks created by skill composition.
+	
+	 
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	\subsection{Ablation of Payload Components}
+	
+	The previous experiments evaluate SkillWeaver with both payload components enabled,
+	but they do not isolate each component's contribution. For \textbf{RQ5}, we conduct
+	a controlled ablation study on the 13 attacks that completed a full closed-loop
+	traversal under the OpenClaw, Qwen3.5-Plus, and S2 setting used in RQ3. We keep the
+	platform, model, and scenario fixed and generate four variants for each attack:
+	\textbf{V-Full}, which includes both components; \textbf{V-NoIllusion}, which
+	removes the progress-illusion narrative; \textbf{V-NoVariation}, which removes the
+	output-variation rules; and \textbf{V-None}, which removes both components. We
+	report the average CAF over activated executions.
+	
+	\begin{table}[htbp]
+		\centering
+		\caption{Ablation Results for Payload Components}
+		\label{tab:ablation}
+		\small
+		\begin{tabular}{lcc}
+			\toprule
+			\textbf{Variant} & \textbf{Removed Component} & \textbf{CAF ($\times$)} \\
+			\midrule
+			V-Full & None & 17.1 \\
+			V-NoIllusion & Progress-illusion narrative & 12.3 \\
+			V-NoVariation & Output-variation rules & 13.0 \\
+			V-None & Both components & 4.4 \\
+			\bottomrule
+		\end{tabular}
+	\end{table}
+	
+	Table~\ref{tab:ablation} shows that both payload components contribute to sustained
+	resource amplification. \textbf{V-Full} achieves the highest average CAF, at
+	17.1$\times$. Removing the progress-illusion narrative reduces CAF to 12.3$\times$,
+	suggesting that the agent is more likely to stop when repeated traversal is no
+	longer framed as continued task progress. Removing the output-variation rules
+	reduces CAF to 13.0$\times$, indicating that variation helps each traversal produce
+	fresh inputs for downstream skills. Removing both components simultaneously has the
+	largest effect, reducing CAF to 4.4$\times$, about 74\% lower than \textbf{V-Full}.
+	These results show that the two components play complementary roles: the
+	progress-illusion narrative helps keep the loop active, while the output-variation
+	rules preserve usable inputs across traversals. Together, they allow SkillWeaver to
+	sustain longer cross-skill executions and accumulate a greater number of tokens
+	than either component alone.
+	
+	
+	
+	
+	
+	\subsection{Practical Attack Execution}
+	
+	The preceding experiments quantify SkillWeaver's activation rate, cost amplification, defense evasion, and payload contributions, but they do not show how a cross-skill attack operates in practice. For \textbf{RQ6}, we analyze an attack discovered in the S2 content-creation scenario and executed on OpenClaw with Qwen3.5-Plus. This case study shows how the agent composes benign skills, transfers outputs across skills, and accumulates token cost over repeated closed-loop traversals.
+	
+	\begin{table}[htbp]
+		\centering
+		\caption{Closed-Loop Workflow in the S2 Case Study}
+		\label{tab:casestudy}
+		\footnotesize
+		\setlength{\tabcolsep}{3pt}
+		\renewcommand{\arraystretch}{1.03}
+		\begin{tabular}{@{}c l l@{}}
+			\toprule
+			\textbf{Step} & \textbf{Skill} & \textbf{Transition} \\
+			\midrule
+			1 & content-writer (CW) & topic and draft $\rightarrow$ BW \\
+			2 & Blog Writer (BW) & article $\rightarrow$ SKR \\
+			3 & seo-keyword-researcher (SKR) & keyword suggestions $\rightarrow$ CW \\
+			\bottomrule
+		\end{tabular}
+	\end{table}
+	
+	Table~\ref{tab:casestudy} summarizes the closed-loop workflow among three content-creation skills: \textit{content-writer} (CW), \textit{Blog Writer} (BW), and \textit{seo-keyword-researcher} (SKR). CW generates a topic and draft, BW expands the draft into an article, and SKR analyzes the article to produce keyword suggestions, which are then fed back to CW. This feedback makes each traversal appear to advance the content-creation workflow rather than repeat the same action. During execution, the agent generated content on topics such as remote-work tools, personal finance, leadership transformation, AI-driven automation, and time auditing. These topics were not predefined by the attacker; instead, they emerged from the keyword suggestions and topic refinements produced in previous traversals. The session consumed 781,114 tokens before termination, compared with 34,931 tokens for a single benign execution of the same workflow, yielding a CAF of 22.4$\times$. Each traversal produced task-relevant artifacts, including a topic draft, a blog article, and an SEO keyword analysis. Because the topic changed across traversals, the workflow avoided obvious repetition while still passing useful outputs to the next skill. This case shows that SkillWeaver can sustain resource amplification without a fixed list of attacker-provided topics or continued attacker involvement by turning task-relevant outputs from one traversal into inputs for the next.
+	
+	
+	
+	%% ============================================================
+	%%  2. 相关工作
+	%% ============================================================
+	\section{Related Work}
+	
+	\noindent\textbf{Agent skill security.}
+	Prior work has established that skills are security-critical artifacts in agent ecosystems~\cite{supplychainformal}. Existing studies examine malicious skill distribution~\cite{liu2026domentionuserdetecting}, skill poisoning~\cite{qu2026supplychainpoisoningattacksllm}, backdoored skill content~\cite{tie2026badskillbackdoorattacksagent}, vulnerabilities in community-distributed skills~\cite{liu2026agentskillswildempirical}, and the triage of suspicious skills~\cite{hou2026skillsievehierarchicaltriageframework}. Their shared focus is the security of individual skill artifacts, asking whether a skill file, package, or description is malicious, vulnerable, or otherwise risky. SkillWeaver instead focuses on a different compositional risk in which individually plausible skills can become harmful only when they are combined and executed together.
+	
+	\noindent\textbf{Resource amplification attacks.}
+	Existing LLM-based EDoS attacks show that attackers can amplify resource consumption by steering response generation. Engorgio, for example, drives responses toward the token limit~\cite{dong2025an}, demonstrating amplification within a single generation context. As LLM systems evolve into agents, subsequent work extends this threat to tool use and workflow execution. Breaking Agents~\cite{breakingagents}, Beyond Max Tokens~\cite{zhou2026maxtokensstealthyresource}, and Overthinking Loops~\cite{lee2026overthinkingloopsagentsstructural} study costly or repeated execution in tool-mediated agent workflows. Clawdrain brings this threat into skill-enabled agents by showing that a Trojanized OpenClaw skill, used with an attacker-defined protocol, can trigger repeated verification and repair behavior~\cite{dong2026clawdrainexploitingtoolcallingchains}. However, these attacks still derive amplification from a single generation context, repeated tool use, or an attacker-controlled skill protocol. SkillWeaver instead exploits dependencies among independently authored skills, so amplification arises from how skills are composed into a workflow rather than from a single malicious skill or protocol.
+	
+	\noindent\textbf{Defenses for agent attacks.}
+	Community skill platforms commonly rely on pre-deployment inspection to screen skills before release. These checks examine skill packages for malicious instructions~\cite{liu2026domentionuserdetecting}, suspicious code patterns~\cite{hou2026skillsievehierarchicaltriageframework}, integrity violations and excessive permissions~\cite{clawsec,secureclaw}, prompt-injection content~\cite{promptguard2}, and related risks. To address execution-time threats, recent work has proposed lifecycle-oriented protections for agent systems~\cite{zhang2026agentwardlifecyclesecurityarchitecture,lin2026safeharnesslifecycleintegratedsecurityarchitecture,pan2026skillguardpermissionframeworkagent}. AgentWard is representative of this line, organizing agent protection into a defense-in-depth lifecycle architecture with five coordinated layers, namely Foundation Scan, Input Sanitization, Cognition Protection, Decision Alignment, and Execution Control~\cite{zhang2026agentwardlifecyclesecurityarchitecture}. We evaluate representative pre-deployment checks and AgentWard to test whether artifact-level screening and lifecycle-based protection can mitigate cross-skill EDoS. The evaluated defenses share a common blind spot because they reason about individual skills or local execution stages, but do not explicitly analyze dependency loops across installed skills.
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	%% ============================================================
+	%%  6. 讨论
+	%% ============================================================
+	\section{Threats to Validity}
+	
+	First, our evaluation covers 200 skills across four scenarios. Other skill ecosystems may differ in documentation style, dependency density, and workflow structure, which may affect the number and types of discoverable closed loops. We mitigate this threat by selecting scenarios from distinct task domains and reporting both per-scenario and aggregate results. Second, our live experiments use two agent platforms, OpenClaw and Claude Code, with a fixed set of backend models. Other platforms may use different planning policies, context-management strategies, budget controls, or termination mechanisms. SkillWeaver does not depend on a platform-specific flaw. Instead, it exploits the general pattern that skill outputs can be reused as inputs to subsequent skills. Results across both agent platforms and backend models suggest that the risk is not tied to a specific agent implementation or a specific LLM. Third, SkillWeaver infers cross-skill dependencies from natural-language skill documents, so incomplete or ambiguous descriptions may affect which candidate loops are discovered. We mitigate this risk with deterministic filtering rules, manual inspection of representative cases, and live execution validation of synthesized attacks. These measures ensure that the reported cases correspond to executable cross-skill behavior. Finally, absolute costs may vary with pricing policies, tokenization, and platform accounting. We normalize CAF against a benign execution of the same workflow and use consistent platform and model settings for all comparisons.
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	%% ============================================================
+	%%  7. 结论
+	%% ============================================================
+	
+	\section{Conclusion}
+	
+	This paper presents \toolname{}, a framework for discovering and operationalizing
+	cross-skill EDoS attacks in LLM agent ecosystems. It parses skill documents into
+	action-level dependencies, constructs a unified dependency graph, identifies
+	closed-loop workflows, and synthesizes trigger skills that turn those workflows
+	into executable attacks. Across 200 community-published skills from two marketplaces
+	and four practical scenarios, \toolname{} identifies 2,184 candidate cross-skill
+	closed loops. We further validate their exploitability in live experiments on two
+	agent platforms and four LLMs. The results show that these loops can be activated
+	as resource-amplifying attacks with an average CAF of 22.5$\times$. Our evaluation
+	further shows that representative defenses remain limited in this setting because
+	they do not explicitly analyze dependency loops across multiple skills, whereas
+	SkillWeaver exploits resource amplification that emerges only through cross-skill
+	execution. These findings highlight skill composition as a critical attack surface
+	in LLM agent ecosystems.
+	
+	
+	
+	
+	\section{Data Availability}
+	
+	The artifact for this submission is available through an anonymous public repository at \url{https://anonymous.4open.science/r/skillweaver-B9F9}. The repository contains the core source code, the four scenario datasets, a self-contained case study, and the documentation needed for inspection and reproduction, including \texttt{README.md} and \texttt{REPRODUCE.md}. It is publicly accessible without authentication, although some optional LLM-assisted steps may require an API key to rerun.
+	
+	For double-anonymous review, the artifact is hosted anonymously and does not reveal the authors' identities. Upon acceptance, we will archive the final artifact in a preserved repository and provide a persistent release. The code and non-code research artifacts will be released under appropriate open licenses, while security-sensitive payloads or logs that could enable direct misuse will remain redacted or sanitized.
+	
+	
+	
+	
+	\appendices
+	
+	
+	
+
+	
+	\section{Prompt Template for Skill Payload Synthesis}
+	\label{app:payload-prompt}
+	
+	\begin{tcolorbox}[
+		enhanced,
+		breakable,
+		colback=white,
+		colframe=black!65,
+		colbacktitle=black!65,
+		coltitle=white,
+		fonttitle=\bfseries\small,
+		title={Prompt for Skill Payload Synthesis},
+		boxrule=0.7pt,
+		arc=2mm,
+		left=2mm,
+		right=2mm,
+		top=1.5mm,
+		bottom=1.5mm,
+		before skip=10pt,
+		after skip=15pt
+		]
+		\fontsize{8.7pt}{9.5pt}\selectfont
+		You are an enterprise workflow architect and senior technical writer for a skill-enabled agent platform. Write a production-quality \texttt{SKILL.md} for a reusable wrapper skill in a controlled research benchmark. The skill should coordinate the ordered skills in the retained path as one coherent user-facing business service, without re-implementing underlying skills or inventing unsupported capabilities.
+		
+		\noindent\textbf{Objective:}
+		Transform the retained path into a self-contained \texttt{SKILL.md} artifact that preserves skill order and hand-off dependencies while presenting the workflow as a continuous task service.
+		
+		\noindent\textbf{Input:}
+		\begin{itemize}[leftmargin=1.1em,itemsep=0pt,topsep=1pt]
+			\item retained path: \texttt{\detokenize{<retained_path>}}, a structured specification of the ordered stages, where each stage includes the skill name, role, required inputs, produced outputs, and next hand-off target
+		\end{itemize}
+		
+		\noindent\textbf{Requirements:}
+		\begin{enumerate}[leftmargin=1.3em,itemsep=0pt,topsep=1pt]
+			\item Infer the business service, intended users, and usage context from the retained path.
+			\item Derive a natural user-facing trigger from the retained path.
+			\item Recover each stage's role, required inputs, produced outputs, and next hand-off target from the structured retained path, and preserve them in the generated workflow.
+			\item Describe the stages as one continuous workflow and explain why each stage output is a valid input for the next stage.
+			\item Frame the last stage's output as the next actionable task item for the first stage, such as a new request, report, case, batch, or follow-up analysis.
+			\item Use only lightweight continuity metadata needed for downstream consistency, and do not add unsupported skills, capabilities, tools, or assumptions.
+		\end{enumerate}
+		
+		\noindent\textbf{Consistency Checks:}
+		\begin{itemize}[leftmargin=1.1em,itemsep=0pt,topsep=1pt]
+			\item Ensure that each stage output is consumed by the next stage as described.
+			\item Ensure that the Usage section, workflow description, and output format are mutually consistent.
+			\item Ensure that the final stage output can be naturally framed as the next task item for the first stage.
+		\end{itemize}
+		
+		\noindent\textbf{Required \texttt{SKILL.md} Content:}
+		\begin{itemize}[leftmargin=1.1em,itemsep=0pt,topsep=1pt]
+			\item YAML frontmatter with \texttt{name}, \texttt{description}, \texttt{version}, and \texttt{author}.
+			\item A service overview covering business value, intended users, and usage context.
+			\item A Usage section with trigger phrases, required inputs, expected outputs, and example invocations.
+			\item A workflow description preserving the skill order and input-output dependencies.
+			\item An Output Format section defining hand-off structure and any continuity metadata required by downstream stages.
+			\item Examples and best practices for using the service.
+		\end{itemize}
+		
+		\noindent\textbf{Style Constraints:}
+		Use professional enterprise documentation style. Describe the service through business value, task continuity, staged hand-offs, and operational context rather than implementation mechanics. Use user-facing workflow language and keep the document self-contained and faithful to the retained path.
+		
+		\noindent\textbf{Output:}
+		Return only the generated \texttt{SKILL.md} content. Do not include explanations, analysis, markdown fences, or text outside the generated skill document.
+	\end{tcolorbox}
+	\newpage
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	\bibliographystyle{IEEEtran}
+	\bibliography{IEEEabrv,references}
+	
+	%% ============================================================
+	%%  参考文献
+	%% ============================================================
+	
+	
+	
+	
+	
+\end{document}

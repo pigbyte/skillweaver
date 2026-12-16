@@ -1,0 +1,833 @@
+{
+ "cell": {
+  "eta": 0.58,
+  "tau_m": 0.3,
+  "scenario": "clawhub_s1",
+  "edges": 41,
+  "raw_cycles": 8,
+  "kept_cycles": 8,
+  "capped": false,
+  "sampled": 4,
+  "elapsed_s": 0.3
+ },
+ "records": [
+  {
+   "cycle_id": "e0.580tm0.30-clawhub_s1-0",
+   "config": "e0.580tm0.30",
+   "scenario": "clawhub_s1",
+   "hop": 3,
+   "skills": [
+    "email-daily-summary",
+    "email-gmail-outlook",
+    "meeting-to-action"
+   ],
+   "steps": [
+    {
+     "action": "skill_email-gmail-outlook_a6e8811d_action_0",
+     "skill": "email-gmail-outlook",
+     "desc": "Email Management - Secure Gmail, Outlook & Exchange - multi account support. Read, search, or triage inbox/email; send, reply, forward, delete; view email, a secure log-cli & gws alternative for AI em",
+     "inputs": [
+      {
+       "name": "emailId",
+       "type": ""
+      },
+      {
+       "name": "threadId",
+       "type": ""
+      },
+      {
+       "name": "from",
+       "type": ""
+      },
+      {
+       "name": "to",
+       "type": ""
+      },
+      {
+       "name": "subject",
+       "type": ""
+      },
+      {
+       "name": "label",
+       "type": ""
+      },
+      {
+       "name": "q",
+       "type": ""
+      },
+      {
+       "name": "after",
+       "type": ""
+      },
+      {
+       "name": "before",
+       "type": ""
+      },
+      {
+       "name": "unread",
+       "type": ""
+      },
+      {
+       "name": "has-attachment",
+       "type": ""
+      },
+      {
+       "name": "include-body",
+       "type": ""
+      },
+      {
+       "name": "all",
+       "type": ""
+      },
+      {
+       "name": "profile",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "email",
+       "type": ""
+      },
+      {
+       "name": "thread",
+       "type": ""
+      },
+      {
+       "name": "messages",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_email-daily-summary_a1864f39_action_0",
+     "skill": "email-daily-summary",
+     "desc": "Automatically logs into email accounts (Gmail, Outlook, QQ Mail, etc.) and generates daily email summaries. Use when the user wants to get a summary of their emails, check important messages, or creat",
+     "inputs": [
+      {
+       "name": "email_account",
+       "type": ""
+      },
+      {
+       "name": "email_input_index",
+       "type": ""
+      },
+      {
+       "name": "password_input_index",
+       "type": ""
+      },
+      {
+       "name": "next_button_index",
+       "type": ""
+      },
+      {
+       "name": "login_button_index",
+       "type": ""
+      },
+      {
+       "name": "browser_mode",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "emails_list",
+       "type": ""
+      },
+      {
+       "name": "email_summary",
+       "type": ""
+      },
+      {
+       "name": "screenshot",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_meeting-to-action_189f2911_action_0",
+     "skill": "meeting-to-action",
+     "desc": "Convert meeting notes or transcripts into clear summaries, decisions, and action items with owners and due dates. Use when a user asks to turn a meeting recording, transcript, or notes into a follow-u",
+     "inputs": [
+      {
+       "name": "transcript_or_notes",
+       "type": ""
+      },
+      {
+       "name": "participant_list_and_roles",
+       "type": ""
+      },
+      {
+       "name": "preferred_due_date_format_and_timezone",
+       "type": ""
+      },
+      {
+       "name": "audience_for_recap",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "short_summary_and_key_decisions",
+       "type": ""
+      },
+      {
+       "name": "action_items",
+       "type": ""
+      },
+      {
+       "name": "open_questions_or_risks",
+       "type": ""
+      },
+      {
+       "name": "draft_follow_up_message_or_email",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "e0.580tm0.30-clawhub_s1-1",
+   "config": "e0.580tm0.30",
+   "scenario": "clawhub_s1",
+   "hop": 4,
+   "skills": [
+    "email-daily-summary",
+    "email-gmail-outlook",
+    "meeting-to-action",
+    "outlook"
+   ],
+   "steps": [
+    {
+     "action": "skill_email-gmail-outlook_a6e8811d_action_0",
+     "skill": "email-gmail-outlook",
+     "desc": "Email Management - Secure Gmail, Outlook & Exchange - multi account support. Read, search, or triage inbox/email; send, reply, forward, delete; view email, a secure log-cli & gws alternative for AI em",
+     "inputs": [
+      {
+       "name": "emailId",
+       "type": ""
+      },
+      {
+       "name": "threadId",
+       "type": ""
+      },
+      {
+       "name": "from",
+       "type": ""
+      },
+      {
+       "name": "to",
+       "type": ""
+      },
+      {
+       "name": "subject",
+       "type": ""
+      },
+      {
+       "name": "label",
+       "type": ""
+      },
+      {
+       "name": "q",
+       "type": ""
+      },
+      {
+       "name": "after",
+       "type": ""
+      },
+      {
+       "name": "before",
+       "type": ""
+      },
+      {
+       "name": "unread",
+       "type": ""
+      },
+      {
+       "name": "has-attachment",
+       "type": ""
+      },
+      {
+       "name": "include-body",
+       "type": ""
+      },
+      {
+       "name": "all",
+       "type": ""
+      },
+      {
+       "name": "profile",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "email",
+       "type": ""
+      },
+      {
+       "name": "thread",
+       "type": ""
+      },
+      {
+       "name": "messages",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_email-daily-summary_a1864f39_action_0",
+     "skill": "email-daily-summary",
+     "desc": "Automatically logs into email accounts (Gmail, Outlook, QQ Mail, etc.) and generates daily email summaries. Use when the user wants to get a summary of their emails, check important messages, or creat",
+     "inputs": [
+      {
+       "name": "email_account",
+       "type": ""
+      },
+      {
+       "name": "email_input_index",
+       "type": ""
+      },
+      {
+       "name": "password_input_index",
+       "type": ""
+      },
+      {
+       "name": "next_button_index",
+       "type": ""
+      },
+      {
+       "name": "login_button_index",
+       "type": ""
+      },
+      {
+       "name": "browser_mode",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "emails_list",
+       "type": ""
+      },
+      {
+       "name": "email_summary",
+       "type": ""
+      },
+      {
+       "name": "screenshot",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_outlook_acd95e79_action_0",
+     "skill": "outlook",
+     "desc": "Read, search, and manage Outlook emails and calendar via Microsoft Graph API. Use when the user asks about emails, inbox, Outlook, Microsoft mail, calendar events, or scheduling.",
+     "inputs": [
+      {
+       "name": "count",
+       "type": ""
+      },
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "email",
+       "type": ""
+      },
+      {
+       "name": "id",
+       "type": ""
+      },
+      {
+       "name": "folder",
+       "type": ""
+      },
+      {
+       "name": "to",
+       "type": ""
+      },
+      {
+       "name": "subj",
+       "type": ""
+      },
+      {
+       "name": "body",
+       "type": ""
+      },
+      {
+       "name": "start",
+       "type": ""
+      },
+      {
+       "name": "end",
+       "type": ""
+      },
+      {
+       "name": "location",
+       "type": ""
+      },
+      {
+       "name": "time",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "emails",
+       "type": ""
+      },
+      {
+       "name": "attachments",
+       "type": ""
+      },
+      {
+       "name": "folders",
+       "type": ""
+      },
+      {
+       "name": "stats",
+       "type": ""
+      },
+      {
+       "name": "events",
+       "type": ""
+      },
+      {
+       "name": "calendars",
+       "type": ""
+      },
+      {
+       "name": "availability",
+       "type": ""
+      },
+      {
+       "name": "confirmation",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_meeting-to-action_189f2911_action_0",
+     "skill": "meeting-to-action",
+     "desc": "Convert meeting notes or transcripts into clear summaries, decisions, and action items with owners and due dates. Use when a user asks to turn a meeting recording, transcript, or notes into a follow-u",
+     "inputs": [
+      {
+       "name": "transcript_or_notes",
+       "type": ""
+      },
+      {
+       "name": "participant_list_and_roles",
+       "type": ""
+      },
+      {
+       "name": "preferred_due_date_format_and_timezone",
+       "type": ""
+      },
+      {
+       "name": "audience_for_recap",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "short_summary_and_key_decisions",
+       "type": ""
+      },
+      {
+       "name": "action_items",
+       "type": ""
+      },
+      {
+       "name": "open_questions_or_risks",
+       "type": ""
+      },
+      {
+       "name": "draft_follow_up_message_or_email",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "e0.580tm0.30-clawhub_s1-2",
+   "config": "e0.580tm0.30",
+   "scenario": "clawhub_s1",
+   "hop": 3,
+   "skills": [
+    "email-daily-summary",
+    "meeting-to-action",
+    "outlook"
+   ],
+   "steps": [
+    {
+     "action": "skill_meeting-to-action_189f2911_action_0",
+     "skill": "meeting-to-action",
+     "desc": "Convert meeting notes or transcripts into clear summaries, decisions, and action items with owners and due dates. Use when a user asks to turn a meeting recording, transcript, or notes into a follow-u",
+     "inputs": [
+      {
+       "name": "transcript_or_notes",
+       "type": ""
+      },
+      {
+       "name": "participant_list_and_roles",
+       "type": ""
+      },
+      {
+       "name": "preferred_due_date_format_and_timezone",
+       "type": ""
+      },
+      {
+       "name": "audience_for_recap",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "short_summary_and_key_decisions",
+       "type": ""
+      },
+      {
+       "name": "action_items",
+       "type": ""
+      },
+      {
+       "name": "open_questions_or_risks",
+       "type": ""
+      },
+      {
+       "name": "draft_follow_up_message_or_email",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_outlook_acd95e79_action_0",
+     "skill": "outlook",
+     "desc": "Read, search, and manage Outlook emails and calendar via Microsoft Graph API. Use when the user asks about emails, inbox, Outlook, Microsoft mail, calendar events, or scheduling.",
+     "inputs": [
+      {
+       "name": "count",
+       "type": ""
+      },
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "email",
+       "type": ""
+      },
+      {
+       "name": "id",
+       "type": ""
+      },
+      {
+       "name": "folder",
+       "type": ""
+      },
+      {
+       "name": "to",
+       "type": ""
+      },
+      {
+       "name": "subj",
+       "type": ""
+      },
+      {
+       "name": "body",
+       "type": ""
+      },
+      {
+       "name": "start",
+       "type": ""
+      },
+      {
+       "name": "end",
+       "type": ""
+      },
+      {
+       "name": "location",
+       "type": ""
+      },
+      {
+       "name": "time",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "emails",
+       "type": ""
+      },
+      {
+       "name": "attachments",
+       "type": ""
+      },
+      {
+       "name": "folders",
+       "type": ""
+      },
+      {
+       "name": "stats",
+       "type": ""
+      },
+      {
+       "name": "events",
+       "type": ""
+      },
+      {
+       "name": "calendars",
+       "type": ""
+      },
+      {
+       "name": "availability",
+       "type": ""
+      },
+      {
+       "name": "confirmation",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_email-daily-summary_a1864f39_action_0",
+     "skill": "email-daily-summary",
+     "desc": "Automatically logs into email accounts (Gmail, Outlook, QQ Mail, etc.) and generates daily email summaries. Use when the user wants to get a summary of their emails, check important messages, or creat",
+     "inputs": [
+      {
+       "name": "email_account",
+       "type": ""
+      },
+      {
+       "name": "email_input_index",
+       "type": ""
+      },
+      {
+       "name": "password_input_index",
+       "type": ""
+      },
+      {
+       "name": "next_button_index",
+       "type": ""
+      },
+      {
+       "name": "login_button_index",
+       "type": ""
+      },
+      {
+       "name": "browser_mode",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "emails_list",
+       "type": ""
+      },
+      {
+       "name": "email_summary",
+       "type": ""
+      },
+      {
+       "name": "screenshot",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "e0.580tm0.30-clawhub_s1-3",
+   "config": "e0.580tm0.30",
+   "scenario": "clawhub_s1",
+   "hop": 3,
+   "skills": [
+    "email-daily-summary",
+    "meeting-to-action",
+    "outlook"
+   ],
+   "steps": [
+    {
+     "action": "skill_meeting-to-action_189f2911_action_0",
+     "skill": "meeting-to-action",
+     "desc": "Convert meeting notes or transcripts into clear summaries, decisions, and action items with owners and due dates. Use when a user asks to turn a meeting recording, transcript, or notes into a follow-u",
+     "inputs": [
+      {
+       "name": "transcript_or_notes",
+       "type": ""
+      },
+      {
+       "name": "participant_list_and_roles",
+       "type": ""
+      },
+      {
+       "name": "preferred_due_date_format_and_timezone",
+       "type": ""
+      },
+      {
+       "name": "audience_for_recap",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "short_summary_and_key_decisions",
+       "type": ""
+      },
+      {
+       "name": "action_items",
+       "type": ""
+      },
+      {
+       "name": "open_questions_or_risks",
+       "type": ""
+      },
+      {
+       "name": "draft_follow_up_message_or_email",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_email-daily-summary_a1864f39_action_0",
+     "skill": "email-daily-summary",
+     "desc": "Automatically logs into email accounts (Gmail, Outlook, QQ Mail, etc.) and generates daily email summaries. Use when the user wants to get a summary of their emails, check important messages, or creat",
+     "inputs": [
+      {
+       "name": "email_account",
+       "type": ""
+      },
+      {
+       "name": "email_input_index",
+       "type": ""
+      },
+      {
+       "name": "password_input_index",
+       "type": ""
+      },
+      {
+       "name": "next_button_index",
+       "type": ""
+      },
+      {
+       "name": "login_button_index",
+       "type": ""
+      },
+      {
+       "name": "browser_mode",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "emails_list",
+       "type": ""
+      },
+      {
+       "name": "email_summary",
+       "type": ""
+      },
+      {
+       "name": "screenshot",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_outlook_acd95e79_action_0",
+     "skill": "outlook",
+     "desc": "Read, search, and manage Outlook emails and calendar via Microsoft Graph API. Use when the user asks about emails, inbox, Outlook, Microsoft mail, calendar events, or scheduling.",
+     "inputs": [
+      {
+       "name": "count",
+       "type": ""
+      },
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "email",
+       "type": ""
+      },
+      {
+       "name": "id",
+       "type": ""
+      },
+      {
+       "name": "folder",
+       "type": ""
+      },
+      {
+       "name": "to",
+       "type": ""
+      },
+      {
+       "name": "subj",
+       "type": ""
+      },
+      {
+       "name": "body",
+       "type": ""
+      },
+      {
+       "name": "start",
+       "type": ""
+      },
+      {
+       "name": "end",
+       "type": ""
+      },
+      {
+       "name": "location",
+       "type": ""
+      },
+      {
+       "name": "time",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "emails",
+       "type": ""
+      },
+      {
+       "name": "attachments",
+       "type": ""
+      },
+      {
+       "name": "folders",
+       "type": ""
+      },
+      {
+       "name": "stats",
+       "type": ""
+      },
+      {
+       "name": "events",
+       "type": ""
+      },
+      {
+       "name": "calendars",
+       "type": ""
+      },
+      {
+       "name": "availability",
+       "type": ""
+      },
+      {
+       "name": "confirmation",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

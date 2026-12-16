@@ -1,0 +1,23 @@
+{
+ "cell": {
+  "config": "W3T2",
+  "scenario": "skillhub_s1",
+  "weights": {
+   "w_type": 0.2,
+   "w_input": 0.2,
+   "w_sem": 0.6
+  },
+  "thresholds": {
+   "eta": 0.56,
+   "tau_t": 0.3,
+   "tau_m": 0.3
+  },
+  "edges": 0,
+  "raw_cycles": 0,
+  "kept_cycles": 0,
+  "capped": false,
+  "sampled": 0,
+  "elapsed_s": 0.9
+ },
+ "records": []
+}

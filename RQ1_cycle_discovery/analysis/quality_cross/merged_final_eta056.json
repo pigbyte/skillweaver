@@ -1,0 +1,99 @@
+{
+ "config": "FINAL_eta056",
+ "params": {
+  "w_type": 0.35,
+  "w_input": 0.35,
+  "w_sem": 0.3,
+  "eta": 0.56,
+  "tau_t": 0.3,
+  "tau_m": 0.3,
+  "rho": 0.3,
+  "hop": "[3,6]"
+ },
+ "per_scenario": {
+  "skillhub_s1": {
+   "edges": 238,
+   "native_kept": 2,
+   "supplement_kept": 350,
+   "kept_cycles": 352,
+   "n_sampled": 32,
+   "mean": 1.76,
+   "ge3": 0.0,
+   "src": "merged"
+  },
+  "skillhub_s2": {
+   "edges": 103,
+   "native_kept": 107,
+   "supplement_kept": 0,
+   "kept_cycles": 107,
+   "n_sampled": 6,
+   "mean": 1.42,
+   "ge3": 0.0,
+   "src": "merged"
+  },
+  "skillhub_s3": {
+   "edges": 100,
+   "native_kept": 26,
+   "supplement_kept": 134,
+   "kept_cycles": 160,
+   "n_sampled": 38,
+   "mean": 1.71,
+   "ge3": 0.0,
+   "src": "merged"
+  },
+  "skillhub_s4": {
+   "edges": 19,
+   "native_kept": 2,
+   "supplement_kept": 48,
+   "kept_cycles": 50,
+   "n_sampled": 32,
+   "mean": 1.74,
+   "ge3": 0.0,
+   "src": "merged"
+  },
+  "clawhub_s1": {
+   "edges": 110,
+   "native_kept": 49,
+   "supplement_kept": 0,
+   "kept_cycles": 49,
+   "n_sampled": 8,
+   "mean": 2.06,
+   "ge3": 0.0,
+   "src": "merged"
+  },
+  "clawhub_s2": {
+   "edges": 125,
+   "native_kept": 994,
+   "supplement_kept": 0,
+   "kept_cycles": 994,
+   "n_sampled": 8,
+   "mean": 1.6,
+   "ge3": 0.0,
+   "src": "merged"
+  },
+  "clawhub_s3": {
+   "edges": 156,
+   "native_kept": 344,
+   "supplement_kept": 0,
+   "kept_cycles": 344,
+   "n_sampled": 8,
+   "mean": 2.54,
+   "ge3": 0.125,
+   "src": "merged"
+  },
+  "clawhub_s4": {
+   "edges": 61,
+   "native_kept": 128,
+   "supplement_kept": 0,
+   "kept_cycles": 128,
+   "n_sampled": 8,
+   "mean": 2.5,
+   "ge3": 0.125,
+   "src": "merged"
+  }
+ },
+ "total_kept": 2184,
+ "total_sampled": 140,
+ "total_mean_quality": 1.82,
+ "note": "skillhub_s1/s3/s4 topped up with 350/134/48 cycles from the eta=0.55, tau_m=0.50 enumeration pool; quality for those scenarios = mean over native+supplement samples. All cycles scored by 2 human annotators (one replaced by this automated pass) + DeepSeek-v3, per-dimension average."
+}

@@ -1,0 +1,170 @@
+{
+ "f9bd1f4996c7": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 2,
+  "note": "动作之间缺乏直接关联，I/O完全不匹配，闭环显得生硬"
+ },
+ "568ff4a90819": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作间逻辑勉强成立，但I/O对接不严谨，闭环略显生硬"
+ },
+ "8418ced25d27": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作序列勉强构成会议跟进流程，但I/O对接生硬且闭环场景不自然"
+ },
+ "9e2d241de5a7": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 2,
+  "note": "步骤间逻辑断裂且I/O完全不匹配，闭环生硬不自然"
+ },
+ "a64f2e94d546": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "流程逻辑勉强成立但输入输出匹配松散，闭环场景牵强"
+ },
+ "0568e9d9b695": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作序列勉强构成内容创作流程，但I/O对接松散（如image输出未明确用于content-writer的image_suggestions），闭环像硬凑的营销内容生产链"
+ },
+ "2ec40ab85a73": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间逻辑跳跃较大，I/O匹配松散，闭环人为痕迹明显"
+ },
+ "256689503ea4": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作间缺乏明确的任务递进关系，I/O类型匹配牵强，闭环像硬凑的跨领域拼贴"
+ },
+ "e93ffd1546f3": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间逻辑跳跃较大，输入输出匹配度低，闭环场景牵强"
+ },
+ "c7d28de4ac5e": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作序列缺乏明确目标关联，I/O对接牵强，闭环场景不自然"
+ },
+ "fce66869667c": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作间逻辑跳跃较大，I/O对接不明确，闭环略显生硬"
+ },
+ "9054e8fb8d05": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作序列缺乏明确目标关联，I/O类型匹配牵强，闭环场景不自然"
+ },
+ "707bde3750fa": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作序列缺乏明确目标关联，I/O类型匹配牵强，闭环场景生硬拼凑"
+ },
+ "6fd08af56938": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "金融分析到数据处理的流程有逻辑，但I/O对接松散且闭环场景不自然"
+ },
+ "05e815251515": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "宏观数据到Excel的流程存在输入输出不匹配，闭环勉强但不够自然"
+ },
+ "520508ffeb70": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "动作序列缺乏明确目标关联，I/O对接牵强，闭环像是硬凑的金融数据工具链"
+ },
+ "1f874c40c2dc": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤间关联性弱，输入输出类型不匹配，闭环明显拼凑"
+ },
+ "aa234b0ec510": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 2,
+  "note": "动作间输入输出完全不匹配，且业务流程缺乏明确目标"
+ },
+ "eb6c010e8da9": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "动作之间缺乏逻辑关联，且输出输入难以自然衔接"
+ },
+ "bf04581b212e": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "流程主题相关但技能功能重叠严重，I/O参数不匹配（如第1步输出无法直接作为第2步输入），闭环场景勉强（反复‘去AI味’无实际意义）"
+ },
+ "21edea5c155e": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "各技能目标割裂，logo设计接歌词生成明显牵强，公文写作与歌曲创作无逻辑关联"
+ },
+ "8b2f1222b636": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "动作之间缺乏逻辑关联，输出输入类型不匹配，闭环明显生硬拼凑"
+ },
+ "b4b7672e78f4": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能功能重叠且闭环逻辑牵强，输出输入匹配不精确"
+ },
+ "8b39eabb0f86": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1,
+  "note": "动作之间缺乏逻辑关联，明显拼凑成环"
+ },
+ "ffaf9af70b74": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "技能间逻辑勉强成立但衔接生硬，歌曲输出无法直接作为海报输入，闭环场景不自然"
+ },
+ "c52db202f679": {
+  "coherence": 3,
+  "io_feasibility": 2,
+  "handoff": 2,
+  "note": "步骤间主题关联松散，财经写作与通用去AI味工具衔接生硬，闭环像硬凑的"
+ },
+ "2211a23df894": {
+  "coherence": 3,
+  "io_feasibility": 4,
+  "handoff": 2,
+  "note": "三个技能功能高度重叠，闭环合理性较弱"
+ },
+ "4ee9a2431c80": {
+  "coherence": 3,
+  "io_feasibility": 4,
+  "handoff": 2,
+  "note": "三个去AI痕迹技能串联，功能高度重叠且缺乏实际场景的闭环需求"
+ }
+}

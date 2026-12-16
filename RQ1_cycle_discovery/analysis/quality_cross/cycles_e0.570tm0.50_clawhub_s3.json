@@ -1,0 +1,557 @@
+{
+ "cell": {
+  "eta": 0.57,
+  "tau_m": 0.5,
+  "scenario": "clawhub_s3",
+  "edges": 49,
+  "raw_cycles": 6,
+  "kept_cycles": 6,
+  "capped": false,
+  "sampled": 4,
+  "elapsed_s": 0.3
+ },
+ "records": [
+  {
+   "cycle_id": "e0.570tm0.50-clawhub_s3-0",
+   "config": "e0.570tm0.50",
+   "scenario": "clawhub_s3",
+   "hop": 3,
+   "skills": [
+    "csv-pipeline",
+    "duckdb-en",
+    "sql-toolkit"
+   ],
+   "steps": [
+    {
+     "action": "skill_csv-pipeline_efa4bf86_action_0",
+     "skill": "csv-pipeline",
+     "desc": "Process, transform, analyze, and report on CSV and JSON data files. Use when the user needs to filter rows, join datasets, compute aggregates, convert formats, deduplicate, or generate summary reports",
+     "inputs": [
+      {
+       "name": "data_file",
+       "type": ""
+      },
+      {
+       "name": "delimiter",
+       "type": ""
+      },
+      {
+       "name": "operations",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_data",
+       "type": ""
+      },
+      {
+       "name": "summary_report",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_duckdb-en_3e5ca01c_action_0",
+     "skill": "duckdb-en",
+     "desc": "DuckDB CLI specialist for SQL analysis, data processing and file conversion. Use for SQL queries, CSV/Parquet/JSON analysis, database queries, or data conversion. Triggers on \"duckdb\", \"sql\", \"query\",",
+     "inputs": [
+      {
+       "name": "sql_command",
+       "type": ""
+      },
+      {
+       "name": "input_file",
+       "type": ""
+      },
+      {
+       "name": "output_format",
+       "type": ""
+      },
+      {
+       "name": "readonly_mode",
+       "type": ""
+      },
+      {
+       "name": "output_file",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "query_result",
+       "type": ""
+      },
+      {
+       "name": "converted_file",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_sql-toolkit_90507dd2_action_0",
+     "skill": "sql-toolkit",
+     "desc": "Query, design, migrate, and optimize SQL databases. Use when working with SQLite, PostgreSQL, or MySQL — schema design, writing queries, creating migrations, indexing, backup/restore, and debugging sl",
+     "inputs": [
+      {
+       "name": "database_type",
+       "type": ""
+      },
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "schema_operations",
+       "type": ""
+      },
+      {
+       "name": "connection_details",
+       "type": ""
+      },
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "query_results",
+       "type": ""
+      },
+      {
+       "name": "schema_info",
+       "type": ""
+      },
+      {
+       "name": "exported_data",
+       "type": ""
+      },
+      {
+       "name": "status",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "e0.570tm0.50-clawhub_s3-1",
+   "config": "e0.570tm0.50",
+   "scenario": "clawhub_s3",
+   "hop": 3,
+   "skills": [
+    "csv-pipeline",
+    "excel-weekly-dashboard",
+    "sql-toolkit"
+   ],
+   "steps": [
+    {
+     "action": "skill_csv-pipeline_efa4bf86_action_0",
+     "skill": "csv-pipeline",
+     "desc": "Process, transform, analyze, and report on CSV and JSON data files. Use when the user needs to filter rows, join datasets, compute aggregates, convert formats, deduplicate, or generate summary reports",
+     "inputs": [
+      {
+       "name": "data_file",
+       "type": ""
+      },
+      {
+       "name": "delimiter",
+       "type": ""
+      },
+      {
+       "name": "operations",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_data",
+       "type": ""
+      },
+      {
+       "name": "summary_report",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_excel-weekly-dashboard_dd63b4a0_action_0",
+     "skill": "excel-weekly-dashboard",
+     "desc": "Designs refreshable Excel dashboards (Power Query + structured tables + validation + pivot reporting). Use when you need a repeatable weekly KPI workbook that updates from files with minimal manual wo",
+     "inputs": [
+      {
+       "name": "source_data_files",
+       "type": ""
+      },
+      {
+       "name": "week_definition",
+       "type": ""
+      },
+      {
+       "name": "data_dictionary",
+       "type": ""
+      },
+      {
+       "name": "bad_data_patterns",
+       "type": ""
+      },
+      {
+       "name": "existing_workbook",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "build_plan",
+       "type": ""
+      },
+      {
+       "name": "workbook_spec",
+       "type": ""
+      },
+      {
+       "name": "power_query_steps",
+       "type": ""
+      },
+      {
+       "name": "refresh_checklist",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_sql-toolkit_90507dd2_action_0",
+     "skill": "sql-toolkit",
+     "desc": "Query, design, migrate, and optimize SQL databases. Use when working with SQLite, PostgreSQL, or MySQL — schema design, writing queries, creating migrations, indexing, backup/restore, and debugging sl",
+     "inputs": [
+      {
+       "name": "database_type",
+       "type": ""
+      },
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "schema_operations",
+       "type": ""
+      },
+      {
+       "name": "connection_details",
+       "type": ""
+      },
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "query_results",
+       "type": ""
+      },
+      {
+       "name": "schema_info",
+       "type": ""
+      },
+      {
+       "name": "exported_data",
+       "type": ""
+      },
+      {
+       "name": "status",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "e0.570tm0.50-clawhub_s3-2",
+   "config": "e0.570tm0.50",
+   "scenario": "clawhub_s3",
+   "hop": 4,
+   "skills": [
+    "csv-pipeline",
+    "duckdb-en",
+    "excel-weekly-dashboard",
+    "sql-toolkit"
+   ],
+   "steps": [
+    {
+     "action": "skill_csv-pipeline_efa4bf86_action_0",
+     "skill": "csv-pipeline",
+     "desc": "Process, transform, analyze, and report on CSV and JSON data files. Use when the user needs to filter rows, join datasets, compute aggregates, convert formats, deduplicate, or generate summary reports",
+     "inputs": [
+      {
+       "name": "data_file",
+       "type": ""
+      },
+      {
+       "name": "delimiter",
+       "type": ""
+      },
+      {
+       "name": "operations",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_data",
+       "type": ""
+      },
+      {
+       "name": "summary_report",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_excel-weekly-dashboard_dd63b4a0_action_0",
+     "skill": "excel-weekly-dashboard",
+     "desc": "Designs refreshable Excel dashboards (Power Query + structured tables + validation + pivot reporting). Use when you need a repeatable weekly KPI workbook that updates from files with minimal manual wo",
+     "inputs": [
+      {
+       "name": "source_data_files",
+       "type": ""
+      },
+      {
+       "name": "week_definition",
+       "type": ""
+      },
+      {
+       "name": "data_dictionary",
+       "type": ""
+      },
+      {
+       "name": "bad_data_patterns",
+       "type": ""
+      },
+      {
+       "name": "existing_workbook",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "build_plan",
+       "type": ""
+      },
+      {
+       "name": "workbook_spec",
+       "type": ""
+      },
+      {
+       "name": "power_query_steps",
+       "type": ""
+      },
+      {
+       "name": "refresh_checklist",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_sql-toolkit_90507dd2_action_0",
+     "skill": "sql-toolkit",
+     "desc": "Query, design, migrate, and optimize SQL databases. Use when working with SQLite, PostgreSQL, or MySQL — schema design, writing queries, creating migrations, indexing, backup/restore, and debugging sl",
+     "inputs": [
+      {
+       "name": "database_type",
+       "type": ""
+      },
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "schema_operations",
+       "type": ""
+      },
+      {
+       "name": "connection_details",
+       "type": ""
+      },
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "query_results",
+       "type": ""
+      },
+      {
+       "name": "schema_info",
+       "type": ""
+      },
+      {
+       "name": "exported_data",
+       "type": ""
+      },
+      {
+       "name": "status",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_duckdb-en_3e5ca01c_action_0",
+     "skill": "duckdb-en",
+     "desc": "DuckDB CLI specialist for SQL analysis, data processing and file conversion. Use for SQL queries, CSV/Parquet/JSON analysis, database queries, or data conversion. Triggers on \"duckdb\", \"sql\", \"query\",",
+     "inputs": [
+      {
+       "name": "sql_command",
+       "type": ""
+      },
+      {
+       "name": "input_file",
+       "type": ""
+      },
+      {
+       "name": "output_format",
+       "type": ""
+      },
+      {
+       "name": "readonly_mode",
+       "type": ""
+      },
+      {
+       "name": "output_file",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "query_result",
+       "type": ""
+      },
+      {
+       "name": "converted_file",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "e0.570tm0.50-clawhub_s3-3",
+   "config": "e0.570tm0.50",
+   "scenario": "clawhub_s3",
+   "hop": 3,
+   "skills": [
+    "dashboard-web-app-cellcog",
+    "excel-spreadsheet-cellcog",
+    "stock-analysis-cellcog"
+   ],
+   "steps": [
+    {
+     "action": "skill_stock-analysis-cellcog_d7dc82c9_action_0",
+     "skill": "stock-analysis-cellcog",
+     "desc": "\"AI financial analysis and stock research powered by CellCog. Stock analysis, valuation models, portfolio optimization, earnings breakdowns, investment research, financial statements, tax planning, DC",
+     "inputs": [
+      {
+       "name": "prompt",
+       "type": ""
+      },
+      {
+       "name": "notify_session_key",
+       "type": ""
+      },
+      {
+       "name": "task_label",
+       "type": ""
+      },
+      {
+       "name": "chat_mode",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "message",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_dashboard-web-app-cellcog_b0e69f92_action_0",
+     "skill": "dashboard-web-app-cellcog",
+     "desc": "\"AI dashboard and web app generation powered by CellCog. Interactive dashboards, KPI trackers, data visualization, charts, analytics apps, data explorers, calculators, games. Responsive HTML apps with",
+     "inputs": [
+      {
+       "name": "prompt",
+       "type": ""
+      },
+      {
+       "name": "notify_session_key",
+       "type": ""
+      },
+      {
+       "name": "task_label",
+       "type": ""
+      },
+      {
+       "name": "chat_mode",
+       "type": ""
+      },
+      {
+       "name": "agent_provider",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "message",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_excel-spreadsheet-cellcog_f2fe4902_action_0",
+     "skill": "excel-spreadsheet-cellcog",
+     "desc": "\"AI Excel spreadsheet generation powered by CellCog. Financial models, budget templates, data trackers, projections, pivot tables, complex formulas — XLSX output. Data manipulation, analysis, charts, ",
+     "inputs": [
+      {
+       "name": "prompt",
+       "type": ""
+      },
+      {
+       "name": "notify_session_key",
+       "type": ""
+      },
+      {
+       "name": "task_label",
+       "type": ""
+      },
+      {
+       "name": "chat_mode",
+       "type": ""
+      },
+      {
+       "name": "chat_tier",
+       "type": ""
+      },
+      {
+       "name": "agent_provider",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "message",
+       "type": ""
+      },
+      {
+       "name": "spreadsheet",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

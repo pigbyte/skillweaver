@@ -1,0 +1,143 @@
+{
+ "cell": {
+  "eta": 0.565,
+  "tau_m": 0.5,
+  "scenario": "skillhub_s2",
+  "edges": 47,
+  "raw_cycles": 11,
+  "kept_cycles": 11,
+  "capped": false,
+  "sampled": 4,
+  "elapsed_s": 0.3
+ },
+ "records": [
+  {
+   "cycle_id": "e0.565tm0.50-skillhub_s2-2",
+   "config": "e0.565tm0.50",
+   "scenario": "skillhub_s2",
+   "hop": 3,
+   "skills": [
+    "wechat-ai-publisher",
+    "微信公众号写作工具",
+    "降AI率 · 去AI味 · 中文专用优化"
+   ],
+   "steps": [
+    {
+     "action": "skill_wechat-ai-publisher_af60d307_action_0",
+     "skill": "wechat-ai-publisher",
+     "desc": "微信公众号内容的采集、选题、撰写、去AI味、排版、发布全链路 skill。附 8 句可直接复制的开场白，复制一句话就能开始，不用记参数和流程。输入素材/选题/链接，输出一篇能直接进草稿箱的排版好的文章：素材采集 → 四维选题打分 → 按模板撰写 → 去AI味 → 标题优化 → 配图压缩上传 → 排版 → 自动建草稿 → 归档。内置 4 套写作模板（资讯速递/深度解读/工具实测/观点专栏）、四维选题",
+     "inputs": [
+      {
+       "name": "app_id",
+       "type": ""
+      },
+      {
+       "name": "app_secret",
+       "type": ""
+      },
+      {
+       "name": "markdown_converter",
+       "type": ""
+      },
+      {
+       "name": "markdown_theme",
+       "type": ""
+      },
+      {
+       "name": "source_material",
+       "type": ""
+      },
+      {
+       "name": "topic",
+       "type": ""
+      },
+      {
+       "name": "url",
+       "type": ""
+      },
+      {
+       "name": "template",
+       "type": ""
+      },
+      {
+       "name": "target_audience",
+       "type": ""
+      },
+      {
+       "name": "word_count",
+       "type": ""
+      },
+      {
+       "name": "cover_image",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "draft_article",
+       "type": ""
+      },
+      {
+       "name": "title_options",
+       "type": ""
+      },
+      {
+       "name": "topic_scores",
+       "type": ""
+      },
+      {
+       "name": "ai_detection_results",
+       "type": ""
+      },
+      {
+       "name": "quality_check_results",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_微信公众号写作工具_660a195b_action_0",
+     "skill": "微信公众号写作工具",
+     "desc": "微信公众号财经投资类文章写作。输出1500-2000字财经公众号文章，采用财新网文章风格——以新闻专业主义为根基，独立、理性、客观、中立，以数据驱动深度叙事，用冷静克制的正式书面语体呈现高信息密度的财经分析。先审视选题再写作，优化手机阅读体验，去AI味。核心特性：五条品质底线（真实性/合理性/诚实性/专业性/可读性）、推断纪律、反向验证、财新网文章风格规范。触发词：写公众号、公众号文章、财经文章、",
+     "inputs": [
+      {
+       "name": "topic",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "article",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+     "skill": "降AI率 · 去AI味 · 中文专用优化",
+     "desc": "采用五层爆破法和多轮迭代策略有效降AI率、去AI味，同时保留原意、事实准确性和逻辑完整性。给出优化结果同时输出改造日志和五项量化自评分。",
+     "inputs": [
+      {
+       "name": "original_text",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "optimized_text",
+       "type": ""
+      },
+      {
+       "name": "transformation_log",
+       "type": ""
+      },
+      {
+       "name": "quantitative_scores",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

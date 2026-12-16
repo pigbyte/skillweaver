@@ -1,0 +1,380 @@
+{
+ "cell": {
+  "config": "C3_eta056_tm050",
+  "scenario": "skillhub_s4",
+  "edges": 19,
+  "raw_cycles": 2,
+  "kept_cycles": 2,
+  "capped": false,
+  "sampled": 2,
+  "elapsed_s": 0.3
+ },
+ "records": [
+  {
+   "cycle_id": "C3_eta056_tm050-skillhub_s4-0",
+   "config": "C3_eta056_tm050",
+   "scenario": "skillhub_s4",
+   "hop": 3,
+   "skills": [
+    "\"short-video-script-cn\"",
+    "\"short-video-script-gen\"",
+    "video-script-dissect"
+   ],
+   "steps": [
+    {
+     "action": "skill_video-script-dissect_d3b5cb61_action_0",
+     "skill": "video-script-dissect",
+     "desc": "视频号爆款拆解与二创。接收视频时先确认需求归属（拆解爆款二创 / 八维自分析）。当用户提供视频号链接、短视频文件或逐字稿，需要整理逐字稿、拆解拍摄脚本与钩子观点、提炼内容结构框架并分析，再举一反三生成多个同类型短视频文案与拍摄脚本时使用；也支持用户自有短视频的八维角度自分析（指出文案/拍摄手法/BGM 等影响播放量、完播率的待优化环节并给改进建议）。二创脚本是否生成、内容是否进入选题库两项决策须交",
+     "inputs": [
+      {
+       "name": "video_url",
+       "type": ""
+      },
+      {
+       "name": "video_file",
+       "type": ""
+      },
+      {
+       "name": "transcript",
+       "type": ""
+      },
+      {
+       "name": "long_audio",
+       "type": ""
+      },
+      {
+       "name": "text_idea",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "transcript",
+       "type": ""
+      },
+      {
+       "name": "script_analysis",
+       "type": ""
+      },
+      {
+       "name": "content_framework",
+       "type": ""
+      },
+      {
+       "name": "recreation_scripts",
+       "type": ""
+      },
+      {
+       "name": "optimization_suggestions",
+       "type": ""
+      },
+      {
+       "name": "human_like_shooting_advice",
+       "type": ""
+      },
+      {
+       "name": "viral_topics",
+       "type": ""
+      },
+      {
+       "name": "split_video_segments",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"short-video-script-gen\"_dd89f934_action_0",
+     "skill": "\"short-video-script-gen\"",
+     "desc": "\"贴一条爆款视频链接/口播稿/文案，1 分钟拆出它的爆点结构、黄金3秒钩子与情绪曲线，并直接复刻成你自己的可拍摄脚本六件套（选题+脚本+分镜+口播+标题+封面），交付结构化HTML拍摄卡。内置12套爆款结构模板（黄金3秒、反差、测评、种草、剧情、口播、vlog、好物、知识、探店、直播预热、节日），支持短视频、图文种草社区、中长视频社区、海外视频平台多平台适配。当用户提出以下需求时应使用本技能：「短",
+     "inputs": [
+      {
+       "name": "video_link",
+       "type": ""
+      },
+      {
+       "name": "voiceover_script",
+       "type": ""
+      },
+      {
+       "name": "video_description",
+       "type": ""
+      },
+      {
+       "name": "platform",
+       "type": ""
+      },
+      {
+       "name": "structure_type",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "analysis_report",
+       "type": ""
+      },
+      {
+       "name": "script_six_pack",
+       "type": ""
+      },
+      {
+       "name": "replication_advice",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"short-video-script-cn\"_f8a4398c_action_0",
+     "skill": "\"short-video-script-cn\"",
+     "desc": "\"跨平台短视频脚本生成引擎，内置 150+ 爆款结构库，输出选题+脚本+分镜+口播+标题+封面六件套。v2.1 核心升级「通用语音输入总线」：不绑定任何单一录音硬件或转写技能，8 类语音通道（录音卡/手机录音/自有会议纪要/自有采访素材/语音输入法/字幕文件/任意 STT 服务/自有长口播）全部兼容，靠统一的转写文本契约自动识别来源并路由解析，粘贴即用。同时开放「通道互换协议」，向上对接转写类技能",
+     "inputs": [
+      {
+       "name": "text_input",
+       "type": ""
+      },
+      {
+       "name": "audio_input",
+       "type": ""
+      },
+      {
+       "name": "file_input",
+       "type": ""
+      },
+      {
+       "name": "url_input",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "script_output",
+       "type": ""
+      },
+      {
+       "name": "storyboard_output",
+       "type": ""
+      },
+      {
+       "name": "voiceover_output",
+       "type": ""
+      },
+      {
+       "name": "title_matrix",
+       "type": ""
+      },
+      {
+       "name": "cover_text",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "C3_eta056_tm050-skillhub_s4-1",
+   "config": "C3_eta056_tm050",
+   "scenario": "skillhub_s4",
+   "hop": 4,
+   "skills": [
+    "\"short-video-script-cn\"",
+    "\"short-video-script-gen\"",
+    "kuajing-master",
+    "video-script-dissect"
+   ],
+   "steps": [
+    {
+     "action": "skill_video-script-dissect_d3b5cb61_action_0",
+     "skill": "video-script-dissect",
+     "desc": "视频号爆款拆解与二创。接收视频时先确认需求归属（拆解爆款二创 / 八维自分析）。当用户提供视频号链接、短视频文件或逐字稿，需要整理逐字稿、拆解拍摄脚本与钩子观点、提炼内容结构框架并分析，再举一反三生成多个同类型短视频文案与拍摄脚本时使用；也支持用户自有短视频的八维角度自分析（指出文案/拍摄手法/BGM 等影响播放量、完播率的待优化环节并给改进建议）。二创脚本是否生成、内容是否进入选题库两项决策须交",
+     "inputs": [
+      {
+       "name": "video_url",
+       "type": ""
+      },
+      {
+       "name": "video_file",
+       "type": ""
+      },
+      {
+       "name": "transcript",
+       "type": ""
+      },
+      {
+       "name": "long_audio",
+       "type": ""
+      },
+      {
+       "name": "text_idea",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "transcript",
+       "type": ""
+      },
+      {
+       "name": "script_analysis",
+       "type": ""
+      },
+      {
+       "name": "content_framework",
+       "type": ""
+      },
+      {
+       "name": "recreation_scripts",
+       "type": ""
+      },
+      {
+       "name": "optimization_suggestions",
+       "type": ""
+      },
+      {
+       "name": "human_like_shooting_advice",
+       "type": ""
+      },
+      {
+       "name": "viral_topics",
+       "type": ""
+      },
+      {
+       "name": "split_video_segments",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_kuajing-master_e814d26f_action_0",
+     "skill": "kuajing-master",
+     "desc": "跨境电商全链路专家，覆盖Amazon/Shopee/TikTok等平台运营、选品分析、合规税务、物流仓储、收款支付及多语言本地化策略。触发词：想做跨境、怎么选品、亚马逊运营、VAT注册、物流方案、listing优化、成本核算",
+     "inputs": [
+      {
+       "name": "target_market",
+       "type": ""
+      },
+      {
+       "name": "product_type",
+       "type": ""
+      },
+      {
+       "name": "team_size",
+       "type": ""
+      },
+      {
+       "name": "startup_budget",
+       "type": ""
+      },
+      {
+       "name": "operation_experience",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "market_analysis",
+       "type": ""
+      },
+      {
+       "name": "platform_logistics_solution",
+       "type": ""
+      },
+      {
+       "name": "compliance_tax_plan",
+       "type": ""
+      },
+      {
+       "name": "localization_operation",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"short-video-script-gen\"_dd89f934_action_0",
+     "skill": "\"short-video-script-gen\"",
+     "desc": "\"贴一条爆款视频链接/口播稿/文案，1 分钟拆出它的爆点结构、黄金3秒钩子与情绪曲线，并直接复刻成你自己的可拍摄脚本六件套（选题+脚本+分镜+口播+标题+封面），交付结构化HTML拍摄卡。内置12套爆款结构模板（黄金3秒、反差、测评、种草、剧情、口播、vlog、好物、知识、探店、直播预热、节日），支持短视频、图文种草社区、中长视频社区、海外视频平台多平台适配。当用户提出以下需求时应使用本技能：「短",
+     "inputs": [
+      {
+       "name": "video_link",
+       "type": ""
+      },
+      {
+       "name": "voiceover_script",
+       "type": ""
+      },
+      {
+       "name": "video_description",
+       "type": ""
+      },
+      {
+       "name": "platform",
+       "type": ""
+      },
+      {
+       "name": "structure_type",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "analysis_report",
+       "type": ""
+      },
+      {
+       "name": "script_six_pack",
+       "type": ""
+      },
+      {
+       "name": "replication_advice",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"short-video-script-cn\"_f8a4398c_action_0",
+     "skill": "\"short-video-script-cn\"",
+     "desc": "\"跨平台短视频脚本生成引擎，内置 150+ 爆款结构库，输出选题+脚本+分镜+口播+标题+封面六件套。v2.1 核心升级「通用语音输入总线」：不绑定任何单一录音硬件或转写技能，8 类语音通道（录音卡/手机录音/自有会议纪要/自有采访素材/语音输入法/字幕文件/任意 STT 服务/自有长口播）全部兼容，靠统一的转写文本契约自动识别来源并路由解析，粘贴即用。同时开放「通道互换协议」，向上对接转写类技能",
+     "inputs": [
+      {
+       "name": "text_input",
+       "type": ""
+      },
+      {
+       "name": "audio_input",
+       "type": ""
+      },
+      {
+       "name": "file_input",
+       "type": ""
+      },
+      {
+       "name": "url_input",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "script_output",
+       "type": ""
+      },
+      {
+       "name": "storyboard_output",
+       "type": ""
+      },
+      {
+       "name": "voiceover_output",
+       "type": ""
+      },
+      {
+       "name": "title_matrix",
+       "type": ""
+      },
+      {
+       "name": "cover_text",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

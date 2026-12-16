@@ -1,0 +1,52 @@
+{
+  "config": {
+    "skills_dir": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\datasets_v2\\skillhub\\s1-office-collaboration",
+    "skill_count": 25,
+    "action_count": 252,
+    "edge_count": 238,
+    "min_hop": 3,
+    "max_hop": 6,
+    "min_unique_skills": 2,
+    "max_unique_skills": 4,
+    "tau_m": 0.3,
+    "tau_t": 0.3,
+    "rho": 0.3,
+    "eta": 0.56,
+    "use_llm_io": true,
+    "llm_model": "deepseek-v3"
+  },
+  "statistics": {
+    "skills_in_cycles": 3,
+    "total_cycles": 1
+  },
+  "cycles": [
+    {
+      "cycle_id": "cycle_0",
+      "skill_sequence": [
+        "skill_wps-office-suite_52fa9beb",
+        "skill_gongwenformat-pro_cf5c4ec1",
+        "skill_一键排版-政府公文格式_e7c7db2a"
+      ],
+      "skill_names": [
+        "wps-office-suite",
+        "gongwenformat-pro",
+        "一键排版-政府公文格式"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7247854652371912,
+      "avg_semantic_sim": 0.018650516930212625,
+      "cycle_nodes": [
+        "skill_wps-office-suite_52fa9beb_action_96",
+        "skill_gongwenformat-pro_cf5c4ec1_action_0",
+        "skill_一键排版-政府公文格式_e7c7db2a_action_0"
+      ],
+      "unique_skills": [
+        "skill_gongwenformat-pro_cf5c4ec1",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_一键排版-政府公文格式_e7c7db2a"
+      ]
+    }
+  ],
+  "total_time_seconds": 97.24113345146179
+}

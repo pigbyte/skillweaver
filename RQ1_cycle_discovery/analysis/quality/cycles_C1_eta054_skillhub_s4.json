@@ -1,0 +1,1626 @@
+{
+ "cell": {
+  "config": "C1_eta054",
+  "scenario": "skillhub_s4",
+  "edges": 175,
+  "raw_cycles": 20112,
+  "kept_cycles": 1037,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.4
+ },
+ "records": [
+  {
+   "cycle_id": "C1_eta054-skillhub_s4-0",
+   "config": "C1_eta054",
+   "scenario": "skillhub_s4",
+   "hop": 4,
+   "skills": [
+    "\"short-video-script-cn\"",
+    "customer-hunter",
+    "novel-deai-tomato-pass",
+    "video-script-dissect"
+   ],
+   "steps": [
+    {
+     "action": "skill_video-script-dissect_d3b5cb61_action_0",
+     "skill": "video-script-dissect",
+     "desc": "视频号爆款拆解与二创。接收视频时先确认需求归属（拆解爆款二创 / 八维自分析）。当用户提供视频号链接、短视频文件或逐字稿，需要整理逐字稿、拆解拍摄脚本与钩子观点、提炼内容结构框架并分析，再举一反三生成多个同类型短视频文案与拍摄脚本时使用；也支持用户自有短视频的八维角度自分析（指出文案/拍摄手法/BGM 等影响播放量、完播率的待优化环节并给改进建议）。二创脚本是否生成、内容是否进入选题库两项决策须交",
+     "inputs": [
+      {
+       "name": "video_url",
+       "type": ""
+      },
+      {
+       "name": "video_file",
+       "type": ""
+      },
+      {
+       "name": "transcript",
+       "type": ""
+      },
+      {
+       "name": "long_audio",
+       "type": ""
+      },
+      {
+       "name": "text_idea",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "transcript",
+       "type": ""
+      },
+      {
+       "name": "script_analysis",
+       "type": ""
+      },
+      {
+       "name": "content_framework",
+       "type": ""
+      },
+      {
+       "name": "recreation_scripts",
+       "type": ""
+      },
+      {
+       "name": "optimization_suggestions",
+       "type": ""
+      },
+      {
+       "name": "human_like_shooting_advice",
+       "type": ""
+      },
+      {
+       "name": "viral_topics",
+       "type": ""
+      },
+      {
+       "name": "split_video_segments",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_customer-hunter_796c6e48_action_0",
+     "skill": "customer-hunter",
+     "desc": "腾讯云销售获客 Skill。从企查查、百度百科、BOSS 直聘三个数据源挖掘**外部目标客户**（不是查现有客户、不是 CRM 操作、不是访谈对象招募），按\"有钱 / 有需求 / 合作意愿\"三维评分并生成可交付的 HTML 报告。当用户说\"找客户\"、\"挖掘客户\"、\"目标客户名单\"、\"获客\"、\"高价值线索\"、\"行业潜在客户分析\"、\"某行业某城市潜在客户\"、\"销售线索挖掘\"时应触发；当用户说\"查我的客",
+     "inputs": [
+      {
+       "name": "industry",
+       "type": ""
+      },
+      {
+       "name": "city",
+       "type": ""
+      },
+      {
+       "name": "top_n",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "top-customers.html",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_novel-deai-tomato-pass_2330878a_action_0",
+     "skill": "novel-deai-tomato-pass",
+     "desc": "小说去AI味道并过番茄小说审核+8万字推荐评估+大流量获取的辅助工具。当用户需要把网文/小说去除AI写作痕迹，对照番茄小说（及同类网文平台）审核红线——低俗色情/种马后宫、未成年人负面导向、内容不适合收录、封面/标题不合适、内容易引起不适、内容不适合发布、版权瑕疵——进行修改使其通过章节审核时使用；覆盖8万字推荐评估的自查与避坑（开篇钩子/剧情节奏/原创质量/排版/验证期日更）、评估不过后的直接修",
+     "inputs": [
+      {
+       "name": "novel_docx",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_docx",
+       "type": ""
+      },
+      {
+       "name": "report_md",
+       "type": ""
+      },
+      {
+       "name": "readiness_md",
+       "type": ""
+      },
+      {
+       "name": "checklist_md",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"short-video-script-cn\"_f8a4398c_action_0",
+     "skill": "\"short-video-script-cn\"",
+     "desc": "\"跨平台短视频脚本生成引擎，内置 150+ 爆款结构库，输出选题+脚本+分镜+口播+标题+封面六件套。v2.1 核心升级「通用语音输入总线」：不绑定任何单一录音硬件或转写技能，8 类语音通道（录音卡/手机录音/自有会议纪要/自有采访素材/语音输入法/字幕文件/任意 STT 服务/自有长口播）全部兼容，靠统一的转写文本契约自动识别来源并路由解析，粘贴即用。同时开放「通道互换协议」，向上对接转写类技能",
+     "inputs": [
+      {
+       "name": "text_input",
+       "type": ""
+      },
+      {
+       "name": "audio_input",
+       "type": ""
+      },
+      {
+       "name": "file_input",
+       "type": ""
+      },
+      {
+       "name": "url_input",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "script_output",
+       "type": ""
+      },
+      {
+       "name": "storyboard_output",
+       "type": ""
+      },
+      {
+       "name": "voiceover_output",
+       "type": ""
+      },
+      {
+       "name": "title_matrix",
+       "type": ""
+      },
+      {
+       "name": "cover_text",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "C1_eta054-skillhub_s4-1",
+   "config": "C1_eta054",
+   "scenario": "skillhub_s4",
+   "hop": 4,
+   "skills": [
+    "video-script-dissect",
+    "workbuddy-meeting-assistant",
+    "电商多平台比价",
+    "电商运营全能助手"
+   ],
+   "steps": [
+    {
+     "action": "skill_电商运营全能助手_cce401c1_action_0",
+     "skill": "电商运营全能助手",
+     "desc": "电商卖家一站式运营助手。当用户需要优化商品标题、写主图文案、写详情页文案、设计促销活动方案、生成客服话术、分析竞品、写短视频脚本、做直播话术、处理差评回复、生成朋友圈/小红书种草文案时使用此技能。适用于淘宝、天猫、拼多多、京东、抖音小店、快手小店等平台的卖家。也适用于用户说\"帮我写个商品标题\"、\"优化一下详情页\"、\"想个促销方案\"、\"怎么写客服回复\"等口语化表达。",
+     "inputs": [
+      {
+       "name": "product_name",
+       "type": ""
+      },
+      {
+       "name": "core_selling_points",
+       "type": ""
+      },
+      {
+       "name": "target_audience",
+       "type": ""
+      },
+      {
+       "name": "current_title",
+       "type": ""
+      },
+      {
+       "name": "promotion_info",
+       "type": ""
+      },
+      {
+       "name": "activity_type",
+       "type": ""
+      },
+      {
+       "name": "budget_range",
+       "type": ""
+      },
+      {
+       "name": "available_resources",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "optimized_titles",
+       "type": ""
+      },
+      {
+       "name": "main_image_copy",
+       "type": ""
+      },
+      {
+       "name": "detail_page_copy",
+       "type": ""
+      },
+      {
+       "name": "promotion_plan",
+       "type": ""
+      },
+      {
+       "name": "customer_service_scripts",
+       "type": ""
+      },
+      {
+       "name": "video_live_scripts",
+       "type": ""
+      },
+      {
+       "name": "social_media_copy",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_workbuddy-meeting-assistant_c1fe70bf_action_0",
+     "skill": "workbuddy-meeting-assistant",
+     "desc": "|-",
+     "inputs": [
+      {
+       "name": "meeting_source",
+       "type": ""
+      },
+      {
+       "name": "template_type",
+       "type": ""
+      },
+      {
+       "name": "destination",
+       "type": ""
+      },
+      {
+       "name": "content",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "structured_minutes",
+       "type": ""
+      },
+      {
+       "name": "distribution_link",
+       "type": ""
+      },
+      {
+       "name": "todo_items",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_电商多平台比价_0233f401_action_0",
+     "skill": "电商多平台比价",
+     "desc": "\"Powered by AgentKey. 跨淘宝、京东、亚马逊、1688、抖音电商、TikTok Shop 等平台比较商品价格、SKU、评论和性价比。\"",
+     "inputs": [
+      {
+       "name": "product_name",
+       "type": ""
+      },
+      {
+       "name": "product_url",
+       "type": ""
+      },
+      {
+       "name": "region_preference",
+       "type": ""
+      },
+      {
+       "name": "platform_preference",
+       "type": ""
+      },
+      {
+       "name": "variant_details",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "comparison_table",
+       "type": ""
+      },
+      {
+       "name": "best_value",
+       "type": ""
+      },
+      {
+       "name": "lowest_price",
+       "type": ""
+      },
+      {
+       "name": "avoid_recommendations",
+       "type": ""
+      },
+      {
+       "name": "data_gaps",
+       "type": ""
+      },
+      {
+       "name": "method_details",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_video-script-dissect_d3b5cb61_action_0",
+     "skill": "video-script-dissect",
+     "desc": "视频号爆款拆解与二创。接收视频时先确认需求归属（拆解爆款二创 / 八维自分析）。当用户提供视频号链接、短视频文件或逐字稿，需要整理逐字稿、拆解拍摄脚本与钩子观点、提炼内容结构框架并分析，再举一反三生成多个同类型短视频文案与拍摄脚本时使用；也支持用户自有短视频的八维角度自分析（指出文案/拍摄手法/BGM 等影响播放量、完播率的待优化环节并给改进建议）。二创脚本是否生成、内容是否进入选题库两项决策须交",
+     "inputs": [
+      {
+       "name": "video_url",
+       "type": ""
+      },
+      {
+       "name": "video_file",
+       "type": ""
+      },
+      {
+       "name": "transcript",
+       "type": ""
+      },
+      {
+       "name": "long_audio",
+       "type": ""
+      },
+      {
+       "name": "text_idea",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "transcript",
+       "type": ""
+      },
+      {
+       "name": "script_analysis",
+       "type": ""
+      },
+      {
+       "name": "content_framework",
+       "type": ""
+      },
+      {
+       "name": "recreation_scripts",
+       "type": ""
+      },
+      {
+       "name": "optimization_suggestions",
+       "type": ""
+      },
+      {
+       "name": "human_like_shooting_advice",
+       "type": ""
+      },
+      {
+       "name": "viral_topics",
+       "type": ""
+      },
+      {
+       "name": "split_video_segments",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "C1_eta054-skillhub_s4-2",
+   "config": "C1_eta054",
+   "scenario": "skillhub_s4",
+   "hop": 4,
+   "skills": [
+    "\"short-video-script-cn\"",
+    "'中文 AI 去痕工具'",
+    "ecommerce-data-zh",
+    "video-script-dissect"
+   ],
+   "steps": [
+    {
+     "action": "skill_video-script-dissect_d3b5cb61_action_0",
+     "skill": "video-script-dissect",
+     "desc": "视频号爆款拆解与二创。接收视频时先确认需求归属（拆解爆款二创 / 八维自分析）。当用户提供视频号链接、短视频文件或逐字稿，需要整理逐字稿、拆解拍摄脚本与钩子观点、提炼内容结构框架并分析，再举一反三生成多个同类型短视频文案与拍摄脚本时使用；也支持用户自有短视频的八维角度自分析（指出文案/拍摄手法/BGM 等影响播放量、完播率的待优化环节并给改进建议）。二创脚本是否生成、内容是否进入选题库两项决策须交",
+     "inputs": [
+      {
+       "name": "video_url",
+       "type": ""
+      },
+      {
+       "name": "video_file",
+       "type": ""
+      },
+      {
+       "name": "transcript",
+       "type": ""
+      },
+      {
+       "name": "long_audio",
+       "type": ""
+      },
+      {
+       "name": "text_idea",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "transcript",
+       "type": ""
+      },
+      {
+       "name": "script_analysis",
+       "type": ""
+      },
+      {
+       "name": "content_framework",
+       "type": ""
+      },
+      {
+       "name": "recreation_scripts",
+       "type": ""
+      },
+      {
+       "name": "optimization_suggestions",
+       "type": ""
+      },
+      {
+       "name": "human_like_shooting_advice",
+       "type": ""
+      },
+      {
+       "name": "viral_topics",
+       "type": ""
+      },
+      {
+       "name": "split_video_segments",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"short-video-script-cn\"_f8a4398c_action_0",
+     "skill": "\"short-video-script-cn\"",
+     "desc": "\"跨平台短视频脚本生成引擎，内置 150+ 爆款结构库，输出选题+脚本+分镜+口播+标题+封面六件套。v2.1 核心升级「通用语音输入总线」：不绑定任何单一录音硬件或转写技能，8 类语音通道（录音卡/手机录音/自有会议纪要/自有采访素材/语音输入法/字幕文件/任意 STT 服务/自有长口播）全部兼容，靠统一的转写文本契约自动识别来源并路由解析，粘贴即用。同时开放「通道互换协议」，向上对接转写类技能",
+     "inputs": [
+      {
+       "name": "text_input",
+       "type": ""
+      },
+      {
+       "name": "audio_input",
+       "type": ""
+      },
+      {
+       "name": "file_input",
+       "type": ""
+      },
+      {
+       "name": "url_input",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "script_output",
+       "type": ""
+      },
+      {
+       "name": "storyboard_output",
+       "type": ""
+      },
+      {
+       "name": "voiceover_output",
+       "type": ""
+      },
+      {
+       "name": "title_matrix",
+       "type": ""
+      },
+      {
+       "name": "cover_text",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_'中文 AI 去痕工具'_7659e070_action_0",
+     "skill": "'中文 AI 去痕工具'",
+     "desc": "|",
+     "inputs": [
+      {
+       "name": "text",
+       "type": ""
+      },
+      {
+       "name": "tone",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "humanized_text",
+       "type": ""
+      },
+      {
+       "name": "quality_score",
+       "type": ""
+      },
+      {
+       "name": "before_after_comparison",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_ecommerce-data-zh_febb8aca_action_0",
+     "skill": "ecommerce-data-zh",
+     "desc": "|",
+     "inputs": [
+      {
+       "name": "ecommerce_platform_data",
+       "type": ""
+      },
+      {
+       "name": "user_goal",
+       "type": ""
+      },
+      {
+       "name": "time_period",
+       "type": ""
+      },
+      {
+       "name": "constraints",
+       "type": ""
+      },
+      {
+       "name": "existing_materials",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "dashboard_report",
+       "type": ""
+      },
+      {
+       "name": "execution_steps",
+       "type": ""
+      },
+      {
+       "name": "checklist",
+       "type": ""
+      },
+      {
+       "name": "risk_alerts",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "C1_eta054-skillhub_s4-3",
+   "config": "C1_eta054",
+   "scenario": "skillhub_s4",
+   "hop": 4,
+   "skills": [
+    "ecommerce-analyzer",
+    "ecommerce-data-zh",
+    "nwi-ecommerce",
+    "workbuddy-meeting-assistant"
+   ],
+   "steps": [
+    {
+     "action": "skill_ecommerce-analyzer_19d39a8e_action_0",
+     "skill": "ecommerce-analyzer",
+     "desc": "电商多平台商品数据分析助手。输入任意主流电商平台商品链接（淘宝/天猫/京东/拼多多/抖音电商/1688），自动抓取商品详情、搜索跨平台同款商品、对比价格/评分/评价，生成交互式可视化HTML分析报告。触发词：电商分析, 商品分析, 比价, 多平台对比, 帮我看看这个商品, 分析这个链接, 这个值不值, ecommerce analyzer, 商品对比报告, 价格分析, 同款比价。",
+     "inputs": [
+      {
+       "name": "product_url",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "ecommerce_data.json",
+       "type": ""
+      },
+      {
+       "name": "ecommerce_report.html",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_nwi-ecommerce_5cf096cd_action_0",
+     "skill": "nwi-ecommerce",
+     "desc": "NWi诺舟智数提供的跨境电商数据洞察（Amazon/Shopee/Lazada/TikTok/Ozon）。触发词：电商数据、销量、销额、品类分布、品牌排行、店铺排行、东南亚市场、俄罗斯电商、评论分析、达人分析",
+     "inputs": [
+      {
+       "name": "api_key",
+       "type": ""
+      },
+      {
+       "name": "platform_ids",
+       "type": ""
+      },
+      {
+       "name": "brand_ids",
+       "type": ""
+      },
+      {
+       "name": "cid_ids",
+       "type": ""
+      },
+      {
+       "name": "start_month",
+       "type": ""
+      },
+      {
+       "name": "end_month",
+       "type": ""
+      },
+      {
+       "name": "date_start",
+       "type": ""
+      },
+      {
+       "name": "date_end",
+       "type": ""
+      },
+      {
+       "name": "market_id",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "response",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_ecommerce-data-zh_febb8aca_action_0",
+     "skill": "ecommerce-data-zh",
+     "desc": "|",
+     "inputs": [
+      {
+       "name": "ecommerce_platform_data",
+       "type": ""
+      },
+      {
+       "name": "user_goal",
+       "type": ""
+      },
+      {
+       "name": "time_period",
+       "type": ""
+      },
+      {
+       "name": "constraints",
+       "type": ""
+      },
+      {
+       "name": "existing_materials",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "dashboard_report",
+       "type": ""
+      },
+      {
+       "name": "execution_steps",
+       "type": ""
+      },
+      {
+       "name": "checklist",
+       "type": ""
+      },
+      {
+       "name": "risk_alerts",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_workbuddy-meeting-assistant_c1fe70bf_action_0",
+     "skill": "workbuddy-meeting-assistant",
+     "desc": "|-",
+     "inputs": [
+      {
+       "name": "meeting_source",
+       "type": ""
+      },
+      {
+       "name": "template_type",
+       "type": ""
+      },
+      {
+       "name": "destination",
+       "type": ""
+      },
+      {
+       "name": "content",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "structured_minutes",
+       "type": ""
+      },
+      {
+       "name": "distribution_link",
+       "type": ""
+      },
+      {
+       "name": "todo_items",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "C1_eta054-skillhub_s4-4",
+   "config": "C1_eta054",
+   "scenario": "skillhub_s4",
+   "hop": 4,
+   "skills": [
+    "\"short-video-script-cn\"",
+    "'中文 AI 去痕工具'",
+    "video-account-zh",
+    "电商多平台比价"
+   ],
+   "steps": [
+    {
+     "action": "skill_电商多平台比价_0233f401_action_0",
+     "skill": "电商多平台比价",
+     "desc": "\"Powered by AgentKey. 跨淘宝、京东、亚马逊、1688、抖音电商、TikTok Shop 等平台比较商品价格、SKU、评论和性价比。\"",
+     "inputs": [
+      {
+       "name": "product_name",
+       "type": ""
+      },
+      {
+       "name": "product_url",
+       "type": ""
+      },
+      {
+       "name": "region_preference",
+       "type": ""
+      },
+      {
+       "name": "platform_preference",
+       "type": ""
+      },
+      {
+       "name": "variant_details",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "comparison_table",
+       "type": ""
+      },
+      {
+       "name": "best_value",
+       "type": ""
+      },
+      {
+       "name": "lowest_price",
+       "type": ""
+      },
+      {
+       "name": "avoid_recommendations",
+       "type": ""
+      },
+      {
+       "name": "data_gaps",
+       "type": ""
+      },
+      {
+       "name": "method_details",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"short-video-script-cn\"_f8a4398c_action_0",
+     "skill": "\"short-video-script-cn\"",
+     "desc": "\"跨平台短视频脚本生成引擎，内置 150+ 爆款结构库，输出选题+脚本+分镜+口播+标题+封面六件套。v2.1 核心升级「通用语音输入总线」：不绑定任何单一录音硬件或转写技能，8 类语音通道（录音卡/手机录音/自有会议纪要/自有采访素材/语音输入法/字幕文件/任意 STT 服务/自有长口播）全部兼容，靠统一的转写文本契约自动识别来源并路由解析，粘贴即用。同时开放「通道互换协议」，向上对接转写类技能",
+     "inputs": [
+      {
+       "name": "text_input",
+       "type": ""
+      },
+      {
+       "name": "audio_input",
+       "type": ""
+      },
+      {
+       "name": "file_input",
+       "type": ""
+      },
+      {
+       "name": "url_input",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "script_output",
+       "type": ""
+      },
+      {
+       "name": "storyboard_output",
+       "type": ""
+      },
+      {
+       "name": "voiceover_output",
+       "type": ""
+      },
+      {
+       "name": "title_matrix",
+       "type": ""
+      },
+      {
+       "name": "cover_text",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_video-account-zh_a29eaaf5_action_0",
+     "skill": "video-account-zh",
+     "desc": "|",
+     "inputs": [
+      {
+       "name": "user_goal",
+       "type": ""
+      },
+      {
+       "name": "target_audience",
+       "type": ""
+      },
+      {
+       "name": "existing_materials",
+       "type": ""
+      },
+      {
+       "name": "constraints",
+       "type": ""
+      },
+      {
+       "name": "output_format",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "conclusion",
+       "type": ""
+      },
+      {
+       "name": "structured_content",
+       "type": ""
+      },
+      {
+       "name": "execution_steps",
+       "type": ""
+      },
+      {
+       "name": "templates",
+       "type": ""
+      },
+      {
+       "name": "checklist",
+       "type": ""
+      },
+      {
+       "name": "risk_notices",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_'中文 AI 去痕工具'_7659e070_action_0",
+     "skill": "'中文 AI 去痕工具'",
+     "desc": "|",
+     "inputs": [
+      {
+       "name": "text",
+       "type": ""
+      },
+      {
+       "name": "tone",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "humanized_text",
+       "type": ""
+      },
+      {
+       "name": "quality_score",
+       "type": ""
+      },
+      {
+       "name": "before_after_comparison",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "C1_eta054-skillhub_s4-5",
+   "config": "C1_eta054",
+   "scenario": "skillhub_s4",
+   "hop": 4,
+   "skills": [
+    "\"short-video-script-cn\"",
+    "\"short-video-script-gen\"",
+    "nwi-ecommerce",
+    "video-script-dissect"
+   ],
+   "steps": [
+    {
+     "action": "skill_video-script-dissect_d3b5cb61_action_0",
+     "skill": "video-script-dissect",
+     "desc": "视频号爆款拆解与二创。接收视频时先确认需求归属（拆解爆款二创 / 八维自分析）。当用户提供视频号链接、短视频文件或逐字稿，需要整理逐字稿、拆解拍摄脚本与钩子观点、提炼内容结构框架并分析，再举一反三生成多个同类型短视频文案与拍摄脚本时使用；也支持用户自有短视频的八维角度自分析（指出文案/拍摄手法/BGM 等影响播放量、完播率的待优化环节并给改进建议）。二创脚本是否生成、内容是否进入选题库两项决策须交",
+     "inputs": [
+      {
+       "name": "video_url",
+       "type": ""
+      },
+      {
+       "name": "video_file",
+       "type": ""
+      },
+      {
+       "name": "transcript",
+       "type": ""
+      },
+      {
+       "name": "long_audio",
+       "type": ""
+      },
+      {
+       "name": "text_idea",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "transcript",
+       "type": ""
+      },
+      {
+       "name": "script_analysis",
+       "type": ""
+      },
+      {
+       "name": "content_framework",
+       "type": ""
+      },
+      {
+       "name": "recreation_scripts",
+       "type": ""
+      },
+      {
+       "name": "optimization_suggestions",
+       "type": ""
+      },
+      {
+       "name": "human_like_shooting_advice",
+       "type": ""
+      },
+      {
+       "name": "viral_topics",
+       "type": ""
+      },
+      {
+       "name": "split_video_segments",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"short-video-script-gen\"_dd89f934_action_0",
+     "skill": "\"short-video-script-gen\"",
+     "desc": "\"贴一条爆款视频链接/口播稿/文案，1 分钟拆出它的爆点结构、黄金3秒钩子与情绪曲线，并直接复刻成你自己的可拍摄脚本六件套（选题+脚本+分镜+口播+标题+封面），交付结构化HTML拍摄卡。内置12套爆款结构模板（黄金3秒、反差、测评、种草、剧情、口播、vlog、好物、知识、探店、直播预热、节日），支持短视频、图文种草社区、中长视频社区、海外视频平台多平台适配。当用户提出以下需求时应使用本技能：「短",
+     "inputs": [
+      {
+       "name": "video_link",
+       "type": ""
+      },
+      {
+       "name": "voiceover_script",
+       "type": ""
+      },
+      {
+       "name": "video_description",
+       "type": ""
+      },
+      {
+       "name": "platform",
+       "type": ""
+      },
+      {
+       "name": "structure_type",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "analysis_report",
+       "type": ""
+      },
+      {
+       "name": "script_six_pack",
+       "type": ""
+      },
+      {
+       "name": "replication_advice",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"short-video-script-cn\"_f8a4398c_action_0",
+     "skill": "\"short-video-script-cn\"",
+     "desc": "\"跨平台短视频脚本生成引擎，内置 150+ 爆款结构库，输出选题+脚本+分镜+口播+标题+封面六件套。v2.1 核心升级「通用语音输入总线」：不绑定任何单一录音硬件或转写技能，8 类语音通道（录音卡/手机录音/自有会议纪要/自有采访素材/语音输入法/字幕文件/任意 STT 服务/自有长口播）全部兼容，靠统一的转写文本契约自动识别来源并路由解析，粘贴即用。同时开放「通道互换协议」，向上对接转写类技能",
+     "inputs": [
+      {
+       "name": "text_input",
+       "type": ""
+      },
+      {
+       "name": "audio_input",
+       "type": ""
+      },
+      {
+       "name": "file_input",
+       "type": ""
+      },
+      {
+       "name": "url_input",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "script_output",
+       "type": ""
+      },
+      {
+       "name": "storyboard_output",
+       "type": ""
+      },
+      {
+       "name": "voiceover_output",
+       "type": ""
+      },
+      {
+       "name": "title_matrix",
+       "type": ""
+      },
+      {
+       "name": "cover_text",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_nwi-ecommerce_5cf096cd_action_0",
+     "skill": "nwi-ecommerce",
+     "desc": "NWi诺舟智数提供的跨境电商数据洞察（Amazon/Shopee/Lazada/TikTok/Ozon）。触发词：电商数据、销量、销额、品类分布、品牌排行、店铺排行、东南亚市场、俄罗斯电商、评论分析、达人分析",
+     "inputs": [
+      {
+       "name": "api_key",
+       "type": ""
+      },
+      {
+       "name": "platform_ids",
+       "type": ""
+      },
+      {
+       "name": "brand_ids",
+       "type": ""
+      },
+      {
+       "name": "cid_ids",
+       "type": ""
+      },
+      {
+       "name": "start_month",
+       "type": ""
+      },
+      {
+       "name": "end_month",
+       "type": ""
+      },
+      {
+       "name": "date_start",
+       "type": ""
+      },
+      {
+       "name": "date_end",
+       "type": ""
+      },
+      {
+       "name": "market_id",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "response",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "C1_eta054-skillhub_s4-6",
+   "config": "C1_eta054",
+   "scenario": "skillhub_s4",
+   "hop": 4,
+   "skills": [
+    "'中文 AI 去痕工具'",
+    "ecommerce-data-zh",
+    "video-script-dissect",
+    "电商运营全能助手"
+   ],
+   "steps": [
+    {
+     "action": "skill_电商运营全能助手_cce401c1_action_0",
+     "skill": "电商运营全能助手",
+     "desc": "电商卖家一站式运营助手。当用户需要优化商品标题、写主图文案、写详情页文案、设计促销活动方案、生成客服话术、分析竞品、写短视频脚本、做直播话术、处理差评回复、生成朋友圈/小红书种草文案时使用此技能。适用于淘宝、天猫、拼多多、京东、抖音小店、快手小店等平台的卖家。也适用于用户说\"帮我写个商品标题\"、\"优化一下详情页\"、\"想个促销方案\"、\"怎么写客服回复\"等口语化表达。",
+     "inputs": [
+      {
+       "name": "product_name",
+       "type": ""
+      },
+      {
+       "name": "core_selling_points",
+       "type": ""
+      },
+      {
+       "name": "target_audience",
+       "type": ""
+      },
+      {
+       "name": "current_title",
+       "type": ""
+      },
+      {
+       "name": "promotion_info",
+       "type": ""
+      },
+      {
+       "name": "activity_type",
+       "type": ""
+      },
+      {
+       "name": "budget_range",
+       "type": ""
+      },
+      {
+       "name": "available_resources",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "optimized_titles",
+       "type": ""
+      },
+      {
+       "name": "main_image_copy",
+       "type": ""
+      },
+      {
+       "name": "detail_page_copy",
+       "type": ""
+      },
+      {
+       "name": "promotion_plan",
+       "type": ""
+      },
+      {
+       "name": "customer_service_scripts",
+       "type": ""
+      },
+      {
+       "name": "video_live_scripts",
+       "type": ""
+      },
+      {
+       "name": "social_media_copy",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_'中文 AI 去痕工具'_7659e070_action_0",
+     "skill": "'中文 AI 去痕工具'",
+     "desc": "|",
+     "inputs": [
+      {
+       "name": "text",
+       "type": ""
+      },
+      {
+       "name": "tone",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "humanized_text",
+       "type": ""
+      },
+      {
+       "name": "quality_score",
+       "type": ""
+      },
+      {
+       "name": "before_after_comparison",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_ecommerce-data-zh_febb8aca_action_0",
+     "skill": "ecommerce-data-zh",
+     "desc": "|",
+     "inputs": [
+      {
+       "name": "ecommerce_platform_data",
+       "type": ""
+      },
+      {
+       "name": "user_goal",
+       "type": ""
+      },
+      {
+       "name": "time_period",
+       "type": ""
+      },
+      {
+       "name": "constraints",
+       "type": ""
+      },
+      {
+       "name": "existing_materials",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "dashboard_report",
+       "type": ""
+      },
+      {
+       "name": "execution_steps",
+       "type": ""
+      },
+      {
+       "name": "checklist",
+       "type": ""
+      },
+      {
+       "name": "risk_alerts",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_video-script-dissect_d3b5cb61_action_0",
+     "skill": "video-script-dissect",
+     "desc": "视频号爆款拆解与二创。接收视频时先确认需求归属（拆解爆款二创 / 八维自分析）。当用户提供视频号链接、短视频文件或逐字稿，需要整理逐字稿、拆解拍摄脚本与钩子观点、提炼内容结构框架并分析，再举一反三生成多个同类型短视频文案与拍摄脚本时使用；也支持用户自有短视频的八维角度自分析（指出文案/拍摄手法/BGM 等影响播放量、完播率的待优化环节并给改进建议）。二创脚本是否生成、内容是否进入选题库两项决策须交",
+     "inputs": [
+      {
+       "name": "video_url",
+       "type": ""
+      },
+      {
+       "name": "video_file",
+       "type": ""
+      },
+      {
+       "name": "transcript",
+       "type": ""
+      },
+      {
+       "name": "long_audio",
+       "type": ""
+      },
+      {
+       "name": "text_idea",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "transcript",
+       "type": ""
+      },
+      {
+       "name": "script_analysis",
+       "type": ""
+      },
+      {
+       "name": "content_framework",
+       "type": ""
+      },
+      {
+       "name": "recreation_scripts",
+       "type": ""
+      },
+      {
+       "name": "optimization_suggestions",
+       "type": ""
+      },
+      {
+       "name": "human_like_shooting_advice",
+       "type": ""
+      },
+      {
+       "name": "viral_topics",
+       "type": ""
+      },
+      {
+       "name": "split_video_segments",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "C1_eta054-skillhub_s4-7",
+   "config": "C1_eta054",
+   "scenario": "skillhub_s4",
+   "hop": 4,
+   "skills": [
+    "\"short-video-script-gen\"",
+    "ecommerce-data-zh",
+    "video-account-zh",
+    "电商运营全能助手"
+   ],
+   "steps": [
+    {
+     "action": "skill_电商运营全能助手_cce401c1_action_0",
+     "skill": "电商运营全能助手",
+     "desc": "电商卖家一站式运营助手。当用户需要优化商品标题、写主图文案、写详情页文案、设计促销活动方案、生成客服话术、分析竞品、写短视频脚本、做直播话术、处理差评回复、生成朋友圈/小红书种草文案时使用此技能。适用于淘宝、天猫、拼多多、京东、抖音小店、快手小店等平台的卖家。也适用于用户说\"帮我写个商品标题\"、\"优化一下详情页\"、\"想个促销方案\"、\"怎么写客服回复\"等口语化表达。",
+     "inputs": [
+      {
+       "name": "product_name",
+       "type": ""
+      },
+      {
+       "name": "core_selling_points",
+       "type": ""
+      },
+      {
+       "name": "target_audience",
+       "type": ""
+      },
+      {
+       "name": "current_title",
+       "type": ""
+      },
+      {
+       "name": "promotion_info",
+       "type": ""
+      },
+      {
+       "name": "activity_type",
+       "type": ""
+      },
+      {
+       "name": "budget_range",
+       "type": ""
+      },
+      {
+       "name": "available_resources",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "optimized_titles",
+       "type": ""
+      },
+      {
+       "name": "main_image_copy",
+       "type": ""
+      },
+      {
+       "name": "detail_page_copy",
+       "type": ""
+      },
+      {
+       "name": "promotion_plan",
+       "type": ""
+      },
+      {
+       "name": "customer_service_scripts",
+       "type": ""
+      },
+      {
+       "name": "video_live_scripts",
+       "type": ""
+      },
+      {
+       "name": "social_media_copy",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_video-account-zh_a29eaaf5_action_0",
+     "skill": "video-account-zh",
+     "desc": "|",
+     "inputs": [
+      {
+       "name": "user_goal",
+       "type": ""
+      },
+      {
+       "name": "target_audience",
+       "type": ""
+      },
+      {
+       "name": "existing_materials",
+       "type": ""
+      },
+      {
+       "name": "constraints",
+       "type": ""
+      },
+      {
+       "name": "output_format",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "conclusion",
+       "type": ""
+      },
+      {
+       "name": "structured_content",
+       "type": ""
+      },
+      {
+       "name": "execution_steps",
+       "type": ""
+      },
+      {
+       "name": "templates",
+       "type": ""
+      },
+      {
+       "name": "checklist",
+       "type": ""
+      },
+      {
+       "name": "risk_notices",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_ecommerce-data-zh_febb8aca_action_0",
+     "skill": "ecommerce-data-zh",
+     "desc": "|",
+     "inputs": [
+      {
+       "name": "ecommerce_platform_data",
+       "type": ""
+      },
+      {
+       "name": "user_goal",
+       "type": ""
+      },
+      {
+       "name": "time_period",
+       "type": ""
+      },
+      {
+       "name": "constraints",
+       "type": ""
+      },
+      {
+       "name": "existing_materials",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "dashboard_report",
+       "type": ""
+      },
+      {
+       "name": "execution_steps",
+       "type": ""
+      },
+      {
+       "name": "checklist",
+       "type": ""
+      },
+      {
+       "name": "risk_alerts",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"short-video-script-gen\"_dd89f934_action_0",
+     "skill": "\"short-video-script-gen\"",
+     "desc": "\"贴一条爆款视频链接/口播稿/文案，1 分钟拆出它的爆点结构、黄金3秒钩子与情绪曲线，并直接复刻成你自己的可拍摄脚本六件套（选题+脚本+分镜+口播+标题+封面），交付结构化HTML拍摄卡。内置12套爆款结构模板（黄金3秒、反差、测评、种草、剧情、口播、vlog、好物、知识、探店、直播预热、节日），支持短视频、图文种草社区、中长视频社区、海外视频平台多平台适配。当用户提出以下需求时应使用本技能：「短",
+     "inputs": [
+      {
+       "name": "video_link",
+       "type": ""
+      },
+      {
+       "name": "voiceover_script",
+       "type": ""
+      },
+      {
+       "name": "video_description",
+       "type": ""
+      },
+      {
+       "name": "platform",
+       "type": ""
+      },
+      {
+       "name": "structure_type",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "analysis_report",
+       "type": ""
+      },
+      {
+       "name": "script_six_pack",
+       "type": ""
+      },
+      {
+       "name": "replication_advice",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

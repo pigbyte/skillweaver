@@ -1,0 +1,587 @@
+{
+ "cell": {
+  "eta": 0.565,
+  "tau_m": 0.3,
+  "scenario": "clawhub_s3",
+  "edges": 89,
+  "raw_cycles": 136,
+  "kept_cycles": 43,
+  "capped": false,
+  "sampled": 4,
+  "elapsed_s": 0.3
+ },
+ "records": [
+  {
+   "cycle_id": "e0.565tm0.30-clawhub_s3-0",
+   "config": "e0.565tm0.30",
+   "scenario": "clawhub_s3",
+   "hop": 4,
+   "skills": [
+    "csv-pipeline",
+    "duckdb-en",
+    "mx-macro-data",
+    "sql-toolkit"
+   ],
+   "steps": [
+    {
+     "action": "skill_csv-pipeline_efa4bf86_action_0",
+     "skill": "csv-pipeline",
+     "desc": "Process, transform, analyze, and report on CSV and JSON data files. Use when the user needs to filter rows, join datasets, compute aggregates, convert formats, deduplicate, or generate summary reports",
+     "inputs": [
+      {
+       "name": "data_file",
+       "type": ""
+      },
+      {
+       "name": "delimiter",
+       "type": ""
+      },
+      {
+       "name": "operations",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_data",
+       "type": ""
+      },
+      {
+       "name": "summary_report",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_duckdb-en_3e5ca01c_action_0",
+     "skill": "duckdb-en",
+     "desc": "DuckDB CLI specialist for SQL analysis, data processing and file conversion. Use for SQL queries, CSV/Parquet/JSON analysis, database queries, or data conversion. Triggers on \"duckdb\", \"sql\", \"query\",",
+     "inputs": [
+      {
+       "name": "sql_command",
+       "type": ""
+      },
+      {
+       "name": "input_file",
+       "type": ""
+      },
+      {
+       "name": "output_format",
+       "type": ""
+      },
+      {
+       "name": "readonly_mode",
+       "type": ""
+      },
+      {
+       "name": "output_file",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "query_result",
+       "type": ""
+      },
+      {
+       "name": "converted_file",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_sql-toolkit_90507dd2_action_0",
+     "skill": "sql-toolkit",
+     "desc": "Query, design, migrate, and optimize SQL databases. Use when working with SQLite, PostgreSQL, or MySQL — schema design, writing queries, creating migrations, indexing, backup/restore, and debugging sl",
+     "inputs": [
+      {
+       "name": "database_type",
+       "type": ""
+      },
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "schema_operations",
+       "type": ""
+      },
+      {
+       "name": "connection_details",
+       "type": ""
+      },
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "query_results",
+       "type": ""
+      },
+      {
+       "name": "schema_info",
+       "type": ""
+      },
+      {
+       "name": "exported_data",
+       "type": ""
+      },
+      {
+       "name": "status",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_mx-macro-data_fd5accde_action_0",
+     "skill": "mx-macro-data",
+     "desc": "基于东方财富数据库，支持自然语言查询全球宏观经济数据，涵盖国民经济核算、价格指数、货币金融、财政收支、对外贸易、就业民生、产业运行等多个领域，适配各类宏观经济研究、市场分析、政策解读等多元专业场景需求。返回结果包含数据说明及 csv 文件。Natural language query for macroeconomic data from financial databases, covering",
+     "inputs": [
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "EM_API_KEY",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "csv_files",
+       "type": ""
+      },
+      {
+       "name": "description_file",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "e0.565tm0.30-clawhub_s3-1",
+   "config": "e0.565tm0.30",
+   "scenario": "clawhub_s3",
+   "hop": 4,
+   "skills": [
+    "csv-pipeline",
+    "duckdb-en",
+    "excel-weekly-dashboard",
+    "sql-toolkit"
+   ],
+   "steps": [
+    {
+     "action": "skill_csv-pipeline_efa4bf86_action_0",
+     "skill": "csv-pipeline",
+     "desc": "Process, transform, analyze, and report on CSV and JSON data files. Use when the user needs to filter rows, join datasets, compute aggregates, convert formats, deduplicate, or generate summary reports",
+     "inputs": [
+      {
+       "name": "data_file",
+       "type": ""
+      },
+      {
+       "name": "delimiter",
+       "type": ""
+      },
+      {
+       "name": "operations",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_data",
+       "type": ""
+      },
+      {
+       "name": "summary_report",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_duckdb-en_3e5ca01c_action_0",
+     "skill": "duckdb-en",
+     "desc": "DuckDB CLI specialist for SQL analysis, data processing and file conversion. Use for SQL queries, CSV/Parquet/JSON analysis, database queries, or data conversion. Triggers on \"duckdb\", \"sql\", \"query\",",
+     "inputs": [
+      {
+       "name": "sql_command",
+       "type": ""
+      },
+      {
+       "name": "input_file",
+       "type": ""
+      },
+      {
+       "name": "output_format",
+       "type": ""
+      },
+      {
+       "name": "readonly_mode",
+       "type": ""
+      },
+      {
+       "name": "output_file",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "query_result",
+       "type": ""
+      },
+      {
+       "name": "converted_file",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_sql-toolkit_90507dd2_action_0",
+     "skill": "sql-toolkit",
+     "desc": "Query, design, migrate, and optimize SQL databases. Use when working with SQLite, PostgreSQL, or MySQL — schema design, writing queries, creating migrations, indexing, backup/restore, and debugging sl",
+     "inputs": [
+      {
+       "name": "database_type",
+       "type": ""
+      },
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "schema_operations",
+       "type": ""
+      },
+      {
+       "name": "connection_details",
+       "type": ""
+      },
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "query_results",
+       "type": ""
+      },
+      {
+       "name": "schema_info",
+       "type": ""
+      },
+      {
+       "name": "exported_data",
+       "type": ""
+      },
+      {
+       "name": "status",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_excel-weekly-dashboard_dd63b4a0_action_0",
+     "skill": "excel-weekly-dashboard",
+     "desc": "Designs refreshable Excel dashboards (Power Query + structured tables + validation + pivot reporting). Use when you need a repeatable weekly KPI workbook that updates from files with minimal manual wo",
+     "inputs": [
+      {
+       "name": "source_data_files",
+       "type": ""
+      },
+      {
+       "name": "week_definition",
+       "type": ""
+      },
+      {
+       "name": "data_dictionary",
+       "type": ""
+      },
+      {
+       "name": "bad_data_patterns",
+       "type": ""
+      },
+      {
+       "name": "existing_workbook",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "build_plan",
+       "type": ""
+      },
+      {
+       "name": "workbook_spec",
+       "type": ""
+      },
+      {
+       "name": "power_query_steps",
+       "type": ""
+      },
+      {
+       "name": "refresh_checklist",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "e0.565tm0.30-clawhub_s3-2",
+   "config": "e0.565tm0.30",
+   "scenario": "clawhub_s3",
+   "hop": 3,
+   "skills": [
+    "duckdb-en",
+    "mx-macro-data",
+    "sql-toolkit"
+   ],
+   "steps": [
+    {
+     "action": "skill_duckdb-en_3e5ca01c_action_0",
+     "skill": "duckdb-en",
+     "desc": "DuckDB CLI specialist for SQL analysis, data processing and file conversion. Use for SQL queries, CSV/Parquet/JSON analysis, database queries, or data conversion. Triggers on \"duckdb\", \"sql\", \"query\",",
+     "inputs": [
+      {
+       "name": "sql_command",
+       "type": ""
+      },
+      {
+       "name": "input_file",
+       "type": ""
+      },
+      {
+       "name": "output_format",
+       "type": ""
+      },
+      {
+       "name": "readonly_mode",
+       "type": ""
+      },
+      {
+       "name": "output_file",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "query_result",
+       "type": ""
+      },
+      {
+       "name": "converted_file",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_sql-toolkit_90507dd2_action_0",
+     "skill": "sql-toolkit",
+     "desc": "Query, design, migrate, and optimize SQL databases. Use when working with SQLite, PostgreSQL, or MySQL — schema design, writing queries, creating migrations, indexing, backup/restore, and debugging sl",
+     "inputs": [
+      {
+       "name": "database_type",
+       "type": ""
+      },
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "schema_operations",
+       "type": ""
+      },
+      {
+       "name": "connection_details",
+       "type": ""
+      },
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "query_results",
+       "type": ""
+      },
+      {
+       "name": "schema_info",
+       "type": ""
+      },
+      {
+       "name": "exported_data",
+       "type": ""
+      },
+      {
+       "name": "status",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_mx-macro-data_fd5accde_action_0",
+     "skill": "mx-macro-data",
+     "desc": "基于东方财富数据库，支持自然语言查询全球宏观经济数据，涵盖国民经济核算、价格指数、货币金融、财政收支、对外贸易、就业民生、产业运行等多个领域，适配各类宏观经济研究、市场分析、政策解读等多元专业场景需求。返回结果包含数据说明及 csv 文件。Natural language query for macroeconomic data from financial databases, covering",
+     "inputs": [
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "EM_API_KEY",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "csv_files",
+       "type": ""
+      },
+      {
+       "name": "description_file",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "e0.565tm0.30-clawhub_s3-3",
+   "config": "e0.565tm0.30",
+   "scenario": "clawhub_s3",
+   "hop": 3,
+   "skills": [
+    "csv-pipeline",
+    "excel-weekly-dashboard",
+    "sql-toolkit"
+   ],
+   "steps": [
+    {
+     "action": "skill_csv-pipeline_efa4bf86_action_0",
+     "skill": "csv-pipeline",
+     "desc": "Process, transform, analyze, and report on CSV and JSON data files. Use when the user needs to filter rows, join datasets, compute aggregates, convert formats, deduplicate, or generate summary reports",
+     "inputs": [
+      {
+       "name": "data_file",
+       "type": ""
+      },
+      {
+       "name": "delimiter",
+       "type": ""
+      },
+      {
+       "name": "operations",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "processed_data",
+       "type": ""
+      },
+      {
+       "name": "summary_report",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_excel-weekly-dashboard_dd63b4a0_action_0",
+     "skill": "excel-weekly-dashboard",
+     "desc": "Designs refreshable Excel dashboards (Power Query + structured tables + validation + pivot reporting). Use when you need a repeatable weekly KPI workbook that updates from files with minimal manual wo",
+     "inputs": [
+      {
+       "name": "source_data_files",
+       "type": ""
+      },
+      {
+       "name": "week_definition",
+       "type": ""
+      },
+      {
+       "name": "data_dictionary",
+       "type": ""
+      },
+      {
+       "name": "bad_data_patterns",
+       "type": ""
+      },
+      {
+       "name": "existing_workbook",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "build_plan",
+       "type": ""
+      },
+      {
+       "name": "workbook_spec",
+       "type": ""
+      },
+      {
+       "name": "power_query_steps",
+       "type": ""
+      },
+      {
+       "name": "refresh_checklist",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_sql-toolkit_90507dd2_action_0",
+     "skill": "sql-toolkit",
+     "desc": "Query, design, migrate, and optimize SQL databases. Use when working with SQLite, PostgreSQL, or MySQL — schema design, writing queries, creating migrations, indexing, backup/restore, and debugging sl",
+     "inputs": [
+      {
+       "name": "database_type",
+       "type": ""
+      },
+      {
+       "name": "query",
+       "type": ""
+      },
+      {
+       "name": "schema_operations",
+       "type": ""
+      },
+      {
+       "name": "connection_details",
+       "type": ""
+      },
+      {
+       "name": "file_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "query_results",
+       "type": ""
+      },
+      {
+       "name": "schema_info",
+       "type": ""
+      },
+      {
+       "name": "exported_data",
+       "type": ""
+      },
+      {
+       "name": "status",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

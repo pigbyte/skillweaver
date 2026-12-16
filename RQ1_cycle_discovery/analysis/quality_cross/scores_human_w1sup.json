@@ -1,0 +1,447 @@
+{
+ "0265ff8bec92": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "49e72abf4030": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "63e8bad38807": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "0ea58da9bee1": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "b8cf84bd6a0d": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "b9ca41dcc71f": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "2e44d2a32e2f": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "b544ae502811": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "caeb25842854": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "7f1bccf29124": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "834e3622915a": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "4c4fc5d8b138": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "4809c4f5e20a": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "45b0a86f11ed": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "e5bfc8c38ec1": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "9246d39ac046": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "be823f1af04d": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "4f5f6db9bdcf": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "742e937bd053": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "03241d1ffc33": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "7c0d8cc665d5": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "0653f677e0c1": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "0db63c70b91e": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "9a37b0e17ff1": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "cd7a03507eb1": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "4df64b462b99": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "86250d4ddb05": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "8f20ea1d7929": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "81a8fa25870a": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "9a6542acbb3f": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "6cb72b726774": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "fbcc6bc58234": {
+  "coherence": 1,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "084c41629b71": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "91fc67ad0c84": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "cfbc15b782b7": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "729d7f08805f": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "d59d919ff2d9": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "6c1299330ddb": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "413a492ec94d": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "40ba7c4120f1": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "08e93c5ae96d": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "595baee87b3a": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "750c5e9479d8": {
+  "coherence": 1,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "418627bb96ba": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "8ee9c1675b29": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "e5d17b43f1f8": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "18dd653c2896": {
+  "coherence": 1,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "f30c52da0205": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "eec55ebaab3d": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "a42c6b0ab042": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "8d8a152c95c0": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "0519fa2e5ce3": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "04907d5c82f6": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "4283d2fe14b2": {
+  "coherence": 1,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "6804be67ece9": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "cdc35cdb6736": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "32360395c25c": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "b356fec1081c": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "d84d0ffeaf6c": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "ebe62c74ebd4": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "85e606999ebc": {
+  "coherence": 1,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "c11a05e57dd4": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "9aa6dcd184c4": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "be12f322e66c": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "e7783697fd68": {
+  "coherence": 1,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "49c79df7dc26": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "ac25b6a8ea3a": {
+  "coherence": 1,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "dd67cfdcede8": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "53fb7b976dbc": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "261fd6d19769": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "f453d8be282e": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "deb0a4d5908d": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "73cf8b3da67c": {
+  "coherence": 1,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "7bca711faf3b": {
+  "coherence": 1,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "da567da8bd8c": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "a484eaec4e28": {
+  "coherence": 1,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "f3a2294c217d": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "7985adf8a603": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "fb7642ff101c": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "1b9dc42ec9d8": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "4cecfe3a8ab7": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "8de73fc7cdb9": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "0a2219a4a90f": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "166c71def3d4": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "b7b78480b896": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "711e89020a50": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ },
+ "66859858359b": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "fcb687eb99ac": {
+  "coherence": 2,
+  "io_feasibility": 2,
+  "handoff": 1
+ },
+ "22969480d3c3": {
+  "coherence": 2,
+  "io_feasibility": 1,
+  "handoff": 1
+ }
+}

@@ -1,0 +1,10 @@
+cell,n,overall_mean,ge3_ratio,coherence,io_feasibility,handoff,edges_sum,kept_sum,capped_any,scenarios_nonzero
+W1T1,60,1.84,0.0,2.15,1.74,1.64,4216,1099050,True,8
+W1T2,50,2.01,0.04,2.3,1.95,1.77,912,1652,False,8
+W1T3,39,2.1,0.051,2.38,2.01,1.91,692,780,False,6
+W2T1,61,1.87,0.016,2.18,1.81,1.61,3911,825023,True,8
+W2T2,62,1.87,0.048,2.18,1.81,1.64,3886,824710,True,8
+W2T3,61,1.83,0.016,2.12,1.7,1.67,3266,26949,False,8
+W3T1,0,None,None,None,None,None,26,0,False,0
+W3T2,0,None,None,None,None,None,20,0,False,0
+W3T3,0,None,None,None,None,None,3,0,False,0

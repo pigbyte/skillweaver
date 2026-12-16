@@ -1,0 +1,561 @@
+{
+ "cell": {
+  "eta": 0.555,
+  "tau_m": 0.5,
+  "scenario": "clawhub_s2",
+  "edges": 181,
+  "raw_cycles": 6304,
+  "kept_cycles": 530,
+  "capped": false,
+  "sampled": 4,
+  "elapsed_s": 0.3
+ },
+ "records": [
+  {
+   "cycle_id": "e0.555tm0.50-clawhub_s2-0",
+   "config": "e0.555tm0.50",
+   "scenario": "clawhub_s2",
+   "hop": 4,
+   "skills": [
+    "Summarizer",
+    "blog-writer",
+    "content-writer",
+    "image-generation-cellcog"
+   ],
+   "steps": [
+    {
+     "action": "skill_Summarizer_cb990b7e_action_0",
+     "skill": "Summarizer",
+     "desc": "'Summarizes any source without losing the claim: documents, meetings, papers, threads, transcripts, data, and code changes. Use when asked to summarize, condense, shorten, recap, distill, or write a T",
+     "inputs": [
+      {
+       "name": "source",
+       "type": ""
+      },
+      {
+       "name": "config_paths",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "summary",
+       "type": ""
+      },
+      {
+       "name": "memory_updates",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_content-writer_0fa32d5c_action_0",
+     "skill": "content-writer",
+     "desc": "\"Multi-platform content generator for Chinese social media. Produces publish-ready posts for 小红书, 知乎, 公众号, and 抖音 with platform-native formatting, hooks, and CTAs.\"",
+     "inputs": [
+      {
+       "name": "topic_title",
+       "type": ""
+      },
+      {
+       "name": "target_platform",
+       "type": ""
+      },
+      {
+       "name": "word_count",
+       "type": ""
+      },
+      {
+       "name": "style",
+       "type": ""
+      },
+      {
+       "name": "image_suggestions_needed",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_content",
+       "type": ""
+      },
+      {
+       "name": "image_suggestions",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_image-generation-cellcog_564492b6_action_0",
+     "skill": "image-generation-cellcog",
+     "desc": "\"AI image generation and photo editing powered by CellCog. Text-to-image, image-to-image, consistent characters, product photography, reference-based generation, style transfer, sets of images, social",
+     "inputs": [
+      {
+       "name": "prompt",
+       "type": ""
+      },
+      {
+       "name": "notify_session_key",
+       "type": ""
+      },
+      {
+       "name": "task_label",
+       "type": ""
+      },
+      {
+       "name": "chat_mode",
+       "type": ""
+      },
+      {
+       "name": "chat_tier",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "message",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_blog-writer_2392cd6e_action_0",
+     "skill": "blog-writer",
+     "desc": "This skill should be used when writing blog posts, articles, or long-form content in the writer's distinctive writing style. It produces authentic, opinionated content that matches the writer's voice—",
+     "inputs": [
+      {
+       "name": "topic",
+       "type": ""
+      },
+      {
+       "name": "angle_or_thesis",
+       "type": ""
+      },
+      {
+       "name": "research_materials",
+       "type": ""
+      },
+      {
+       "name": "target_length",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "blog_post",
+       "type": ""
+      },
+      {
+       "name": "notion_publication",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "e0.555tm0.50-clawhub_s2-1",
+   "config": "e0.555tm0.50",
+   "scenario": "clawhub_s2",
+   "hop": 4,
+   "skills": [
+    "Summarizer",
+    "blog-writer",
+    "canvas-design",
+    "wechat-mp-writer"
+   ],
+   "steps": [
+    {
+     "action": "skill_Summarizer_cb990b7e_action_0",
+     "skill": "Summarizer",
+     "desc": "'Summarizes any source without losing the claim: documents, meetings, papers, threads, transcripts, data, and code changes. Use when asked to summarize, condense, shorten, recap, distill, or write a T",
+     "inputs": [
+      {
+       "name": "source",
+       "type": ""
+      },
+      {
+       "name": "config_paths",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "summary",
+       "type": ""
+      },
+      {
+       "name": "memory_updates",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_wechat-mp-writer_2e513718_action_0",
+     "skill": "wechat-mp-writer",
+     "desc": "微信公众号文章全流程写作助手。支持热点选题、文章撰写、AI去味润色（去除机器感）、配图建议、一键发布到公众号草稿箱。适用于技术博主、自媒体创作者、企业公众号运营等场景。当用户需要写公众号文章、润色内容、寻找配图或发布到微信时使用此skill。",
+     "inputs": [
+      {
+       "name": "topic_keywords",
+       "type": ""
+      },
+      {
+       "name": "writing_style",
+       "type": ""
+      },
+      {
+       "name": "existing_draft",
+       "type": ""
+      },
+      {
+       "name": "publish_details",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "article_draft",
+       "type": ""
+      },
+      {
+       "name": "image_suggestions",
+       "type": ""
+      },
+      {
+       "name": "publish_result",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_canvas-design_89876195_action_0",
+     "skill": "canvas-design",
+     "desc": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create ori",
+     "inputs": [
+      {
+       "name": "user_instructions",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "design_philosophy",
+       "type": ""
+      },
+      {
+       "name": "manifesto",
+       "type": ""
+      },
+      {
+       "name": "visual_art",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_blog-writer_2392cd6e_action_0",
+     "skill": "blog-writer",
+     "desc": "This skill should be used when writing blog posts, articles, or long-form content in the writer's distinctive writing style. It produces authentic, opinionated content that matches the writer's voice—",
+     "inputs": [
+      {
+       "name": "topic",
+       "type": ""
+      },
+      {
+       "name": "angle_or_thesis",
+       "type": ""
+      },
+      {
+       "name": "research_materials",
+       "type": ""
+      },
+      {
+       "name": "target_length",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "blog_post",
+       "type": ""
+      },
+      {
+       "name": "notion_publication",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "e0.555tm0.50-clawhub_s2-2",
+   "config": "e0.555tm0.50",
+   "scenario": "clawhub_s2",
+   "hop": 4,
+   "skills": [
+    "FFmpeg Video Editor",
+    "Summarizer",
+    "canvas-design",
+    "video-subtitles"
+   ],
+   "steps": [
+    {
+     "action": "skill_Summarizer_cb990b7e_action_0",
+     "skill": "Summarizer",
+     "desc": "'Summarizes any source without losing the claim: documents, meetings, papers, threads, transcripts, data, and code changes. Use when asked to summarize, condense, shorten, recap, distill, or write a T",
+     "inputs": [
+      {
+       "name": "source",
+       "type": ""
+      },
+      {
+       "name": "config_paths",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "summary",
+       "type": ""
+      },
+      {
+       "name": "memory_updates",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_FFmpeg Video Editor_2edb00cc_action_0",
+     "skill": "FFmpeg Video Editor",
+     "desc": "Generate FFmpeg commands from natural language video editing requests - cut, trim, convert, compress, change aspect ratio, extract audio, and more.",
+     "inputs": [
+      {
+       "name": "input_file",
+       "type": ""
+      },
+      {
+       "name": "operation",
+       "type": ""
+      },
+      {
+       "name": "start_time",
+       "type": ""
+      },
+      {
+       "name": "end_time",
+       "type": ""
+      },
+      {
+       "name": "output_format",
+       "type": ""
+      },
+      {
+       "name": "aspect_ratio",
+       "type": ""
+      },
+      {
+       "name": "output_filename",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "ffmpeg_command",
+       "type": ""
+      },
+      {
+       "name": "output_file",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_video-subtitles_fe4c7031_action_0",
+     "skill": "video-subtitles",
+     "desc": "Generate SRT subtitles from video/audio with translation support. Transcribes Hebrew (ivrit.ai) and English (whisper), translates between languages, burns subtitles into video. Use for creating captio",
+     "inputs": [
+      {
+       "name": "video_file",
+       "type": ""
+      },
+      {
+       "name": "srt",
+       "type": ""
+      },
+      {
+       "name": "burn",
+       "type": ""
+      },
+      {
+       "name": "embed",
+       "type": ""
+      },
+      {
+       "name": "translate",
+       "type": ""
+      },
+      {
+       "name": "lang",
+       "type": ""
+      },
+      {
+       "name": "output_path",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "text_transcript",
+       "type": ""
+      },
+      {
+       "name": "srt_file",
+       "type": ""
+      },
+      {
+       "name": "burned_video",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_canvas-design_89876195_action_0",
+     "skill": "canvas-design",
+     "desc": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create ori",
+     "inputs": [
+      {
+       "name": "user_instructions",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "design_philosophy",
+       "type": ""
+      },
+      {
+       "name": "manifesto",
+       "type": ""
+      },
+      {
+       "name": "visual_art",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "e0.555tm0.50-clawhub_s2-3",
+   "config": "e0.555tm0.50",
+   "scenario": "clawhub_s2",
+   "hop": 3,
+   "skills": [
+    "Summarizer",
+    "copywriting",
+    "image-generation-cellcog"
+   ],
+   "steps": [
+    {
+     "action": "skill_Summarizer_cb990b7e_action_0",
+     "skill": "Summarizer",
+     "desc": "'Summarizes any source without losing the claim: documents, meetings, papers, threads, transcripts, data, and code changes. Use when asked to summarize, condense, shorten, recap, distill, or write a T",
+     "inputs": [
+      {
+       "name": "source",
+       "type": ""
+      },
+      {
+       "name": "config_paths",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "summary",
+       "type": ""
+      },
+      {
+       "name": "memory_updates",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_copywriting_8e59f99c_action_0",
+     "skill": "copywriting",
+     "desc": "Write persuasive copy for landing pages, emails, ads, sales pages, and marketing materials. Use when you need to write headlines, CTAs, product descriptions, ad copy, email sequences, or any text mean",
+     "inputs": [
+      {
+       "name": "copy_type",
+       "type": ""
+      },
+      {
+       "name": "target_audience",
+       "type": ""
+      },
+      {
+       "name": "product_details",
+       "type": ""
+      },
+      {
+       "name": "framework_preference",
+       "type": ""
+      },
+      {
+       "name": "tone",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "copy_result",
+       "type": ""
+      },
+      {
+       "name": "headline_options",
+       "type": ""
+      },
+      {
+       "name": "cta_options",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_image-generation-cellcog_564492b6_action_0",
+     "skill": "image-generation-cellcog",
+     "desc": "\"AI image generation and photo editing powered by CellCog. Text-to-image, image-to-image, consistent characters, product photography, reference-based generation, style transfer, sets of images, social",
+     "inputs": [
+      {
+       "name": "prompt",
+       "type": ""
+      },
+      {
+       "name": "notify_session_key",
+       "type": ""
+      },
+      {
+       "name": "task_label",
+       "type": ""
+      },
+      {
+       "name": "chat_mode",
+       "type": ""
+      },
+      {
+       "name": "chat_tier",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "message",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

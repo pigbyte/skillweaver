@@ -1,0 +1,678 @@
+### e0.540tm0.30-clawhub_s1-0 clawhub_s1 hop=3
+read-word/[query_input:]->[generated_ou:] | email-dail/[email_accoun,email_input_,password_inp,n:]->[emails_list,email_summar,screenshot:] | email-gmai/[emailId,threadId,from,to,subject,label,q:]->[email,thread,messages:]
+
+### e0.540tm0.30-clawhub_s1-1 clawhub_s1 hop=4
+caldav-cal/[command,date_range,search_term,event_det:]->[event_list,sync_status,search_resul:] | tencent-me/[TENCENT_MEET,timezone:]->[time_now_str,time_yesterd,time_week_st,p:] | email-gmai/[emailId,threadId,from,to,subject,label,q:]->[email,thread,messages:] | meeting-to/[transcript_o,participant_,preferred_du,a:]->[short_summar,action_items,open_questio,d:]
+
+### e0.540tm0.30-clawhub_s1-2 clawhub_s1 hop=3
+caldav-cal/[command,date_range,search_term,event_det:]->[event_list,sync_status,search_resul:] | outlook/[count,query,email,id,folder,to,subj,body:]->[emails,attachments,folders,stats,events,:] | read-word/[query_input:]->[generated_ou:]
+
+### e0.540tm0.30-clawhub_s1-3 clawhub_s1 hop=4
+caldav-cal/[command,date_range,search_term,event_det:]->[event_list,sync_status,search_resul:] | email-dail/[email_accoun,email_input_,password_inp,n:]->[emails_list,email_summar,screenshot:] | outlook/[count,query,email,id,folder,to,subj,body:]->[emails,attachments,folders,stats,events,:] | gog-calend/[date_range,keyword,excluded_cal,output_f:]->[events,filtered_cal:]
+
+### e0.540tm0.30-clawhub_s2-0 clawhub_s2 hop=4
+image-gene/[prompt,notify_sessi,task_label,chat_mode:]->[message:] | video-subt/[video_file,srt,burn,embed,translate,lang:]->[text_transcr,srt_file,burned_video:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:] | copywritin/[copy_type,target_audie,product_deta,fram:]->[copy_result,headline_opt,cta_options:]
+
+### e0.540tm0.30-clawhub_s2-1 clawhub_s2 hop=4
+image-gene/[prompt,notify_sessi,task_label,chat_mode:]->[message:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:] | canvas-des/[user_instruc:]->[design_philo,manifesto,visual_art:] | wechat-mp-/[topic_keywor,writing_styl,existing_dra,p:]->[article_draf,image_sugges,publish_resu:]
+
+### e0.540tm0.30-clawhub_s2-2 clawhub_s2 hop=4
+canvas-des/[user_instruc:]->[design_philo,manifesto,visual_art:] | copywritin/[copy_type,target_audie,product_deta,fram:]->[copy_result,headline_opt,cta_options:] | FFmpeg Vid/[input_file,operation,start_time,end_time:]->[ffmpeg_comma,output_file:] | wechat-mp-/[topic_keywor,writing_styl,existing_dra,p:]->[article_draf,image_sugges,publish_resu:]
+
+### e0.540tm0.30-clawhub_s2-3 clawhub_s2 hop=4
+Summarizer/[source,config_paths:]->[summary,memory_updat:] | canvas-des/[user_instruc:]->[design_philo,manifesto,visual_art:] | copywritin/[copy_type,target_audie,product_deta,fram:]->[copy_result,headline_opt,cta_options:] | video-subt/[video_file,srt,burn,embed,translate,lang:]->[text_transcr,srt_file,burned_video:]
+
+### e0.540tm0.30-clawhub_s3-0 clawhub_s3 hop=4
+csv-pipeli/[data_file,delimiter,operations:]->[processed_da,summary_repo:] | excel-spre/[prompt,notify_sessi,task_label,chat_mode:]->[message,spreadsheet:] | dashboard-/[prompt,notify_sessi,task_label,chat_mode:]->[message:] | excel-week/[source_data_,week_definit,data_diction,b:]->[build_plan,workbook_spe,power_query_,ref:]
+
+### e0.540tm0.30-clawhub_s3-1 clawhub_s3 hop=4
+csv-pipeli/[data_file,delimiter,operations:]->[processed_da,summary_repo:] | excel-spre/[prompt,notify_sessi,task_label,chat_mode:]->[message,spreadsheet:] | stock-anal/[prompt,notify_sessi,task_label,chat_mode:]->[message:] | excel-week/[source_data_,week_definit,data_diction,b:]->[build_plan,workbook_spe,power_query_,ref:]
+
+### e0.540tm0.30-clawhub_s3-2 clawhub_s3 hop=4
+data-analy/[data_file,analysis_typ,chart_type:]->[analysis_rep,visualizatio,cleaned_data,s:] | duckdb-en/[sql_command,input_file,output_forma,read:]->[query_result,converted_fi:] | mx-stocks-/[query,select-type,EM_API_KEY:]->[csv_path,row_count,description:] | excel-week/[source_data_,week_definit,data_diction,b:]->[build_plan,workbook_spe,power_query_,ref:]
+
+### e0.540tm0.30-clawhub_s4-0 clawhub_s4 hop=4
+Sales Pipe/[deal_name,company,contact,estimated_va,c:]->[pipeline_sum,deal_review,win_loss_ana,we:] | twenty-crm/[TWENTY_BASE_,TWENTY_API_K,endpoint,query:]->[response:] | salesforce/[query,target_org,result_forma,bulk,wait_:]->[query_result,csv_export:] | hubspot-op/[limit,query:]->[contacts:]
+
+### e0.540tm0.30-clawhub_s4-1 clawhub_s4 hop=4
+salesforce/[query,target_org,result_forma,bulk,wait_:]->[query_result,csv_export:] | freshdesk-/[ticket_id,params:]->[tickets,ticket_detai:] | hubspot-op/[limit,query:]->[contacts:] | linkedin-l/[industry,location:]->[pdf_report,prospects_li:]
+
+### e0.540tm0.30-clawhub_s4-2 clawhub_s4 hop=4
+gong/[GONG_CREDS,call_id,days,max_pages:]->[call_metadat,users_list,calls_list,trans:] | linkedin-l/[industry,location:]->[pdf_report,prospects_li:] | apollo-sal/[query,person_title,email:]->[search_resul,enriched_dat:] | CRM Manage/[crm_file,name,company,email,phone,stage,:]->[crm_file,pipeline_sum,follow_up_re,searc:]
+
+### e0.540tm0.30-clawhub_s4-3 clawhub_s4 hop=4
+gong/[GONG_CREDS,call_id,days,max_pages:]->[call_metadat,users_list,calls_list,trans:] | salesforce/[query,target_org,result_forma,bulk,wait_:]->[query_result,csv_export:] | linkedin-l/[industry,location:]->[pdf_report,prospects_li:] | CRM Manage/[crm_file,name,company,email,phone,stage,:]->[crm_file,pipeline_sum,follow_up_re,searc:]
+
+### e0.540tm0.30-skillhub_s1-0 skillhub_s1 hop=5
+ppt-win32c/[pptx_path,new_font,new_size,hex_color:]->[modified_ppt:] | ppt-genera/[topic,audience,page_count,style,key_poin:]->[ppt_file,pdf_file,html_file:] | wps-office/[file_path:]->[generated_ou:] | ppt-master/[ppt_theme,application_,content_stru,outl:]->[ppt_file,outline_conf,visual_style:] | wps-office/[file_path:]->[generated_ou:]
+
+### e0.540tm0.30-skillhub_s1-1 skillhub_s1 hop=5
+ppt-win32c/[pptx_path,new_font,new_size,hex_color:]->[modified_ppt:] | wps-office/[file_path:]->[generated_ou:] | gongwenfor/[title,input,output,format,redhead,doc-nu:]->[output.docx,output.pdf:] | wps-office/[file_path:]->[generated_ou:] | office-aut/[template_fil,data_file,output_direc,emai:]->[generated_do,execution_re,processed_da,e:]
+
+### e0.540tm0.30-skillhub_s1-2 skillhub_s1 hop=6
+wps-office/[file_path:]->[generated_ou:] | gongwenfor/[title,input,output,format,redhead,doc-nu:]->[output.docx,output.pdf:] | wps-office/[file_path:]->[generated_ou:] | pdf-image-/[file_url,REDFOX_API_K:]->[extracted_te,tables,markdown_fil:] | wps-office/[query_input,file_path:]->[generated_ou:] | ppt-genera/[topic,audience,page_count,style,key_poin:]->[ppt_file,pdf_file,html_file:]
+
+### e0.540tm0.30-skillhub_s1-3 skillhub_s1 hop=6
+wps-office/[file_path:]->[generated_ou:] | excel-auto/[excel_file,task_descrip,formatting_r:]->[processed_fi,python_scrip:] | wps-office/[file_path:]->[generated_ou:] | 一键排版-政府公文格/[original_fil,content:]->[formatted_fi:] | wps-office/[query_input,file_path:]->[generated_ou:] | ppt-win32c/[pptx_path,new_font,new_size,hex_color:]->[modified_ppt:]
+
+### e0.540tm0.30-skillhub_s2-0 skillhub_s2 hop=4
+"personali/[occasion,recipient,story_detail,required:]->[title,lyrics,production_c,audio_materi,t:] | "poster-de/[activity_des,source_photo,approved_dra,p:]->[poster_image,task_id,billing_info,artifa:] | "suno-lyri/[lyrics,mode,title,prompt,vocal_gender:]->[clips,task_id,billing_info:] | AI Video G/[prompt,model_alias,duration,start_frame,:]->[video,metadata:]
+
+### e0.540tm0.30-skillhub_s2-1 skillhub_s2 hop=4
+official-d/[document_typ,content,scenario_det,facts:]->[draft_docume,format_check,ai_flavor_re:] | "wechat-co/[title,theme,summary,reference_im,draft_i:]->[cover_image,task_id,billing_deta:] | "personali/[occasion,recipient,story_detail,required:]->[title,lyrics,production_c,audio_materi,t:] | wechat-wri/[keyword,max_items,start_date,user_style_:]->[generated_ar,trend_analys,differentiat:]
+
+### e0.540tm0.30-skillhub_s2-2 skillhub_s2 hop=4
+wechat-wri/[keyword,max_items,start_date,user_style_:]->[generated_ar,trend_analys,differentiat:] | libai-skil/[text:]->[processed_te,diagnosis_re:] | "poster-de/[activity_des,source_photo,approved_dra,p:]->[poster_image,task_id,billing_info,artifa:] | humanizer/[text:]->[humanized_te:]
+
+### e0.540tm0.30-skillhub_s2-3 skillhub_s2 hop=4
+"personali/[occasion,recipient,story_detail,required:]->[title,lyrics,production_c,audio_materi,t:] | "suno-lyri/[lyrics,mode,title,prompt,vocal_gender:]->[clips,task_id,billing_info:] | libai-skil/[text:]->[processed_te,diagnosis_re:] | humanizer/[text:]->[humanized_te:]
+
+### e0.540tm0.30-skillhub_s3-0 skillhub_s3 hop=4
+academic-f/[data,type,output,theme,journal,verify,pu:]->[figure,exit_code:] | excel-data/[input_file,sheet,limit,dedup,fill_na,str:]->[output_file,chart_image:] | excel-auto/[excel_file,format_instr,merge_instru:]->[processed_fi,python_scrip:] | chat2duckd/[file_path:]->[generated_ou:]
+
+### e0.540tm0.30-skillhub_s3-1 skillhub_s3 hop=4
+"数据分析大师"/[market_resea,social_media,advertising_:]->[market_resea,sentiment_an,roi_analysis,v:] | excel-data/[input_file,sheet,limit,dedup,fill_na,str:]->[output_file,chart_image:] | chat2duckd/[file_path:]->[generated_ou:] | sql-master/[sql_query,database_typ,explain_resu,data:]->[optimized_sq,execution_pl,index_recomm,v:]
+
+### e0.540tm0.30-skillhub_s3-2 skillhub_s3 hop=5
+excel-char/[file_path:]->[generated_ou:] | Excel数据清洗大/[excel_file,operation_ty,operation_de,out:]->[cleaned_file,cleaning_rep,backup_file:] | excel-char/[file_path:]->[generated_ou:] | "camscanne/[files,operation_ty,output_forma,auth_tok:]->[processed_fi,ocr_text,enhanced_ima:] | excel-data/[input_file,sheet,limit,dedup,fill_na,str:]->[output_file,chart_image:]
+
+### e0.540tm0.30-skillhub_s3-3 skillhub_s3 hop=4
+excel-merg/[file_path:]->[generated_ou:] | summarize/[text,file,url,keywords,length,output,key:]->[summary,keywords,metadata:] | excel-auto/[excel_file,format_instr,merge_instru:]->[processed_fi,python_scrip:] | Excel数据清洗大/[excel_file,operation_ty,operation_de,out:]->[cleaned_file,cleaning_rep,backup_file:]
+
+### e0.540tm0.30-skillhub_s4-0 skillhub_s4 hop=3
+video-acco/[user_goal,target_audie,existing_mat,cons:]->[conclusion,structured_c,execution_st,tem:] | workbuddy-/[meeting_sour,template_typ,destination,co:]->[structured_m,distribution,todo_items:] | ecommerce-/[ecommerce_pl,user_goal,time_period,const:]->[dashboard_re,execution_st,checklist,risk:]
+
+### e0.540tm0.30-skillhub_s4-1 skillhub_s4 hop=4
+video-scri/[video_url,video_file,transcript,long_aud:]->[transcript,script_analy,content_fram,rec:] | 电商运营全能助手/[product_name,core_selling,target_audie,c:]->[optimized_ti,main_image_c,detail_page_,p:] | '中文 AI 去痕工/[text,tone:]->[humanized_te,quality_scor,before_after:] | "short-vid/[text_input,audio_input,file_input,url_in:]->[script_outpu,storyboard_o,voiceover_ou,t:]
+
+### e0.540tm0.30-skillhub_s4-2 skillhub_s4 hop=4
+workbuddy-/[meeting_sour,template_typ,destination,co:]->[structured_m,distribution,todo_items:] | 电商多平台比价/[product_name,product_url,region_prefe,pl:]->[comparison_t,best_value,lowest_price,avo:] | ecommerce-/[ecommerce_pl,user_goal,time_period,const:]->[dashboard_re,execution_st,checklist,risk:] | "short-vid/[text_input,audio_input,file_input,url_in:]->[script_outpu,storyboard_o,voiceover_ou,t:]
+
+### e0.540tm0.30-skillhub_s4-3 skillhub_s4 hop=4
+video-acco/[user_goal,target_audie,existing_mat,cons:]->[conclusion,structured_c,execution_st,tem:] | nwi-ecomme/[api_key,platform_ids,brand_ids,cid_ids,s:]->[response:] | kuajing-ma/[target_marke,product_type,team_size,star:]->[market_analy,platform_log,compliance_t,l:] | ecommerce-/[ecommerce_pl,user_goal,time_period,const:]->[dashboard_re,execution_st,checklist,risk:]
+
+### e0.540tm0.50-clawhub_s1-0 clawhub_s1 hop=4
+email-gmai/[emailId,threadId,from,to,subject,label,q:]->[email,thread,messages:] | meeting-to/[transcript_o,participant_,preferred_du,a:]->[short_summar,action_items,open_questio,d:] | tencent-me/[TENCENT_MEET,timezone:]->[time_now_str,time_yesterd,time_week_st,p:] | gog-calend/[date_range,keyword,excluded_cal,output_f:]->[events,filtered_cal:]
+
+### e0.540tm0.50-clawhub_s1-1 clawhub_s1 hop=4
+caldav-cal/[command,date_range,search_term,event_det:]->[event_list,sync_status,search_resul:] | email-dail/[email_accoun,email_input_,password_inp,n:]->[emails_list,email_summar,screenshot:] | gog-calend/[date_range,keyword,excluded_cal,output_f:]->[events,filtered_cal:] | outlook/[count,query,email,id,folder,to,subj,body:]->[emails,attachments,folders,stats,events,:]
+
+### e0.540tm0.50-clawhub_s1-2 clawhub_s1 hop=3
+read-word/[query_input:]->[generated_ou:] | gog-calend/[date_range,keyword,excluded_cal,output_f:]->[events,filtered_cal:] | email-dail/[email_accoun,email_input_,password_inp,n:]->[emails_list,email_summar,screenshot:]
+
+### e0.540tm0.50-clawhub_s1-3 clawhub_s1 hop=4
+read-word/[query_input:]->[generated_ou:] | meeting-to/[transcript_o,participant_,preferred_du,a:]->[short_summar,action_items,open_questio,d:] | tencent-me/[TENCENT_MEET,timezone:]->[time_now_str,time_yesterd,time_week_st,p:] | email-gmai/[emailId,threadId,from,to,subject,label,q:]->[email,thread,messages:]
+
+### e0.540tm0.50-clawhub_s2-0 clawhub_s2 hop=4
+canvas-des/[user_instruc:]->[design_philo,manifesto,visual_art:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:] | content-wr/[topic_title,target_platf,word_count,styl:]->[generated_co,image_sugges:] | seo-compet/[target_domai:]->[seo_report:]
+
+### e0.540tm0.50-clawhub_s2-1 clawhub_s2 hop=4
+image-gene/[prompt,notify_sessi,task_label,chat_mode:]->[message:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:] | copywritin/[copy_type,target_audie,product_deta,fram:]->[copy_result,headline_opt,cta_options:] | seo-compet/[target_domai:]->[seo_report:]
+
+### e0.540tm0.50-clawhub_s2-2 clawhub_s2 hop=4
+canvas-des/[user_instruc:]->[design_philo,manifesto,visual_art:] | video-subt/[video_file,srt,burn,embed,translate,lang:]->[text_transcr,srt_file,burned_video:] | content-wr/[topic_title,target_platf,word_count,styl:]->[generated_co,image_sugges:] | seo-compet/[target_domai:]->[seo_report:]
+
+### e0.540tm0.50-clawhub_s2-3 clawhub_s2 hop=4
+Summarizer/[source,config_paths:]->[summary,memory_updat:] | seo-compet/[target_domai:]->[seo_report:] | copywritin/[copy_type,target_audie,product_deta,fram:]->[copy_result,headline_opt,cta_options:] | content-wr/[topic_title,target_platf,word_count,styl:]->[generated_co,image_sugges:]
+
+### e0.540tm0.50-clawhub_s3-0 clawhub_s3 hop=4
+csv-pipeli/[data_file,delimiter,operations:]->[processed_da,summary_repo:] | mx-stocks-/[query,select-type,EM_API_KEY:]->[csv_path,row_count,description:] | data-analy/[data_file,analysis_typ,chart_type:]->[analysis_rep,visualizatio,cleaned_data,s:] | excel-spre/[prompt,notify_sessi,task_label,chat_mode:]->[message,spreadsheet:]
+
+### e0.540tm0.50-clawhub_s3-1 clawhub_s3 hop=4
+data-analy/[data_file,analysis_typ,chart_type:]->[analysis_rep,visualizatio,cleaned_data,s:] | excel-spre/[prompt,notify_sessi,task_label,chat_mode:]->[message,spreadsheet:] | duckdb-en/[sql_command,input_file,output_forma,read:]->[query_result,converted_fi:] | mx-stocks-/[query,select-type,EM_API_KEY:]->[csv_path,row_count,description:]
+
+### e0.540tm0.50-clawhub_s3-2 clawhub_s3 hop=4
+csv-pipeli/[data_file,delimiter,operations:]->[processed_da,summary_repo:] | excel-week/[source_data_,week_definit,data_diction,b:]->[build_plan,workbook_spe,power_query_,ref:] | data-analy/[data_file,analysis_typ,chart_type:]->[analysis_rep,visualizatio,cleaned_data,s:] | excel-spre/[prompt,notify_sessi,task_label,chat_mode:]->[message,spreadsheet:]
+
+### e0.540tm0.50-clawhub_s3-3 clawhub_s3 hop=4
+csv-pipeli/[data_file,delimiter,operations:]->[processed_da,summary_repo:] | stock-anal/[prompt,notify_sessi,task_label,chat_mode:]->[message:] | social-sen/[query,startDate,operationId:]->[sentiment_sc,sentiment_di,themes,viral_p:] | mx-macro-d/[query,EM_API_KEY:]->[csv_files,description_:]
+
+### e0.540tm0.50-clawhub_s4-0 clawhub_s4 hop=4
+freshdesk-/[ticket_id,params:]->[tickets,ticket_detai:] | linkedin-l/[industry,location:]->[pdf_report,prospects_li:] | CRM Manage/[crm_file,name,company,email,phone,stage,:]->[crm_file,pipeline_sum,follow_up_re,searc:] | hubspot-op/[limit,query:]->[contacts:]
+
+### e0.540tm0.50-clawhub_s4-1 clawhub_s4 hop=4
+lead-resea/[industry,pain_point,location,count,sourc:]->[leads:] | CRM Manage/[crm_file,name,company,email,phone,stage,:]->[crm_file,pipeline_sum,follow_up_re,searc:] | apollo-sal/[query,person_title,email:]->[search_resul,enriched_dat:] | freshdesk-/[ticket_id,params:]->[tickets,ticket_detai:]
+
+### e0.540tm0.50-clawhub_s4-2 clawhub_s4 hop=3
+attio/[ATTIO_API_KE,object,query,id,json,list_s:]->[records,note,task,pipeline_ent:] | linkedin-l/[industry,location:]->[pdf_report,prospects_li:] | apollo-sal/[query,person_title,email:]->[search_resul,enriched_dat:]
+
+### e0.540tm0.50-clawhub_s4-3 clawhub_s4 hop=4
+lead-resea/[industry,pain_point,location,count,sourc:]->[leads:] | CRM Manage/[crm_file,name,company,email,phone,stage,:]->[crm_file,pipeline_sum,follow_up_re,searc:] | freshdesk-/[ticket_id,params:]->[tickets,ticket_detai:] | salesforce/[query,target_org,result_forma,bulk,wait_:]->[query_result,csv_export:]
+
+### e0.540tm0.50-skillhub_s1-0 skillhub_s1 hop=6
+wps-office/[query_input,file_path:]->[generated_ou:] | ppt-master/[ppt_theme,application_,content_stru,outl:]->[ppt_file,outline_conf,visual_style:] | wps-office/[file_path:]->[generated_ou:] | ppt-genera/[topic,audience,page_count,style,key_poin:]->[ppt_file,pdf_file,html_file:] | wps-office/[file_path:]->[generated_ou:] | ppt-genera/[script:]->[refined_scri,slide_struct,html_code:]
+
+### e0.540tm0.50-skillhub_s1-1 skillhub_s1 hop=4
+wps-office/[file_path:]->[generated_ou:] | ppt-master/[ppt_theme,application_,content_stru,outl:]->[ppt_file,outline_conf,visual_style:] | wps-office/[file_path:]->[generated_ou:] | ppt-genera/[topic,audience,page_count,style,key_poin:]->[ppt_file,pdf_file,html_file:]
+
+### e0.540tm0.50-skillhub_s1-2 skillhub_s1 hop=5
+ppt-genera/[topic,audience,page_count,style,key_poin:]->[ppt_file,pdf_file,html_file:] | office-aut/[template_fil,data_file,output_direc,emai:]->[generated_do,execution_re,processed_da,e:] | wps-office/[file_path:]->[generated_ou:] | ppt-master/[ppt_theme,application_,content_stru,outl:]->[ppt_file,outline_conf,visual_style:] | wps-office/[file_path:]->[generated_ou:]
+
+### e0.540tm0.50-skillhub_s1-3 skillhub_s1 hop=6
+wps-office/[query_input,file_path:]->[generated_ou:] | ppt-genera/[topic,audience,page_count,style,key_poin:]->[ppt_file,pdf_file,html_file:] | wps-office/[file_path:]->[generated_ou:] | ppt-master/[ppt_theme,application_,content_stru,outl:]->[ppt_file,outline_conf,visual_style:] | wps-office/[file_path:]->[generated_ou:] | ppt-genera/[script:]->[refined_scri,slide_struct,html_code:]
+
+### e0.540tm0.50-skillhub_s2-0 skillhub_s2 hop=4
+"poster-de/[activity_des,source_photo,approved_dra,p:]->[poster_image,task_id,billing_info,artifa:] | "wechat-co/[title,theme,summary,reference_im,draft_i:]->[cover_image,task_id,billing_deta:] | 降AI率 · 去AI/[original_tex:]->[optimized_te,transformati,quantitative:] | AI Video G/[prompt,model_alias,duration,start_frame,:]->[video,metadata:]
+
+### e0.540tm0.50-skillhub_s2-1 skillhub_s2 hop=4
+humanizer/[text:]->[humanized_te:] | "personali/[occasion,recipient,story_detail,required:]->[title,lyrics,production_c,audio_materi,t:] | humanizer/[text:]->[humanized_te:] | "poster-de/[activity_des,source_photo,approved_dra,p:]->[poster_image,task_id,billing_info,artifa:]
+
+### e0.540tm0.50-skillhub_s2-2 skillhub_s2 hop=4
+"personali/[occasion,recipient,story_detail,required:]->[title,lyrics,production_c,audio_materi,t:] | wechat-wri/[keyword,max_items,start_date,user_style_:]->[generated_ar,trend_analys,differentiat:] | libai-skil/[text:]->[processed_te,diagnosis_re:] | humanizer/[text:]->[humanized_te:]
+
+### e0.540tm0.50-skillhub_s2-3 skillhub_s2 hop=4
+"personali/[occasion,recipient,story_detail,required:]->[title,lyrics,production_c,audio_materi,t:] | wechat-ai-/[app_id,app_secret,markdown_con,markdown_:]->[draft_articl,title_option,topic_scores,a:] | 微信公众号写作工具/[topic:]->[article:] | "poster-de/[activity_des,source_photo,approved_dra,p:]->[poster_image,task_id,billing_info,artifa:]
+
+### e0.540tm0.50-skillhub_s3-0 skillhub_s3 hop=4
+"数据分析大师"/[market_resea,social_media,advertising_:]->[market_resea,sentiment_an,roi_analysis,v:] | excel-data/[input_file,sheet,limit,dedup,fill_na,str:]->[output_file,chart_image:] | onequant-b/[file_path:]->[generated_ou:] | sql-master/[sql_query,database_typ,explain_resu,data:]->[optimized_sq,execution_pl,index_recomm,v:]
+
+### e0.540tm0.50-skillhub_s3-1 skillhub_s3 hop=4
+"数据分析大师"/[market_resea,social_media,advertising_:]->[market_resea,sentiment_an,roi_analysis,v:] | data-visua/[input_data:]->[dashboard_ht:] | excel-char/[file_path:]->[generated_ou:] | summarize/[text,file,url,keywords,length,output,key:]->[summary,keywords,metadata:]
+
+### e0.540tm0.50-skillhub_s3-2 skillhub_s3 hop=4
+"数据分析大师"/[market_resea,social_media,advertising_:]->[market_resea,sentiment_an,roi_analysis,v:] | smart-offi/[file,operation_ty,content_type,format:]->[processed_fi,security_aud,efficiency_r:] | excel-char/[file_path:]->[generated_ou:] | sql-master/[sql_query,database_typ,explain_resu,data:]->[optimized_sq,execution_pl,index_recomm,v:]
+
+### e0.540tm0.50-skillhub_s3-3 skillhub_s3 hop=4
+"数据分析大师"/[market_resea,social_media,advertising_:]->[market_resea,sentiment_an,roi_analysis,v:] | excel-auto/[excel_file,format_instr,merge_instru:]->[processed_fi,python_scrip:] | voicescope/[file_path:]->[generated_ou:] | bid-data-a/[BBIAO_API_KE,BBIAO_SERVER:]->[bidding_data:]
+
+### e0.540tm0.50-skillhub_s4-0 skillhub_s4 hop=4
+video-acco/[user_goal,target_audie,existing_mat,cons:]->[conclusion,structured_c,execution_st,tem:] | 电商运营全能助手/[product_name,core_selling,target_audie,c:]->[optimized_ti,main_image_c,detail_page_,p:] | customer-h/[industry,city,top_n:]->[top-customer:] | "short-vid/[text_input,audio_input,file_input,url_in:]->[script_outpu,storyboard_o,voiceover_ou,t:]
+
+### e0.540tm0.50-skillhub_s4-1 skillhub_s4 hop=4
+workbuddy-/[meeting_sour,template_typ,destination,co:]->[structured_m,distribution,todo_items:] | "short-vid/[text_input,audio_input,file_input,url_in:]->[script_outpu,storyboard_o,voiceover_ou,t:] | "short-vid/[video_link,voiceover_sc,video_descri,pla:]->[analysis_rep,script_six_p,replication_:] | ecommerce-/[ecommerce_pl,user_goal,time_period,const:]->[dashboard_re,execution_st,checklist,risk:]
+
+### e0.540tm0.50-skillhub_s4-2 skillhub_s4 hop=4
+video-acco/[user_goal,target_audie,existing_mat,cons:]->[conclusion,structured_c,execution_st,tem:] | "short-vid/[video_link,voiceover_sc,video_descri,pla:]->[analysis_rep,script_six_p,replication_:] | "short-vid/[text_input,audio_input,file_input,url_in:]->[script_outpu,storyboard_o,voiceover_ou,t:] | '中文 AI 去痕工/[text,tone:]->[humanized_te,quality_scor,before_after:]
+
+### e0.540tm0.50-skillhub_s4-3 skillhub_s4 hop=4
+video-acco/[user_goal,target_audie,existing_mat,cons:]->[conclusion,structured_c,execution_st,tem:] | "short-vid/[video_link,voiceover_sc,video_descri,pla:]->[analysis_rep,script_six_p,replication_:] | "short-vid/[text_input,audio_input,file_input,url_in:]->[script_outpu,storyboard_o,voiceover_ou,t:] | 电商多平台比价/[product_name,product_url,region_prefe,pl:]->[comparison_t,best_value,lowest_price,avo:]
+
+### e0.545tm0.30-clawhub_s1-0 clawhub_s1 hop=4
+email-to-c/[email_conten,user_confirm,ignore_patte,a:]->[calendar_eve,processed_em,tracked_even:] | email-dail/[email_accoun,email_input_,password_inp,n:]->[emails_list,email_summar,screenshot:] | gog-calend/[date_range,keyword,excluded_cal,output_f:]->[events,filtered_cal:] | outlook/[count,query,email,id,folder,to,subj,body:]->[emails,attachments,folders,stats,events,:]
+
+### e0.545tm0.30-clawhub_s1-1 clawhub_s1 hop=3
+read-word/[query_input:]->[generated_ou:] | email-dail/[email_accoun,email_input_,password_inp,n:]->[emails_list,email_summar,screenshot:] | gog-calend/[date_range,keyword,excluded_cal,output_f:]->[events,filtered_cal:]
+
+### e0.545tm0.30-clawhub_s1-2 clawhub_s1 hop=3
+email-gmai/[emailId,threadId,from,to,subject,label,q:]->[email,thread,messages:] | outlook/[count,query,email,id,folder,to,subj,body:]->[emails,attachments,folders,stats,events,:] | meeting-to/[transcript_o,participant_,preferred_du,a:]->[short_summar,action_items,open_questio,d:]
+
+### e0.545tm0.30-clawhub_s2-0 clawhub_s2 hop=4
+canvas-des/[user_instruc:]->[design_philo,manifesto,visual_art:] | content-wr/[topic_title,target_platf,word_count,styl:]->[generated_co,image_sugges:] | copywritin/[copy_type,target_audie,product_deta,fram:]->[copy_result,headline_opt,cta_options:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:]
+
+### e0.545tm0.30-clawhub_s2-1 clawhub_s2 hop=4
+Summarizer/[source,config_paths:]->[summary,memory_updat:] | copywritin/[copy_type,target_audie,product_deta,fram:]->[copy_result,headline_opt,cta_options:] | video-tran/[url,lang,timestamps,keep-bracket,output-:]->[transcript,video,audio,subtitles,formats:] | canvas-des/[user_instruc:]->[design_philo,manifesto,visual_art:]
+
+### e0.545tm0.30-clawhub_s2-2 clawhub_s2 hop=4
+content-wr/[topic_title,target_platf,word_count,styl:]->[generated_co,image_sugges:] | copywritin/[copy_type,target_audie,product_deta,fram:]->[copy_result,headline_opt,cta_options:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:] | video-subt/[video_file,srt,burn,embed,translate,lang:]->[text_transcr,srt_file,burned_video:]
+
+### e0.545tm0.30-clawhub_s3-0 clawhub_s3 hop=4
+social-sen/[query,startDate,operationId:]->[sentiment_sc,sentiment_di,themes,viral_p:] | excel-spre/[prompt,notify_sessi,task_label,chat_mode:]->[message,spreadsheet:] | mx-stocks-/[query,select-type,EM_API_KEY:]->[csv_path,row_count,description:] | duckdb-en/[sql_command,input_file,output_forma,read:]->[query_result,converted_fi:]
+
+### e0.545tm0.30-clawhub_s3-2 clawhub_s3 hop=3
+data-analy/[data_file,analysis_typ,chart_type:]->[analysis_rep,visualizatio,cleaned_data,s:] | sql-toolki/[database_typ,query,schema_opera,connecti:]->[query_result,schema_info,exported_dat,st:] | mx-stocks-/[query,select-type,EM_API_KEY:]->[csv_path,row_count,description:]
+
+### e0.545tm0.30-clawhub_s3-3 clawhub_s3 hop=4
+data-analy/[data_file,analysis_typ,chart_type:]->[analysis_rep,visualizatio,cleaned_data,s:] | excel-spre/[prompt,notify_sessi,task_label,chat_mode:]->[message,spreadsheet:] | sql-toolki/[database_typ,query,schema_opera,connecti:]->[query_result,schema_info,exported_dat,st:] | mx-stocks-/[query,select-type,EM_API_KEY:]->[csv_path,row_count,description:]
+
+### e0.545tm0.30-clawhub_s4-0 clawhub_s4 hop=4
+lead-resea/[industry,pain_point,location,count,sourc:]->[leads:] | attio/[ATTIO_API_KE,object,query,id,json,list_s:]->[records,note,task,pipeline_ent:] | linkedin-l/[industry,location:]->[pdf_report,prospects_li:] | gong/[GONG_CREDS,call_id,days,max_pages:]->[call_metadat,users_list,calls_list,trans:]
+
+### e0.545tm0.30-clawhub_s4-1 clawhub_s4 hop=3
+gong/[GONG_CREDS,call_id,days,max_pages:]->[call_metadat,users_list,calls_list,trans:] | hubspot-op/[limit,query:]->[contacts:] | CRM Manage/[crm_file,name,company,email,phone,stage,:]->[crm_file,pipeline_sum,follow_up_re,searc:]
+
+### e0.545tm0.30-clawhub_s4-2 clawhub_s4 hop=4
+gong/[GONG_CREDS,call_id,days,max_pages:]->[call_metadat,users_list,calls_list,trans:] | attio/[ATTIO_API_KE,object,query,id,json,list_s:]->[records,note,task,pipeline_ent:] | hubspot-op/[limit,query:]->[contacts:] | linkedin-l/[industry,location:]->[pdf_report,prospects_li:]
+
+### e0.545tm0.30-clawhub_s4-3 clawhub_s4 hop=4
+gong/[GONG_CREDS,call_id,days,max_pages:]->[call_metadat,users_list,calls_list,trans:] | freshdesk-/[ticket_id,params:]->[tickets,ticket_detai:] | attio/[ATTIO_API_KE,object,query,id,json,list_s:]->[records,note,task,pipeline_ent:] | salesforce/[query,target_org,result_forma,bulk,wait_:]->[query_result,csv_export:]
+
+### e0.545tm0.30-skillhub_s1-0 skillhub_s1 hop=6
+wps-office/[file_path:]->[generated_ou:] | ppt-master/[ppt_theme,application_,content_stru,outl:]->[ppt_file,outline_conf,visual_style:] | wps-office/[file_path:]->[generated_ou:] | ppt-genera/[topic,audience,page_count,style,key_poin:]->[ppt_file,pdf_file,html_file:] | wps-office/[file_path:]->[generated_ou:] | pdf-image-/[file_url,REDFOX_API_K:]->[extracted_te,tables,markdown_fil:]
+
+### e0.545tm0.30-skillhub_s1-1 skillhub_s1 hop=5
+excel-auto/[excel_file,task_descrip,formatting_r:]->[processed_fi,python_scrip:] | gongwenfor/[title,input,output,format,redhead,doc-nu:]->[output.docx,output.pdf:] | wps-office/[file_path:]->[generated_ou:] | ppt-win32c/[pptx_path,new_font,new_size,hex_color:]->[modified_ppt:] | wps-office/[file_path:]->[generated_ou:]
+
+### e0.545tm0.30-skillhub_s1-2 skillhub_s1 hop=6
+wps-office/[file_path:]->[generated_ou:] | ppt-genera/[topic,audience,page_count,style,key_poin:]->[ppt_file,pdf_file,html_file:] | wps-office/[file_path:]->[generated_ou:] | 一键排版-政府公文格/[original_fil,content:]->[formatted_fi:] | wps-office/[file_path:]->[generated_ou:] | pdf-image-/[file_url,REDFOX_API_K:]->[extracted_te,tables,markdown_fil:]
+
+### e0.545tm0.30-skillhub_s1-3 skillhub_s1 hop=6
+wps-office/[file_path:]->[generated_ou:] | ppt-master/[ppt_theme,application_,content_stru,outl:]->[ppt_file,outline_conf,visual_style:] | wps-office/[file_path:]->[generated_ou:] | excel-auto/[excel_file,task_descrip,formatting_r:]->[processed_fi,python_scrip:] | wps-office/[file_path:]->[generated_ou:] | ppt-genera/[topic,audience,page_count,style,key_poin:]->[ppt_file,pdf_file,html_file:]
+
+### e0.545tm0.30-skillhub_s2-0 skillhub_s2 hop=3
+"ai-image-/[image,model,count,client_reque:]->[edited_image,billing.net_,task_id:] | 微信公众号写作工具/[topic:]->[article:] | "wechat-co/[title,theme,summary,reference_im,draft_i:]->[cover_image,task_id,billing_deta:]
+
+### e0.545tm0.30-skillhub_s2-1 skillhub_s2 hop=4
+official-d/[document_typ,content,scenario_det,facts:]->[draft_docume,format_check,ai_flavor_re:] | "suno-lyri/[lyrics,mode,title,prompt,vocal_gender:]->[clips,task_id,billing_info:] | "gpt-image/[text_prompt,reference_im,model,count,out:]->[generated_im,billing_info,task_id:] | libai-skil/[text:]->[processed_te,diagnosis_re:]
+
+### e0.545tm0.30-skillhub_s2-2 skillhub_s2 hop=4
+"personali/[occasion,recipient,story_detail,required:]->[title,lyrics,production_c,audio_materi,t:] | humanizer/[text:]->[humanized_te:] | libai-skil/[text:]->[processed_te,diagnosis_re:] | "wechat-co/[title,theme,summary,reference_im,draft_i:]->[cover_image,task_id,billing_deta:]
+
+### e0.545tm0.30-skillhub_s2-3 skillhub_s2 hop=4
+official-d/[document_typ,content,scenario_det,facts:]->[draft_docume,format_check,ai_flavor_re:] | humanizer/[text:]->[humanized_te:] | 降AI率 · 去AI/[original_tex:]->[optimized_te,transformati,quantitative:] | "suno-lyri/[lyrics,mode,title,prompt,vocal_gender:]->[clips,task_id,billing_info:]
+
+### e0.545tm0.30-skillhub_s3-0 skillhub_s3 hop=5
+excel-char/[file_path:]->[generated_ou:] | Excel数据清洗大/[excel_file,operation_ty,operation_de,out:]->[cleaned_file,cleaning_rep,backup_file:] | excel-char/[file_path:]->[generated_ou:] | summarize/[text,file,url,keywords,length,output,key:]->[summary,keywords,metadata:] | "camscanne/[files,operation_ty,output_forma,auth_tok:]->[processed_fi,ocr_text,enhanced_ima:]
+
+### e0.545tm0.30-skillhub_s3-1 skillhub_s3 hop=5
+"数据分析大师"/[market_resea,social_media,advertising_:]->[market_resea,sentiment_an,roi_analysis,v:] | excel-char/[file_path:]->[generated_ou:] | "camscanne/[files,operation_ty,output_forma,auth_tok:]->[processed_fi,ocr_text,enhanced_ima:] | excel-char/[file_path:]->[generated_ou:] | summarize/[text,file,url,keywords,length,output,key:]->[summary,keywords,metadata:]
+
+### e0.545tm0.30-skillhub_s3-2 skillhub_s3 hop=4
+excel-merg/[file_path:]->[generated_ou:] | financial-/[financial_re,api_key:]->[analysis_rep,markdown_rep:] | academic-f/[data,type,output,theme,journal,verify,pu:]->[figure,exit_code:] | excel-auto/[excel_file,format_instr,merge_instru:]->[processed_fi,python_scrip:]
+
+### e0.545tm0.30-skillhub_s3-3 skillhub_s3 hop=4
+"数据分析大师"/[market_resea,social_media,advertising_:]->[market_resea,sentiment_an,roi_analysis,v:] | data-visua/[input_data:]->[dashboard_ht:] | onequant-b/[file_path:]->[generated_ou:] | smart-offi/[file,operation_ty,content_type,format:]->[processed_fi,security_aud,efficiency_r:]
+
+### e0.545tm0.30-skillhub_s4-0 skillhub_s4 hop=4
+电商运营全能助手/[product_name,core_selling,target_audie,c:]->[optimized_ti,main_image_c,detail_page_,p:] | 电商多平台比价/[product_name,product_url,region_prefe,pl:]->[comparison_t,best_value,lowest_price,avo:] | ecommerce-/[ecommerce_pl,user_goal,time_period,const:]->[dashboard_re,execution_st,checklist,risk:] | "short-vid/[text_input,audio_input,file_input,url_in:]->[script_outpu,storyboard_o,voiceover_ou,t:]
+
+### e0.545tm0.30-skillhub_s4-1 skillhub_s4 hop=4
+kuajing-ma/[target_marke,product_type,team_size,star:]->[market_analy,platform_log,compliance_t,l:] | ecommerce-/[ecommerce_pl,user_goal,time_period,const:]->[dashboard_re,execution_st,checklist,risk:] | "short-vid/[text_input,audio_input,file_input,url_in:]->[script_outpu,storyboard_o,voiceover_ou,t:] | '中文 AI 去痕工/[text,tone:]->[humanized_te,quality_scor,before_after:]
+
+### e0.545tm0.30-skillhub_s4-2 skillhub_s4 hop=3
+video-acco/[user_goal,target_audie,existing_mat,cons:]->[conclusion,structured_c,execution_st,tem:] | '中文 AI 去痕工/[text,tone:]->[humanized_te,quality_scor,before_after:] | "short-vid/[text_input,audio_input,file_input,url_in:]->[script_outpu,storyboard_o,voiceover_ou,t:]
+
+### e0.545tm0.30-skillhub_s4-3 skillhub_s4 hop=4
+video-scri/[video_url,video_file,transcript,long_aud:]->[transcript,script_analy,content_fram,rec:] | 电商多平台比价/[product_name,product_url,region_prefe,pl:]->[comparison_t,best_value,lowest_price,avo:] | '中文 AI 去痕工/[text,tone:]->[humanized_te,quality_scor,before_after:] | ecommerce-/[ecommerce_pl,user_goal,time_period,const:]->[dashboard_re,execution_st,checklist,risk:]
+
+### e0.545tm0.50-clawhub_s1-0 clawhub_s1 hop=4
+caldav-cal/[command,date_range,search_term,event_det:]->[event_list,sync_status,search_resul:] | outlook/[count,query,email,id,folder,to,subj,body:]->[emails,attachments,folders,stats,events,:] | gog-calend/[date_range,keyword,excluded_cal,output_f:]->[events,filtered_cal:] | read-word/[query_input:]->[generated_ou:]
+
+### e0.545tm0.50-clawhub_s1-1 clawhub_s1 hop=4
+read-word/[query_input:]->[generated_ou:] | gog-calend/[date_range,keyword,excluded_cal,output_f:]->[events,filtered_cal:] | meeting-to/[transcript_o,participant_,preferred_du,a:]->[short_summar,action_items,open_questio,d:] | tencent-me/[TENCENT_MEET,timezone:]->[time_now_str,time_yesterd,time_week_st,p:]
+
+### e0.545tm0.50-clawhub_s1-2 clawhub_s1 hop=4
+caldav-cal/[command,date_range,search_term,event_det:]->[event_list,sync_status,search_resul:] | tencent-me/[TENCENT_MEET,timezone:]->[time_now_str,time_yesterd,time_week_st,p:] | gog-calend/[date_range,keyword,excluded_cal,output_f:]->[events,filtered_cal:] | meeting-to/[transcript_o,participant_,preferred_du,a:]->[short_summar,action_items,open_questio,d:]
+
+### e0.545tm0.50-clawhub_s1-3 clawhub_s1 hop=4
+email-gmai/[emailId,threadId,from,to,subject,label,q:]->[email,thread,messages:] | email-dail/[email_accoun,email_input_,password_inp,n:]->[emails_list,email_summar,screenshot:] | meeting-to/[transcript_o,participant_,preferred_du,a:]->[short_summar,action_items,open_questio,d:] | outlook/[count,query,email,id,folder,to,subj,body:]->[emails,attachments,folders,stats,events,:]
+
+### e0.545tm0.50-clawhub_s2-0 clawhub_s2 hop=4
+canvas-des/[user_instruc:]->[design_philo,manifesto,visual_art:] | copywritin/[copy_type,target_audie,product_deta,fram:]->[copy_result,headline_opt,cta_options:] | content-wr/[topic_title,target_platf,word_count,styl:]->[generated_co,image_sugges:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:]
+
+### e0.545tm0.50-clawhub_s2-1 clawhub_s2 hop=4
+FFmpeg Vid/[input_file,operation,start_time,end_time:]->[ffmpeg_comma,output_file:] | wechat-mp-/[topic_keywor,writing_styl,existing_dra,p:]->[article_draf,image_sugges,publish_resu:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:] | video-tran/[url,lang,timestamps,keep-bracket,output-:]->[transcript,video,audio,subtitles,formats:]
+
+### e0.545tm0.50-clawhub_s2-2 clawhub_s2 hop=4
+Summarizer/[source,config_paths:]->[summary,memory_updat:] | image-gene/[prompt,notify_sessi,task_label,chat_mode:]->[message:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:] | video-tran/[url,lang,timestamps,keep-bracket,output-:]->[transcript,video,audio,subtitles,formats:]
+
+### e0.545tm0.50-clawhub_s2-3 clawhub_s2 hop=3
+canvas-des/[user_instruc:]->[design_philo,manifesto,visual_art:] | copywritin/[copy_type,target_audie,product_deta,fram:]->[copy_result,headline_opt,cta_options:] | content-wr/[topic_title,target_platf,word_count,styl:]->[generated_co,image_sugges:]
+
+### e0.545tm0.50-clawhub_s3-0 clawhub_s3 hop=4
+data-analy/[data_file,analysis_typ,chart_type:]->[analysis_rep,visualizatio,cleaned_data,s:] | duckdb-en/[sql_command,input_file,output_forma,read:]->[query_result,converted_fi:] | excel-week/[source_data_,week_definit,data_diction,b:]->[build_plan,workbook_spe,power_query_,ref:] | sql-toolki/[database_typ,query,schema_opera,connecti:]->[query_result,schema_info,exported_dat,st:]
+
+### e0.545tm0.50-clawhub_s3-1 clawhub_s3 hop=4
+social-sen/[query,startDate,operationId:]->[sentiment_sc,sentiment_di,themes,viral_p:] | excel-spre/[prompt,notify_sessi,task_label,chat_mode:]->[message,spreadsheet:] | mx-macro-d/[query,EM_API_KEY:]->[csv_files,description_:] | data-analy/[data_file,analysis_typ,chart_type:]->[analysis_rep,visualizatio,cleaned_data,s:]
+
+### e0.545tm0.50-clawhub_s3-2 clawhub_s3 hop=4
+csv-pipeli/[data_file,delimiter,operations:]->[processed_da,summary_repo:] | excel-spre/[prompt,notify_sessi,task_label,chat_mode:]->[message,spreadsheet:] | duckdb-en/[sql_command,input_file,output_forma,read:]->[query_result,converted_fi:] | mx-macro-d/[query,EM_API_KEY:]->[csv_files,description_:]
+
+### e0.545tm0.50-clawhub_s3-3 clawhub_s3 hop=4
+dashboard-/[prompt,notify_sessi,task_label,chat_mode:]->[message:] | duckdb-en/[sql_command,input_file,output_forma,read:]->[query_result,converted_fi:] | sql-toolki/[database_typ,query,schema_opera,connecti:]->[query_result,schema_info,exported_dat,st:] | excel-week/[source_data_,week_definit,data_diction,b:]->[build_plan,workbook_spe,power_query_,ref:]
+
+### e0.545tm0.50-clawhub_s4-0 clawhub_s4 hop=4
+lead-resea/[industry,pain_point,location,count,sourc:]->[leads:] | linkedin-l/[industry,location:]->[pdf_report,prospects_li:] | freshdesk-/[ticket_id,params:]->[tickets,ticket_detai:] | attio/[ATTIO_API_KE,object,query,id,json,list_s:]->[records,note,task,pipeline_ent:]
+
+### e0.545tm0.50-clawhub_s4-1 clawhub_s4 hop=4
+salesforce/[query,target_org,result_forma,bulk,wait_:]->[query_result,csv_export:] | apollo-sal/[query,person_title,email:]->[search_resul,enriched_dat:] | hubspot-op/[limit,query:]->[contacts:] | attio/[ATTIO_API_KE,object,query,id,json,list_s:]->[records,note,task,pipeline_ent:]
+
+### e0.545tm0.50-clawhub_s4-2 clawhub_s4 hop=4
+Sales Pipe/[deal_name,company,contact,estimated_va,c:]->[pipeline_sum,deal_review,win_loss_ana,we:] | apollo-sal/[query,person_title,email:]->[search_resul,enriched_dat:] | lead-resea/[industry,pain_point,location,count,sourc:]->[leads:] | hubspot-op/[limit,query:]->[contacts:]
+
+### e0.545tm0.50-clawhub_s4-3 clawhub_s4 hop=4
+gong/[GONG_CREDS,call_id,days,max_pages:]->[call_metadat,users_list,calls_list,trans:] | hubspot-op/[limit,query:]->[contacts:] | freshdesk-/[ticket_id,params:]->[tickets,ticket_detai:] | linkedin-l/[industry,location:]->[pdf_report,prospects_li:]
+
+### e0.545tm0.50-skillhub_s1-0 skillhub_s1 hop=5
+wps-office/[file_path:]->[generated_ou:] | ppt-master/[ppt_theme,application_,content_stru,outl:]->[ppt_file,outline_conf,visual_style:] | wps-office/[file_path:]->[generated_ou:] | ppt-genera/[script:]->[refined_scri,slide_struct,html_code:] | ppt-genera/[topic,audience,page_count,style,key_poin:]->[ppt_file,pdf_file,html_file:]
+
+### e0.545tm0.50-skillhub_s1-1 skillhub_s1 hop=5
+wps-office/[file_path:]->[generated_ou:] | ppt-master/[ppt_theme,application_,content_stru,outl:]->[ppt_file,outline_conf,visual_style:] | wps-office/[file_path:]->[generated_ou:] | ppt-genera/[script:]->[refined_scri,slide_struct,html_code:] | ppt-genera/[topic,audience,page_count,style,key_poin:]->[ppt_file,pdf_file,html_file:]
+
+### e0.545tm0.50-skillhub_s1-2 skillhub_s1 hop=4
+wps-office/[file_path:]->[json_result:] | ppt-master/[ppt_theme,application_,content_stru,outl:]->[ppt_file,outline_conf,visual_style:] | wps-office/[file_path:]->[generated_ou:] | ppt-genera/[topic,audience,page_count,style,key_poin:]->[ppt_file,pdf_file,html_file:]
+
+### e0.545tm0.50-skillhub_s1-3 skillhub_s1 hop=5
+wps-office/[file_path:]->[generated_ou:] | ppt-genera/[topic,audience,page_count,style,key_poin:]->[ppt_file,pdf_file,html_file:] | wps-office/[file_path:]->[generated_ou:] | ppt-genera/[script:]->[refined_scri,slide_struct,html_code:] | ppt-master/[ppt_theme,application_,content_stru,outl:]->[ppt_file,outline_conf,visual_style:]
+
+### e0.545tm0.50-skillhub_s2-0 skillhub_s2 hop=4
+humanizer/[text:]->[humanized_te:] | 微信公众号写作工具/[topic:]->[article:] | "ai-logo-m/[brand_name,industry_clu,style_prefer,col:]->[logo_images,task_id,billing_info:] | "personali/[occasion,recipient,story_detail,required:]->[title,lyrics,production_c,audio_materi,t:]
+
+### e0.545tm0.50-skillhub_s2-1 skillhub_s2 hop=4
+"ai-image-/[image,model,count,client_reque:]->[edited_image,billing.net_,task_id:] | "ai-logo-m/[brand_name,industry_clu,style_prefer,col:]->[logo_images,task_id,billing_info:] | humanizer/[text:]->[humanized_te:] | "poster-de/[activity_des,source_photo,approved_dra,p:]->[poster_image,task_id,billing_info,artifa:]
+
+### e0.545tm0.50-skillhub_s2-2 skillhub_s2 hop=4
+humanizer/[text:]->[humanized_te:] | "suno-lyri/[lyrics,mode,title,prompt,vocal_gender:]->[clips,task_id,billing_info:] | 微信公众号写作工具/[topic:]->[article:] | libai-skil/[text:]->[processed_te,diagnosis_re:]
+
+### e0.545tm0.50-skillhub_s2-3 skillhub_s2 hop=4
+"personali/[occasion,recipient,story_detail,required:]->[title,lyrics,production_c,audio_materi,t:] | "wechat-co/[title,theme,summary,reference_im,draft_i:]->[cover_image,task_id,billing_deta:] | 降AI率 · 去AI/[original_tex:]->[optimized_te,transformati,quantitative:] | "suno-lyri/[lyrics,mode,title,prompt,vocal_gender:]->[clips,task_id,billing_info:]
+
+### e0.545tm0.50-skillhub_s3-0 skillhub_s3 hop=4
+"数据分析大师"/[market_resea,social_media,advertising_:]->[market_resea,sentiment_an,roi_analysis,v:] | smart-offi/[file,operation_ty,content_type,format:]->[processed_fi,security_aud,efficiency_r:] | academic-f/[data,type,output,theme,journal,verify,pu:]->[figure,exit_code:] | financial-/[financial_re,api_key:]->[analysis_rep,markdown_rep:]
+
+### e0.545tm0.50-skillhub_s3-2 skillhub_s3 hop=4
+"数据分析大师"/[market_resea,social_media,advertising_:]->[market_resea,sentiment_an,roi_analysis,v:] | "camscanne/[files,operation_ty,output_forma,auth_tok:]->[processed_fi,ocr_text,enhanced_ima:] | excel-data/[input_file,sheet,limit,dedup,fill_na,str:]->[output_file,chart_image:] | data-analy/[data_file,analysis_req,data_format:]->[analysis_rep,visualizatio,data_quality,s:]
+
+### e0.545tm0.50-skillhub_s3-3 skillhub_s3 hop=4
+"数据分析大师"/[market_resea,social_media,advertising_:]->[market_resea,sentiment_an,roi_analysis,v:] | smart-offi/[file,operation_ty,content_type,format:]->[processed_fi,security_aud,efficiency_r:] | excel-char/[file_path:]->[generated_ou:] | bid-data-a/[BBIAO_API_KE,BBIAO_SERVER:]->[bidding_data:]
+
+### e0.545tm0.50-skillhub_s4-0 skillhub_s4 hop=4
+video-acco/[user_goal,target_audie,existing_mat,cons:]->[conclusion,structured_c,execution_st,tem:] | workbuddy-/[meeting_sour,template_typ,destination,co:]->[structured_m,distribution,todo_items:] | video-scri/[video_url,video_file,transcript,long_aud:]->[transcript,script_analy,content_fram,rec:] | ecommerce-/[ecommerce_pl,user_goal,time_period,const:]->[dashboard_re,execution_st,checklist,risk:]
+
+### e0.545tm0.50-skillhub_s4-1 skillhub_s4 hop=3
+电商运营全能助手/[product_name,core_selling,target_audie,c:]->[optimized_ti,main_image_c,detail_page_,p:] | nwi-ecomme/[api_key,platform_ids,brand_ids,cid_ids,s:]->[response:] | ecommerce-/[ecommerce_pl,user_goal,time_period,const:]->[dashboard_re,execution_st,checklist,risk:]
+
+### e0.545tm0.50-skillhub_s4-2 skillhub_s4 hop=4
+workbuddy-/[meeting_sour,template_typ,destination,co:]->[structured_m,distribution,todo_items:] | "short-vid/[text_input,audio_input,file_input,url_in:]->[script_outpu,storyboard_o,voiceover_ou,t:] | ecommerce-/[ecommerce_pl,user_goal,time_period,const:]->[dashboard_re,execution_st,checklist,risk:] | video-scri/[video_url,video_file,transcript,long_aud:]->[transcript,script_analy,content_fram,rec:]
+
+### e0.545tm0.50-skillhub_s4-3 skillhub_s4 hop=4
+电商运营全能助手/[product_name,core_selling,target_audie,c:]->[optimized_ti,main_image_c,detail_page_,p:] | '中文 AI 去痕工/[text,tone:]->[humanized_te,quality_scor,before_after:] | ecommerce-/[ecommerce_pl,user_goal,time_period,const:]->[dashboard_re,execution_st,checklist,risk:] | "short-vid/[text_input,audio_input,file_input,url_in:]->[script_outpu,storyboard_o,voiceover_ou,t:]
+
+### e0.555tm0.30-clawhub_s1-0 clawhub_s1 hop=4
+caldav-cal/[command,date_range,search_term,event_det:]->[event_list,sync_status,search_resul:] | email-dail/[email_accoun,email_input_,password_inp,n:]->[emails_list,email_summar,screenshot:] | read-word/[query_input:]->[generated_ou:] | meeting-to/[transcript_o,participant_,preferred_du,a:]->[short_summar,action_items,open_questio,d:]
+
+### e0.555tm0.30-clawhub_s1-1 clawhub_s1 hop=3
+caldav-cal/[command,date_range,search_term,event_det:]->[event_list,sync_status,search_resul:] | tencent-me/[TENCENT_MEET,timezone:]->[time_now_str,time_yesterd,time_week_st,p:] | read-word/[query_input:]->[generated_ou:]
+
+### e0.555tm0.30-clawhub_s1-2 clawhub_s1 hop=4
+read-word/[query_input:]->[generated_ou:] | tencent-me/[TENCENT_MEET,timezone:]->[time_now_str,time_yesterd,time_week_st,p:] | meeting-to/[transcript_o,participant_,preferred_du,a:]->[short_summar,action_items,open_questio,d:] | gog/[client_secre,email,services,query,max,to:]->[json,exported_fil,document_con:]
+
+### e0.555tm0.30-clawhub_s1-3 clawhub_s1 hop=4
+meeting-to/[transcript_o,participant_,preferred_du,a:]->[short_summar,action_items,open_questio,d:] | gog/[client_secre,email,services,query,max,to:]->[json,exported_fil,document_con:] | tencent-me/[TENCENT_MEET,timezone:]->[time_now_str,time_yesterd,time_week_st,p:] | outlook/[count,query,email,id,folder,to,subj,body:]->[emails,attachments,folders,stats,events,:]
+
+### e0.555tm0.30-clawhub_s2-0 clawhub_s2 hop=4
+image-gene/[prompt,notify_sessi,task_label,chat_mode:]->[message:] | wechat-mp-/[topic_keywor,writing_styl,existing_dra,p:]->[article_draf,image_sugges,publish_resu:] | copywritin/[copy_type,target_audie,product_deta,fram:]->[copy_result,headline_opt,cta_options:] | Summarizer/[source,config_paths:]->[summary,memory_updat:]
+
+### e0.555tm0.30-clawhub_s2-1 clawhub_s2 hop=4
+FFmpeg Vid/[input_file,operation,start_time,end_time:]->[ffmpeg_comma,output_file:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:] | content-wr/[topic_title,target_platf,word_count,styl:]->[generated_co,image_sugges:] | copywritin/[copy_type,target_audie,product_deta,fram:]->[copy_result,headline_opt,cta_options:]
+
+### e0.555tm0.30-clawhub_s2-3 clawhub_s2 hop=4
+Summarizer/[source,config_paths:]->[summary,memory_updat:] | canvas-des/[user_instruc:]->[design_philo,manifesto,visual_art:] | FFmpeg Vid/[input_file,operation,start_time,end_time:]->[ffmpeg_comma,output_file:] | wechat-mp-/[topic_keywor,writing_styl,existing_dra,p:]->[article_draf,image_sugges,publish_resu:]
+
+### e0.555tm0.30-clawhub_s3-0 clawhub_s3 hop=4
+csv-pipeli/[data_file,delimiter,operations:]->[processed_da,summary_repo:] | stock-anal/[prompt,notify_sessi,task_label,chat_mode:]->[message:] | sql-toolki/[database_typ,query,schema_opera,connecti:]->[query_result,schema_info,exported_dat,st:] | mx-macro-d/[query,EM_API_KEY:]->[csv_files,description_:]
+
+### e0.555tm0.30-clawhub_s3-1 clawhub_s3 hop=4
+stock-anal/[prompt,notify_sessi,task_label,chat_mode:]->[message:] | sql-toolki/[database_typ,query,schema_opera,connecti:]->[query_result,schema_info,exported_dat,st:] | mx-macro-d/[query,EM_API_KEY:]->[csv_files,description_:] | data-analy/[data_file,analysis_typ,chart_type:]->[analysis_rep,visualizatio,cleaned_data,s:]
+
+### e0.555tm0.30-clawhub_s3-3 clawhub_s3 hop=3
+data-analy/[data_file,analysis_typ,chart_type:]->[analysis_rep,visualizatio,cleaned_data,s:] | mx-macro-d/[query,EM_API_KEY:]->[csv_files,description_:] | duckdb-en/[sql_command,input_file,output_forma,read:]->[query_result,converted_fi:]
+
+### e0.555tm0.30-clawhub_s4-0 clawhub_s4 hop=4
+salesforce/[query,target_org,result_forma,bulk,wait_:]->[query_result,csv_export:] | freshdesk-/[ticket_id,params:]->[tickets,ticket_detai:] | attio/[ATTIO_API_KE,object,query,id,json,list_s:]->[records,note,task,pipeline_ent:] | apollo-sal/[query,person_title,email:]->[search_resul,enriched_dat:]
+
+### e0.555tm0.30-clawhub_s4-2 clawhub_s4 hop=4
+salesforce/[query,target_org,result_forma,bulk,wait_:]->[query_result,csv_export:] | freshdesk-/[ticket_id,params:]->[tickets,ticket_detai:] | hubspot-op/[limit,query:]->[contacts:] | attio/[ATTIO_API_KE,object,query,id,json,list_s:]->[records,note,task,pipeline_ent:]
+
+### e0.555tm0.30-clawhub_s4-3 clawhub_s4 hop=4
+Sales Pipe/[deal_name,company,contact,estimated_va,c:]->[pipeline_sum,deal_review,win_loss_ana,we:] | linkedin-l/[industry,location:]->[pdf_report,prospects_li:] | lead-resea/[industry,pain_point,location,count,sourc:]->[leads:] | attio/[ATTIO_API_KE,object,query,id,json,list_s:]->[records,note,task,pipeline_ent:]
+
+### e0.555tm0.30-skillhub_s1-0 skillhub_s1 hop=5
+wps-office/[query_input,file_path:]->[generated_ou:] | ppt-master/[ppt_theme,application_,content_stru,outl:]->[ppt_file,outline_conf,visual_style:] | wps-office/[file_path:]->[generated_ou:] | office-aut/[template_fil,data_file,output_direc,emai:]->[generated_do,execution_re,processed_da,e:] | ppt-genera/[topic,audience,page_count,style,key_poin:]->[ppt_file,pdf_file,html_file:]
+
+### e0.555tm0.30-skillhub_s1-1 skillhub_s1 hop=6
+wps-office/[file_path:]->[generated_ou:] | ppt-master/[ppt_theme,application_,content_stru,outl:]->[ppt_file,outline_conf,visual_style:] | wps-office/[file_path:]->[generated_ou:] | pdf-image-/[file_url,REDFOX_API_K:]->[extracted_te,tables,markdown_fil:] | wps-office/[file_path:]->[generated_ou:] | excel-auto/[excel_file,task_descrip,formatting_r:]->[processed_fi,python_scrip:]
+
+### e0.555tm0.30-skillhub_s1-2 skillhub_s1 hop=6
+wps-office/[file_path:]->[generated_ou:] | office-aut/[template_fil,data_file,output_direc,emai:]->[generated_do,execution_re,processed_da,e:] | wps-office/[file_path:]->[generated_ou:] | ppt-master/[ppt_theme,application_,content_stru,outl:]->[ppt_file,outline_conf,visual_style:] | wps-office/[file_path:]->[generated_ou:] | pdf-image-/[file_url,REDFOX_API_K:]->[extracted_te,tables,markdown_fil:]
+
+### e0.555tm0.30-skillhub_s1-3 skillhub_s1 hop=5
+wps-office/[query_input,file_path:]->[generated_ou:] | gongwenfor/[title,input,output,format,redhead,doc-nu:]->[output.docx,output.pdf:] | wps-office/[file_path:]->[generated_ou:] | 一键排版-政府公文格/[original_fil,content:]->[formatted_fi:] | office-aut/[template_fil,data_file,output_direc,emai:]->[generated_do,execution_re,processed_da,e:]
+
+### e0.555tm0.30-skillhub_s2-0 skillhub_s2 hop=4
+wechat-wri/[keyword,max_items,start_date,user_style_:]->[generated_ar,trend_analys,differentiat:] | 降AI率 · 去AI/[original_tex:]->[optimized_te,transformati,quantitative:] | "suno-lyri/[lyrics,mode,title,prompt,vocal_gender:]->[clips,task_id,billing_info:] | 微信公众号写作工具/[topic:]->[article:]
+
+### e0.555tm0.30-skillhub_s2-1 skillhub_s2 hop=4
+official-d/[document_typ,content,scenario_det,facts:]->[draft_docume,format_check,ai_flavor_re:] | "poster-de/[activity_des,source_photo,approved_dra,p:]->[poster_image,task_id,billing_info,artifa:] | 降AI率 · 去AI/[original_tex:]->[optimized_te,transformati,quantitative:] | libai-skil/[text:]->[processed_te,diagnosis_re:]
+
+### e0.555tm0.30-skillhub_s2-2 skillhub_s2 hop=4
+"ai-image-/[image,model,count,client_reque:]->[edited_image,billing.net_,task_id:] | wechat-wri/[keyword,max_items,start_date,user_style_:]->[generated_ar,trend_analys,differentiat:] | "suno-lyri/[lyrics,mode,title,prompt,vocal_gender:]->[clips,task_id,billing_info:] | "poster-de/[activity_des,source_photo,approved_dra,p:]->[poster_image,task_id,billing_info,artifa:]
+
+### e0.555tm0.30-skillhub_s2-3 skillhub_s2 hop=4
+official-d/[document_typ,content,scenario_det,facts:]->[draft_docume,format_check,ai_flavor_re:] | "poster-de/[activity_des,source_photo,approved_dra,p:]->[poster_image,task_id,billing_info,artifa:] | humanizer/[text:]->[humanized_te:] | libai-skil/[text:]->[processed_te,diagnosis_re:]
+
+### e0.555tm0.30-skillhub_s3-0 skillhub_s3 hop=4
+excel-merg/[file_path:]->[generated_ou:] | smart-offi/[file,operation_ty,content_type,format:]->[processed_fi,security_aud,efficiency_r:] | chat2duckd/[file_path:]->[generated_ou:] | excel-data/[input_file,sheet,limit,dedup,fill_na,str:]->[output_file,chart_image:]
+
+### e0.555tm0.30-skillhub_s3-1 skillhub_s3 hop=4
+onequant-b/[file_path:]->[generated_ou:] | excel-data/[input_file,sheet,limit,dedup,fill_na,str:]->[output_file,chart_image:] | data-visua/[input_data:]->[dashboard_ht:] | smart-offi/[file,operation_ty,content_type,format:]->[processed_fi,security_aud,efficiency_r:]
+
+### e0.555tm0.30-skillhub_s3-2 skillhub_s3 hop=4
+excel-auto/[excel_file,format_instr,merge_instru:]->[processed_fi,python_scrip:] | voicescope/[file_path:]->[generated_ou:] | excel-data/[input_file,sheet,limit,dedup,fill_na,str:]->[output_file,chart_image:] | summarize/[text,file,url,keywords,length,output,key:]->[summary,keywords,metadata:]
+
+### e0.555tm0.30-skillhub_s3-3 skillhub_s3 hop=4
+excel-char/[file_path:]->[generated_ou:] | excel-data/[input_file,sheet,limit,dedup,fill_na,str:]->[output_file,chart_image:] | sql-master/[sql_query,database_typ,explain_resu,data:]->[optimized_sq,execution_pl,index_recomm,v:] | smart-offi/[file,operation_ty,content_type,format:]->[processed_fi,security_aud,efficiency_r:]
+
+### e0.555tm0.30-skillhub_s4-0 skillhub_s4 hop=4
+video-acco/[user_goal,target_audie,existing_mat,cons:]->[conclusion,structured_c,execution_st,tem:] | '中文 AI 去痕工/[text,tone:]->[humanized_te,quality_scor,before_after:] | 电商运营全能助手/[product_name,core_selling,target_audie,c:]->[optimized_ti,main_image_c,detail_page_,p:] | ecommerce-/[ecommerce_pl,user_goal,time_period,const:]->[dashboard_re,execution_st,checklist,risk:]
+
+### e0.555tm0.30-skillhub_s4-1 skillhub_s4 hop=4
+workbuddy-/[meeting_sour,template_typ,destination,co:]->[structured_m,distribution,todo_items:] | "short-vid/[text_input,audio_input,file_input,url_in:]->[script_outpu,storyboard_o,voiceover_ou,t:] | ecommerce-/[ecommerce_pl,user_goal,time_period,const:]->[dashboard_re,execution_st,checklist,risk:] | '中文 AI 去痕工/[text,tone:]->[humanized_te,quality_scor,before_after:]
+
+### e0.555tm0.30-skillhub_s4-2 skillhub_s4 hop=4
+video-scri/[video_url,video_file,transcript,long_aud:]->[transcript,script_analy,content_fram,rec:] | 电商运营全能助手/[product_name,core_selling,target_audie,c:]->[optimized_ti,main_image_c,detail_page_,p:] | "short-vid/[text_input,audio_input,file_input,url_in:]->[script_outpu,storyboard_o,voiceover_ou,t:] | '中文 AI 去痕工/[text,tone:]->[humanized_te,quality_scor,before_after:]
+
+### e0.555tm0.30-skillhub_s4-3 skillhub_s4 hop=4
+video-scri/[video_url,video_file,transcript,long_aud:]->[transcript,script_analy,content_fram,rec:] | "short-vid/[text_input,audio_input,file_input,url_in:]->[script_outpu,storyboard_o,voiceover_ou,t:] | 电商多平台比价/[product_name,product_url,region_prefe,pl:]->[comparison_t,best_value,lowest_price,avo:] | ecommerce-/[ecommerce_pl,user_goal,time_period,const:]->[dashboard_re,execution_st,checklist,risk:]
+
+### e0.555tm0.50-clawhub_s1-0 clawhub_s1 hop=4
+caldav-cal/[command,date_range,search_term,event_det:]->[event_list,sync_status,search_resul:] | outlook/[count,query,email,id,folder,to,subj,body:]->[emails,attachments,folders,stats,events,:] | gog-calend/[date_range,keyword,excluded_cal,output_f:]->[events,filtered_cal:] | meeting-to/[transcript_o,participant_,preferred_du,a:]->[short_summar,action_items,open_questio,d:]
+
+### e0.555tm0.50-clawhub_s1-1 clawhub_s1 hop=4
+email-gmai/[emailId,threadId,from,to,subject,label,q:]->[email,thread,messages:] | email-dail/[email_accoun,email_input_,password_inp,n:]->[emails_list,email_summar,screenshot:] | outlook/[count,query,email,id,folder,to,subj,body:]->[emails,attachments,folders,stats,events,:] | meeting-to/[transcript_o,participant_,preferred_du,a:]->[short_summar,action_items,open_questio,d:]
+
+### e0.555tm0.50-clawhub_s1-2 clawhub_s1 hop=3
+caldav-cal/[command,date_range,search_term,event_det:]->[event_list,sync_status,search_resul:] | meeting-to/[transcript_o,participant_,preferred_du,a:]->[short_summar,action_items,open_questio,d:] | email-dail/[email_accoun,email_input_,password_inp,n:]->[emails_list,email_summar,screenshot:]
+
+### e0.555tm0.50-clawhub_s2-0 clawhub_s2 hop=4
+Summarizer/[source,config_paths:]->[summary,memory_updat:] | content-wr/[topic_title,target_platf,word_count,styl:]->[generated_co,image_sugges:] | image-gene/[prompt,notify_sessi,task_label,chat_mode:]->[message:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:]
+
+### e0.555tm0.50-clawhub_s2-1 clawhub_s2 hop=4
+Summarizer/[source,config_paths:]->[summary,memory_updat:] | wechat-mp-/[topic_keywor,writing_styl,existing_dra,p:]->[article_draf,image_sugges,publish_resu:] | canvas-des/[user_instruc:]->[design_philo,manifesto,visual_art:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:]
+
+### e0.555tm0.50-clawhub_s2-2 clawhub_s2 hop=4
+Summarizer/[source,config_paths:]->[summary,memory_updat:] | FFmpeg Vid/[input_file,operation,start_time,end_time:]->[ffmpeg_comma,output_file:] | video-subt/[video_file,srt,burn,embed,translate,lang:]->[text_transcr,srt_file,burned_video:] | canvas-des/[user_instruc:]->[design_philo,manifesto,visual_art:]
+
+### e0.555tm0.50-clawhub_s2-3 clawhub_s2 hop=3
+Summarizer/[source,config_paths:]->[summary,memory_updat:] | copywritin/[copy_type,target_audie,product_deta,fram:]->[copy_result,headline_opt,cta_options:] | image-gene/[prompt,notify_sessi,task_label,chat_mode:]->[message:]
+
+### e0.555tm0.50-clawhub_s3-0 clawhub_s3 hop=3
+csv-pipeli/[data_file,delimiter,operations:]->[processed_da,summary_repo:] | excel-spre/[prompt,notify_sessi,task_label,chat_mode:]->[message,spreadsheet:] | sql-toolki/[database_typ,query,schema_opera,connecti:]->[query_result,schema_info,exported_dat,st:]
+
+### e0.555tm0.50-clawhub_s3-1 clawhub_s3 hop=4
+csv-pipeli/[data_file,delimiter,operations:]->[processed_da,summary_repo:] | dashboard-/[prompt,notify_sessi,task_label,chat_mode:]->[message:] | stock-anal/[prompt,notify_sessi,task_label,chat_mode:]->[message:] | mx-stocks-/[query,select-type,EM_API_KEY:]->[csv_path,row_count,description:]
+
+### e0.555tm0.50-clawhub_s3-2 clawhub_s3 hop=4
+data-analy/[data_file,analysis_typ,chart_type:]->[analysis_rep,visualizatio,cleaned_data,s:] | dashboard-/[prompt,notify_sessi,task_label,chat_mode:]->[message:] | sql-toolki/[database_typ,query,schema_opera,connecti:]->[query_result,schema_info,exported_dat,st:] | mx-stocks-/[query,select-type,EM_API_KEY:]->[csv_path,row_count,description:]
+
+### e0.555tm0.50-clawhub_s3-3 clawhub_s3 hop=4
+csv-pipeli/[data_file,delimiter,operations:]->[processed_da,summary_repo:] | stock-anal/[prompt,notify_sessi,task_label,chat_mode:]->[message:] | excel-spre/[prompt,notify_sessi,task_label,chat_mode:]->[message,spreadsheet:] | data-analy/[data_file,analysis_typ,chart_type:]->[analysis_rep,visualizatio,cleaned_data,s:]
+
+### e0.555tm0.50-clawhub_s4-0 clawhub_s4 hop=3
+lead-resea/[industry,pain_point,location,count,sourc:]->[leads:] | freshdesk-/[ticket_id,params:]->[tickets,ticket_detai:] | apollo-sal/[query,person_title,email:]->[search_resul,enriched_dat:]
+
+### e0.555tm0.50-clawhub_s4-1 clawhub_s4 hop=4
+Sales Pipe/[deal_name,company,contact,estimated_va,c:]->[pipeline_sum,deal_review,win_loss_ana,we:] | linkedin-l/[industry,location:]->[pdf_report,prospects_li:] | attio/[ATTIO_API_KE,object,query,id,json,list_s:]->[records,note,task,pipeline_ent:] | hubspot-op/[limit,query:]->[contacts:]
+
+### e0.555tm0.50-skillhub_s1-0 skillhub_s1 hop=5
+wps-office/[query_input,file_path:]->[generated_ou:] | ppt-genera/[script:]->[refined_scri,slide_struct,html_code:] | ppt-genera/[topic,audience,page_count,style,key_poin:]->[ppt_file,pdf_file,html_file:] | wps-office/[file_path:]->[generated_ou:] | ppt-master/[ppt_theme,application_,content_stru,outl:]->[ppt_file,outline_conf,visual_style:]
+
+### e0.555tm0.50-skillhub_s1-1 skillhub_s1 hop=6
+wps-office/[file_path:]->[generated_ou:] | ppt-genera/[script:]->[refined_scri,slide_struct,html_code:] | wps-office/[query_input,file_path:]->[generated_ou:] | ppt-master/[ppt_theme,application_,content_stru,outl:]->[ppt_file,outline_conf,visual_style:] | wps-office/[file_path:]->[generated_ou:] | ppt-genera/[topic,audience,page_count,style,key_poin:]->[ppt_file,pdf_file,html_file:]
+
+### e0.555tm0.50-skillhub_s1-2 skillhub_s1 hop=4
+wps-office/[file_path:]->[generated_ou:] | doc-snapsh/[target_direc,platform,version_name,descr:]->[snapshot_met,operation_lo:] | ppt-genera/[script:]->[refined_scri,slide_struct,html_code:] | ppt-genera/[topic,audience,page_count,style,key_poin:]->[ppt_file,pdf_file,html_file:]
+
+### e0.555tm0.50-skillhub_s1-3 skillhub_s1 hop=5
+wps-office/[file_path:]->[generated_ou:] | doc-snapsh/[target_direc,platform,version_name,descr:]->[snapshot_met,operation_lo:] | ppt-genera/[topic,audience,page_count,style,key_poin:]->[ppt_file,pdf_file,html_file:] | wps-office/[file_path:]->[generated_ou:] | ppt-master/[ppt_theme,application_,content_stru,outl:]->[ppt_file,outline_conf,visual_style:]
+
+### e0.555tm0.50-skillhub_s2-0 skillhub_s2 hop=4
+official-d/[document_typ,content,scenario_det,facts:]->[draft_docume,format_check,ai_flavor_re:] | 降AI率 · 去AI/[original_tex:]->[optimized_te,transformati,quantitative:] | "gpt-image/[text_prompt,reference_im,model,count,out:]->[generated_im,billing_info,task_id:] | "poster-de/[activity_des,source_photo,approved_dra,p:]->[poster_image,task_id,billing_info,artifa:]
+
+### e0.555tm0.50-skillhub_s2-1 skillhub_s2 hop=4
+official-d/[document_typ,content,scenario_det,facts:]->[draft_docume,format_check,ai_flavor_re:] | "wechat-co/[title,theme,summary,reference_im,draft_i:]->[cover_image,task_id,billing_deta:] | "suno-lyri/[lyrics,mode,title,prompt,vocal_gender:]->[clips,task_id,billing_info:] | 降AI率 · 去AI/[original_tex:]->[optimized_te,transformati,quantitative:]
+
+### e0.555tm0.50-skillhub_s2-2 skillhub_s2 hop=4
+"ai-image-/[image,model,count,client_reque:]->[edited_image,billing.net_,task_id:] | "personali/[occasion,recipient,story_detail,required:]->[title,lyrics,production_c,audio_materi,t:] | "poster-de/[activity_des,source_photo,approved_dra,p:]->[poster_image,task_id,billing_info,artifa:] | "ai-logo-m/[brand_name,industry_clu,style_prefer,col:]->[logo_images,task_id,billing_info:]
+
+### e0.555tm0.50-skillhub_s2-3 skillhub_s2 hop=4
+"ai-logo-m/[brand_name,industry_clu,style_prefer,col:]->[logo_images,task_id,billing_info:] | wechat-ai-/[app_id,app_secret,markdown_con,markdown_:]->[draft_articl,title_option,topic_scores,a:] | 微信公众号写作工具/[topic:]->[article:] | "poster-de/[activity_des,source_photo,approved_dra,p:]->[poster_image,task_id,billing_info,artifa:]
+
+### e0.555tm0.50-skillhub_s3-0 skillhub_s3 hop=4
+"数据分析大师"/[market_resea,social_media,advertising_:]->[market_resea,sentiment_an,roi_analysis,v:] | "camscanne/[files,operation_ty,output_forma,auth_tok:]->[processed_fi,ocr_text,enhanced_ima:] | Excel数据清洗大/[excel_file,operation_ty,operation_de,out:]->[cleaned_file,cleaning_rep,backup_file:] | bid-data-a/[BBIAO_API_KE,BBIAO_SERVER:]->[bidding_data:]
+
+### e0.555tm0.50-skillhub_s3-1 skillhub_s3 hop=4
+"数据分析大师"/[market_resea,social_media,advertising_:]->[market_resea,sentiment_an,roi_analysis,v:] | academic-f/[data,type,output,theme,journal,verify,pu:]->[figure,exit_code:] | financial-/[financial_re,api_key:]->[analysis_rep,markdown_rep:] | bid-data-a/[BBIAO_API_KE,BBIAO_SERVER:]->[bidding_data:]
+
+### e0.555tm0.50-skillhub_s3-2 skillhub_s3 hop=4
+"数据分析大师"/[market_resea,social_media,advertising_:]->[market_resea,sentiment_an,roi_analysis,v:] | data-visua/[input_data:]->[dashboard_ht:] | excel-char/[file_path:]->[generated_ou:] | summarize/[text,file,url,keywords,length,output,key:]->[summary,keywords,metadata:]
+
+### e0.555tm0.50-skillhub_s3-3 skillhub_s3 hop=4
+"数据分析大师"/[market_resea,social_media,advertising_:]->[market_resea,sentiment_an,roi_analysis,v:] | smart-offi/[file,operation_ty,content_type,format:]->[processed_fi,security_aud,efficiency_r:] | excel-data/[input_file,sheet,limit,dedup,fill_na,str:]->[output_file,chart_image:] | data-analy/[data_file,analysis_req,data_format:]->[analysis_rep,visualizatio,data_quality,s:]
+
+### e0.555tm0.50-skillhub_s4-1 skillhub_s4 hop=3
+video-scri/[video_url,video_file,transcript,long_aud:]->[transcript,script_analy,content_fram,rec:] | "short-vid/[video_link,voiceover_sc,video_descri,pla:]->[analysis_rep,script_six_p,replication_:] | ecommerce-/[ecommerce_pl,user_goal,time_period,const:]->[dashboard_re,execution_st,checklist,risk:]
+
+### e0.555tm0.50-skillhub_s4-2 skillhub_s4 hop=4
+video-acco/[user_goal,target_audie,existing_mat,cons:]->[conclusion,structured_c,execution_st,tem:] | "short-vid/[text_input,audio_input,file_input,url_in:]->[script_outpu,storyboard_o,voiceover_ou,t:] | ecommerce-/[ecommerce_pl,user_goal,time_period,const:]->[dashboard_re,execution_st,checklist,risk:] | 电商运营全能助手/[product_name,core_selling,target_audie,c:]->[optimized_ti,main_image_c,detail_page_,p:]
+
+### e0.555tm0.50-skillhub_s4-3 skillhub_s4 hop=4
+"short-vid/[video_link,voiceover_sc,video_descri,pla:]->[analysis_rep,script_six_p,replication_:] | "short-vid/[text_input,audio_input,file_input,url_in:]->[script_outpu,storyboard_o,voiceover_ou,t:] | 电商运营全能助手/[product_name,core_selling,target_audie,c:]->[optimized_ti,main_image_c,detail_page_,p:] | kuajing-ma/[target_marke,product_type,team_size,star:]->[market_analy,platform_log,compliance_t,l:]
+
+### e0.565tm0.30-clawhub_s1-0 clawhub_s1 hop=4
+email-gmai/[emailId,threadId,from,to,subject,label,q:]->[email,thread,messages:] | outlook/[count,query,email,id,folder,to,subj,body:]->[emails,attachments,folders,stats,events,:] | email-dail/[email_accoun,email_input_,password_inp,n:]->[emails_list,email_summar,screenshot:] | meeting-to/[transcript_o,participant_,preferred_du,a:]->[short_summar,action_items,open_questio,d:]
+
+### e0.565tm0.30-clawhub_s1-1 clawhub_s1 hop=3
+email-gmai/[emailId,threadId,from,to,subject,label,q:]->[email,thread,messages:] | outlook/[count,query,email,id,folder,to,subj,body:]->[emails,attachments,folders,stats,events,:] | email-dail/[email_accoun,email_input_,password_inp,n:]->[emails_list,email_summar,screenshot:]
+
+### e0.565tm0.30-clawhub_s1-3 clawhub_s1 hop=4
+email-gmai/[emailId,threadId,from,to,subject,label,q:]->[email,thread,messages:] | outlook/[count,query,email,id,folder,to,subj,body:]->[emails,attachments,folders,stats,events,:] | meeting-to/[transcript_o,participant_,preferred_du,a:]->[short_summar,action_items,open_questio,d:] | email-dail/[email_accoun,email_input_,password_inp,n:]->[emails_list,email_summar,screenshot:]
+
+### e0.565tm0.30-clawhub_s2-0 clawhub_s2 hop=4
+video-tran/[url,lang,timestamps,keep-bracket,output-:]->[transcript,video,audio,subtitles,formats:] | copywritin/[copy_type,target_audie,product_deta,fram:]->[copy_result,headline_opt,cta_options:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:] | video-subt/[video_file,srt,burn,embed,translate,lang:]->[text_transcr,srt_file,burned_video:]
+
+### e0.565tm0.30-clawhub_s2-1 clawhub_s2 hop=4
+video-tran/[url,lang,timestamps,keep-bracket,output-:]->[transcript,video,audio,subtitles,formats:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:] | content-wr/[topic_title,target_platf,word_count,styl:]->[generated_co,image_sugges:] | copywritin/[copy_type,target_audie,product_deta,fram:]->[copy_result,headline_opt,cta_options:]
+
+### e0.565tm0.30-clawhub_s2-3 clawhub_s2 hop=4
+image-gene/[prompt,notify_sessi,task_label,chat_mode:]->[message:] | Summarizer/[source,config_paths:]->[summary,memory_updat:] | canvas-des/[user_instruc:]->[design_philo,manifesto,visual_art:] | copywritin/[copy_type,target_audie,product_deta,fram:]->[copy_result,headline_opt,cta_options:]
+
+### e0.565tm0.30-clawhub_s3-1 clawhub_s3 hop=4
+csv-pipeli/[data_file,delimiter,operations:]->[processed_da,summary_repo:] | duckdb-en/[sql_command,input_file,output_forma,read:]->[query_result,converted_fi:] | sql-toolki/[database_typ,query,schema_opera,connecti:]->[query_result,schema_info,exported_dat,st:] | excel-week/[source_data_,week_definit,data_diction,b:]->[build_plan,workbook_spe,power_query_,ref:]
+
+### e0.565tm0.30-clawhub_s3-2 clawhub_s3 hop=3
+duckdb-en/[sql_command,input_file,output_forma,read:]->[query_result,converted_fi:] | sql-toolki/[database_typ,query,schema_opera,connecti:]->[query_result,schema_info,exported_dat,st:] | mx-macro-d/[query,EM_API_KEY:]->[csv_files,description_:]
+
+### e0.565tm0.30-clawhub_s3-3 clawhub_s3 hop=3
+csv-pipeli/[data_file,delimiter,operations:]->[processed_da,summary_repo:] | excel-week/[source_data_,week_definit,data_diction,b:]->[build_plan,workbook_spe,power_query_,ref:] | sql-toolki/[database_typ,query,schema_opera,connecti:]->[query_result,schema_info,exported_dat,st:]
+
+### e0.565tm0.30-clawhub_s4-2 clawhub_s4 hop=3
+Sales Pipe/[deal_name,company,contact,estimated_va,c:]->[pipeline_sum,deal_review,win_loss_ana,we:] | attio/[ATTIO_API_KE,object,query,id,json,list_s:]->[records,note,task,pipeline_ent:] | hubspot-op/[limit,query:]->[contacts:]
+
+### e0.565tm0.30-skillhub_s2-0 skillhub_s2 hop=3
+humanizer/[text:]->[humanized_te:] | humanizer/[text:]->[humanized_te:] | libai-skil/[text:]->[processed_te,diagnosis_re:]
+
+### e0.565tm0.30-skillhub_s2-1 skillhub_s2 hop=4
+humanizer/[text:]->[humanized_te:] | libai-skil/[text:]->[processed_te,diagnosis_re:] | humanizer/[text:]->[humanized_te:] | 降AI率 · 去AI/[original_tex:]->[optimized_te,transformati,quantitative:]
+
+### e0.565tm0.30-skillhub_s2-2 skillhub_s2 hop=4
+humanizer/[text:]->[humanized_te:] | humanizer/[text:]->[humanized_te:] | 降AI率 · 去AI/[original_tex:]->[optimized_te,transformati,quantitative:] | libai-skil/[text:]->[processed_te,diagnosis_re:]
+
+### e0.565tm0.30-skillhub_s2-3 skillhub_s2 hop=3
+humanizer/[text:]->[humanized_te:] | humanizer/[text:]->[humanized_te:] | 降AI率 · 去AI/[original_tex:]->[optimized_te,transformati,quantitative:]
+
+### e0.565tm0.30-skillhub_s3-0 skillhub_s3 hop=3
+smart-offi/[file,operation_ty,content_type,format:]->[processed_fi,security_aud,efficiency_r:] | "camscanne/[files,operation_ty,output_forma,auth_tok:]->[processed_fi,ocr_text,enhanced_ima:] | excel-data/[input_file,sheet,limit,dedup,fill_na,str:]->[output_file,chart_image:]
+
+### e0.565tm0.30-skillhub_s3-1 skillhub_s3 hop=3
+smart-offi/[file,operation_ty,content_type,format:]->[processed_fi,security_aud,efficiency_r:] | summarize/[text,file,url,keywords,length,output,key:]->[summary,keywords,metadata:] | excel-data/[input_file,sheet,limit,dedup,fill_na,str:]->[output_file,chart_image:]
+
+### e0.565tm0.30-skillhub_s3-3 skillhub_s3 hop=4
+smart-offi/[file,operation_ty,content_type,format:]->[processed_fi,security_aud,efficiency_r:] | excel-data/[input_file,sheet,limit,dedup,fill_na,str:]->[output_file,chart_image:] | Excel数据清洗大/[excel_file,operation_ty,operation_de,out:]->[cleaned_file,cleaning_rep,backup_file:] | summarize/[text,file,url,keywords,length,output,key:]->[summary,keywords,metadata:]
+
+### e0.565tm0.50-clawhub_s2-0 clawhub_s2 hop=4
+canvas-des/[user_instruc:]->[design_philo,manifesto,visual_art:] | copywritin/[copy_type,target_audie,product_deta,fram:]->[copy_result,headline_opt,cta_options:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:] | video-tran/[url,lang,timestamps,keep-bracket,output-:]->[transcript,video,audio,subtitles,formats:]
+
+### e0.565tm0.50-clawhub_s2-1 clawhub_s2 hop=4
+canvas-des/[user_instruc:]->[design_philo,manifesto,visual_art:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:] | content-wr/[topic_title,target_platf,word_count,styl:]->[generated_co,image_sugges:] | copywritin/[copy_type,target_audie,product_deta,fram:]->[copy_result,headline_opt,cta_options:]
+
+### e0.565tm0.50-clawhub_s2-2 clawhub_s2 hop=4
+video-tran/[url,lang,timestamps,keep-bracket,output-:]->[transcript,video,audio,subtitles,formats:] | copywritin/[copy_type,target_audie,product_deta,fram:]->[copy_result,headline_opt,cta_options:] | content-wr/[topic_title,target_platf,word_count,styl:]->[generated_co,image_sugges:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:]
+
+### e0.565tm0.50-clawhub_s2-3 clawhub_s2 hop=4
+Summarizer/[source,config_paths:]->[summary,memory_updat:] | video-subt/[video_file,srt,burn,embed,translate,lang:]->[text_transcr,srt_file,burned_video:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:] | copywritin/[copy_type,target_audie,product_deta,fram:]->[copy_result,headline_opt,cta_options:]
+
+### e0.565tm0.50-clawhub_s3-0 clawhub_s3 hop=4
+csv-pipeli/[data_file,delimiter,operations:]->[processed_da,summary_repo:] | excel-week/[source_data_,week_definit,data_diction,b:]->[build_plan,workbook_spe,power_query_,ref:] | sql-toolki/[database_typ,query,schema_opera,connecti:]->[query_result,schema_info,exported_dat,st:] | duckdb-en/[sql_command,input_file,output_forma,read:]->[query_result,converted_fi:]
+
+### e0.565tm0.50-clawhub_s3-1 clawhub_s3 hop=3
+stock-anal/[prompt,notify_sessi,task_label,chat_mode:]->[message:] | excel-spre/[prompt,notify_sessi,task_label,chat_mode:]->[message,spreadsheet:] | dashboard-/[prompt,notify_sessi,task_label,chat_mode:]->[message:]
+
+### e0.565tm0.50-clawhub_s3-2 clawhub_s3 hop=3
+stock-anal/[prompt,notify_sessi,task_label,chat_mode:]->[message:] | excel-spre/[prompt,notify_sessi,task_label,chat_mode:]->[message,spreadsheet:] | excel-week/[source_data_,week_definit,data_diction,b:]->[build_plan,workbook_spe,power_query_,ref:]
+
+### e0.565tm0.50-clawhub_s4-3 clawhub_s4 hop=4
+salesforce/[query,target_org,result_forma,bulk,wait_:]->[query_result,csv_export:] | hubspot-op/[limit,query:]->[contacts:] | apollo-sal/[query,person_title,email:]->[search_resul,enriched_dat:] | attio/[ATTIO_API_KE,object,query,id,json,list_s:]->[records,note,task,pipeline_ent:]
+
+### e0.565tm0.50-skillhub_s2-1 skillhub_s2 hop=3
+humanizer/[text:]->[humanized_te:] | 降AI率 · 去AI/[original_tex:]->[optimized_te,transformati,quantitative:] | libai-skil/[text:]->[processed_te,diagnosis_re:]
+
+### e0.570tm0.30-clawhub_s2-0 clawhub_s2 hop=4
+Summarizer/[source,config_paths:]->[summary,memory_updat:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:] | canvas-des/[user_instruc:]->[design_philo,manifesto,visual_art:] | video-tran/[url,lang,timestamps,keep-bracket,output-:]->[transcript,video,audio,subtitles,formats:]
+
+### e0.570tm0.30-clawhub_s2-1 clawhub_s2 hop=4
+Summarizer/[source,config_paths:]->[summary,memory_updat:] | canvas-des/[user_instruc:]->[design_philo,manifesto,visual_art:] | video-tran/[url,lang,timestamps,keep-bracket,output-:]->[transcript,video,audio,subtitles,formats:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:]
+
+### e0.570tm0.30-clawhub_s2-2 clawhub_s2 hop=3
+Summarizer/[source,config_paths:]->[summary,memory_updat:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:] | video-tran/[url,lang,timestamps,keep-bracket,output-:]->[transcript,video,audio,subtitles,formats:]
+
+### e0.570tm0.30-clawhub_s2-3 clawhub_s2 hop=3
+FFmpeg Vid/[input_file,operation,start_time,end_time:]->[ffmpeg_comma,output_file:] | video-tran/[url,lang,timestamps,keep-bracket,output-:]->[transcript,video,audio,subtitles,formats:] | video-subt/[video_file,srt,burn,embed,translate,lang:]->[text_transcr,srt_file,burned_video:]
+
+### e0.570tm0.30-clawhub_s3-0 clawhub_s3 hop=3
+csv-pipeli/[data_file,delimiter,operations:]->[processed_da,summary_repo:] | duckdb-en/[sql_command,input_file,output_forma,read:]->[query_result,converted_fi:] | sql-toolki/[database_typ,query,schema_opera,connecti:]->[query_result,schema_info,exported_dat,st:]
+
+### e0.570tm0.30-clawhub_s3-2 clawhub_s3 hop=3
+csv-pipeli/[data_file,delimiter,operations:]->[processed_da,summary_repo:] | sql-toolki/[database_typ,query,schema_opera,connecti:]->[query_result,schema_info,exported_dat,st:] | duckdb-en/[sql_command,input_file,output_forma,read:]->[query_result,converted_fi:]
+
+### e0.570tm0.30-clawhub_s4-0 clawhub_s4 hop=4
+Sales Pipe/[deal_name,company,contact,estimated_va,c:]->[pipeline_sum,deal_review,win_loss_ana,we:] | apollo-sal/[query,person_title,email:]->[search_resul,enriched_dat:] | freshdesk-/[ticket_id,params:]->[tickets,ticket_detai:] | attio/[ATTIO_API_KE,object,query,id,json,list_s:]->[records,note,task,pipeline_ent:]
+
+### e0.570tm0.30-clawhub_s4-2 clawhub_s4 hop=4
+Sales Pipe/[deal_name,company,contact,estimated_va,c:]->[pipeline_sum,deal_review,win_loss_ana,we:] | lead-resea/[industry,pain_point,location,count,sourc:]->[leads:] | attio/[ATTIO_API_KE,object,query,id,json,list_s:]->[records,note,task,pipeline_ent:] | hubspot-op/[limit,query:]->[contacts:]
+
+### e0.570tm0.30-clawhub_s4-3 clawhub_s4 hop=4
+attio/[ATTIO_API_KE,object,query,id,json,list_s:]->[records,note,task,pipeline_ent:] | hubspot-op/[limit,query:]->[contacts:] | apollo-sal/[query,person_title,email:]->[search_resul,enriched_dat:] | freshdesk-/[ticket_id,params:]->[tickets,ticket_detai:]
+
+### e0.570tm0.30-skillhub_s2-0 skillhub_s2 hop=3
+libai-skil/[text:]->[processed_te,diagnosis_re:] | humanizer/[text:]->[humanized_te:] | humanizer/[text:]->[humanized_te:]
+
+### e0.570tm0.50-clawhub_s1-2 clawhub_s1 hop=3
+meeting-to/[transcript_o,participant_,preferred_du,a:]->[short_summar,action_items,open_questio,d:] | outlook/[count,query,email,id,folder,to,subj,body:]->[emails,attachments,folders,stats,events,:] | email-to-c/[email_conten,user_confirm,ignore_patte,a:]->[calendar_eve,processed_em,tracked_even:]
+
+### e0.570tm0.50-clawhub_s2-0 clawhub_s2 hop=4
+Summarizer/[source,config_paths:]->[summary,memory_updat:] | canvas-des/[user_instruc:]->[design_philo,manifesto,visual_art:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:] | copywritin/[copy_type,target_audie,product_deta,fram:]->[copy_result,headline_opt,cta_options:]
+
+### e0.570tm0.50-clawhub_s2-1 clawhub_s2 hop=3
+Summarizer/[source,config_paths:]->[summary,memory_updat:] | copywritin/[copy_type,target_audie,product_deta,fram:]->[copy_result,headline_opt,cta_options:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:]
+
+### e0.570tm0.50-clawhub_s2-2 clawhub_s2 hop=4
+Summarizer/[source,config_paths:]->[summary,memory_updat:] | video-subt/[video_file,srt,burn,embed,translate,lang:]->[text_transcr,srt_file,burned_video:] | content-wr/[topic_title,target_platf,word_count,styl:]->[generated_co,image_sugges:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:]
+
+### e0.570tm0.50-clawhub_s2-3 clawhub_s2 hop=4
+Summarizer/[source,config_paths:]->[summary,memory_updat:] | blog-write/[topic,angle_or_the,research_mat,target_l:]->[blog_post,notion_publi:] | video-tran/[url,lang,timestamps,keep-bracket,output-:]->[transcript,video,audio,subtitles,formats:] | canvas-des/[user_instruc:]->[design_philo,manifesto,visual_art:]
+
+### e0.570tm0.50-clawhub_s4-1 clawhub_s4 hop=4
+Sales Pipe/[deal_name,company,contact,estimated_va,c:]->[pipeline_sum,deal_review,win_loss_ana,we:] | salesforce/[query,target_org,result_forma,bulk,wait_:]->[query_result,csv_export:] | attio/[ATTIO_API_KE,object,query,id,json,list_s:]->[records,note,task,pipeline_ent:] | hubspot-op/[limit,query:]->[contacts:]
+
+### e0.575tm0.30-clawhub_s4-0 clawhub_s4 hop=4
+attio/[ATTIO_API_KE,object,query,id,json,list_s:]->[records,note,task,pipeline_ent:] | freshdesk-/[ticket_id,params:]->[tickets,ticket_detai:] | hubspot-op/[limit,query:]->[contacts:] | apollo-sal/[query,person_title,email:]->[search_resul,enriched_dat:]
+
+### e0.575tm0.50-clawhub_s4-0 clawhub_s4 hop=3
+Sales Pipe/[deal_name,company,contact,estimated_va,c:]->[pipeline_sum,deal_review,win_loss_ana,we:] | salesforce/[query,target_org,result_forma,bulk,wait_:]->[query_result,csv_export:] | attio/[ATTIO_API_KE,object,query,id,json,list_s:]->[records,note,task,pipeline_ent:]
+
+### e0.575tm0.50-clawhub_s4-2 clawhub_s4 hop=4
+attio/[ATTIO_API_KE,object,query,id,json,list_s:]->[records,note,task,pipeline_ent:] | freshdesk-/[ticket_id,params:]->[tickets,ticket_detai:] | apollo-sal/[query,person_title,email:]->[search_resul,enriched_dat:] | hubspot-op/[limit,query:]->[contacts:]
+
+### e0.575tm0.50-clawhub_s4-3 clawhub_s4 hop=3
+attio/[ATTIO_API_KE,object,query,id,json,list_s:]->[records,note,task,pipeline_ent:] | freshdesk-/[ticket_id,params:]->[tickets,ticket_detai:] | hubspot-op/[limit,query:]->[contacts:]
+

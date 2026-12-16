@@ -1,0 +1,146 @@
+{
+ "h3/skillhub_s1": {
+  "kept": 446,
+  "patterns": 56
+ },
+ "h3/skillhub_s2": {
+  "kept": 644,
+  "patterns": 291
+ },
+ "h3/skillhub_s3": {
+  "kept": 66,
+  "patterns": 54
+ },
+ "h3/skillhub_s4": {
+  "kept": 133,
+  "patterns": 103
+ },
+ "h3/clawhub_s1": {
+  "kept": 60,
+  "patterns": 42
+ },
+ "h3/clawhub_s2": {
+  "kept": 124,
+  "patterns": 84
+ },
+ "h3/clawhub_s3": {
+  "kept": 105,
+  "patterns": 82
+ },
+ "h3/clawhub_s4": {
+  "kept": 78,
+  "patterns": 54
+ },
+ "h4/skillhub_s1": {
+  "kept": 3435,
+  "patterns": 185
+ },
+ "h4/skillhub_s2": {
+  "kept": 5735,
+  "patterns": 1130
+ },
+ "h4/skillhub_s3": {
+  "kept": 420,
+  "patterns": 296
+ },
+ "h4/skillhub_s4": {
+  "kept": 710,
+  "patterns": 376
+ },
+ "h4/clawhub_s1": {
+  "kept": 241,
+  "patterns": 112
+ },
+ "h4/clawhub_s2": {
+  "kept": 635,
+  "patterns": 271
+ },
+ "h4/clawhub_s3": {
+  "kept": 520,
+  "patterns": 266
+ },
+ "h4/clawhub_s4": {
+  "kept": 347,
+  "patterns": 174
+ },
+ "h5/skillhub_s1": {
+  "kept": 13923,
+  "patterns": 208
+ },
+ "h5/skillhub_s2": {
+  "kept": 5735,
+  "patterns": 1130
+ },
+ "h5/skillhub_s3": {
+  "kept": 420,
+  "patterns": 296
+ },
+ "h5/skillhub_s4": {
+  "kept": 710,
+  "patterns": 376
+ },
+ "h5/clawhub_s1": {
+  "kept": 241,
+  "patterns": 112
+ },
+ "h5/clawhub_s2": {
+  "kept": 635,
+  "patterns": 271
+ },
+ "h5/clawhub_s3": {
+  "kept": 520,
+  "patterns": 266
+ },
+ "h5/clawhub_s4": {
+  "kept": 347,
+  "patterns": 174
+ },
+ "h3_e0.54/skillhub_s1": {
+  "kept": 446
+ },
+ "h3_e0.54/skillhub_s2": {
+  "kept": 790
+ },
+ "h3_e0.54/skillhub_s3": {
+  "kept": 66
+ },
+ "h3_e0.54/skillhub_s4": {
+  "kept": 161
+ },
+ "h3_e0.54/clawhub_s1": {
+  "kept": 93
+ },
+ "h3_e0.54/clawhub_s2": {
+  "kept": 151
+ },
+ "h3_e0.54/clawhub_s3": {
+  "kept": 137
+ },
+ "h3_e0.54/clawhub_s4": {
+  "kept": 143
+ },
+ "h3_e0.545/skillhub_s1": {
+  "kept": 446
+ },
+ "h3_e0.545/skillhub_s2": {
+  "kept": 656
+ },
+ "h3_e0.545/skillhub_s3": {
+  "kept": 66
+ },
+ "h3_e0.545/skillhub_s4": {
+  "kept": 133
+ },
+ "h3_e0.545/clawhub_s1": {
+  "kept": 62
+ },
+ "h3_e0.545/clawhub_s2": {
+  "kept": 132
+ },
+ "h3_e0.545/clawhub_s3": {
+  "kept": 126
+ },
+ "h3_e0.545/clawhub_s4": {
+  "kept": 108
+ }
+}

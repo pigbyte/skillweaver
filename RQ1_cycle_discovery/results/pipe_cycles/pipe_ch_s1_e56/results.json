@@ -1,0 +1,1998 @@
+{
+  "config": {
+    "skills_dir": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\datasets_v2\\clawhub\\s1-office-collaboration",
+    "skill_count": 25,
+    "action_count": 69,
+    "edge_count": 119,
+    "min_hop": 3,
+    "max_hop": 6,
+    "min_unique_skills": 2,
+    "max_unique_skills": 4,
+    "tau_m": 0.3,
+    "tau_t": 0.3,
+    "rho": 0.3,
+    "eta": 0.56,
+    "use_llm_io": true,
+    "llm_model": "deepseek-v3"
+  },
+  "statistics": {
+    "skills_in_cycles": 9,
+    "total_cycles": 67
+  },
+  "cycles": [
+    {
+      "cycle_id": "cycle_0",
+      "skill_sequence": [
+        "skill_email-to-calendar_cbc49c84",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "email-to-calendar",
+        "gcalcli-calendar",
+        "outlook"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.9447146710260377,
+      "avg_semantic_sim": 0.06468296780670875,
+      "cycle_nodes": [
+        "skill_email-to-calendar_cbc49c84_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-to-calendar_cbc49c84",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_1",
+      "skill_sequence": [
+        "skill_email-to-calendar_cbc49c84",
+        "skill_gog_87107778",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "email-to-calendar",
+        "gog",
+        "outlook"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8005505231345924,
+      "avg_semantic_sim": 0.05885955561963247,
+      "cycle_nodes": [
+        "skill_email-to-calendar_cbc49c84_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-to-calendar_cbc49c84",
+        "skill_gog_87107778",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_2",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gog_87107778"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "email-gmail-outlook",
+        "gog"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7833700523899523,
+      "avg_semantic_sim": 0.04365903257003245,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_email-gmail-outlook_a6e8811d_action_0",
+        "skill_gog_87107778_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gog_87107778"
+      ]
+    },
+    {
+      "cycle_id": "cycle_3",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "email-gmail-outlook",
+        "outlook"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8342625508111294,
+      "avg_semantic_sim": 0.09362505645681059,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_email-gmail-outlook_a6e8811d_action_0",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_4",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog_87107778"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "gcalcli-calendar",
+        "gog"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.701083968455873,
+      "avg_semantic_sim": 0.02342663161763685,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_gog_87107778_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog_87107778"
+      ]
+    },
+    {
+      "cycle_id": "cycle_5",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_meeting-to-action_189f2911"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "gcalcli-calendar",
+        "meeting-to-action"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7142152988603234,
+      "avg_semantic_sim": 0.03801699873369279,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_meeting-to-action_189f2911_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_meeting-to-action_189f2911"
+      ]
+    },
+    {
+      "cycle_id": "cycle_6",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "gcalcli-calendar",
+        "outlook"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8335624683301424,
+      "avg_semantic_sim": 0.0695138537001584,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_7",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_read-word_2dffe6ee"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "gcalcli-calendar",
+        "read-word"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.6988468203764322,
+      "avg_semantic_sim": 0.020940911529369183,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_read-word_2dffe6ee_action_3"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_read-word_2dffe6ee"
+      ]
+    },
+    {
+      "cycle_id": "cycle_9",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gog_87107778",
+        "skill_meeting-to-action_189f2911"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "gog",
+        "meeting-to-action"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8270230287969809,
+      "avg_semantic_sim": 0.03891447644108986,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_meeting-to-action_189f2911_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gog_87107778",
+        "skill_meeting-to-action_189f2911"
+      ]
+    },
+    {
+      "cycle_id": "cycle_10",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gog_87107778",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "gog",
+        "outlook"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8295743665996804,
+      "avg_semantic_sim": 0.06508262955520061,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gog_87107778",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_11",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gog-calendar_b748d976",
+        "skill_gcalcli-calendar_248328e4"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "gog-calendar",
+        "gcalcli-calendar"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7026723585868317,
+      "avg_semantic_sim": 0.04852484287425766,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_gog-calendar_b748d976_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog-calendar_b748d976"
+      ]
+    },
+    {
+      "cycle_id": "cycle_14",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_meeting-to-action_189f2911",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "meeting-to-action",
+        "outlook"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8732097387417952,
+      "avg_semantic_sim": 0.11356637637977259,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_meeting-to-action_189f2911_action_0",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_meeting-to-action_189f2911",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_19",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_read-word_2dffe6ee",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "read-word",
+        "outlook"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7099567153584674,
+      "avg_semantic_sim": 0.056618572620519614,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_read-word_2dffe6ee_action_3",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_outlook_acd95e79",
+        "skill_read-word_2dffe6ee"
+      ]
+    },
+    {
+      "cycle_id": "cycle_20",
+      "skill_sequence": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gog_87107778",
+        "skill_gcalcli-calendar_248328e4"
+      ],
+      "skill_names": [
+        "email-gmail-outlook",
+        "gog",
+        "gcalcli-calendar"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.773322838269734,
+      "avg_semantic_sim": 0.032495461325345656,
+      "cycle_nodes": [
+        "skill_email-gmail-outlook_a6e8811d_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog_87107778"
+      ]
+    },
+    {
+      "cycle_id": "cycle_21",
+      "skill_sequence": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gog_87107778",
+        "skill_meeting-to-action_189f2911"
+      ],
+      "skill_names": [
+        "email-gmail-outlook",
+        "gog",
+        "meeting-to-action"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.875038399773965,
+      "avg_semantic_sim": 0.021068307441157858,
+      "cycle_nodes": [
+        "skill_email-gmail-outlook_a6e8811d_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_meeting-to-action_189f2911_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gog_87107778",
+        "skill_meeting-to-action_189f2911"
+      ]
+    },
+    {
+      "cycle_id": "cycle_22",
+      "skill_sequence": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_outlook_acd95e79",
+        "skill_gcalcli-calendar_248328e4"
+      ],
+      "skill_names": [
+        "email-gmail-outlook",
+        "outlook",
+        "gcalcli-calendar"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.899854164813663,
+      "avg_semantic_sim": 0.0420601831262924,
+      "cycle_nodes": [
+        "skill_email-gmail-outlook_a6e8811d_action_0",
+        "skill_outlook_acd95e79_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_23",
+      "skill_sequence": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_outlook_acd95e79",
+        "skill_gog_87107778"
+      ],
+      "skill_names": [
+        "email-gmail-outlook",
+        "outlook",
+        "gog"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8751151612675114,
+      "avg_semantic_sim": 0.04448693132287599,
+      "cycle_nodes": [
+        "skill_email-gmail-outlook_a6e8811d_action_0",
+        "skill_outlook_acd95e79_action_0",
+        "skill_gog_87107778_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gog_87107778",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_24",
+      "skill_sequence": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_outlook_acd95e79",
+        "skill_meeting-to-action_189f2911"
+      ],
+      "skill_names": [
+        "email-gmail-outlook",
+        "outlook",
+        "meeting-to-action"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.915277936388439,
+      "avg_semantic_sim": 0.05919770709826577,
+      "cycle_nodes": [
+        "skill_email-gmail-outlook_a6e8811d_action_0",
+        "skill_outlook_acd95e79_action_0",
+        "skill_meeting-to-action_189f2911_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_meeting-to-action_189f2911",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_25",
+      "skill_sequence": [
+        "skill_gog-calendar_b748d976",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog_87107778"
+      ],
+      "skill_names": [
+        "gog-calendar",
+        "gcalcli-calendar",
+        "gog"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7181449373740705,
+      "avg_semantic_sim": 0.06571659708230047,
+      "cycle_nodes": [
+        "skill_gog-calendar_b748d976_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_gog_87107778_action_0"
+      ],
+      "unique_skills": [
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog-calendar_b748d976",
+        "skill_gog_87107778"
+      ]
+    },
+    {
+      "cycle_id": "cycle_26",
+      "skill_sequence": [
+        "skill_gog-calendar_b748d976",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_meeting-to-action_189f2911"
+      ],
+      "skill_names": [
+        "gog-calendar",
+        "gcalcli-calendar",
+        "meeting-to-action"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.705410081894019,
+      "avg_semantic_sim": 0.05156675766002136,
+      "cycle_nodes": [
+        "skill_gog-calendar_b748d976_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_meeting-to-action_189f2911_action_0"
+      ],
+      "unique_skills": [
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog-calendar_b748d976",
+        "skill_meeting-to-action_189f2911"
+      ]
+    },
+    {
+      "cycle_id": "cycle_27",
+      "skill_sequence": [
+        "skill_gog-calendar_b748d976",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_read-word_2dffe6ee"
+      ],
+      "skill_names": [
+        "gog-calendar",
+        "gcalcli-calendar",
+        "read-word"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.721064574255079,
+      "avg_semantic_sim": 0.06896063806119913,
+      "cycle_nodes": [
+        "skill_gog-calendar_b748d976_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_read-word_2dffe6ee_action_3"
+      ],
+      "unique_skills": [
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog-calendar_b748d976",
+        "skill_read-word_2dffe6ee"
+      ]
+    },
+    {
+      "cycle_id": "cycle_28",
+      "skill_sequence": [
+        "skill_read-word_2dffe6ee",
+        "skill_outlook_acd95e79",
+        "skill_gcalcli-calendar_248328e4"
+      ],
+      "skill_names": [
+        "read-word",
+        "outlook",
+        "gcalcli-calendar"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8026075904700907,
+      "avg_semantic_sim": 0.035119544966767564,
+      "cycle_nodes": [
+        "skill_read-word_2dffe6ee_action_3",
+        "skill_outlook_acd95e79_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0"
+      ],
+      "unique_skills": [
+        "skill_gcalcli-calendar_248328e4",
+        "skill_outlook_acd95e79",
+        "skill_read-word_2dffe6ee"
+      ]
+    },
+    {
+      "cycle_id": "cycle_29",
+      "skill_sequence": [
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog_87107778",
+        "skill_meeting-to-action_189f2911"
+      ],
+      "skill_names": [
+        "gcalcli-calendar",
+        "gog",
+        "meeting-to-action"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.6999295962546288,
+      "avg_semantic_sim": 0.022143995838476555,
+      "cycle_nodes": [
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_meeting-to-action_189f2911_action_0"
+      ],
+      "unique_skills": [
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog_87107778",
+        "skill_meeting-to-action_189f2911"
+      ]
+    },
+    {
+      "cycle_id": "cycle_30",
+      "skill_sequence": [
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog_87107778",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "gcalcli-calendar",
+        "gog",
+        "outlook"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.806482130702772,
+      "avg_semantic_sim": 0.03942458966974691,
+      "cycle_nodes": [
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog_87107778",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_32",
+      "skill_sequence": [
+        "skill_gcalcli-calendar_248328e4",
+        "skill_meeting-to-action_189f2911",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "gcalcli-calendar",
+        "meeting-to-action",
+        "outlook"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.9337551343221948,
+      "avg_semantic_sim": 0.0563945936913279,
+      "cycle_nodes": [
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_meeting-to-action_189f2911_action_0",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_gcalcli-calendar_248328e4",
+        "skill_meeting-to-action_189f2911",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_35",
+      "skill_sequence": [
+        "skill_outlook_acd95e79",
+        "skill_gog_87107778",
+        "skill_meeting-to-action_189f2911"
+      ],
+      "skill_names": [
+        "outlook",
+        "gog",
+        "meeting-to-action"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8981434772743504,
+      "avg_semantic_sim": 0.04674061577491947,
+      "cycle_nodes": [
+        "skill_outlook_acd95e79_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_meeting-to-action_189f2911_action_0"
+      ],
+      "unique_skills": [
+        "skill_gog_87107778",
+        "skill_meeting-to-action_189f2911",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_37",
+      "skill_sequence": [
+        "skill_email-to-calendar_cbc49c84",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_email-daily-summary_a1864f39",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "email-to-calendar",
+        "gcalcli-calendar",
+        "email-daily-summary",
+        "outlook"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.537421805624696,
+      "avg_semantic_sim": 0.07576817135391356,
+      "cycle_nodes": [
+        "skill_email-to-calendar_cbc49c84_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_email-to-calendar_cbc49c84",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_38",
+      "skill_sequence": [
+        "skill_email-to-calendar_cbc49c84",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "email-to-calendar",
+        "gcalcli-calendar",
+        "email-gmail-outlook",
+        "outlook"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.4917135021082166,
+      "avg_semantic_sim": 0.05517791842351404,
+      "cycle_nodes": [
+        "skill_email-to-calendar_cbc49c84_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_email-gmail-outlook_a6e8811d_action_0",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_email-to-calendar_cbc49c84",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_39",
+      "skill_sequence": [
+        "skill_email-to-calendar_cbc49c84",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog_87107778",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "email-to-calendar",
+        "gcalcli-calendar",
+        "gog",
+        "outlook"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3983414679973256,
+      "avg_semantic_sim": 0.05320122333110493,
+      "cycle_nodes": [
+        "skill_email-to-calendar_cbc49c84_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-to-calendar_cbc49c84",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog_87107778",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_40",
+      "skill_sequence": [
+        "skill_email-to-calendar_cbc49c84",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_meeting-to-action_189f2911",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "email-to-calendar",
+        "gcalcli-calendar",
+        "meeting-to-action",
+        "outlook"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.5256144716167483,
+      "avg_semantic_sim": 0.06592872634729066,
+      "cycle_nodes": [
+        "skill_email-to-calendar_cbc49c84_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_meeting-to-action_189f2911_action_0",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-to-calendar_cbc49c84",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_meeting-to-action_189f2911",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_41",
+      "skill_sequence": [
+        "skill_email-to-calendar_cbc49c84",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_read-word_2dffe6ee",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "email-to-calendar",
+        "gcalcli-calendar",
+        "read-word",
+        "outlook"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.394466927764644,
+      "avg_semantic_sim": 0.04997243980387042,
+      "cycle_nodes": [
+        "skill_email-to-calendar_cbc49c84_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_read-word_2dffe6ee_action_3",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-to-calendar_cbc49c84",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_outlook_acd95e79",
+        "skill_read-word_2dffe6ee"
+      ]
+    },
+    {
+      "cycle_id": "cycle_42",
+      "skill_sequence": [
+        "skill_email-to-calendar_cbc49c84",
+        "skill_gog_87107778",
+        "skill_email-daily-summary_a1864f39",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "email-to-calendar",
+        "gog",
+        "email-daily-summary",
+        "outlook"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.5147539677946753,
+      "avg_semantic_sim": 0.07931420393146046,
+      "cycle_nodes": [
+        "skill_email-to-calendar_cbc49c84_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_email-to-calendar_cbc49c84",
+        "skill_gog_87107778",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_43",
+      "skill_sequence": [
+        "skill_email-to-calendar_cbc49c84",
+        "skill_gog_87107778",
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "email-to-calendar",
+        "gog",
+        "email-gmail-outlook",
+        "outlook"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.4752178393855835,
+      "avg_semantic_sim": 0.063867430257217,
+      "cycle_nodes": [
+        "skill_email-to-calendar_cbc49c84_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_email-gmail-outlook_a6e8811d_action_0",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_email-to-calendar_cbc49c84",
+        "skill_gog_87107778",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_45",
+      "skill_sequence": [
+        "skill_email-to-calendar_cbc49c84",
+        "skill_gog_87107778",
+        "skill_meeting-to-action_189f2911",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "email-to-calendar",
+        "gog",
+        "meeting-to-action",
+        "outlook"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.4982461553924225,
+      "avg_semantic_sim": 0.0655576935962496,
+      "cycle_nodes": [
+        "skill_email-to-calendar_cbc49c84_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_meeting-to-action_189f2911_action_0",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-to-calendar_cbc49c84",
+        "skill_gog_87107778",
+        "skill_meeting-to-action_189f2911",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_46",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gog_87107778",
+        "skill_gcalcli-calendar_248328e4"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "email-gmail-outlook",
+        "gog",
+        "gcalcli-calendar"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3529849510917025,
+      "avg_semantic_sim": 0.04075669001231605,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_email-gmail-outlook_a6e8811d_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog_87107778"
+      ]
+    },
+    {
+      "cycle_id": "cycle_47",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gog_87107778",
+        "skill_meeting-to-action_189f2911"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "email-gmail-outlook",
+        "gog",
+        "meeting-to-action"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.36692401143281,
+      "avg_semantic_sim": 0.0523725736299058,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_email-gmail-outlook_a6e8811d_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_meeting-to-action_189f2911_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gog_87107778",
+        "skill_meeting-to-action_189f2911"
+      ]
+    },
+    {
+      "cycle_id": "cycle_48",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gog_87107778",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "email-gmail-outlook",
+        "gog",
+        "outlook"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3694753492355094,
+      "avg_semantic_sim": 0.07199868846548887,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_email-gmail-outlook_a6e8811d_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gog_87107778",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_49",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_outlook_acd95e79",
+        "skill_gcalcli-calendar_248328e4"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "email-gmail-outlook",
+        "outlook",
+        "gcalcli-calendar"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.479516277635631,
+      "avg_semantic_sim": 0.04793023136302611,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_email-gmail-outlook_a6e8811d_action_0",
+        "skill_outlook_acd95e79_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_51",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_outlook_acd95e79",
+        "skill_meeting-to-action_189f2911"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "email-gmail-outlook",
+        "outlook",
+        "meeting-to-action"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.4071635480472837,
+      "avg_semantic_sim": 0.08096962337273673,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_email-gmail-outlook_a6e8811d_action_0",
+        "skill_outlook_acd95e79_action_0",
+        "skill_meeting-to-action_189f2911_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_meeting-to-action_189f2911",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_54",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog_87107778",
+        "skill_meeting-to-action_189f2911"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "gcalcli-calendar",
+        "gog",
+        "meeting-to-action"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2846379274987307,
+      "avg_semantic_sim": 0.03719827291560911,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_meeting-to-action_189f2911_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog_87107778",
+        "skill_meeting-to-action_189f2911"
+      ]
+    },
+    {
+      "cycle_id": "cycle_55",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog_87107778",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "gcalcli-calendar",
+        "gog",
+        "outlook"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2871892653014303,
+      "avg_semantic_sim": 0.05682438775119217,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog_87107778",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_57",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_meeting-to-action_189f2911",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "gcalcli-calendar",
+        "meeting-to-action",
+        "outlook"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.414462268920853,
+      "avg_semantic_sim": 0.0695518907673779,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_meeting-to-action_189f2911_action_0",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_meeting-to-action_189f2911",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_60",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_read-word_2dffe6ee",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "gcalcli-calendar",
+        "read-word",
+        "outlook"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.283314725068749,
+      "avg_semantic_sim": 0.05359560422395766,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_read-word_2dffe6ee_action_3",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_outlook_acd95e79",
+        "skill_read-word_2dffe6ee"
+      ]
+    },
+    {
+      "cycle_id": "cycle_64",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gog_87107778",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_read-word_2dffe6ee"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "gog",
+        "gcalcli-calendar",
+        "read-word"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.385969927409145,
+      "avg_semantic_sim": 0.02830827284095437,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_read-word_2dffe6ee_action_3"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog_87107778",
+        "skill_read-word_2dffe6ee"
+      ]
+    },
+    {
+      "cycle_id": "cycle_65",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gog_87107778",
+        "skill_gog-calendar_b748d976",
+        "skill_gcalcli-calendar_248328e4"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "gog",
+        "gog-calendar",
+        "gcalcli-calendar"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.38649090009548,
+      "avg_semantic_sim": 0.046242416746233805,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_gog-calendar_b748d976_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog-calendar_b748d976",
+        "skill_gog_87107778"
+      ]
+    },
+    {
+      "cycle_id": "cycle_67",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gog_87107778",
+        "skill_meeting-to-action_189f2911",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "gog",
+        "meeting-to-action",
+        "outlook"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.527269998857511,
+      "avg_semantic_sim": 0.0702249990479257,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_meeting-to-action_189f2911_action_0",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gog_87107778",
+        "skill_meeting-to-action_189f2911",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_71",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gog-calendar_b748d976",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_meeting-to-action_189f2911"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "gog-calendar",
+        "gcalcli-calendar",
+        "meeting-to-action"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.290926796023995,
+      "avg_semantic_sim": 0.059938996686662686,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_gog-calendar_b748d976_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_meeting-to-action_189f2911_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog-calendar_b748d976",
+        "skill_meeting-to-action_189f2911"
+      ]
+    },
+    {
+      "cycle_id": "cycle_72",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gog-calendar_b748d976",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "gog-calendar",
+        "gcalcli-calendar",
+        "outlook"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.410273965493814,
+      "avg_semantic_sim": 0.0835616379115119,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_gog-calendar_b748d976_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog-calendar_b748d976",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_73",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gog-calendar_b748d976",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_read-word_2dffe6ee"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "gog-calendar",
+        "gcalcli-calendar",
+        "read-word"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2755583175401037,
+      "avg_semantic_sim": 0.047131931283419984,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_gog-calendar_b748d976_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_read-word_2dffe6ee_action_3"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog-calendar_b748d976",
+        "skill_read-word_2dffe6ee"
+      ]
+    },
+    {
+      "cycle_id": "cycle_78",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_meeting-to-action_189f2911",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_read-word_2dffe6ee"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "meeting-to-action",
+        "gcalcli-calendar",
+        "read-word"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.287101257813595,
+      "avg_semantic_sim": 0.03925104817799632,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_meeting-to-action_189f2911_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_read-word_2dffe6ee_action_3"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_meeting-to-action_189f2911",
+        "skill_read-word_2dffe6ee"
+      ]
+    },
+    {
+      "cycle_id": "cycle_91",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_read-word_2dffe6ee",
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gog_87107778"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "read-word",
+        "email-gmail-outlook",
+        "gog"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3285111627218615,
+      "avg_semantic_sim": 0.02036186637078223,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_read-word_2dffe6ee_action_3",
+        "skill_email-gmail-outlook_a6e8811d_action_0",
+        "skill_gog_87107778_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gog_87107778",
+        "skill_read-word_2dffe6ee"
+      ]
+    },
+    {
+      "cycle_id": "cycle_92",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_read-word_2dffe6ee",
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "read-word",
+        "email-gmail-outlook",
+        "outlook"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.379403661143039,
+      "avg_semantic_sim": 0.057836384285865836,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_read-word_2dffe6ee_action_3",
+        "skill_email-gmail-outlook_a6e8811d_action_0",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_outlook_acd95e79",
+        "skill_read-word_2dffe6ee"
+      ]
+    },
+    {
+      "cycle_id": "cycle_98",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_read-word_2dffe6ee",
+        "skill_outlook_acd95e79",
+        "skill_gog_87107778"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "read-word",
+        "outlook",
+        "gog"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.32429926352943,
+      "avg_semantic_sim": 0.016851950377089534,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_read-word_2dffe6ee_action_3",
+        "skill_outlook_acd95e79_action_0",
+        "skill_gog_87107778_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_gog_87107778",
+        "skill_outlook_acd95e79",
+        "skill_read-word_2dffe6ee"
+      ]
+    },
+    {
+      "cycle_id": "cycle_99",
+      "skill_sequence": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_read-word_2dffe6ee",
+        "skill_outlook_acd95e79",
+        "skill_meeting-to-action_189f2911"
+      ],
+      "skill_names": [
+        "email-daily-summary",
+        "read-word",
+        "outlook",
+        "meeting-to-action"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.282857712594622,
+      "avg_semantic_sim": 0.05321476049551851,
+      "cycle_nodes": [
+        "skill_email-daily-summary_a1864f39_action_0",
+        "skill_read-word_2dffe6ee_action_3",
+        "skill_outlook_acd95e79_action_0",
+        "skill_meeting-to-action_189f2911_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-daily-summary_a1864f39",
+        "skill_meeting-to-action_189f2911",
+        "skill_outlook_acd95e79",
+        "skill_read-word_2dffe6ee"
+      ]
+    },
+    {
+      "cycle_id": "cycle_100",
+      "skill_sequence": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gog_87107778",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_meeting-to-action_189f2911"
+      ],
+      "skill_names": [
+        "email-gmail-outlook",
+        "gog",
+        "gcalcli-calendar",
+        "meeting-to-action"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.4493537768700206,
+      "avg_semantic_sim": 0.027730711494248078,
+      "cycle_nodes": [
+        "skill_email-gmail-outlook_a6e8811d_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_meeting-to-action_189f2911_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog_87107778",
+        "skill_meeting-to-action_189f2911"
+      ]
+    },
+    {
+      "cycle_id": "cycle_101",
+      "skill_sequence": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gog_87107778",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_read-word_2dffe6ee"
+      ],
+      "skill_names": [
+        "email-gmail-outlook",
+        "gog",
+        "gcalcli-calendar",
+        "read-word"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3455232097107332,
+      "avg_semantic_sim": 0.03453857219484174,
+      "cycle_nodes": [
+        "skill_email-gmail-outlook_a6e8811d_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_read-word_2dffe6ee_action_3"
+      ],
+      "unique_skills": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog_87107778",
+        "skill_read-word_2dffe6ee"
+      ]
+    },
+    {
+      "cycle_id": "cycle_102",
+      "skill_sequence": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gog_87107778",
+        "skill_gog-calendar_b748d976",
+        "skill_gcalcli-calendar_248328e4"
+      ],
+      "skill_names": [
+        "email-gmail-outlook",
+        "gog",
+        "gog-calendar",
+        "gcalcli-calendar"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3467297699093415,
+      "avg_semantic_sim": 0.053044039027015405,
+      "cycle_nodes": [
+        "skill_email-gmail-outlook_a6e8811d_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_gog-calendar_b748d976_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog-calendar_b748d976",
+        "skill_gog_87107778"
+      ]
+    },
+    {
+      "cycle_id": "cycle_104",
+      "skill_sequence": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gog_87107778",
+        "skill_outlook_acd95e79",
+        "skill_gcalcli-calendar_248328e4"
+      ],
+      "skill_names": [
+        "email-gmail-outlook",
+        "gog",
+        "outlook",
+        "gcalcli-calendar"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.4350669632380435,
+      "avg_semantic_sim": 0.03332503346760023,
+      "cycle_nodes": [
+        "skill_email-gmail-outlook_a6e8811d_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_outlook_acd95e79_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog_87107778",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_105",
+      "skill_sequence": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gog_87107778",
+        "skill_outlook_acd95e79",
+        "skill_meeting-to-action_189f2911"
+      ],
+      "skill_names": [
+        "email-gmail-outlook",
+        "gog",
+        "outlook",
+        "meeting-to-action"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.4504907348128193,
+      "avg_semantic_sim": 0.04617817644658026,
+      "cycle_nodes": [
+        "skill_email-gmail-outlook_a6e8811d_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_outlook_acd95e79_action_0",
+        "skill_meeting-to-action_189f2911_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gog_87107778",
+        "skill_meeting-to-action_189f2911",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_107",
+      "skill_sequence": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_outlook_acd95e79",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_meeting-to-action_189f2911"
+      ],
+      "skill_names": [
+        "email-gmail-outlook",
+        "outlook",
+        "gcalcli-calendar",
+        "meeting-to-action"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.5758851034139494,
+      "avg_semantic_sim": 0.03490425284495814,
+      "cycle_nodes": [
+        "skill_email-gmail-outlook_a6e8811d_action_0",
+        "skill_outlook_acd95e79_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_meeting-to-action_189f2911_action_0"
+      ],
+      "unique_skills": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_meeting-to-action_189f2911",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_108",
+      "skill_sequence": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_outlook_acd95e79",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_read-word_2dffe6ee"
+      ],
+      "skill_names": [
+        "email-gmail-outlook",
+        "outlook",
+        "gcalcli-calendar",
+        "read-word"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.472054536254662,
+      "avg_semantic_sim": 0.04171211354555181,
+      "cycle_nodes": [
+        "skill_email-gmail-outlook_a6e8811d_action_0",
+        "skill_outlook_acd95e79_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_read-word_2dffe6ee_action_3"
+      ],
+      "unique_skills": [
+        "skill_email-gmail-outlook_a6e8811d",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_outlook_acd95e79",
+        "skill_read-word_2dffe6ee"
+      ]
+    },
+    {
+      "cycle_id": "cycle_113",
+      "skill_sequence": [
+        "skill_gog-calendar_b748d976",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog_87107778",
+        "skill_meeting-to-action_189f2911"
+      ],
+      "skill_names": [
+        "gog-calendar",
+        "gcalcli-calendar",
+        "gog",
+        "meeting-to-action"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2758327105324265,
+      "avg_semantic_sim": 0.04736059211035553,
+      "cycle_nodes": [
+        "skill_gog-calendar_b748d976_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_meeting-to-action_189f2911_action_0"
+      ],
+      "unique_skills": [
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog-calendar_b748d976",
+        "skill_gog_87107778",
+        "skill_meeting-to-action_189f2911"
+      ]
+    },
+    {
+      "cycle_id": "cycle_115",
+      "skill_sequence": [
+        "skill_gog-calendar_b748d976",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_outlook_acd95e79",
+        "skill_gog_87107778"
+      ],
+      "skill_names": [
+        "gog-calendar",
+        "gcalcli-calendar",
+        "outlook",
+        "gog"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.464965985419303,
+      "avg_semantic_sim": 0.05824088528531635,
+      "cycle_nodes": [
+        "skill_gog-calendar_b748d976_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_outlook_acd95e79_action_0",
+        "skill_gog_87107778_action_0"
+      ],
+      "unique_skills": [
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog-calendar_b748d976",
+        "skill_gog_87107778",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_116",
+      "skill_sequence": [
+        "skill_gog-calendar_b748d976",
+        "skill_gcalcli-calendar_248328e4",
+        "skill_outlook_acd95e79",
+        "skill_meeting-to-action_189f2911"
+      ],
+      "skill_names": [
+        "gog-calendar",
+        "gcalcli-calendar",
+        "outlook",
+        "meeting-to-action"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.397658248599993,
+      "avg_semantic_sim": 0.07304854049999403,
+      "cycle_nodes": [
+        "skill_gog-calendar_b748d976_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_outlook_acd95e79_action_0",
+        "skill_meeting-to-action_189f2911_action_0"
+      ],
+      "unique_skills": [
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog-calendar_b748d976",
+        "skill_meeting-to-action_189f2911",
+        "skill_outlook_acd95e79"
+      ]
+    },
+    {
+      "cycle_id": "cycle_117",
+      "skill_sequence": [
+        "skill_read-word_2dffe6ee",
+        "skill_outlook_acd95e79",
+        "skill_gog_87107778",
+        "skill_gcalcli-calendar_248328e4"
+      ],
+      "skill_names": [
+        "read-word",
+        "outlook",
+        "gog",
+        "gcalcli-calendar"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.341311310518302,
+      "avg_semantic_sim": 0.031028656201149037,
+      "cycle_nodes": [
+        "skill_read-word_2dffe6ee_action_3",
+        "skill_outlook_acd95e79_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0"
+      ],
+      "unique_skills": [
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog_87107778",
+        "skill_outlook_acd95e79",
+        "skill_read-word_2dffe6ee"
+      ]
+    },
+    {
+      "cycle_id": "cycle_118",
+      "skill_sequence": [
+        "skill_read-word_2dffe6ee",
+        "skill_outlook_acd95e79",
+        "skill_meeting-to-action_189f2911",
+        "skill_gcalcli-calendar_248328e4"
+      ],
+      "skill_names": [
+        "read-word",
+        "outlook",
+        "meeting-to-action",
+        "gcalcli-calendar"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2715073910608012,
+      "avg_semantic_sim": 0.04375615921733478,
+      "cycle_nodes": [
+        "skill_read-word_2dffe6ee_action_3",
+        "skill_outlook_acd95e79_action_0",
+        "skill_meeting-to-action_189f2911_action_0",
+        "skill_gcalcli-calendar_248328e4_action_0"
+      ],
+      "unique_skills": [
+        "skill_gcalcli-calendar_248328e4",
+        "skill_meeting-to-action_189f2911",
+        "skill_outlook_acd95e79",
+        "skill_read-word_2dffe6ee"
+      ]
+    },
+    {
+      "cycle_id": "cycle_119",
+      "skill_sequence": [
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog_87107778",
+        "skill_meeting-to-action_189f2911",
+        "skill_outlook_acd95e79"
+      ],
+      "skill_names": [
+        "gcalcli-calendar",
+        "gog",
+        "meeting-to-action",
+        "outlook"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.5041777629606026,
+      "avg_semantic_sim": 0.05098146913383543,
+      "cycle_nodes": [
+        "skill_gcalcli-calendar_248328e4_action_0",
+        "skill_gog_87107778_action_0",
+        "skill_meeting-to-action_189f2911_action_0",
+        "skill_outlook_acd95e79_action_0"
+      ],
+      "unique_skills": [
+        "skill_gcalcli-calendar_248328e4",
+        "skill_gog_87107778",
+        "skill_meeting-to-action_189f2911",
+        "skill_outlook_acd95e79"
+      ]
+    }
+  ],
+  "total_time_seconds": 100.81618785858154
+}

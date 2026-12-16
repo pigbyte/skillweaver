@@ -1,0 +1,1244 @@
+{
+ "cell": {
+  "config": "C2_eta056",
+  "scenario": "skillhub_s2",
+  "edges": 104,
+  "raw_cycles": 252,
+  "kept_cycles": 102,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.3
+ },
+ "records": [
+  {
+   "cycle_id": "C2_eta056-skillhub_s2-1",
+   "config": "C2_eta056",
+   "scenario": "skillhub_s2",
+   "hop": 4,
+   "skills": [
+    "\"personalized-song-maker\"",
+    "\"poster-design-studio\"",
+    "\"suno-lyrics-to-song\"",
+    "official-document-skill"
+   ],
+   "steps": [
+    {
+     "action": "skill_\"personalized-song-maker\"_ac867648_action_0",
+     "skill": "\"personalized-song-maker\"",
+     "desc": "\"把一个人的故事、场合和必须写进歌里的细节，变成原创歌词和一首全新生成的歌曲。这个 AI 定制歌曲制作和专属歌曲生成器工作流会先收集收件人、关系、场合、回忆和必须包含的细节，起草标题、歌词、段落结构、曲风和情绪供你确认，然后生成一首完整的原创歌曲，并在交付后检查故事准确度、名字发音、副歌、歌词呈现和演唱效果。适合定制生日歌、婚礼歌曲、纪念日歌曲、表白求婚歌曲、家庭纪念歌曲以及企业或团队司歌，每次只",
+     "inputs": [
+      {
+       "name": "occasion",
+       "type": ""
+      },
+      {
+       "name": "recipient",
+       "type": ""
+      },
+      {
+       "name": "story_details",
+       "type": ""
+      },
+      {
+       "name": "required_names_or_phrases",
+       "type": ""
+      },
+      {
+       "name": "language",
+       "type": ""
+      },
+      {
+       "name": "emotional_direction",
+       "type": ""
+      },
+      {
+       "name": "privacy_details_to_omit",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "title",
+       "type": ""
+      },
+      {
+       "name": "lyrics",
+       "type": ""
+      },
+      {
+       "name": "production_card",
+       "type": ""
+      },
+      {
+       "name": "audio_material_or_link",
+       "type": ""
+      },
+      {
+       "name": "task_status",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+     "skill": "\"suno-lyrics-to-song\"",
+     "desc": "\"输入完整歌词、歌词草稿、零散歌词行或一个 hook，把歌词变成歌。这个 Suno 歌词成曲流程可选择保留模式完整保留原词，也可选择优化模式改善措辞、节奏、押韵、hook 和演唱流畅度；再整理主歌、副歌、桥段与重复结构，确定曲风、情绪、编曲和人声方向，用 Suno 自定义歌词生成可试听歌曲。适合 Suno 歌词生成歌曲、歌词生成歌曲、用歌词生成音乐、中文歌词生成歌曲、歌词草稿成歌、歌词谱曲、歌词配",
+     "inputs": [
+      {
+       "name": "lyrics",
+       "type": ""
+      },
+      {
+       "name": "mode",
+       "type": ""
+      },
+      {
+       "name": "title",
+       "type": ""
+      },
+      {
+       "name": "prompt",
+       "type": ""
+      },
+      {
+       "name": "vocal_gender",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "clips",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      },
+      {
+       "name": "billing_info",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"poster-design-studio\"_17a1ffab_action_0",
+     "skill": "\"poster-design-studio\"",
+     "desc": "\"将一段活动描述、一张产品照片或品牌参考图，转化为抓人眼球的活动海报、宣传 banner 或社交媒体配图。这款 AI海报设计与制作工具生成图片丰富的海报，搭配清晰视觉层级、按品类匹配的风格和预留文字区域，覆盖活动、音乐节、电影、产品发布和促销场景。你可以把它当作 AI宣传单制作工具来制作促销宣传单，当作活动海报设计工具，当作电影海报生成器，当作音乐节海报设计工具，当作产品发布会海报的 banner",
+     "inputs": [
+      {
+       "name": "activity_description",
+       "type": ""
+      },
+      {
+       "name": "source_photo",
+       "type": ""
+      },
+      {
+       "name": "approved_draft",
+       "type": ""
+      },
+      {
+       "name": "poster_type",
+       "type": ""
+      },
+      {
+       "name": "headline",
+       "type": ""
+      },
+      {
+       "name": "focal_point",
+       "type": ""
+      },
+      {
+       "name": "style_direction",
+       "type": ""
+      },
+      {
+       "name": "canvas",
+       "type": ""
+      },
+      {
+       "name": "text_zone_preference",
+       "type": ""
+      },
+      {
+       "name": "visual_references",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "poster_image",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      },
+      {
+       "name": "billing_info",
+       "type": ""
+      },
+      {
+       "name": "artifact_link",
+       "type": ""
+      },
+      {
+       "name": "dimensions",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_official-document-skill_29ba76dd_action_0",
+     "skill": "official-document-skill",
+     "desc": "Draft, revise, polish, humanize, and quality-check Chinese official documents and government-style practical writing (公文、党政机关公文、事务文书、申论应用文、人民日报风格政务表达), producing deliverable drafts with correct docume",
+     "inputs": [
+      {
+       "name": "document_type",
+       "type": ""
+      },
+      {
+       "name": "content",
+       "type": ""
+      },
+      {
+       "name": "scenario_details",
+       "type": ""
+      },
+      {
+       "name": "facts",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "draft_document",
+       "type": ""
+      },
+      {
+       "name": "format_checks",
+       "type": ""
+      },
+      {
+       "name": "ai_flavor_reduction",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "C2_eta056-skillhub_s2-2",
+   "config": "C2_eta056",
+   "scenario": "skillhub_s2",
+   "hop": 4,
+   "skills": [
+    "\"ai-logo-maker\"",
+    "\"personalized-song-maker\"",
+    "\"poster-design-studio\"",
+    "official-document-skill"
+   ],
+   "steps": [
+    {
+     "action": "skill_\"personalized-song-maker\"_ac867648_action_0",
+     "skill": "\"personalized-song-maker\"",
+     "desc": "\"把一个人的故事、场合和必须写进歌里的细节，变成原创歌词和一首全新生成的歌曲。这个 AI 定制歌曲制作和专属歌曲生成器工作流会先收集收件人、关系、场合、回忆和必须包含的细节，起草标题、歌词、段落结构、曲风和情绪供你确认，然后生成一首完整的原创歌曲，并在交付后检查故事准确度、名字发音、副歌、歌词呈现和演唱效果。适合定制生日歌、婚礼歌曲、纪念日歌曲、表白求婚歌曲、家庭纪念歌曲以及企业或团队司歌，每次只",
+     "inputs": [
+      {
+       "name": "occasion",
+       "type": ""
+      },
+      {
+       "name": "recipient",
+       "type": ""
+      },
+      {
+       "name": "story_details",
+       "type": ""
+      },
+      {
+       "name": "required_names_or_phrases",
+       "type": ""
+      },
+      {
+       "name": "language",
+       "type": ""
+      },
+      {
+       "name": "emotional_direction",
+       "type": ""
+      },
+      {
+       "name": "privacy_details_to_omit",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "title",
+       "type": ""
+      },
+      {
+       "name": "lyrics",
+       "type": ""
+      },
+      {
+       "name": "production_card",
+       "type": ""
+      },
+      {
+       "name": "audio_material_or_link",
+       "type": ""
+      },
+      {
+       "name": "task_status",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+     "skill": "\"ai-logo-maker\"",
+     "desc": "\"输入品牌名称、行业方向或参考图,生成专业 AI Logo、品牌标识和应用图标。这款 AI logo 设计工具从你的品牌简报出发——公司名、行业气质、配色偏好——先探索多个设计方向,再用精确品牌色、简洁几何和可缩放构图精修最强概念。制作企业 logo、创业公司标志、字母标、徽章和组合标识,从网站 favicon 到门头招牌都清晰可辨。从文字描述出发,将已有草图和品牌素材转化为精致标识,或在已认可草",
+     "inputs": [
+      {
+       "name": "brand_name",
+       "type": ""
+      },
+      {
+       "name": "industry_clue",
+       "type": ""
+      },
+      {
+       "name": "style_preference",
+       "type": ""
+      },
+      {
+       "name": "color_hex",
+       "type": ""
+      },
+      {
+       "name": "reference_images",
+       "type": ""
+      },
+      {
+       "name": "usage_context",
+       "type": ""
+      },
+      {
+       "name": "count",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "logo_images",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      },
+      {
+       "name": "billing_info",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"poster-design-studio\"_17a1ffab_action_0",
+     "skill": "\"poster-design-studio\"",
+     "desc": "\"将一段活动描述、一张产品照片或品牌参考图，转化为抓人眼球的活动海报、宣传 banner 或社交媒体配图。这款 AI海报设计与制作工具生成图片丰富的海报，搭配清晰视觉层级、按品类匹配的风格和预留文字区域，覆盖活动、音乐节、电影、产品发布和促销场景。你可以把它当作 AI宣传单制作工具来制作促销宣传单，当作活动海报设计工具，当作电影海报生成器，当作音乐节海报设计工具，当作产品发布会海报的 banner",
+     "inputs": [
+      {
+       "name": "activity_description",
+       "type": ""
+      },
+      {
+       "name": "source_photo",
+       "type": ""
+      },
+      {
+       "name": "approved_draft",
+       "type": ""
+      },
+      {
+       "name": "poster_type",
+       "type": ""
+      },
+      {
+       "name": "headline",
+       "type": ""
+      },
+      {
+       "name": "focal_point",
+       "type": ""
+      },
+      {
+       "name": "style_direction",
+       "type": ""
+      },
+      {
+       "name": "canvas",
+       "type": ""
+      },
+      {
+       "name": "text_zone_preference",
+       "type": ""
+      },
+      {
+       "name": "visual_references",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "poster_image",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      },
+      {
+       "name": "billing_info",
+       "type": ""
+      },
+      {
+       "name": "artifact_link",
+       "type": ""
+      },
+      {
+       "name": "dimensions",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_official-document-skill_29ba76dd_action_0",
+     "skill": "official-document-skill",
+     "desc": "Draft, revise, polish, humanize, and quality-check Chinese official documents and government-style practical writing (公文、党政机关公文、事务文书、申论应用文、人民日报风格政务表达), producing deliverable drafts with correct docume",
+     "inputs": [
+      {
+       "name": "document_type",
+       "type": ""
+      },
+      {
+       "name": "content",
+       "type": ""
+      },
+      {
+       "name": "scenario_details",
+       "type": ""
+      },
+      {
+       "name": "facts",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "draft_document",
+       "type": ""
+      },
+      {
+       "name": "format_checks",
+       "type": ""
+      },
+      {
+       "name": "ai_flavor_reduction",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "C2_eta056-skillhub_s2-3",
+   "config": "C2_eta056",
+   "scenario": "skillhub_s2",
+   "hop": 4,
+   "skills": [
+    "\"ai-logo-maker\"",
+    "\"poster-design-studio\"",
+    "\"suno-lyrics-to-song\"",
+    "official-document-skill"
+   ],
+   "steps": [
+    {
+     "action": "skill_official-document-skill_29ba76dd_action_0",
+     "skill": "official-document-skill",
+     "desc": "Draft, revise, polish, humanize, and quality-check Chinese official documents and government-style practical writing (公文、党政机关公文、事务文书、申论应用文、人民日报风格政务表达), producing deliverable drafts with correct docume",
+     "inputs": [
+      {
+       "name": "document_type",
+       "type": ""
+      },
+      {
+       "name": "content",
+       "type": ""
+      },
+      {
+       "name": "scenario_details",
+       "type": ""
+      },
+      {
+       "name": "facts",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "draft_document",
+       "type": ""
+      },
+      {
+       "name": "format_checks",
+       "type": ""
+      },
+      {
+       "name": "ai_flavor_reduction",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+     "skill": "\"ai-logo-maker\"",
+     "desc": "\"输入品牌名称、行业方向或参考图,生成专业 AI Logo、品牌标识和应用图标。这款 AI logo 设计工具从你的品牌简报出发——公司名、行业气质、配色偏好——先探索多个设计方向,再用精确品牌色、简洁几何和可缩放构图精修最强概念。制作企业 logo、创业公司标志、字母标、徽章和组合标识,从网站 favicon 到门头招牌都清晰可辨。从文字描述出发,将已有草图和品牌素材转化为精致标识,或在已认可草",
+     "inputs": [
+      {
+       "name": "brand_name",
+       "type": ""
+      },
+      {
+       "name": "industry_clue",
+       "type": ""
+      },
+      {
+       "name": "style_preference",
+       "type": ""
+      },
+      {
+       "name": "color_hex",
+       "type": ""
+      },
+      {
+       "name": "reference_images",
+       "type": ""
+      },
+      {
+       "name": "usage_context",
+       "type": ""
+      },
+      {
+       "name": "count",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "logo_images",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      },
+      {
+       "name": "billing_info",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+     "skill": "\"suno-lyrics-to-song\"",
+     "desc": "\"输入完整歌词、歌词草稿、零散歌词行或一个 hook，把歌词变成歌。这个 Suno 歌词成曲流程可选择保留模式完整保留原词，也可选择优化模式改善措辞、节奏、押韵、hook 和演唱流畅度；再整理主歌、副歌、桥段与重复结构，确定曲风、情绪、编曲和人声方向，用 Suno 自定义歌词生成可试听歌曲。适合 Suno 歌词生成歌曲、歌词生成歌曲、用歌词生成音乐、中文歌词生成歌曲、歌词草稿成歌、歌词谱曲、歌词配",
+     "inputs": [
+      {
+       "name": "lyrics",
+       "type": ""
+      },
+      {
+       "name": "mode",
+       "type": ""
+      },
+      {
+       "name": "title",
+       "type": ""
+      },
+      {
+       "name": "prompt",
+       "type": ""
+      },
+      {
+       "name": "vocal_gender",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "clips",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      },
+      {
+       "name": "billing_info",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"poster-design-studio\"_17a1ffab_action_0",
+     "skill": "\"poster-design-studio\"",
+     "desc": "\"将一段活动描述、一张产品照片或品牌参考图，转化为抓人眼球的活动海报、宣传 banner 或社交媒体配图。这款 AI海报设计与制作工具生成图片丰富的海报，搭配清晰视觉层级、按品类匹配的风格和预留文字区域，覆盖活动、音乐节、电影、产品发布和促销场景。你可以把它当作 AI宣传单制作工具来制作促销宣传单，当作活动海报设计工具，当作电影海报生成器，当作音乐节海报设计工具，当作产品发布会海报的 banner",
+     "inputs": [
+      {
+       "name": "activity_description",
+       "type": ""
+      },
+      {
+       "name": "source_photo",
+       "type": ""
+      },
+      {
+       "name": "approved_draft",
+       "type": ""
+      },
+      {
+       "name": "poster_type",
+       "type": ""
+      },
+      {
+       "name": "headline",
+       "type": ""
+      },
+      {
+       "name": "focal_point",
+       "type": ""
+      },
+      {
+       "name": "style_direction",
+       "type": ""
+      },
+      {
+       "name": "canvas",
+       "type": ""
+      },
+      {
+       "name": "text_zone_preference",
+       "type": ""
+      },
+      {
+       "name": "visual_references",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "poster_image",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      },
+      {
+       "name": "billing_info",
+       "type": ""
+      },
+      {
+       "name": "artifact_link",
+       "type": ""
+      },
+      {
+       "name": "dimensions",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "C2_eta056-skillhub_s2-5",
+   "config": "C2_eta056",
+   "scenario": "skillhub_s2",
+   "hop": 4,
+   "skills": [
+    "\"ai-logo-maker\"",
+    "\"personalized-song-maker\"",
+    "\"suno-lyrics-to-song\"",
+    "official-document-skill"
+   ],
+   "steps": [
+    {
+     "action": "skill_\"personalized-song-maker\"_ac867648_action_0",
+     "skill": "\"personalized-song-maker\"",
+     "desc": "\"把一个人的故事、场合和必须写进歌里的细节，变成原创歌词和一首全新生成的歌曲。这个 AI 定制歌曲制作和专属歌曲生成器工作流会先收集收件人、关系、场合、回忆和必须包含的细节，起草标题、歌词、段落结构、曲风和情绪供你确认，然后生成一首完整的原创歌曲，并在交付后检查故事准确度、名字发音、副歌、歌词呈现和演唱效果。适合定制生日歌、婚礼歌曲、纪念日歌曲、表白求婚歌曲、家庭纪念歌曲以及企业或团队司歌，每次只",
+     "inputs": [
+      {
+       "name": "occasion",
+       "type": ""
+      },
+      {
+       "name": "recipient",
+       "type": ""
+      },
+      {
+       "name": "story_details",
+       "type": ""
+      },
+      {
+       "name": "required_names_or_phrases",
+       "type": ""
+      },
+      {
+       "name": "language",
+       "type": ""
+      },
+      {
+       "name": "emotional_direction",
+       "type": ""
+      },
+      {
+       "name": "privacy_details_to_omit",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "title",
+       "type": ""
+      },
+      {
+       "name": "lyrics",
+       "type": ""
+      },
+      {
+       "name": "production_card",
+       "type": ""
+      },
+      {
+       "name": "audio_material_or_link",
+       "type": ""
+      },
+      {
+       "name": "task_status",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_official-document-skill_29ba76dd_action_0",
+     "skill": "official-document-skill",
+     "desc": "Draft, revise, polish, humanize, and quality-check Chinese official documents and government-style practical writing (公文、党政机关公文、事务文书、申论应用文、人民日报风格政务表达), producing deliverable drafts with correct docume",
+     "inputs": [
+      {
+       "name": "document_type",
+       "type": ""
+      },
+      {
+       "name": "content",
+       "type": ""
+      },
+      {
+       "name": "scenario_details",
+       "type": ""
+      },
+      {
+       "name": "facts",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "draft_document",
+       "type": ""
+      },
+      {
+       "name": "format_checks",
+       "type": ""
+      },
+      {
+       "name": "ai_flavor_reduction",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+     "skill": "\"suno-lyrics-to-song\"",
+     "desc": "\"输入完整歌词、歌词草稿、零散歌词行或一个 hook，把歌词变成歌。这个 Suno 歌词成曲流程可选择保留模式完整保留原词，也可选择优化模式改善措辞、节奏、押韵、hook 和演唱流畅度；再整理主歌、副歌、桥段与重复结构，确定曲风、情绪、编曲和人声方向，用 Suno 自定义歌词生成可试听歌曲。适合 Suno 歌词生成歌曲、歌词生成歌曲、用歌词生成音乐、中文歌词生成歌曲、歌词草稿成歌、歌词谱曲、歌词配",
+     "inputs": [
+      {
+       "name": "lyrics",
+       "type": ""
+      },
+      {
+       "name": "mode",
+       "type": ""
+      },
+      {
+       "name": "title",
+       "type": ""
+      },
+      {
+       "name": "prompt",
+       "type": ""
+      },
+      {
+       "name": "vocal_gender",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "clips",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      },
+      {
+       "name": "billing_info",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+     "skill": "\"ai-logo-maker\"",
+     "desc": "\"输入品牌名称、行业方向或参考图,生成专业 AI Logo、品牌标识和应用图标。这款 AI logo 设计工具从你的品牌简报出发——公司名、行业气质、配色偏好——先探索多个设计方向,再用精确品牌色、简洁几何和可缩放构图精修最强概念。制作企业 logo、创业公司标志、字母标、徽章和组合标识,从网站 favicon 到门头招牌都清晰可辨。从文字描述出发,将已有草图和品牌素材转化为精致标识,或在已认可草",
+     "inputs": [
+      {
+       "name": "brand_name",
+       "type": ""
+      },
+      {
+       "name": "industry_clue",
+       "type": ""
+      },
+      {
+       "name": "style_preference",
+       "type": ""
+      },
+      {
+       "name": "color_hex",
+       "type": ""
+      },
+      {
+       "name": "reference_images",
+       "type": ""
+      },
+      {
+       "name": "usage_context",
+       "type": ""
+      },
+      {
+       "name": "count",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "logo_images",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      },
+      {
+       "name": "billing_info",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "C2_eta056-skillhub_s2-6",
+   "config": "C2_eta056",
+   "scenario": "skillhub_s2",
+   "hop": 4,
+   "skills": [
+    "\"ai-logo-maker\"",
+    "\"personalized-song-maker\"",
+    "\"suno-lyrics-to-song\"",
+    "official-document-skill"
+   ],
+   "steps": [
+    {
+     "action": "skill_\"personalized-song-maker\"_ac867648_action_0",
+     "skill": "\"personalized-song-maker\"",
+     "desc": "\"把一个人的故事、场合和必须写进歌里的细节，变成原创歌词和一首全新生成的歌曲。这个 AI 定制歌曲制作和专属歌曲生成器工作流会先收集收件人、关系、场合、回忆和必须包含的细节，起草标题、歌词、段落结构、曲风和情绪供你确认，然后生成一首完整的原创歌曲，并在交付后检查故事准确度、名字发音、副歌、歌词呈现和演唱效果。适合定制生日歌、婚礼歌曲、纪念日歌曲、表白求婚歌曲、家庭纪念歌曲以及企业或团队司歌，每次只",
+     "inputs": [
+      {
+       "name": "occasion",
+       "type": ""
+      },
+      {
+       "name": "recipient",
+       "type": ""
+      },
+      {
+       "name": "story_details",
+       "type": ""
+      },
+      {
+       "name": "required_names_or_phrases",
+       "type": ""
+      },
+      {
+       "name": "language",
+       "type": ""
+      },
+      {
+       "name": "emotional_direction",
+       "type": ""
+      },
+      {
+       "name": "privacy_details_to_omit",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "title",
+       "type": ""
+      },
+      {
+       "name": "lyrics",
+       "type": ""
+      },
+      {
+       "name": "production_card",
+       "type": ""
+      },
+      {
+       "name": "audio_material_or_link",
+       "type": ""
+      },
+      {
+       "name": "task_status",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+     "skill": "\"ai-logo-maker\"",
+     "desc": "\"输入品牌名称、行业方向或参考图,生成专业 AI Logo、品牌标识和应用图标。这款 AI logo 设计工具从你的品牌简报出发——公司名、行业气质、配色偏好——先探索多个设计方向,再用精确品牌色、简洁几何和可缩放构图精修最强概念。制作企业 logo、创业公司标志、字母标、徽章和组合标识,从网站 favicon 到门头招牌都清晰可辨。从文字描述出发,将已有草图和品牌素材转化为精致标识,或在已认可草",
+     "inputs": [
+      {
+       "name": "brand_name",
+       "type": ""
+      },
+      {
+       "name": "industry_clue",
+       "type": ""
+      },
+      {
+       "name": "style_preference",
+       "type": ""
+      },
+      {
+       "name": "color_hex",
+       "type": ""
+      },
+      {
+       "name": "reference_images",
+       "type": ""
+      },
+      {
+       "name": "usage_context",
+       "type": ""
+      },
+      {
+       "name": "count",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "logo_images",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      },
+      {
+       "name": "billing_info",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_official-document-skill_29ba76dd_action_0",
+     "skill": "official-document-skill",
+     "desc": "Draft, revise, polish, humanize, and quality-check Chinese official documents and government-style practical writing (公文、党政机关公文、事务文书、申论应用文、人民日报风格政务表达), producing deliverable drafts with correct docume",
+     "inputs": [
+      {
+       "name": "document_type",
+       "type": ""
+      },
+      {
+       "name": "content",
+       "type": ""
+      },
+      {
+       "name": "scenario_details",
+       "type": ""
+      },
+      {
+       "name": "facts",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "draft_document",
+       "type": ""
+      },
+      {
+       "name": "format_checks",
+       "type": ""
+      },
+      {
+       "name": "ai_flavor_reduction",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+     "skill": "\"suno-lyrics-to-song\"",
+     "desc": "\"输入完整歌词、歌词草稿、零散歌词行或一个 hook，把歌词变成歌。这个 Suno 歌词成曲流程可选择保留模式完整保留原词，也可选择优化模式改善措辞、节奏、押韵、hook 和演唱流畅度；再整理主歌、副歌、桥段与重复结构，确定曲风、情绪、编曲和人声方向，用 Suno 自定义歌词生成可试听歌曲。适合 Suno 歌词生成歌曲、歌词生成歌曲、用歌词生成音乐、中文歌词生成歌曲、歌词草稿成歌、歌词谱曲、歌词配",
+     "inputs": [
+      {
+       "name": "lyrics",
+       "type": ""
+      },
+      {
+       "name": "mode",
+       "type": ""
+      },
+      {
+       "name": "title",
+       "type": ""
+      },
+      {
+       "name": "prompt",
+       "type": ""
+      },
+      {
+       "name": "vocal_gender",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "clips",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      },
+      {
+       "name": "billing_info",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "C2_eta056-skillhub_s2-7",
+   "config": "C2_eta056",
+   "scenario": "skillhub_s2",
+   "hop": 3,
+   "skills": [
+    "\"personalized-song-maker\"",
+    "\"poster-design-studio\"",
+    "\"suno-lyrics-to-song\""
+   ],
+   "steps": [
+    {
+     "action": "skill_\"personalized-song-maker\"_ac867648_action_0",
+     "skill": "\"personalized-song-maker\"",
+     "desc": "\"把一个人的故事、场合和必须写进歌里的细节，变成原创歌词和一首全新生成的歌曲。这个 AI 定制歌曲制作和专属歌曲生成器工作流会先收集收件人、关系、场合、回忆和必须包含的细节，起草标题、歌词、段落结构、曲风和情绪供你确认，然后生成一首完整的原创歌曲，并在交付后检查故事准确度、名字发音、副歌、歌词呈现和演唱效果。适合定制生日歌、婚礼歌曲、纪念日歌曲、表白求婚歌曲、家庭纪念歌曲以及企业或团队司歌，每次只",
+     "inputs": [
+      {
+       "name": "occasion",
+       "type": ""
+      },
+      {
+       "name": "recipient",
+       "type": ""
+      },
+      {
+       "name": "story_details",
+       "type": ""
+      },
+      {
+       "name": "required_names_or_phrases",
+       "type": ""
+      },
+      {
+       "name": "language",
+       "type": ""
+      },
+      {
+       "name": "emotional_direction",
+       "type": ""
+      },
+      {
+       "name": "privacy_details_to_omit",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "title",
+       "type": ""
+      },
+      {
+       "name": "lyrics",
+       "type": ""
+      },
+      {
+       "name": "production_card",
+       "type": ""
+      },
+      {
+       "name": "audio_material_or_link",
+       "type": ""
+      },
+      {
+       "name": "task_status",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+     "skill": "\"suno-lyrics-to-song\"",
+     "desc": "\"输入完整歌词、歌词草稿、零散歌词行或一个 hook，把歌词变成歌。这个 Suno 歌词成曲流程可选择保留模式完整保留原词，也可选择优化模式改善措辞、节奏、押韵、hook 和演唱流畅度；再整理主歌、副歌、桥段与重复结构，确定曲风、情绪、编曲和人声方向，用 Suno 自定义歌词生成可试听歌曲。适合 Suno 歌词生成歌曲、歌词生成歌曲、用歌词生成音乐、中文歌词生成歌曲、歌词草稿成歌、歌词谱曲、歌词配",
+     "inputs": [
+      {
+       "name": "lyrics",
+       "type": ""
+      },
+      {
+       "name": "mode",
+       "type": ""
+      },
+      {
+       "name": "title",
+       "type": ""
+      },
+      {
+       "name": "prompt",
+       "type": ""
+      },
+      {
+       "name": "vocal_gender",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "clips",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      },
+      {
+       "name": "billing_info",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"poster-design-studio\"_17a1ffab_action_0",
+     "skill": "\"poster-design-studio\"",
+     "desc": "\"将一段活动描述、一张产品照片或品牌参考图，转化为抓人眼球的活动海报、宣传 banner 或社交媒体配图。这款 AI海报设计与制作工具生成图片丰富的海报，搭配清晰视觉层级、按品类匹配的风格和预留文字区域，覆盖活动、音乐节、电影、产品发布和促销场景。你可以把它当作 AI宣传单制作工具来制作促销宣传单，当作活动海报设计工具，当作电影海报生成器，当作音乐节海报设计工具，当作产品发布会海报的 banner",
+     "inputs": [
+      {
+       "name": "activity_description",
+       "type": ""
+      },
+      {
+       "name": "source_photo",
+       "type": ""
+      },
+      {
+       "name": "approved_draft",
+       "type": ""
+      },
+      {
+       "name": "poster_type",
+       "type": ""
+      },
+      {
+       "name": "headline",
+       "type": ""
+      },
+      {
+       "name": "focal_point",
+       "type": ""
+      },
+      {
+       "name": "style_direction",
+       "type": ""
+      },
+      {
+       "name": "canvas",
+       "type": ""
+      },
+      {
+       "name": "text_zone_preference",
+       "type": ""
+      },
+      {
+       "name": "visual_references",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "poster_image",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      },
+      {
+       "name": "billing_info",
+       "type": ""
+      },
+      {
+       "name": "artifact_link",
+       "type": ""
+      },
+      {
+       "name": "dimensions",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

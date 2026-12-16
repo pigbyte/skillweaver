@@ -1,0 +1,13 @@
+{
+ "cell": {
+  "config": "C3_eta056_tm050",
+  "scenario": "skillhub_s1",
+  "edges": 140,
+  "raw_cycles": 0,
+  "kept_cycles": 0,
+  "capped": false,
+  "sampled": 0,
+  "elapsed_s": 1.1
+ },
+ "records": []
+}

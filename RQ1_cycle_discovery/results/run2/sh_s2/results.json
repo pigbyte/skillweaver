@@ -1,0 +1,2717 @@
+{
+  "config": {
+    "skills_dir": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\datasets_v2\\skillhub\\s2-content-creation",
+    "skill_count": 25,
+    "action_count": 37,
+    "edge_count": 115,
+    "min_hop": 3,
+    "max_hop": 6,
+    "min_unique_skills": 2,
+    "max_unique_skills": 4,
+    "tau_m": 0.3,
+    "tau_t": 0.3,
+    "rho": 0.3,
+    "eta": 0.56,
+    "use_llm_io": true,
+    "llm_model": "deepseek-v3"
+  },
+  "statistics": {
+    "skills_in_cycles": 12,
+    "total_cycles": 92
+  },
+  "cycles": [
+    {
+      "cycle_id": "cycle_0",
+      "skill_sequence": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_official-document-skill_29ba76dd"
+      ],
+      "skill_names": [
+        "\"suno-lyrics-to-song\"",
+        "\"ai-logo-maker\"",
+        "official-document-skill"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.6848366718451595,
+      "avg_semantic_sim": 0.005374079827955312,
+      "cycle_nodes": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_official-document-skill_29ba76dd_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_official-document-skill_29ba76dd"
+      ]
+    },
+    {
+      "cycle_id": "cycle_1",
+      "skill_sequence": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"personalized-song-maker\"_ac867648"
+      ],
+      "skill_names": [
+        "\"suno-lyrics-to-song\"",
+        "\"ai-logo-maker\"",
+        "\"personalized-song-maker\""
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8046790049353159,
+      "avg_semantic_sim": 0.01408778326146222,
+      "cycle_nodes": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_\"personalized-song-maker\"_ac867648_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"suno-lyrics-to-song\"_891c6e09"
+      ]
+    },
+    {
+      "cycle_id": "cycle_2",
+      "skill_sequence": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"poster-design-studio\"_17a1ffab"
+      ],
+      "skill_names": [
+        "\"suno-lyrics-to-song\"",
+        "\"ai-logo-maker\"",
+        "\"poster-design-studio\""
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.6939389369001507,
+      "avg_semantic_sim": 0.01548770766683453,
+      "cycle_nodes": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_\"poster-design-studio\"_17a1ffab_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_\"suno-lyrics-to-song\"_891c6e09"
+      ]
+    },
+    {
+      "cycle_id": "cycle_3",
+      "skill_sequence": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "\"suno-lyrics-to-song\"",
+        "\"ai-logo-maker\"",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.6840911379659058,
+      "avg_semantic_sim": 0.00454570885100662,
+      "cycle_nodes": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_5",
+      "skill_sequence": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_official-document-skill_29ba76dd",
+        "skill_\"personalized-song-maker\"_ac867648"
+      ],
+      "skill_names": [
+        "\"suno-lyrics-to-song\"",
+        "official-document-skill",
+        "\"personalized-song-maker\""
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8028013881843576,
+      "avg_semantic_sim": 0.012001542427064206,
+      "cycle_nodes": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_\"personalized-song-maker\"_ac867648_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_official-document-skill_29ba76dd"
+      ]
+    },
+    {
+      "cycle_id": "cycle_6",
+      "skill_sequence": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_official-document-skill_29ba76dd",
+        "skill_\"poster-design-studio\"_17a1ffab"
+      ],
+      "skill_names": [
+        "\"suno-lyrics-to-song\"",
+        "official-document-skill",
+        "\"poster-design-studio\""
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.6832790646914406,
+      "avg_semantic_sim": 0.0036434052127121102,
+      "cycle_nodes": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_\"poster-design-studio\"_17a1ffab_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_official-document-skill_29ba76dd"
+      ]
+    },
+    {
+      "cycle_id": "cycle_7",
+      "skill_sequence": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "\"suno-lyrics-to-song\"",
+        "official-document-skill",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.6825649654128325,
+      "avg_semantic_sim": 0.0028499615698140113,
+      "cycle_nodes": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_10",
+      "skill_sequence": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"poster-design-studio\"_17a1ffab"
+      ],
+      "skill_names": [
+        "\"suno-lyrics-to-song\"",
+        "\"personalized-song-maker\"",
+        "\"poster-design-studio\""
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.691008335427347,
+      "avg_semantic_sim": 0.012231483808163546,
+      "cycle_nodes": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+        "skill_\"personalized-song-maker\"_ac867648_action_0",
+        "skill_\"poster-design-studio\"_17a1ffab_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_\"suno-lyrics-to-song\"_891c6e09"
+      ]
+    },
+    {
+      "cycle_id": "cycle_11",
+      "skill_sequence": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "\"suno-lyrics-to-song\"",
+        "\"personalized-song-maker\"",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.690242401675961,
+      "avg_semantic_sim": 0.011380446306623678,
+      "cycle_nodes": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+        "skill_\"personalized-song-maker\"_ac867648_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_15",
+      "skill_sequence": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "\"suno-lyrics-to-song\"",
+        "\"poster-design-studio\"",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.6827331771642577,
+      "avg_semantic_sim": 0.003036863515842402,
+      "cycle_nodes": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+        "skill_\"poster-design-studio\"_17a1ffab_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_20",
+      "skill_sequence": [
+        "skill_\"wechat-cover-maker\"_b72459b8",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"personalized-song-maker\"_ac867648"
+      ],
+      "skill_names": [
+        "\"wechat-cover-maker\"",
+        "\"ai-logo-maker\"",
+        "\"personalized-song-maker\""
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8028312481182078,
+      "avg_semantic_sim": 0.012034720131342215,
+      "cycle_nodes": [
+        "skill_\"wechat-cover-maker\"_b72459b8_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_\"personalized-song-maker\"_ac867648_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"wechat-cover-maker\"_b72459b8"
+      ]
+    },
+    {
+      "cycle_id": "cycle_21",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"personalized-song-maker\"_ac867648"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "\"ai-logo-maker\"",
+        "\"personalized-song-maker\""
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.6853713740447556,
+      "avg_semantic_sim": 0.005968193383062086,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_\"personalized-song-maker\"_ac867648_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_official-document-skill_29ba76dd"
+      ]
+    },
+    {
+      "cycle_id": "cycle_22",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"poster-design-studio\"_17a1ffab"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "\"ai-logo-maker\"",
+        "\"poster-design-studio\""
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.6940495748418893,
+      "avg_semantic_sim": 0.015610638713210577,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_\"poster-design-studio\"_17a1ffab_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_official-document-skill_29ba76dd"
+      ]
+    },
+    {
+      "cycle_id": "cycle_23",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "\"ai-logo-maker\"",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.684188788724525,
+      "avg_semantic_sim": 0.004654209693916797,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_25",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"poster-design-studio\"_17a1ffab"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "\"personalized-song-maker\"",
+        "\"poster-design-studio\""
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.683672376641858,
+      "avg_semantic_sim": 0.00408041849095348,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_\"personalized-song-maker\"_ac867648_action_0",
+        "skill_\"poster-design-studio\"_17a1ffab_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_official-document-skill_29ba76dd"
+      ]
+    },
+    {
+      "cycle_id": "cycle_26",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "\"personalized-song-maker\"",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.6828934557073527,
+      "avg_semantic_sim": 0.0032149507859477455,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_\"personalized-song-maker\"_ac867648_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_29",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "\"poster-design-studio\"",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.682802500027948,
+      "avg_semantic_sim": 0.0031138889199426446,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_\"poster-design-studio\"_17a1ffab_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_30",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_humanizer_2807e58f",
+        "skill_humanizer_65ad01d6"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "humanizer",
+        "humanizer"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 2.1016956356016534,
+      "avg_semantic_sim": 0.3441062617796153,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_humanizer_2807e58f_action_0",
+        "skill_humanizer_65ad01d6_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_humanizer_65ad01d6",
+        "skill_official-document-skill_29ba76dd"
+      ]
+    },
+    {
+      "cycle_id": "cycle_31",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_humanizer_2807e58f",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "humanizer",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.6892303073595496,
+      "avg_semantic_sim": 0.010255897066166525,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_humanizer_2807e58f_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_33",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_humanizer_65ad01d6",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "humanizer",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.6892303073595496,
+      "avg_semantic_sim": 0.010255897066166525,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_65ad01d6",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_39",
+      "skill_sequence": [
+        "skill_humanizer_65ad01d6",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+        "skill_libai-skill_b43aa702"
+      ],
+      "skill_names": [
+        "humanizer",
+        "降AI率 · 去AI味 · 中文专用优化",
+        "libai-skill"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.9116827764529793,
+      "avg_semantic_sim": 0.008536418281088252,
+      "cycle_nodes": [
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+        "skill_libai-skill_b43aa702_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_65ad01d6",
+        "skill_libai-skill_b43aa702",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+      ]
+    },
+    {
+      "cycle_id": "cycle_40",
+      "skill_sequence": [
+        "skill_humanizer_65ad01d6",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+        "skill_humanizer_2807e58f"
+      ],
+      "skill_names": [
+        "humanizer",
+        "降AI率 · 去AI味 · 中文专用优化",
+        "humanizer"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 2.219365552905959,
+      "avg_semantic_sim": 0.35040616989551004,
+      "cycle_nodes": [
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+        "skill_humanizer_2807e58f_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_humanizer_65ad01d6",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+      ]
+    },
+    {
+      "cycle_id": "cycle_41",
+      "skill_sequence": [
+        "skill_humanizer_65ad01d6",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "humanizer",
+        "降AI率 · 去AI味 · 中文专用优化",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.6984663424299424,
+      "avg_semantic_sim": 0.020518158255491654,
+      "cycle_nodes": [
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_65ad01d6",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+      ]
+    },
+    {
+      "cycle_id": "cycle_42",
+      "skill_sequence": [
+        "skill_humanizer_65ad01d6",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+        "skill_微信公众号写作工具_660a195b"
+      ],
+      "skill_names": [
+        "humanizer",
+        "降AI率 · 去AI味 · 中文专用优化",
+        "微信公众号写作工具"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.6959218001748335,
+      "avg_semantic_sim": 0.017690889083148458,
+      "cycle_nodes": [
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+        "skill_微信公众号写作工具_660a195b_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_65ad01d6",
+        "skill_微信公众号写作工具_660a195b",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+      ]
+    },
+    {
+      "cycle_id": "cycle_43",
+      "skill_sequence": [
+        "skill_humanizer_65ad01d6",
+        "skill_libai-skill_b43aa702",
+        "skill_humanizer_2807e58f"
+      ],
+      "skill_names": [
+        "humanizer",
+        "libai-skill",
+        "humanizer"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 2.316,
+      "avg_semantic_sim": 0.33333333333333354,
+      "cycle_nodes": [
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_libai-skill_b43aa702_action_0",
+        "skill_humanizer_2807e58f_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_humanizer_65ad01d6",
+        "skill_libai-skill_b43aa702"
+      ]
+    },
+    {
+      "cycle_id": "cycle_44",
+      "skill_sequence": [
+        "skill_humanizer_65ad01d6",
+        "skill_libai-skill_b43aa702",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "humanizer",
+        "libai-skill",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.798649902518925,
+      "avg_semantic_sim": 0.007388780576583775,
+      "cycle_nodes": [
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_libai-skill_b43aa702_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_65ad01d6",
+        "skill_libai-skill_b43aa702",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_47",
+      "skill_sequence": [
+        "skill_humanizer_65ad01d6",
+        "skill_humanizer_2807e58f",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "humanizer",
+        "humanizer",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 2.0991880047158715,
+      "avg_semantic_sim": 0.3413200052398573,
+      "cycle_nodes": [
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_humanizer_2807e58f_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_humanizer_65ad01d6",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_48",
+      "skill_sequence": [
+        "skill_humanizer_65ad01d6",
+        "skill_humanizer_2807e58f",
+        "skill_微信公众号写作工具_660a195b"
+      ],
+      "skill_names": [
+        "humanizer",
+        "humanizer",
+        "微信公众号写作工具"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 2.097491888443339,
+      "avg_semantic_sim": 0.33943543160371,
+      "cycle_nodes": [
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_humanizer_2807e58f_action_0",
+        "skill_微信公众号写作工具_660a195b_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_humanizer_65ad01d6",
+        "skill_微信公众号写作工具_660a195b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_52",
+      "skill_sequence": [
+        "skill_humanizer_65ad01d6",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_微信公众号写作工具_660a195b"
+      ],
+      "skill_names": [
+        "humanizer",
+        "wechat-ai-publisher",
+        "微信公众号写作工具"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7799096088360589,
+      "avg_semantic_sim": 0.009899565373398604,
+      "cycle_nodes": [
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0",
+        "skill_微信公众号写作工具_660a195b_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_65ad01d6",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_微信公众号写作工具_660a195b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_56",
+      "skill_sequence": [
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"poster-design-studio\"_17a1ffab"
+      ],
+      "skill_names": [
+        "\"personalized-song-maker\"",
+        "\"ai-logo-maker\"",
+        "\"poster-design-studio\""
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.69449115322933,
+      "avg_semantic_sim": 0.01610128136592256,
+      "cycle_nodes": [
+        "skill_\"personalized-song-maker\"_ac867648_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_\"poster-design-studio\"_17a1ffab_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"poster-design-studio\"_17a1ffab"
+      ]
+    },
+    {
+      "cycle_id": "cycle_57",
+      "skill_sequence": [
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "\"personalized-song-maker\"",
+        "\"ai-logo-maker\"",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.684578532639188,
+      "avg_semantic_sim": 0.005087258487987014,
+      "cycle_nodes": [
+        "skill_\"personalized-song-maker\"_ac867648_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_59",
+      "skill_sequence": [
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "\"personalized-song-maker\"",
+        "\"poster-design-studio\"",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.6830791815883615,
+      "avg_semantic_sim": 0.0034213128759573927,
+      "cycle_nodes": [
+        "skill_\"personalized-song-maker\"_ac867648_action_0",
+        "skill_\"poster-design-studio\"_17a1ffab_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_62",
+      "skill_sequence": [
+        "skill_微信公众号写作工具_660a195b",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+        "skill_humanizer_2807e58f"
+      ],
+      "skill_names": [
+        "微信公众号写作工具",
+        "降AI率 · 去AI味 · 中文专用优化",
+        "humanizer"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8079218001748334,
+      "avg_semantic_sim": 0.017690889083148458,
+      "cycle_nodes": [
+        "skill_微信公众号写作工具_660a195b_action_0",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+        "skill_humanizer_2807e58f_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_微信公众号写作工具_660a195b",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+      ]
+    },
+    {
+      "cycle_id": "cycle_63",
+      "skill_sequence": [
+        "skill_微信公众号写作工具_660a195b",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "微信公众号写作工具",
+        "降AI率 · 去AI味 · 中文专用优化",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7862523053756658,
+      "avg_semantic_sim": 0.01694700597296211,
+      "cycle_nodes": [
+        "skill_微信公众号写作工具_660a195b_action_0",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_微信公众号写作工具_660a195b",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+      ]
+    },
+    {
+      "cycle_id": "cycle_65",
+      "skill_sequence": [
+        "skill_微信公众号写作工具_660a195b",
+        "skill_humanizer_2807e58f",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "微信公众号写作工具",
+        "humanizer",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.7799096088360589,
+      "avg_semantic_sim": 0.009899565373398604,
+      "cycle_nodes": [
+        "skill_微信公众号写作工具_660a195b_action_0",
+        "skill_humanizer_2807e58f_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_微信公众号写作工具_660a195b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_68",
+      "skill_sequence": [
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+        "skill_libai-skill_b43aa702",
+        "skill_humanizer_2807e58f"
+      ],
+      "skill_names": [
+        "降AI率 · 去AI味 · 中文专用优化",
+        "libai-skill",
+        "humanizer"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.9116827764529791,
+      "avg_semantic_sim": 0.008536418281088252,
+      "cycle_nodes": [
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+        "skill_libai-skill_b43aa702_action_0",
+        "skill_humanizer_2807e58f_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_libai-skill_b43aa702",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+      ]
+    },
+    {
+      "cycle_id": "cycle_69",
+      "skill_sequence": [
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+        "skill_libai-skill_b43aa702",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "降AI率 · 去AI味 · 中文专用优化",
+        "libai-skill",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8022454637800167,
+      "avg_semantic_sim": 0.011383848644463427,
+      "cycle_nodes": [
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+        "skill_libai-skill_b43aa702_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_libai-skill_b43aa702",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+      ]
+    },
+    {
+      "cycle_id": "cycle_70",
+      "skill_sequence": [
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+        "skill_humanizer_2807e58f",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "降AI率 · 去AI味 · 中文专用优化",
+        "humanizer",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.8104663424299425,
+      "avg_semantic_sim": 0.020518158255491654,
+      "cycle_nodes": [
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+        "skill_humanizer_2807e58f_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+      ]
+    },
+    {
+      "cycle_id": "cycle_72",
+      "skill_sequence": [
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"poster-design-studio\"_17a1ffab"
+      ],
+      "skill_names": [
+        "wechat-ai-publisher",
+        "\"ai-logo-maker\"",
+        "\"poster-design-studio\""
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.6932698324175357,
+      "avg_semantic_sim": 0.014744258241706323,
+      "cycle_nodes": [
+        "skill_wechat-ai-publisher_af60d307_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_\"poster-design-studio\"_17a1ffab_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_73",
+      "skill_sequence": [
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_libai-skill_b43aa702",
+        "skill_humanizer_2807e58f"
+      ],
+      "skill_names": [
+        "wechat-ai-publisher",
+        "libai-skill",
+        "humanizer"
+      ],
+      "unique_skill_count": 3,
+      "hop_count": 3,
+      "total_affinity": 1.798649902518925,
+      "avg_semantic_sim": 0.007388780576583775,
+      "cycle_nodes": [
+        "skill_wechat-ai-publisher_af60d307_action_0",
+        "skill_libai-skill_b43aa702_action_0",
+        "skill_humanizer_2807e58f_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_libai-skill_b43aa702",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_76",
+      "skill_sequence": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_official-document-skill_29ba76dd",
+        "skill_\"personalized-song-maker\"_ac867648"
+      ],
+      "skill_names": [
+        "\"suno-lyrics-to-song\"",
+        "\"ai-logo-maker\"",
+        "official-document-skill",
+        "\"personalized-song-maker\""
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3656057423264305,
+      "avg_semantic_sim": 0.011338118605359153,
+      "cycle_nodes": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_\"personalized-song-maker\"_ac867648_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_official-document-skill_29ba76dd"
+      ]
+    },
+    {
+      "cycle_id": "cycle_77",
+      "skill_sequence": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_official-document-skill_29ba76dd",
+        "skill_\"poster-design-studio\"_17a1ffab"
+      ],
+      "skill_names": [
+        "\"suno-lyrics-to-song\"",
+        "\"ai-logo-maker\"",
+        "official-document-skill",
+        "\"poster-design-studio\""
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2460834188335137,
+      "avg_semantic_sim": 0.005069515694595082,
+      "cycle_nodes": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_\"poster-design-studio\"_17a1ffab_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_official-document-skill_29ba76dd"
+      ]
+    },
+    {
+      "cycle_id": "cycle_78",
+      "skill_sequence": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "\"suno-lyrics-to-song\"",
+        "\"ai-logo-maker\"",
+        "official-document-skill",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2453693195549054,
+      "avg_semantic_sim": 0.0044744329624215075,
+      "cycle_nodes": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_80",
+      "skill_sequence": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"poster-design-studio\"_17a1ffab"
+      ],
+      "skill_names": [
+        "\"suno-lyrics-to-song\"",
+        "\"ai-logo-maker\"",
+        "\"personalized-song-maker\"",
+        "\"poster-design-studio\""
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2465249972209547,
+      "avg_semantic_sim": 0.0054374976841290714,
+      "cycle_nodes": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_\"personalized-song-maker\"_ac867648_action_0",
+        "skill_\"poster-design-studio\"_17a1ffab_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_\"suno-lyrics-to-song\"_891c6e09"
+      ]
+    },
+    {
+      "cycle_id": "cycle_81",
+      "skill_sequence": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "\"suno-lyrics-to-song\"",
+        "\"ai-logo-maker\"",
+        "\"personalized-song-maker\"",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2457590634695688,
+      "avg_semantic_sim": 0.004799219557974171,
+      "cycle_nodes": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_\"personalized-song-maker\"_ac867648_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_84",
+      "skill_sequence": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "\"suno-lyrics-to-song\"",
+        "\"ai-logo-maker\"",
+        "\"poster-design-studio\"",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.254450363247916,
+      "avg_semantic_sim": 0.01204196937326365,
+      "cycle_nodes": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_\"poster-design-studio\"_17a1ffab_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_92",
+      "skill_sequence": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_official-document-skill_29ba76dd",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"poster-design-studio\"_17a1ffab"
+      ],
+      "skill_names": [
+        "\"suno-lyrics-to-song\"",
+        "official-document-skill",
+        "\"personalized-song-maker\"",
+        "\"poster-design-studio\""
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2446473804699965,
+      "avg_semantic_sim": 0.0038728170583305615,
+      "cycle_nodes": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_\"personalized-song-maker\"_ac867648_action_0",
+        "skill_\"poster-design-studio\"_17a1ffab_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_official-document-skill_29ba76dd"
+      ]
+    },
+    {
+      "cycle_id": "cycle_93",
+      "skill_sequence": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_official-document-skill_29ba76dd",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "\"suno-lyrics-to-song\"",
+        "official-document-skill",
+        "\"personalized-song-maker\"",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2438814467186106,
+      "avg_semantic_sim": 0.003234538932175661,
+      "cycle_nodes": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_\"personalized-song-maker\"_ac867648_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_96",
+      "skill_sequence": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_official-document-skill_29ba76dd",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "\"suno-lyrics-to-song\"",
+        "official-document-skill",
+        "\"poster-design-studio\"",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.243790491039206,
+      "avg_semantic_sim": 0.003158742532671835,
+      "cycle_nodes": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_\"poster-design-studio\"_17a1ffab_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_97",
+      "skill_sequence": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_official-document-skill_29ba76dd",
+        "skill_humanizer_2807e58f",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "\"suno-lyrics-to-song\"",
+        "official-document-skill",
+        "humanizer",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2502182983708074,
+      "avg_semantic_sim": 0.008515248642339745,
+      "cycle_nodes": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_humanizer_2807e58f_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_humanizer_2807e58f",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_98",
+      "skill_sequence": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_official-document-skill_29ba76dd",
+        "skill_humanizer_65ad01d6",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "\"suno-lyrics-to-song\"",
+        "official-document-skill",
+        "humanizer",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2502182983708074,
+      "avg_semantic_sim": 0.008515248642339745,
+      "cycle_nodes": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_humanizer_65ad01d6",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_110",
+      "skill_sequence": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "\"suno-lyrics-to-song\"",
+        "\"personalized-song-maker\"",
+        "\"poster-design-studio\"",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2515197617751124,
+      "avg_semantic_sim": 0.009599801479260412,
+      "cycle_nodes": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+        "skill_\"personalized-song-maker\"_ac867648_action_0",
+        "skill_\"poster-design-studio\"_17a1ffab_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_114",
+      "skill_sequence": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"wechat-cover-maker\"_b72459b8",
+        "skill_\"ai-logo-maker\"_b4933b7f"
+      ],
+      "skill_names": [
+        "\"suno-lyrics-to-song\"",
+        "\"personalized-song-maker\"",
+        "\"wechat-cover-maker\"",
+        "\"ai-logo-maker\""
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.371065616399883,
+      "avg_semantic_sim": 0.01588801366656925,
+      "cycle_nodes": [
+        "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+        "skill_\"personalized-song-maker\"_ac867648_action_0",
+        "skill_\"wechat-cover-maker\"_b72459b8_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"suno-lyrics-to-song\"_891c6e09",
+        "skill_\"wechat-cover-maker\"_b72459b8"
+      ]
+    },
+    {
+      "cycle_id": "cycle_141",
+      "skill_sequence": [
+        "skill_\"wechat-cover-maker\"_b72459b8",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_official-document-skill_29ba76dd",
+        "skill_\"personalized-song-maker\"_ac867648"
+      ],
+      "skill_names": [
+        "\"wechat-cover-maker\"",
+        "\"ai-logo-maker\"",
+        "official-document-skill",
+        "\"personalized-song-maker\""
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3637579855093227,
+      "avg_semantic_sim": 0.009798321257769152,
+      "cycle_nodes": [
+        "skill_\"wechat-cover-maker\"_b72459b8_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_\"personalized-song-maker\"_ac867648_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"wechat-cover-maker\"_b72459b8",
+        "skill_official-document-skill_29ba76dd"
+      ]
+    },
+    {
+      "cycle_id": "cycle_142",
+      "skill_sequence": [
+        "skill_\"wechat-cover-maker\"_b72459b8",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_\"personalized-song-maker\"_ac867648"
+      ],
+      "skill_names": [
+        "\"wechat-cover-maker\"",
+        "\"ai-logo-maker\"",
+        "\"poster-design-studio\"",
+        "\"personalized-song-maker\""
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.372877764693897,
+      "avg_semantic_sim": 0.01739813724491451,
+      "cycle_nodes": [
+        "skill_\"wechat-cover-maker\"_b72459b8_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_\"poster-design-studio\"_17a1ffab_action_0",
+        "skill_\"personalized-song-maker\"_ac867648_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_\"wechat-cover-maker\"_b72459b8"
+      ]
+    },
+    {
+      "cycle_id": "cycle_143",
+      "skill_sequence": [
+        "skill_\"wechat-cover-maker\"_b72459b8",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_\"personalized-song-maker\"_ac867648"
+      ],
+      "skill_names": [
+        "\"wechat-cover-maker\"",
+        "\"ai-logo-maker\"",
+        "wechat-ai-publisher",
+        "\"personalized-song-maker\""
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3629651441037547,
+      "avg_semantic_sim": 0.009137620086462848,
+      "cycle_nodes": [
+        "skill_\"wechat-cover-maker\"_b72459b8_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0",
+        "skill_\"personalized-song-maker\"_ac867648_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"wechat-cover-maker\"_b72459b8",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_144",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"poster-design-studio\"_17a1ffab"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "\"ai-logo-maker\"",
+        "\"personalized-song-maker\"",
+        "\"poster-design-studio\""
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.246635635162693,
+      "avg_semantic_sim": 0.0055296959689111035,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_\"personalized-song-maker\"_ac867648_action_0",
+        "skill_\"poster-design-studio\"_17a1ffab_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_official-document-skill_29ba76dd"
+      ]
+    },
+    {
+      "cycle_id": "cycle_145",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "\"ai-logo-maker\"",
+        "\"personalized-song-maker\"",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.245856714228188,
+      "avg_semantic_sim": 0.004880595190156803,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_\"personalized-song-maker\"_ac867648_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_147",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "\"ai-logo-maker\"",
+        "\"poster-design-studio\"",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2545480140065353,
+      "avg_semantic_sim": 0.012123345005446285,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_\"poster-design-studio\"_17a1ffab_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_150",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_humanizer_2807e58f"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "\"ai-logo-maker\"",
+        "wechat-ai-publisher",
+        "humanizer"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2518421216825004,
+      "avg_semantic_sim": 0.009868434735416834,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0",
+        "skill_humanizer_2807e58f_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_humanizer_2807e58f",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_151",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_humanizer_65ad01d6"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "\"ai-logo-maker\"",
+        "wechat-ai-publisher",
+        "humanizer"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2518421216825004,
+      "avg_semantic_sim": 0.009868434735416834,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0",
+        "skill_humanizer_65ad01d6_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_humanizer_65ad01d6",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_155",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "\"personalized-song-maker\"",
+        "\"poster-design-studio\"",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.244170815806504,
+      "avg_semantic_sim": 0.0034756798387534623,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_\"personalized-song-maker\"_ac867648_action_0",
+        "skill_\"poster-design-studio\"_17a1ffab_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_158",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_humanizer_2807e58f"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "\"personalized-song-maker\"",
+        "wechat-ai-publisher",
+        "humanizer"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2505467886653276,
+      "avg_semantic_sim": 0.008788990554440046,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_\"personalized-song-maker\"_ac867648_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0",
+        "skill_humanizer_2807e58f_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_humanizer_2807e58f",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_159",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_humanizer_65ad01d6"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "\"personalized-song-maker\"",
+        "wechat-ai-publisher",
+        "humanizer"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2505467886653276,
+      "avg_semantic_sim": 0.008788990554440046,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_\"personalized-song-maker\"_ac867648_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0",
+        "skill_humanizer_65ad01d6_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_humanizer_65ad01d6",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_166",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_humanizer_2807e58f"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "\"poster-design-studio\"",
+        "wechat-ai-publisher",
+        "humanizer"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2504558329859234,
+      "avg_semantic_sim": 0.00871319415493622,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_\"poster-design-studio\"_17a1ffab_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0",
+        "skill_humanizer_2807e58f_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_humanizer_2807e58f",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_167",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_humanizer_65ad01d6"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "\"poster-design-studio\"",
+        "wechat-ai-publisher",
+        "humanizer"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2504558329859234,
+      "avg_semantic_sim": 0.00871319415493622,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_\"poster-design-studio\"_17a1ffab_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0",
+        "skill_humanizer_65ad01d6_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_humanizer_65ad01d6",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_168",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_humanizer_2807e58f",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+        "skill_humanizer_65ad01d6"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "humanizer",
+        "降AI率 · 去AI味 · 中文专用优化",
+        "humanizer"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3770611885076125,
+      "avg_semantic_sim": 0.020884323756343696,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_humanizer_2807e58f_action_0",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+        "skill_humanizer_65ad01d6_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_humanizer_65ad01d6",
+        "skill_official-document-skill_29ba76dd",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+      ]
+    },
+    {
+      "cycle_id": "cycle_169",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_humanizer_2807e58f",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "humanizer",
+        "降AI率 · 去AI味 · 中文专用优化",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.260508645073621,
+      "avg_semantic_sim": 0.01709053756135082,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_humanizer_2807e58f_action_0",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+      ]
+    },
+    {
+      "cycle_id": "cycle_170",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_humanizer_2807e58f",
+        "skill_libai-skill_b43aa702",
+        "skill_humanizer_65ad01d6"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "humanizer",
+        "libai-skill",
+        "humanizer"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.4736956356016533,
+      "avg_semantic_sim": 0.008079696334711318,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_humanizer_2807e58f_action_0",
+        "skill_libai-skill_b43aa702_action_0",
+        "skill_humanizer_65ad01d6_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_humanizer_65ad01d6",
+        "skill_libai-skill_b43aa702",
+        "skill_official-document-skill_29ba76dd"
+      ]
+    },
+    {
+      "cycle_id": "cycle_171",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_humanizer_2807e58f",
+        "skill_libai-skill_b43aa702",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "humanizer",
+        "libai-skill",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3606922051626036,
+      "avg_semantic_sim": 0.007243504302169912,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_humanizer_2807e58f_action_0",
+        "skill_libai-skill_b43aa702_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_libai-skill_b43aa702",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_172",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_humanizer_2807e58f",
+        "skill_humanizer_65ad01d6",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "humanizer",
+        "humanizer",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.66123030735955,
+      "avg_semantic_sim": 0.25769192279962505,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_humanizer_2807e58f_action_0",
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_humanizer_65ad01d6",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_177",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_humanizer_2807e58f",
+        "skill_微信公众号写作工具_660a195b",
+        "skill_humanizer_65ad01d6"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "humanizer",
+        "微信公众号写作工具",
+        "humanizer"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.255187524044992,
+      "avg_semantic_sim": 0.012656270037493582,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_humanizer_2807e58f_action_0",
+        "skill_微信公众号写作工具_660a195b_action_0",
+        "skill_humanizer_65ad01d6_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_humanizer_65ad01d6",
+        "skill_official-document-skill_29ba76dd",
+        "skill_微信公众号写作工具_660a195b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_178",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_humanizer_2807e58f",
+        "skill_微信公众号写作工具_660a195b",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "humanizer",
+        "微信公众号写作工具",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.250951911479737,
+      "avg_semantic_sim": 0.009126592899781035,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_humanizer_2807e58f_action_0",
+        "skill_微信公众号写作工具_660a195b_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_微信公众号写作工具_660a195b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_180",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_humanizer_65ad01d6",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "humanizer",
+        "降AI率 · 去AI味 · 中文专用优化",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.260508645073621,
+      "avg_semantic_sim": 0.01709053756135082,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_65ad01d6",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+      ]
+    },
+    {
+      "cycle_id": "cycle_182",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_humanizer_65ad01d6",
+        "skill_libai-skill_b43aa702",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "humanizer",
+        "libai-skill",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3606922051626036,
+      "avg_semantic_sim": 0.007243504302169912,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_libai-skill_b43aa702_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_65ad01d6",
+        "skill_libai-skill_b43aa702",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_189",
+      "skill_sequence": [
+        "skill_official-document-skill_29ba76dd",
+        "skill_humanizer_65ad01d6",
+        "skill_微信公众号写作工具_660a195b",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "official-document-skill",
+        "humanizer",
+        "微信公众号写作工具",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.250951911479737,
+      "avg_semantic_sim": 0.009126592899781035,
+      "cycle_nodes": [
+        "skill_official-document-skill_29ba76dd_action_0",
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_微信公众号写作工具_660a195b_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_65ad01d6",
+        "skill_official-document-skill_29ba76dd",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_微信公众号写作工具_660a195b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_204",
+      "skill_sequence": [
+        "skill_humanizer_65ad01d6",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+        "skill_libai-skill_b43aa702",
+        "skill_humanizer_2807e58f"
+      ],
+      "skill_names": [
+        "humanizer",
+        "降AI率 · 去AI味 · 中文专用优化",
+        "libai-skill",
+        "humanizer"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.8836827764529795,
+      "avg_semantic_sim": 0.25640231371081634,
+      "cycle_nodes": [
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+        "skill_libai-skill_b43aa702_action_0",
+        "skill_humanizer_2807e58f_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_humanizer_65ad01d6",
+        "skill_libai-skill_b43aa702",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+      ]
+    },
+    {
+      "cycle_id": "cycle_205",
+      "skill_sequence": [
+        "skill_humanizer_65ad01d6",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+        "skill_libai-skill_b43aa702",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "humanizer",
+        "降AI率 · 去AI味 · 中文专用优化",
+        "libai-skill",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.366332678971905,
+      "avg_semantic_sim": 0.011943899143254019,
+      "cycle_nodes": [
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+        "skill_libai-skill_b43aa702_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_65ad01d6",
+        "skill_libai-skill_b43aa702",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+      ]
+    },
+    {
+      "cycle_id": "cycle_207",
+      "skill_sequence": [
+        "skill_humanizer_65ad01d6",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+        "skill_humanizer_2807e58f",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "humanizer",
+        "降AI率 · 去AI味 · 中文专用优化",
+        "humanizer",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.37455355762183,
+      "avg_semantic_sim": 0.01879463135152519,
+      "cycle_nodes": [
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+        "skill_humanizer_2807e58f_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_humanizer_65ad01d6",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+      ]
+    },
+    {
+      "cycle_id": "cycle_208",
+      "skill_sequence": [
+        "skill_humanizer_65ad01d6",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+        "skill_humanizer_2807e58f",
+        "skill_微信公众号写作工具_660a195b"
+      ],
+      "skill_names": [
+        "humanizer",
+        "降AI率 · 去AI味 · 中文专用优化",
+        "humanizer",
+        "微信公众号写作工具"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3728574413492973,
+      "avg_semantic_sim": 0.01738120112441464,
+      "cycle_nodes": [
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+        "skill_humanizer_2807e58f_action_0",
+        "skill_微信公众号写作工具_660a195b_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_humanizer_65ad01d6",
+        "skill_微信公众号写作工具_660a195b",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+      ]
+    },
+    {
+      "cycle_id": "cycle_211",
+      "skill_sequence": [
+        "skill_humanizer_65ad01d6",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_微信公众号写作工具_660a195b"
+      ],
+      "skill_names": [
+        "humanizer",
+        "降AI率 · 去AI味 · 中文专用优化",
+        "wechat-ai-publisher",
+        "微信公众号写作工具"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.3511879465501297,
+      "avg_semantic_sim": 0.01682328879177488,
+      "cycle_nodes": [
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0",
+        "skill_微信公众号写作工具_660a195b_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_65ad01d6",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_微信公众号写作工具_660a195b",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+      ]
+    },
+    {
+      "cycle_id": "cycle_215",
+      "skill_sequence": [
+        "skill_humanizer_65ad01d6",
+        "skill_libai-skill_b43aa702",
+        "skill_humanizer_2807e58f",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "humanizer",
+        "libai-skill",
+        "humanizer",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.4711880047158714,
+      "avg_semantic_sim": 0.005990003929892813,
+      "cycle_nodes": [
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_libai-skill_b43aa702_action_0",
+        "skill_humanizer_2807e58f_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_humanizer_65ad01d6",
+        "skill_libai-skill_b43aa702",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_216",
+      "skill_sequence": [
+        "skill_humanizer_65ad01d6",
+        "skill_libai-skill_b43aa702",
+        "skill_humanizer_2807e58f",
+        "skill_微信公众号写作工具_660a195b"
+      ],
+      "skill_names": [
+        "humanizer",
+        "libai-skill",
+        "humanizer",
+        "微信公众号写作工具"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.4694918884433386,
+      "avg_semantic_sim": 0.004576573702782264,
+      "cycle_nodes": [
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_libai-skill_b43aa702_action_0",
+        "skill_humanizer_2807e58f_action_0",
+        "skill_微信公众号写作工具_660a195b_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_humanizer_65ad01d6",
+        "skill_libai-skill_b43aa702",
+        "skill_微信公众号写作工具_660a195b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_219",
+      "skill_sequence": [
+        "skill_humanizer_65ad01d6",
+        "skill_libai-skill_b43aa702",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_微信公众号写作工具_660a195b"
+      ],
+      "skill_names": [
+        "humanizer",
+        "libai-skill",
+        "wechat-ai-publisher",
+        "微信公众号写作工具"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.451371506639113,
+      "avg_semantic_sim": 0.006976255532593973,
+      "cycle_nodes": [
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_libai-skill_b43aa702_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0",
+        "skill_微信公众号写作工具_660a195b_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_65ad01d6",
+        "skill_libai-skill_b43aa702",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_微信公众号写作工具_660a195b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_226",
+      "skill_sequence": [
+        "skill_humanizer_65ad01d6",
+        "skill_humanizer_2807e58f",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_微信公众号写作工具_660a195b"
+      ],
+      "skill_names": [
+        "humanizer",
+        "humanizer",
+        "wechat-ai-publisher",
+        "微信公众号写作工具"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.751909608836059,
+      "avg_semantic_sim": 0.25742467403004915,
+      "cycle_nodes": [
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_humanizer_2807e58f_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0",
+        "skill_微信公众号写作工具_660a195b_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_humanizer_65ad01d6",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_微信公众号写作工具_660a195b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_238",
+      "skill_sequence": [
+        "skill_humanizer_65ad01d6",
+        "skill_微信公众号写作工具_660a195b",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+        "skill_libai-skill_b43aa702"
+      ],
+      "skill_names": [
+        "humanizer",
+        "微信公众号写作工具",
+        "降AI率 · 去AI味 · 中文专用优化",
+        "libai-skill"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.472239023721854,
+      "avg_semantic_sim": 0.006865853101545156,
+      "cycle_nodes": [
+        "skill_humanizer_65ad01d6_action_0",
+        "skill_微信公众号写作工具_660a195b_action_0",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+        "skill_libai-skill_b43aa702_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_65ad01d6",
+        "skill_libai-skill_b43aa702",
+        "skill_微信公众号写作工具_660a195b",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+      ]
+    },
+    {
+      "cycle_id": "cycle_247",
+      "skill_sequence": [
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "\"personalized-song-maker\"",
+        "\"ai-logo-maker\"",
+        "\"poster-design-studio\"",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.2549377579211987,
+      "avg_semantic_sim": 0.012448131600998946,
+      "cycle_nodes": [
+        "skill_\"personalized-song-maker\"_ac867648_action_0",
+        "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+        "skill_\"poster-design-studio\"_17a1ffab_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"ai-logo-maker\"_b4933b7f",
+        "skill_\"personalized-song-maker\"_ac867648",
+        "skill_\"poster-design-studio\"_17a1ffab",
+        "skill_wechat-ai-publisher_af60d307"
+      ]
+    },
+    {
+      "cycle_id": "cycle_253",
+      "skill_sequence": [
+        "skill_微信公众号写作工具_660a195b",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+        "skill_libai-skill_b43aa702",
+        "skill_humanizer_2807e58f"
+      ],
+      "skill_names": [
+        "微信公众号写作工具",
+        "降AI率 · 去AI味 · 中文专用优化",
+        "libai-skill",
+        "humanizer"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.472239023721854,
+      "avg_semantic_sim": 0.006865853101545156,
+      "cycle_nodes": [
+        "skill_微信公众号写作工具_660a195b_action_0",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+        "skill_libai-skill_b43aa702_action_0",
+        "skill_humanizer_2807e58f_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_libai-skill_b43aa702",
+        "skill_微信公众号写作工具_660a195b",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+      ]
+    },
+    {
+      "cycle_id": "cycle_254",
+      "skill_sequence": [
+        "skill_微信公众号写作工具_660a195b",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+        "skill_libai-skill_b43aa702",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "微信公众号写作工具",
+        "降AI率 · 去AI味 · 中文专用优化",
+        "libai-skill",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.454118641917628,
+      "avg_semantic_sim": 0.009265534931356864,
+      "cycle_nodes": [
+        "skill_微信公众号写作工具_660a195b_action_0",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+        "skill_libai-skill_b43aa702_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_libai-skill_b43aa702",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_微信公众号写作工具_660a195b",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+      ]
+    },
+    {
+      "cycle_id": "cycle_255",
+      "skill_sequence": [
+        "skill_微信公众号写作工具_660a195b",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+        "skill_humanizer_2807e58f",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "微信公众号写作工具",
+        "降AI率 · 去AI味 · 中文专用优化",
+        "humanizer",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.4623395205675536,
+      "avg_semantic_sim": 0.016116267139628035,
+      "cycle_nodes": [
+        "skill_微信公众号写作工具_660a195b_action_0",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+        "skill_humanizer_2807e58f_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_微信公众号写作工具_660a195b",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+      ]
+    },
+    {
+      "cycle_id": "cycle_258",
+      "skill_sequence": [
+        "skill_微信公众号写作工具_660a195b",
+        "skill_humanizer_2807e58f",
+        "skill_libai-skill_b43aa702",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "微信公众号写作工具",
+        "humanizer",
+        "libai-skill",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.451371506639113,
+      "avg_semantic_sim": 0.006976255532593973,
+      "cycle_nodes": [
+        "skill_微信公众号写作工具_660a195b_action_0",
+        "skill_humanizer_2807e58f_action_0",
+        "skill_libai-skill_b43aa702_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_libai-skill_b43aa702",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_微信公众号写作工具_660a195b"
+      ]
+    },
+    {
+      "cycle_id": "cycle_263",
+      "skill_sequence": [
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+        "skill_libai-skill_b43aa702",
+        "skill_humanizer_2807e58f",
+        "skill_wechat-ai-publisher_af60d307"
+      ],
+      "skill_names": [
+        "降AI率 · 去AI味 · 中文专用优化",
+        "libai-skill",
+        "humanizer",
+        "wechat-ai-publisher"
+      ],
+      "unique_skill_count": 4,
+      "hop_count": 4,
+      "total_affinity": 2.474783565976963,
+      "avg_semantic_sim": 0.00898630498080255,
+      "cycle_nodes": [
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+        "skill_libai-skill_b43aa702_action_0",
+        "skill_humanizer_2807e58f_action_0",
+        "skill_wechat-ai-publisher_af60d307_action_0"
+      ],
+      "unique_skills": [
+        "skill_humanizer_2807e58f",
+        "skill_libai-skill_b43aa702",
+        "skill_wechat-ai-publisher_af60d307",
+        "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+      ]
+    }
+  ],
+  "total_time_seconds": 167.40244555473328
+}

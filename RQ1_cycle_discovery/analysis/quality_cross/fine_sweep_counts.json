@@ -1,0 +1,770 @@
+{
+ "eta0.55_tm0.50/skillhub_s1": {
+  "edges": 1539,
+  "kept": 18923,
+  "capped": false,
+  "t": 2.4
+ },
+ "eta0.55_tm0.50/skillhub_s2": {
+  "edges": 465,
+  "kept": 5735,
+  "capped": false,
+  "t": 1.2
+ },
+ "eta0.55_tm0.50/skillhub_s3": {
+  "edges": 479,
+  "kept": 420,
+  "capped": false,
+  "t": 0.6
+ },
+ "eta0.55_tm0.50/skillhub_s4": {
+  "edges": 164,
+  "kept": 710,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.55_tm0.50/clawhub_s1": {
+  "edges": 172,
+  "kept": 241,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.55_tm0.50/clawhub_s2": {
+  "edges": 184,
+  "kept": 635,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.55_tm0.50/clawhub_s3": {
+  "edges": 240,
+  "kept": 520,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.55_tm0.50/clawhub_s4": {
+  "edges": 81,
+  "kept": 347,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.55_tm0.55/skillhub_s1": {
+  "edges": 1519,
+  "kept": 17566,
+  "capped": false,
+  "t": 1.9
+ },
+ "eta0.55_tm0.55/skillhub_s2": {
+  "edges": 460,
+  "kept": 5006,
+  "capped": false,
+  "t": 0.9
+ },
+ "eta0.55_tm0.55/skillhub_s3": {
+  "edges": 469,
+  "kept": 189,
+  "capped": false,
+  "t": 0.5
+ },
+ "eta0.55_tm0.55/skillhub_s4": {
+  "edges": 159,
+  "kept": 646,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.55_tm0.55/clawhub_s1": {
+  "edges": 153,
+  "kept": 66,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.55_tm0.55/clawhub_s2": {
+  "edges": 180,
+  "kept": 586,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.55_tm0.55/clawhub_s3": {
+  "edges": 231,
+  "kept": 334,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.55_tm0.55/clawhub_s4": {
+  "edges": 21,
+  "kept": 0,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.55_tm0.60/skillhub_s1": {
+  "edges": 1519,
+  "kept": 17566,
+  "capped": false,
+  "t": 2.1
+ },
+ "eta0.55_tm0.60/skillhub_s2": {
+  "edges": 460,
+  "kept": 5006,
+  "capped": false,
+  "t": 1.1
+ },
+ "eta0.55_tm0.60/skillhub_s3": {
+  "edges": 469,
+  "kept": 189,
+  "capped": false,
+  "t": 0.6
+ },
+ "eta0.55_tm0.60/skillhub_s4": {
+  "edges": 159,
+  "kept": 646,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.55_tm0.60/clawhub_s1": {
+  "edges": 153,
+  "kept": 66,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.55_tm0.60/clawhub_s2": {
+  "edges": 180,
+  "kept": 586,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.55_tm0.60/clawhub_s3": {
+  "edges": 231,
+  "kept": 334,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.55_tm0.60/clawhub_s4": {
+  "edges": 21,
+  "kept": 0,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.55_tm0.65/skillhub_s1": {
+  "edges": 1064,
+  "kept": 0,
+  "capped": false,
+  "t": 1.1
+ },
+ "eta0.55_tm0.65/skillhub_s2": {
+  "edges": 66,
+  "kept": 2,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.55_tm0.65/skillhub_s3": {
+  "edges": 365,
+  "kept": 8,
+  "capped": false,
+  "t": 0.6
+ },
+ "eta0.55_tm0.65/skillhub_s4": {
+  "edges": 51,
+  "kept": 13,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.55_tm0.65/clawhub_s1": {
+  "edges": 1,
+  "kept": 0,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.55_tm0.65/clawhub_s2": {
+  "edges": 68,
+  "kept": 1,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.55_tm0.65/clawhub_s3": {
+  "edges": 17,
+  "kept": 0,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.55_tm0.65/clawhub_s4": {
+  "edges": 11,
+  "kept": 0,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.55_tm0.70/skillhub_s1": {
+  "edges": 1064,
+  "kept": 0,
+  "capped": false,
+  "t": 1.1
+ },
+ "eta0.55_tm0.70/skillhub_s2": {
+  "edges": 66,
+  "kept": 2,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.55_tm0.70/skillhub_s3": {
+  "edges": 365,
+  "kept": 8,
+  "capped": false,
+  "t": 0.7
+ },
+ "eta0.55_tm0.70/skillhub_s4": {
+  "edges": 51,
+  "kept": 13,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.55_tm0.70/clawhub_s1": {
+  "edges": 1,
+  "kept": 0,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.55_tm0.70/clawhub_s2": {
+  "edges": 68,
+  "kept": 1,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.55_tm0.70/clawhub_s3": {
+  "edges": 17,
+  "kept": 0,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.55_tm0.70/clawhub_s4": {
+  "edges": 11,
+  "kept": 0,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.55_tm0.75/skillhub_s1": {
+  "edges": 1064,
+  "kept": 0,
+  "capped": false,
+  "t": 1.1
+ },
+ "eta0.55_tm0.75/skillhub_s2": {
+  "edges": 66,
+  "kept": 2,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.55_tm0.75/skillhub_s3": {
+  "edges": 365,
+  "kept": 8,
+  "capped": false,
+  "t": 0.6
+ },
+ "eta0.55_tm0.75/skillhub_s4": {
+  "edges": 51,
+  "kept": 13,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.55_tm0.75/clawhub_s1": {
+  "edges": 1,
+  "kept": 0,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.55_tm0.75/clawhub_s2": {
+  "edges": 68,
+  "kept": 1,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.55_tm0.75/clawhub_s3": {
+  "edges": 17,
+  "kept": 0,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.55_tm0.75/clawhub_s4": {
+  "edges": 11,
+  "kept": 0,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.55_tm0.80/skillhub_s1": {
+  "edges": 1064,
+  "kept": 0,
+  "capped": false,
+  "t": 1.1
+ },
+ "eta0.55_tm0.80/skillhub_s2": {
+  "edges": 66,
+  "kept": 2,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.55_tm0.80/skillhub_s3": {
+  "edges": 365,
+  "kept": 8,
+  "capped": false,
+  "t": 0.6
+ },
+ "eta0.55_tm0.80/skillhub_s4": {
+  "edges": 51,
+  "kept": 13,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.55_tm0.80/clawhub_s1": {
+  "edges": 1,
+  "kept": 0,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.55_tm0.80/clawhub_s2": {
+  "edges": 68,
+  "kept": 1,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.55_tm0.80/clawhub_s3": {
+  "edges": 17,
+  "kept": 0,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.55_tm0.80/clawhub_s4": {
+  "edges": 11,
+  "kept": 0,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.55_tm0.85/skillhub_s1": {
+  "edges": 1063,
+  "kept": 0,
+  "capped": false,
+  "t": 1.1
+ },
+ "eta0.55_tm0.85/skillhub_s2": {
+  "edges": 66,
+  "kept": 2,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.55_tm0.85/skillhub_s3": {
+  "edges": 365,
+  "kept": 8,
+  "capped": false,
+  "t": 0.5
+ },
+ "eta0.55_tm0.85/skillhub_s4": {
+  "edges": 51,
+  "kept": 13,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.55_tm0.85/clawhub_s1": {
+  "edges": 1,
+  "kept": 0,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.55_tm0.85/clawhub_s2": {
+  "edges": 68,
+  "kept": 1,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.55_tm0.85/clawhub_s3": {
+  "edges": 17,
+  "kept": 0,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.55_tm0.85/clawhub_s4": {
+  "edges": 11,
+  "kept": 0,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.56_tm0.50/skillhub_s1": {
+  "edges": 140,
+  "kept": 0,
+  "capped": false,
+  "t": 1.1
+ },
+ "eta0.56_tm0.50/skillhub_s2": {
+  "edges": 104,
+  "kept": 102,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.50/skillhub_s3": {
+  "edges": 61,
+  "kept": 0,
+  "capped": false,
+  "t": 0.6
+ },
+ "eta0.56_tm0.50/skillhub_s4": {
+  "edges": 19,
+  "kept": 2,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.50/clawhub_s1": {
+  "edges": 84,
+  "kept": 36,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.56_tm0.50/clawhub_s2": {
+  "edges": 95,
+  "kept": 317,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.50/clawhub_s3": {
+  "edges": 132,
+  "kept": 197,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.56_tm0.50/clawhub_s4": {
+  "edges": 58,
+  "kept": 121,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.56_tm0.55/skillhub_s1": {
+  "edges": 140,
+  "kept": 0,
+  "capped": false,
+  "t": 1.1
+ },
+ "eta0.56_tm0.55/skillhub_s2": {
+  "edges": 103,
+  "kept": 102,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.55/skillhub_s3": {
+  "edges": 60,
+  "kept": 0,
+  "capped": false,
+  "t": 0.5
+ },
+ "eta0.56_tm0.55/skillhub_s4": {
+  "edges": 19,
+  "kept": 2,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.56_tm0.55/clawhub_s1": {
+  "edges": 74,
+  "kept": 5,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.56_tm0.55/clawhub_s2": {
+  "edges": 93,
+  "kept": 317,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.55/clawhub_s3": {
+  "edges": 127,
+  "kept": 137,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.55/clawhub_s4": {
+  "edges": 18,
+  "kept": 0,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.60/skillhub_s1": {
+  "edges": 140,
+  "kept": 0,
+  "capped": false,
+  "t": 1.3
+ },
+ "eta0.56_tm0.60/skillhub_s2": {
+  "edges": 103,
+  "kept": 102,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.60/skillhub_s3": {
+  "edges": 60,
+  "kept": 0,
+  "capped": false,
+  "t": 0.5
+ },
+ "eta0.56_tm0.60/skillhub_s4": {
+  "edges": 19,
+  "kept": 2,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.60/clawhub_s1": {
+  "edges": 74,
+  "kept": 5,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.56_tm0.60/clawhub_s2": {
+  "edges": 93,
+  "kept": 317,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.56_tm0.60/clawhub_s3": {
+  "edges": 127,
+  "kept": 137,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.56_tm0.60/clawhub_s4": {
+  "edges": 18,
+  "kept": 0,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.56_tm0.65/skillhub_s1": {
+  "edges": 20,
+  "kept": 0,
+  "capped": false,
+  "t": 1.0
+ },
+ "eta0.56_tm0.65/skillhub_s2": {
+  "edges": 14,
+  "kept": 2,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.65/skillhub_s3": {
+  "edges": 33,
+  "kept": 0,
+  "capped": false,
+  "t": 0.5
+ },
+ "eta0.56_tm0.65/skillhub_s4": {
+  "edges": 12,
+  "kept": 1,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.56_tm0.65/clawhub_s1": {
+  "edges": 1,
+  "kept": 0,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.56_tm0.65/clawhub_s2": {
+  "edges": 44,
+  "kept": 0,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.65/clawhub_s3": {
+  "edges": 8,
+  "kept": 0,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.56_tm0.65/clawhub_s4": {
+  "edges": 8,
+  "kept": 0,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.56_tm0.70/skillhub_s1": {
+  "edges": 20,
+  "kept": 0,
+  "capped": false,
+  "t": 1.0
+ },
+ "eta0.56_tm0.70/skillhub_s2": {
+  "edges": 14,
+  "kept": 2,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.70/skillhub_s3": {
+  "edges": 33,
+  "kept": 0,
+  "capped": false,
+  "t": 0.6
+ },
+ "eta0.56_tm0.70/skillhub_s4": {
+  "edges": 12,
+  "kept": 1,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.70/clawhub_s1": {
+  "edges": 1,
+  "kept": 0,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.56_tm0.70/clawhub_s2": {
+  "edges": 44,
+  "kept": 0,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.70/clawhub_s3": {
+  "edges": 8,
+  "kept": 0,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.56_tm0.70/clawhub_s4": {
+  "edges": 8,
+  "kept": 0,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.56_tm0.75/skillhub_s1": {
+  "edges": 20,
+  "kept": 0,
+  "capped": false,
+  "t": 1.1
+ },
+ "eta0.56_tm0.75/skillhub_s2": {
+  "edges": 14,
+  "kept": 2,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.75/skillhub_s3": {
+  "edges": 33,
+  "kept": 0,
+  "capped": false,
+  "t": 0.6
+ },
+ "eta0.56_tm0.75/skillhub_s4": {
+  "edges": 12,
+  "kept": 1,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.75/clawhub_s1": {
+  "edges": 1,
+  "kept": 0,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.56_tm0.75/clawhub_s2": {
+  "edges": 44,
+  "kept": 0,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.75/clawhub_s3": {
+  "edges": 8,
+  "kept": 0,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.75/clawhub_s4": {
+  "edges": 8,
+  "kept": 0,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.80/skillhub_s1": {
+  "edges": 20,
+  "kept": 0,
+  "capped": false,
+  "t": 1.1
+ },
+ "eta0.56_tm0.80/skillhub_s2": {
+  "edges": 14,
+  "kept": 2,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.80/skillhub_s3": {
+  "edges": 33,
+  "kept": 0,
+  "capped": false,
+  "t": 0.6
+ },
+ "eta0.56_tm0.80/skillhub_s4": {
+  "edges": 12,
+  "kept": 1,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.80/clawhub_s1": {
+  "edges": 1,
+  "kept": 0,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.56_tm0.80/clawhub_s2": {
+  "edges": 44,
+  "kept": 0,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.80/clawhub_s3": {
+  "edges": 8,
+  "kept": 0,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.80/clawhub_s4": {
+  "edges": 8,
+  "kept": 0,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.85/skillhub_s1": {
+  "edges": 19,
+  "kept": 0,
+  "capped": false,
+  "t": 1.0
+ },
+ "eta0.56_tm0.85/skillhub_s2": {
+  "edges": 14,
+  "kept": 2,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.85/skillhub_s3": {
+  "edges": 33,
+  "kept": 0,
+  "capped": false,
+  "t": 0.6
+ },
+ "eta0.56_tm0.85/skillhub_s4": {
+  "edges": 12,
+  "kept": 1,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.56_tm0.85/clawhub_s1": {
+  "edges": 1,
+  "kept": 0,
+  "capped": false,
+  "t": 0.4
+ },
+ "eta0.56_tm0.85/clawhub_s2": {
+  "edges": 44,
+  "kept": 0,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.85/clawhub_s3": {
+  "edges": 8,
+  "kept": 0,
+  "capped": false,
+  "t": 0.3
+ },
+ "eta0.56_tm0.85/clawhub_s4": {
+  "edges": 8,
+  "kept": 0,
+  "capped": false,
+  "t": 0.4
+ }
+}

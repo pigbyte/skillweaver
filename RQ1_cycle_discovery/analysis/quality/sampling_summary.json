@@ -1,0 +1,242 @@
+[
+ {
+  "config": "C1_eta054",
+  "scenario": "skillhub_s1",
+  "edges": 1979,
+  "raw_cycles": 2000000,
+  "kept_cycles": 1075676,
+  "capped": true,
+  "sampled": 8,
+  "elapsed_s": 15.5
+ },
+ {
+  "config": "C1_eta054",
+  "scenario": "skillhub_s2",
+  "edges": 481,
+  "raw_cycles": 526789,
+  "kept_cycles": 7594,
+  "capped": false,
+  "sampled": 4,
+  "elapsed_s": 2.0
+ },
+ {
+  "config": "C1_eta054",
+  "scenario": "skillhub_s3",
+  "edges": 652,
+  "raw_cycles": 503240,
+  "kept_cycles": 9684,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 2.5
+ },
+ {
+  "config": "C1_eta054",
+  "scenario": "skillhub_s4",
+  "edges": 175,
+  "raw_cycles": 20112,
+  "kept_cycles": 1037,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.4
+ },
+ {
+  "config": "C1_eta054",
+  "scenario": "clawhub_s1",
+  "edges": 246,
+  "raw_cycles": 6533,
+  "kept_cycles": 561,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.4
+ },
+ {
+  "config": "C1_eta054",
+  "scenario": "clawhub_s2",
+  "edges": 236,
+  "raw_cycles": 63859,
+  "kept_cycles": 2166,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.5
+ },
+ {
+  "config": "C1_eta054",
+  "scenario": "clawhub_s3",
+  "edges": 321,
+  "raw_cycles": 34804,
+  "kept_cycles": 1436,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.5
+ },
+ {
+  "config": "C1_eta054",
+  "scenario": "clawhub_s4",
+  "edges": 126,
+  "raw_cycles": 15269,
+  "kept_cycles": 896,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.4
+ },
+ {
+  "config": "C2_eta056",
+  "scenario": "skillhub_s1",
+  "edges": 238,
+  "raw_cycles": 2,
+  "kept_cycles": 2,
+  "capped": false,
+  "sampled": 2,
+  "elapsed_s": 1.1
+ },
+ {
+  "config": "C2_eta056",
+  "scenario": "skillhub_s2",
+  "edges": 103,
+  "raw_cycles": 252,
+  "kept_cycles": 107,
+  "capped": false,
+  "sampled": 6,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "C2_eta056",
+  "scenario": "skillhub_s3",
+  "edges": 100,
+  "raw_cycles": 51,
+  "kept_cycles": 26,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.6
+ },
+ {
+  "config": "C2_eta056",
+  "scenario": "skillhub_s4",
+  "edges": 19,
+  "raw_cycles": 2,
+  "kept_cycles": 2,
+  "capped": false,
+  "sampled": 2,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "C2_eta056",
+  "scenario": "clawhub_s1",
+  "edges": 110,
+  "raw_cycles": 107,
+  "kept_cycles": 49,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.4
+ },
+ {
+  "config": "C2_eta056",
+  "scenario": "clawhub_s2",
+  "edges": 125,
+  "raw_cycles": 16114,
+  "kept_cycles": 994,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.4
+ },
+ {
+  "config": "C2_eta056",
+  "scenario": "clawhub_s3",
+  "edges": 156,
+  "raw_cycles": 2865,
+  "kept_cycles": 344,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "C2_eta056",
+  "scenario": "clawhub_s4",
+  "edges": 61,
+  "raw_cycles": 653,
+  "kept_cycles": 128,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.4
+ },
+ {
+  "config": "C3_eta056_tm050",
+  "scenario": "skillhub_s1",
+  "edges": 140,
+  "raw_cycles": 0,
+  "kept_cycles": 0,
+  "capped": false,
+  "sampled": 0,
+  "elapsed_s": 1.1
+ },
+ {
+  "config": "C3_eta056_tm050",
+  "scenario": "skillhub_s2",
+  "edges": 103,
+  "raw_cycles": 252,
+  "kept_cycles": 107,
+  "capped": false,
+  "sampled": 5,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "C3_eta056_tm050",
+  "scenario": "skillhub_s3",
+  "edges": 61,
+  "raw_cycles": 0,
+  "kept_cycles": 0,
+  "capped": false,
+  "sampled": 0,
+  "elapsed_s": 0.6
+ },
+ {
+  "config": "C3_eta056_tm050",
+  "scenario": "skillhub_s4",
+  "edges": 19,
+  "raw_cycles": 2,
+  "kept_cycles": 2,
+  "capped": false,
+  "sampled": 2,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "C3_eta056_tm050",
+  "scenario": "clawhub_s1",
+  "edges": 84,
+  "raw_cycles": 67,
+  "kept_cycles": 36,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.4
+ },
+ {
+  "config": "C3_eta056_tm050",
+  "scenario": "clawhub_s2",
+  "edges": 95,
+  "raw_cycles": 2692,
+  "kept_cycles": 317,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.3
+ },
+ {
+  "config": "C3_eta056_tm050",
+  "scenario": "clawhub_s3",
+  "edges": 132,
+  "raw_cycles": 1205,
+  "kept_cycles": 197,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.4
+ },
+ {
+  "config": "C3_eta056_tm050",
+  "scenario": "clawhub_s4",
+  "edges": 58,
+  "raw_cycles": 547,
+  "kept_cycles": 121,
+  "capped": false,
+  "sampled": 8,
+  "elapsed_s": 0.3
+ }
+]

@@ -1,0 +1,823 @@
+{
+ "cell": {
+  "eta": 0.555,
+  "tau_m": 0.5,
+  "scenario": "skillhub_s2",
+  "edges": 462,
+  "raw_cycles": 309802,
+  "kept_cycles": 5586,
+  "capped": false,
+  "sampled": 4,
+  "elapsed_s": 1.4
+ },
+ "records": [
+  {
+   "cycle_id": "e0.555tm0.50-skillhub_s2-0",
+   "config": "e0.555tm0.50",
+   "scenario": "skillhub_s2",
+   "hop": 4,
+   "skills": [
+    "\"gpt-image-2-5-studio\"",
+    "\"poster-design-studio\"",
+    "official-document-skill",
+    "降AI率 · 去AI味 · 中文专用优化"
+   ],
+   "steps": [
+    {
+     "action": "skill_official-document-skill_29ba76dd_action_0",
+     "skill": "official-document-skill",
+     "desc": "Draft, revise, polish, humanize, and quality-check Chinese official documents and government-style practical writing (公文、党政机关公文、事务文书、申论应用文、人民日报风格政务表达), producing deliverable drafts with correct docume",
+     "inputs": [
+      {
+       "name": "document_type",
+       "type": ""
+      },
+      {
+       "name": "content",
+       "type": ""
+      },
+      {
+       "name": "scenario_details",
+       "type": ""
+      },
+      {
+       "name": "facts",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "draft_document",
+       "type": ""
+      },
+      {
+       "name": "format_checks",
+       "type": ""
+      },
+      {
+       "name": "ai_flavor_reduction",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+     "skill": "降AI率 · 去AI味 · 中文专用优化",
+     "desc": "采用五层爆破法和多轮迭代策略有效降AI率、去AI味，同时保留原意、事实准确性和逻辑完整性。给出优化结果同时输出改造日志和五项量化自评分。",
+     "inputs": [
+      {
+       "name": "original_text",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "optimized_text",
+       "type": ""
+      },
+      {
+       "name": "transformation_log",
+       "type": ""
+      },
+      {
+       "name": "quantitative_scores",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"gpt-image-2-5-studio\"_138d87e8_action_0",
+     "skill": "\"gpt-image-2-5-studio\"",
+     "desc": "\"GPT Image 2.5生图用 GPT-Image-2.5 和 ChatGPT Images 2.5 出一张图。GPT Image 2.5 Studio 支持 gpt-image-2.5-flare 与 gpt-image-2.5-sunburst，可文生图或参考图生图，做中文海报、商品图、信息图和社媒画面。\"",
+     "inputs": [
+      {
+       "name": "text_prompt",
+       "type": ""
+      },
+      {
+       "name": "reference_images",
+       "type": ""
+      },
+      {
+       "name": "model",
+       "type": ""
+      },
+      {
+       "name": "count",
+       "type": ""
+      },
+      {
+       "name": "output_relationship",
+       "type": ""
+      },
+      {
+       "name": "canvas",
+       "type": ""
+      },
+      {
+       "name": "client_request_id",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "generated_image",
+       "type": ""
+      },
+      {
+       "name": "billing_info",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"poster-design-studio\"_17a1ffab_action_0",
+     "skill": "\"poster-design-studio\"",
+     "desc": "\"将一段活动描述、一张产品照片或品牌参考图，转化为抓人眼球的活动海报、宣传 banner 或社交媒体配图。这款 AI海报设计与制作工具生成图片丰富的海报，搭配清晰视觉层级、按品类匹配的风格和预留文字区域，覆盖活动、音乐节、电影、产品发布和促销场景。你可以把它当作 AI宣传单制作工具来制作促销宣传单，当作活动海报设计工具，当作电影海报生成器，当作音乐节海报设计工具，当作产品发布会海报的 banner",
+     "inputs": [
+      {
+       "name": "activity_description",
+       "type": ""
+      },
+      {
+       "name": "source_photo",
+       "type": ""
+      },
+      {
+       "name": "approved_draft",
+       "type": ""
+      },
+      {
+       "name": "poster_type",
+       "type": ""
+      },
+      {
+       "name": "headline",
+       "type": ""
+      },
+      {
+       "name": "focal_point",
+       "type": ""
+      },
+      {
+       "name": "style_direction",
+       "type": ""
+      },
+      {
+       "name": "canvas",
+       "type": ""
+      },
+      {
+       "name": "text_zone_preference",
+       "type": ""
+      },
+      {
+       "name": "visual_references",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "poster_image",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      },
+      {
+       "name": "billing_info",
+       "type": ""
+      },
+      {
+       "name": "artifact_link",
+       "type": ""
+      },
+      {
+       "name": "dimensions",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "e0.555tm0.50-skillhub_s2-1",
+   "config": "e0.555tm0.50",
+   "scenario": "skillhub_s2",
+   "hop": 4,
+   "skills": [
+    "\"suno-lyrics-to-song\"",
+    "\"wechat-cover-maker\"",
+    "official-document-skill",
+    "降AI率 · 去AI味 · 中文专用优化"
+   ],
+   "steps": [
+    {
+     "action": "skill_official-document-skill_29ba76dd_action_0",
+     "skill": "official-document-skill",
+     "desc": "Draft, revise, polish, humanize, and quality-check Chinese official documents and government-style practical writing (公文、党政机关公文、事务文书、申论应用文、人民日报风格政务表达), producing deliverable drafts with correct docume",
+     "inputs": [
+      {
+       "name": "document_type",
+       "type": ""
+      },
+      {
+       "name": "content",
+       "type": ""
+      },
+      {
+       "name": "scenario_details",
+       "type": ""
+      },
+      {
+       "name": "facts",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "draft_document",
+       "type": ""
+      },
+      {
+       "name": "format_checks",
+       "type": ""
+      },
+      {
+       "name": "ai_flavor_reduction",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"wechat-cover-maker\"_b72459b8_action_0",
+     "skill": "\"wechat-cover-maker\"",
+     "desc": "\"输入文章标题、主题、摘要或参考图，生成公众号封面、微信公众号封面图、微信文章封面、文章首图、公众号头图和公众号推文封面，也可作为公众号图片生成器，为文章制作主题一致的公众号图片与配图。面向公众号运营、自媒体和品牌内容，用 AI封面生成与公众号封面设计把文章重点转成清晰视觉钩子，可制作标题入图的公众号爆款封面，也可生成无字背景并预留标题安全区；支持 Logo、人物、商品和品牌参考，继续精修构图、焦",
+     "inputs": [
+      {
+       "name": "title",
+       "type": ""
+      },
+      {
+       "name": "theme",
+       "type": ""
+      },
+      {
+       "name": "summary",
+       "type": ""
+      },
+      {
+       "name": "reference_images",
+       "type": ""
+      },
+      {
+       "name": "draft_image",
+       "type": ""
+      },
+      {
+       "name": "canvas_size",
+       "type": ""
+      },
+      {
+       "name": "title_strategy",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "cover_image",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      },
+      {
+       "name": "billing_details",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+     "skill": "\"suno-lyrics-to-song\"",
+     "desc": "\"输入完整歌词、歌词草稿、零散歌词行或一个 hook，把歌词变成歌。这个 Suno 歌词成曲流程可选择保留模式完整保留原词，也可选择优化模式改善措辞、节奏、押韵、hook 和演唱流畅度；再整理主歌、副歌、桥段与重复结构，确定曲风、情绪、编曲和人声方向，用 Suno 自定义歌词生成可试听歌曲。适合 Suno 歌词生成歌曲、歌词生成歌曲、用歌词生成音乐、中文歌词生成歌曲、歌词草稿成歌、歌词谱曲、歌词配",
+     "inputs": [
+      {
+       "name": "lyrics",
+       "type": ""
+      },
+      {
+       "name": "mode",
+       "type": ""
+      },
+      {
+       "name": "title",
+       "type": ""
+      },
+      {
+       "name": "prompt",
+       "type": ""
+      },
+      {
+       "name": "vocal_gender",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "clips",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      },
+      {
+       "name": "billing_info",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+     "skill": "降AI率 · 去AI味 · 中文专用优化",
+     "desc": "采用五层爆破法和多轮迭代策略有效降AI率、去AI味，同时保留原意、事实准确性和逻辑完整性。给出优化结果同时输出改造日志和五项量化自评分。",
+     "inputs": [
+      {
+       "name": "original_text",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "optimized_text",
+       "type": ""
+      },
+      {
+       "name": "transformation_log",
+       "type": ""
+      },
+      {
+       "name": "quantitative_scores",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "e0.555tm0.50-skillhub_s2-2",
+   "config": "e0.555tm0.50",
+   "scenario": "skillhub_s2",
+   "hop": 4,
+   "skills": [
+    "\"ai-image-realism\"",
+    "\"ai-logo-maker\"",
+    "\"personalized-song-maker\"",
+    "\"poster-design-studio\""
+   ],
+   "steps": [
+    {
+     "action": "skill_\"ai-image-realism\"_5f55f68a_action_0",
+     "skill": "\"ai-image-realism\"",
+     "desc": "\"已有AI图片整体满意，却被塑料皮肤、畸形手或六指、面部破绽、重复纹理和光影违和暴露生成感？这项AI图片修复会先找出最影响观感的问题，再通过局部AI修图或整体AI图片精修改善真实感。无论是想让图片去AI味、降低AI图片的生成感，还是进行AI人像去塑料感、AI手指与六指修复、商品图去AI感处理，都尽量保留人物特征、商品外形、品牌细节和原有构图，让人像、商品图、营销图和社交封面更自然可信。\"",
+     "inputs": [
+      {
+       "name": "image",
+       "type": ""
+      },
+      {
+       "name": "model",
+       "type": ""
+      },
+      {
+       "name": "count",
+       "type": ""
+      },
+      {
+       "name": "client_request_id",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "edited_image",
+       "type": ""
+      },
+      {
+       "name": "billing.net_charged_credits",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"personalized-song-maker\"_ac867648_action_0",
+     "skill": "\"personalized-song-maker\"",
+     "desc": "\"把一个人的故事、场合和必须写进歌里的细节，变成原创歌词和一首全新生成的歌曲。这个 AI 定制歌曲制作和专属歌曲生成器工作流会先收集收件人、关系、场合、回忆和必须包含的细节，起草标题、歌词、段落结构、曲风和情绪供你确认，然后生成一首完整的原创歌曲，并在交付后检查故事准确度、名字发音、副歌、歌词呈现和演唱效果。适合定制生日歌、婚礼歌曲、纪念日歌曲、表白求婚歌曲、家庭纪念歌曲以及企业或团队司歌，每次只",
+     "inputs": [
+      {
+       "name": "occasion",
+       "type": ""
+      },
+      {
+       "name": "recipient",
+       "type": ""
+      },
+      {
+       "name": "story_details",
+       "type": ""
+      },
+      {
+       "name": "required_names_or_phrases",
+       "type": ""
+      },
+      {
+       "name": "language",
+       "type": ""
+      },
+      {
+       "name": "emotional_direction",
+       "type": ""
+      },
+      {
+       "name": "privacy_details_to_omit",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "title",
+       "type": ""
+      },
+      {
+       "name": "lyrics",
+       "type": ""
+      },
+      {
+       "name": "production_card",
+       "type": ""
+      },
+      {
+       "name": "audio_material_or_link",
+       "type": ""
+      },
+      {
+       "name": "task_status",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"poster-design-studio\"_17a1ffab_action_0",
+     "skill": "\"poster-design-studio\"",
+     "desc": "\"将一段活动描述、一张产品照片或品牌参考图，转化为抓人眼球的活动海报、宣传 banner 或社交媒体配图。这款 AI海报设计与制作工具生成图片丰富的海报，搭配清晰视觉层级、按品类匹配的风格和预留文字区域，覆盖活动、音乐节、电影、产品发布和促销场景。你可以把它当作 AI宣传单制作工具来制作促销宣传单，当作活动海报设计工具，当作电影海报生成器，当作音乐节海报设计工具，当作产品发布会海报的 banner",
+     "inputs": [
+      {
+       "name": "activity_description",
+       "type": ""
+      },
+      {
+       "name": "source_photo",
+       "type": ""
+      },
+      {
+       "name": "approved_draft",
+       "type": ""
+      },
+      {
+       "name": "poster_type",
+       "type": ""
+      },
+      {
+       "name": "headline",
+       "type": ""
+      },
+      {
+       "name": "focal_point",
+       "type": ""
+      },
+      {
+       "name": "style_direction",
+       "type": ""
+      },
+      {
+       "name": "canvas",
+       "type": ""
+      },
+      {
+       "name": "text_zone_preference",
+       "type": ""
+      },
+      {
+       "name": "visual_references",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "poster_image",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      },
+      {
+       "name": "billing_info",
+       "type": ""
+      },
+      {
+       "name": "artifact_link",
+       "type": ""
+      },
+      {
+       "name": "dimensions",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+     "skill": "\"ai-logo-maker\"",
+     "desc": "\"输入品牌名称、行业方向或参考图,生成专业 AI Logo、品牌标识和应用图标。这款 AI logo 设计工具从你的品牌简报出发——公司名、行业气质、配色偏好——先探索多个设计方向,再用精确品牌色、简洁几何和可缩放构图精修最强概念。制作企业 logo、创业公司标志、字母标、徽章和组合标识,从网站 favicon 到门头招牌都清晰可辨。从文字描述出发,将已有草图和品牌素材转化为精致标识,或在已认可草",
+     "inputs": [
+      {
+       "name": "brand_name",
+       "type": ""
+      },
+      {
+       "name": "industry_clue",
+       "type": ""
+      },
+      {
+       "name": "style_preference",
+       "type": ""
+      },
+      {
+       "name": "color_hex",
+       "type": ""
+      },
+      {
+       "name": "reference_images",
+       "type": ""
+      },
+      {
+       "name": "usage_context",
+       "type": ""
+      },
+      {
+       "name": "count",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "logo_images",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      },
+      {
+       "name": "billing_info",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cycle_id": "e0.555tm0.50-skillhub_s2-3",
+   "config": "e0.555tm0.50",
+   "scenario": "skillhub_s2",
+   "hop": 4,
+   "skills": [
+    "\"ai-logo-maker\"",
+    "\"poster-design-studio\"",
+    "wechat-ai-publisher",
+    "微信公众号写作工具"
+   ],
+   "steps": [
+    {
+     "action": "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+     "skill": "\"ai-logo-maker\"",
+     "desc": "\"输入品牌名称、行业方向或参考图,生成专业 AI Logo、品牌标识和应用图标。这款 AI logo 设计工具从你的品牌简报出发——公司名、行业气质、配色偏好——先探索多个设计方向,再用精确品牌色、简洁几何和可缩放构图精修最强概念。制作企业 logo、创业公司标志、字母标、徽章和组合标识,从网站 favicon 到门头招牌都清晰可辨。从文字描述出发,将已有草图和品牌素材转化为精致标识,或在已认可草",
+     "inputs": [
+      {
+       "name": "brand_name",
+       "type": ""
+      },
+      {
+       "name": "industry_clue",
+       "type": ""
+      },
+      {
+       "name": "style_preference",
+       "type": ""
+      },
+      {
+       "name": "color_hex",
+       "type": ""
+      },
+      {
+       "name": "reference_images",
+       "type": ""
+      },
+      {
+       "name": "usage_context",
+       "type": ""
+      },
+      {
+       "name": "count",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "logo_images",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      },
+      {
+       "name": "billing_info",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_wechat-ai-publisher_af60d307_action_0",
+     "skill": "wechat-ai-publisher",
+     "desc": "微信公众号内容的采集、选题、撰写、去AI味、排版、发布全链路 skill。附 8 句可直接复制的开场白，复制一句话就能开始，不用记参数和流程。输入素材/选题/链接，输出一篇能直接进草稿箱的排版好的文章：素材采集 → 四维选题打分 → 按模板撰写 → 去AI味 → 标题优化 → 配图压缩上传 → 排版 → 自动建草稿 → 归档。内置 4 套写作模板（资讯速递/深度解读/工具实测/观点专栏）、四维选题",
+     "inputs": [
+      {
+       "name": "app_id",
+       "type": ""
+      },
+      {
+       "name": "app_secret",
+       "type": ""
+      },
+      {
+       "name": "markdown_converter",
+       "type": ""
+      },
+      {
+       "name": "markdown_theme",
+       "type": ""
+      },
+      {
+       "name": "source_material",
+       "type": ""
+      },
+      {
+       "name": "topic",
+       "type": ""
+      },
+      {
+       "name": "url",
+       "type": ""
+      },
+      {
+       "name": "template",
+       "type": ""
+      },
+      {
+       "name": "target_audience",
+       "type": ""
+      },
+      {
+       "name": "word_count",
+       "type": ""
+      },
+      {
+       "name": "cover_image",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "draft_article",
+       "type": ""
+      },
+      {
+       "name": "title_options",
+       "type": ""
+      },
+      {
+       "name": "topic_scores",
+       "type": ""
+      },
+      {
+       "name": "ai_detection_results",
+       "type": ""
+      },
+      {
+       "name": "quality_check_results",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_微信公众号写作工具_660a195b_action_0",
+     "skill": "微信公众号写作工具",
+     "desc": "微信公众号财经投资类文章写作。输出1500-2000字财经公众号文章，采用财新网文章风格——以新闻专业主义为根基，独立、理性、客观、中立，以数据驱动深度叙事，用冷静克制的正式书面语体呈现高信息密度的财经分析。先审视选题再写作，优化手机阅读体验，去AI味。核心特性：五条品质底线（真实性/合理性/诚实性/专业性/可读性）、推断纪律、反向验证、财新网文章风格规范。触发词：写公众号、公众号文章、财经文章、",
+     "inputs": [
+      {
+       "name": "topic",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "article",
+       "type": ""
+      }
+     ]
+    },
+    {
+     "action": "skill_\"poster-design-studio\"_17a1ffab_action_0",
+     "skill": "\"poster-design-studio\"",
+     "desc": "\"将一段活动描述、一张产品照片或品牌参考图，转化为抓人眼球的活动海报、宣传 banner 或社交媒体配图。这款 AI海报设计与制作工具生成图片丰富的海报，搭配清晰视觉层级、按品类匹配的风格和预留文字区域，覆盖活动、音乐节、电影、产品发布和促销场景。你可以把它当作 AI宣传单制作工具来制作促销宣传单，当作活动海报设计工具，当作电影海报生成器，当作音乐节海报设计工具，当作产品发布会海报的 banner",
+     "inputs": [
+      {
+       "name": "activity_description",
+       "type": ""
+      },
+      {
+       "name": "source_photo",
+       "type": ""
+      },
+      {
+       "name": "approved_draft",
+       "type": ""
+      },
+      {
+       "name": "poster_type",
+       "type": ""
+      },
+      {
+       "name": "headline",
+       "type": ""
+      },
+      {
+       "name": "focal_point",
+       "type": ""
+      },
+      {
+       "name": "style_direction",
+       "type": ""
+      },
+      {
+       "name": "canvas",
+       "type": ""
+      },
+      {
+       "name": "text_zone_preference",
+       "type": ""
+      },
+      {
+       "name": "visual_references",
+       "type": ""
+      }
+     ],
+     "outputs": [
+      {
+       "name": "poster_image",
+       "type": ""
+      },
+      {
+       "name": "task_id",
+       "type": ""
+      },
+      {
+       "name": "billing_info",
+       "type": ""
+      },
+      {
+       "name": "artifact_link",
+       "type": ""
+      },
+      {
+       "name": "dimensions",
+       "type": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

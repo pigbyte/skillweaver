@@ -1,0 +1,1435 @@
+{
+  "config": {
+    "skills_dir": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\datasets_v2\\skillhub\\s1-office-collaboration",
+    "skill_count": 25,
+    "action_count": 252,
+    "edge_count": 13015,
+    "min_hop": 3,
+    "max_hop": 6,
+    "min_unique_skills": 2,
+    "max_unique_skills": 4,
+    "tau_m": 0.3,
+    "tau_t": 0.3,
+    "rho": 0.3,
+    "eta": 0.44,
+    "use_llm_io": false,
+    "llm_model": null
+  },
+  "statistics": {
+    "skills_in_cycles": 10,
+    "total_cycles": 47
+  },
+  "cycles": [
+    {
+      "cycle_id": "cycle_0",
+      "skill_sequence": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_adaptive-presentation-studio_b9e2fcf1"
+      ],
+      "skill_names": [
+        "\"深知公文写作\"",
+        "adaptive-presentation-studio",
+        "\"深知公文写作\"",
+        "adaptive-presentation-studio"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8243194942304557,
+      "avg_semantic_sim": 0.0028796628203037996,
+      "cycle_nodes": [
+        "skill_\"深知公文写作\"_b59f6a0b_action_0",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_11",
+        "skill_\"深知公文写作\"_b59f6a0b_action_1",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_9",
+        "skill_\"深知公文写作\"_b59f6a0b_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_adaptive-presentation-studio_b9e2fcf1"
+      ]
+    },
+    {
+      "cycle_id": "cycle_1",
+      "skill_sequence": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_adaptive-presentation-studio_b9e2fcf1"
+      ],
+      "skill_names": [
+        "\"深知公文写作\"",
+        "adaptive-presentation-studio",
+        "\"深知公文写作\"",
+        "adaptive-presentation-studio"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8242113939545612,
+      "avg_semantic_sim": 0.002807595969707563,
+      "cycle_nodes": [
+        "skill_\"深知公文写作\"_b59f6a0b_action_0",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_11",
+        "skill_\"深知公文写作\"_b59f6a0b_action_1",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_8",
+        "skill_\"深知公文写作\"_b59f6a0b_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_adaptive-presentation-studio_b9e2fcf1"
+      ]
+    },
+    {
+      "cycle_id": "cycle_2",
+      "skill_sequence": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_adaptive-presentation-studio_b9e2fcf1"
+      ],
+      "skill_names": [
+        "\"深知公文写作\"",
+        "adaptive-presentation-studio",
+        "\"深知公文写作\"",
+        "adaptive-presentation-studio"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8240674493489601,
+      "avg_semantic_sim": 0.0027116328993069365,
+      "cycle_nodes": [
+        "skill_\"深知公文写作\"_b59f6a0b_action_0",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_11",
+        "skill_\"深知公文写作\"_b59f6a0b_action_1",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_7",
+        "skill_\"深知公文写作\"_b59f6a0b_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_adaptive-presentation-studio_b9e2fcf1"
+      ]
+    },
+    {
+      "cycle_id": "cycle_3",
+      "skill_sequence": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_adaptive-presentation-studio_b9e2fcf1"
+      ],
+      "skill_names": [
+        "\"深知公文写作\"",
+        "adaptive-presentation-studio",
+        "\"深知公文写作\"",
+        "adaptive-presentation-studio"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8240674493489601,
+      "avg_semantic_sim": 0.0027116328993069365,
+      "cycle_nodes": [
+        "skill_\"深知公文写作\"_b59f6a0b_action_0",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_11",
+        "skill_\"深知公文写作\"_b59f6a0b_action_1",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_6",
+        "skill_\"深知公文写作\"_b59f6a0b_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_adaptive-presentation-studio_b9e2fcf1"
+      ]
+    },
+    {
+      "cycle_id": "cycle_4",
+      "skill_sequence": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_adaptive-presentation-studio_b9e2fcf1"
+      ],
+      "skill_names": [
+        "\"深知公文写作\"",
+        "adaptive-presentation-studio",
+        "\"深知公文写作\"",
+        "adaptive-presentation-studio"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8245973716818662,
+      "avg_semantic_sim": 0.003064914454577549,
+      "cycle_nodes": [
+        "skill_\"深知公文写作\"_b59f6a0b_action_0",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_11",
+        "skill_\"深知公文写作\"_b59f6a0b_action_1",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_5",
+        "skill_\"深知公文写作\"_b59f6a0b_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_adaptive-presentation-studio_b9e2fcf1"
+      ]
+    },
+    {
+      "cycle_id": "cycle_5",
+      "skill_sequence": [
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_归藏PPT制作技能_1b1023c5",
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_归藏PPT制作技能_1b1023c5"
+      ],
+      "skill_names": [
+        "adaptive-presentation-studio",
+        "归藏PPT制作技能",
+        "adaptive-presentation-studio",
+        "归藏PPT制作技能"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8199999999999998,
+      "avg_semantic_sim": 0.0,
+      "cycle_nodes": [
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_0",
+        "skill_归藏PPT制作技能_1b1023c5_action_2",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_11",
+        "skill_归藏PPT制作技能_1b1023c5_action_1",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_0"
+      ],
+      "unique_skills": [
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_归藏PPT制作技能_1b1023c5"
+      ]
+    },
+    {
+      "cycle_id": "cycle_6",
+      "skill_sequence": [
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_meeting-and-brief_eabfbb2f"
+      ],
+      "skill_names": [
+        "adaptive-presentation-studio",
+        "meeting-and-brief",
+        "adaptive-presentation-studio",
+        "meeting-and-brief"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.843295238657415,
+      "avg_semantic_sim": 0.015530159104943592,
+      "cycle_nodes": [
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_0",
+        "skill_meeting-and-brief_eabfbb2f_action_1",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_11",
+        "skill_meeting-and-brief_eabfbb2f_action_0",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_0"
+      ],
+      "unique_skills": [
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_meeting-and-brief_eabfbb2f"
+      ]
+    },
+    {
+      "cycle_id": "cycle_7",
+      "skill_sequence": [
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_meeting-and-brief_eabfbb2f"
+      ],
+      "skill_names": [
+        "adaptive-presentation-studio",
+        "meeting-and-brief",
+        "adaptive-presentation-studio",
+        "meeting-and-brief"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8442876488882967,
+      "avg_semantic_sim": 0.01619176592553126,
+      "cycle_nodes": [
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_0",
+        "skill_meeting-and-brief_eabfbb2f_action_1",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_9",
+        "skill_meeting-and-brief_eabfbb2f_action_0",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_0"
+      ],
+      "unique_skills": [
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_meeting-and-brief_eabfbb2f"
+      ]
+    },
+    {
+      "cycle_id": "cycle_8",
+      "skill_sequence": [
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_meeting-and-brief_eabfbb2f"
+      ],
+      "skill_names": [
+        "adaptive-presentation-studio",
+        "meeting-and-brief",
+        "adaptive-presentation-studio",
+        "meeting-and-brief"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.843796884274986,
+      "avg_semantic_sim": 0.015864589516657434,
+      "cycle_nodes": [
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_0",
+        "skill_meeting-and-brief_eabfbb2f_action_1",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_8",
+        "skill_meeting-and-brief_eabfbb2f_action_0",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_0"
+      ],
+      "unique_skills": [
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_meeting-and-brief_eabfbb2f"
+      ]
+    },
+    {
+      "cycle_id": "cycle_9",
+      "skill_sequence": [
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_meeting-and-brief_eabfbb2f"
+      ],
+      "skill_names": [
+        "adaptive-presentation-studio",
+        "meeting-and-brief",
+        "adaptive-presentation-studio",
+        "meeting-and-brief"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.843143389932613,
+      "avg_semantic_sim": 0.015428926621742162,
+      "cycle_nodes": [
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_0",
+        "skill_meeting-and-brief_eabfbb2f_action_1",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_7",
+        "skill_meeting-and-brief_eabfbb2f_action_0",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_0"
+      ],
+      "unique_skills": [
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_meeting-and-brief_eabfbb2f"
+      ]
+    },
+    {
+      "cycle_id": "cycle_10",
+      "skill_sequence": [
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_meeting-and-brief_eabfbb2f"
+      ],
+      "skill_names": [
+        "adaptive-presentation-studio",
+        "meeting-and-brief",
+        "adaptive-presentation-studio",
+        "meeting-and-brief"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.843143389932613,
+      "avg_semantic_sim": 0.015428926621742162,
+      "cycle_nodes": [
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_0",
+        "skill_meeting-and-brief_eabfbb2f_action_1",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_6",
+        "skill_meeting-and-brief_eabfbb2f_action_0",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_0"
+      ],
+      "unique_skills": [
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_meeting-and-brief_eabfbb2f"
+      ]
+    },
+    {
+      "cycle_id": "cycle_11",
+      "skill_sequence": [
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_ppt-generator_9a9dadd8",
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_ppt-generator_9a9dadd8"
+      ],
+      "skill_names": [
+        "adaptive-presentation-studio",
+        "ppt-generator",
+        "adaptive-presentation-studio",
+        "ppt-generator"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8199999999999998,
+      "avg_semantic_sim": 0.0,
+      "cycle_nodes": [
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_0",
+        "skill_ppt-generator_9a9dadd8_action_2",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_11",
+        "skill_ppt-generator_9a9dadd8_action_0",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_0"
+      ],
+      "unique_skills": [
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_ppt-generator_9a9dadd8"
+      ]
+    },
+    {
+      "cycle_id": "cycle_12",
+      "skill_sequence": [
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_ppt-generator_9a9dadd8",
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_ppt-generator_9a9dadd8"
+      ],
+      "skill_names": [
+        "adaptive-presentation-studio",
+        "ppt-generator",
+        "adaptive-presentation-studio",
+        "ppt-generator"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8199999999999998,
+      "avg_semantic_sim": 0.0,
+      "cycle_nodes": [
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_0",
+        "skill_ppt-generator_9a9dadd8_action_2",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_9",
+        "skill_ppt-generator_9a9dadd8_action_0",
+        "skill_adaptive-presentation-studio_b9e2fcf1_action_0"
+      ],
+      "unique_skills": [
+        "skill_adaptive-presentation-studio_b9e2fcf1",
+        "skill_ppt-generator_9a9dadd8"
+      ]
+    },
+    {
+      "cycle_id": "cycle_13",
+      "skill_sequence": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_归藏PPT制作技能_1b1023c5",
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_归藏PPT制作技能_1b1023c5"
+      ],
+      "skill_names": [
+        "\"深知公文写作\"",
+        "归藏PPT制作技能",
+        "\"深知公文写作\"",
+        "归藏PPT制作技能"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8199999999999998,
+      "avg_semantic_sim": 0.0,
+      "cycle_nodes": [
+        "skill_\"深知公文写作\"_b59f6a0b_action_0",
+        "skill_归藏PPT制作技能_1b1023c5_action_2",
+        "skill_\"深知公文写作\"_b59f6a0b_action_1",
+        "skill_归藏PPT制作技能_1b1023c5_action_1",
+        "skill_\"深知公文写作\"_b59f6a0b_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_归藏PPT制作技能_1b1023c5"
+      ]
+    },
+    {
+      "cycle_id": "cycle_14",
+      "skill_sequence": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_归藏PPT制作技能_1b1023c5",
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_归藏PPT制作技能_1b1023c5"
+      ],
+      "skill_names": [
+        "\"深知公文写作\"",
+        "归藏PPT制作技能",
+        "\"深知公文写作\"",
+        "归藏PPT制作技能"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8199999999999998,
+      "avg_semantic_sim": 0.0,
+      "cycle_nodes": [
+        "skill_\"深知公文写作\"_b59f6a0b_action_0",
+        "skill_归藏PPT制作技能_1b1023c5_action_2",
+        "skill_\"深知公文写作\"_b59f6a0b_action_1",
+        "skill_归藏PPT制作技能_1b1023c5_action_0",
+        "skill_\"深知公文写作\"_b59f6a0b_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_归藏PPT制作技能_1b1023c5"
+      ]
+    },
+    {
+      "cycle_id": "cycle_16",
+      "skill_sequence": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_归藏PPT制作技能_1b1023c5",
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_归藏PPT制作技能_1b1023c5"
+      ],
+      "skill_names": [
+        "\"深知公文写作\"",
+        "归藏PPT制作技能",
+        "\"深知公文写作\"",
+        "归藏PPT制作技能"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8199999999999998,
+      "avg_semantic_sim": 0.0,
+      "cycle_nodes": [
+        "skill_\"深知公文写作\"_b59f6a0b_action_0",
+        "skill_归藏PPT制作技能_1b1023c5_action_1",
+        "skill_\"深知公文写作\"_b59f6a0b_action_1",
+        "skill_归藏PPT制作技能_1b1023c5_action_0",
+        "skill_\"深知公文写作\"_b59f6a0b_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_归藏PPT制作技能_1b1023c5"
+      ]
+    },
+    {
+      "cycle_id": "cycle_18",
+      "skill_sequence": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_meeting-and-brief_eabfbb2f"
+      ],
+      "skill_names": [
+        "\"深知公文写作\"",
+        "meeting-and-brief",
+        "\"深知公文写作\"",
+        "meeting-and-brief"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.822282588475224,
+      "avg_semantic_sim": 0.0015217256501494241,
+      "cycle_nodes": [
+        "skill_\"深知公文写作\"_b59f6a0b_action_0",
+        "skill_meeting-and-brief_eabfbb2f_action_1",
+        "skill_\"深知公文写作\"_b59f6a0b_action_1",
+        "skill_meeting-and-brief_eabfbb2f_action_0",
+        "skill_\"深知公文写作\"_b59f6a0b_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_meeting-and-brief_eabfbb2f"
+      ]
+    },
+    {
+      "cycle_id": "cycle_23",
+      "skill_sequence": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_ppt-generator_9a9dadd8",
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_ppt-generator_9a9dadd8"
+      ],
+      "skill_names": [
+        "\"深知公文写作\"",
+        "ppt-generator",
+        "\"深知公文写作\"",
+        "ppt-generator"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8199999999999998,
+      "avg_semantic_sim": 0.0,
+      "cycle_nodes": [
+        "skill_\"深知公文写作\"_b59f6a0b_action_0",
+        "skill_ppt-generator_9a9dadd8_action_2",
+        "skill_\"深知公文写作\"_b59f6a0b_action_1",
+        "skill_ppt-generator_9a9dadd8_action_0",
+        "skill_\"深知公文写作\"_b59f6a0b_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_ppt-generator_9a9dadd8"
+      ]
+    },
+    {
+      "cycle_id": "cycle_28",
+      "skill_sequence": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_wps-office-suite_52fa9beb"
+      ],
+      "skill_names": [
+        "\"深知公文写作\"",
+        "wps-office-suite",
+        "\"深知公文写作\"",
+        "wps-office-suite"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.822559383475831,
+      "avg_semantic_sim": 0.0017062556505539732,
+      "cycle_nodes": [
+        "skill_\"深知公文写作\"_b59f6a0b_action_0",
+        "skill_wps-office-suite_52fa9beb_action_191",
+        "skill_\"深知公文写作\"_b59f6a0b_action_1",
+        "skill_wps-office-suite_52fa9beb_action_185",
+        "skill_\"深知公文写作\"_b59f6a0b_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_29",
+      "skill_sequence": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_wps-office-suite_52fa9beb"
+      ],
+      "skill_names": [
+        "\"深知公文写作\"",
+        "wps-office-suite",
+        "\"深知公文写作\"",
+        "wps-office-suite"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8230980522940021,
+      "avg_semantic_sim": 0.002065368196001535,
+      "cycle_nodes": [
+        "skill_\"深知公文写作\"_b59f6a0b_action_0",
+        "skill_wps-office-suite_52fa9beb_action_191",
+        "skill_\"深知公文写作\"_b59f6a0b_action_1",
+        "skill_wps-office-suite_52fa9beb_action_184",
+        "skill_\"深知公文写作\"_b59f6a0b_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_30",
+      "skill_sequence": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_wps-office-suite_52fa9beb"
+      ],
+      "skill_names": [
+        "\"深知公文写作\"",
+        "wps-office-suite",
+        "\"深知公文写作\"",
+        "wps-office-suite"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.822974182564923,
+      "avg_semantic_sim": 0.0019827883766155847,
+      "cycle_nodes": [
+        "skill_\"深知公文写作\"_b59f6a0b_action_0",
+        "skill_wps-office-suite_52fa9beb_action_191",
+        "skill_\"深知公文写作\"_b59f6a0b_action_1",
+        "skill_wps-office-suite_52fa9beb_action_183",
+        "skill_\"深知公文写作\"_b59f6a0b_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_31",
+      "skill_sequence": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_wps-office-suite_52fa9beb"
+      ],
+      "skill_names": [
+        "\"深知公文写作\"",
+        "wps-office-suite",
+        "\"深知公文写作\"",
+        "wps-office-suite"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8230028727731393,
+      "avg_semantic_sim": 0.0020019151820930194,
+      "cycle_nodes": [
+        "skill_\"深知公文写作\"_b59f6a0b_action_0",
+        "skill_wps-office-suite_52fa9beb_action_191",
+        "skill_\"深知公文写作\"_b59f6a0b_action_1",
+        "skill_wps-office-suite_52fa9beb_action_181",
+        "skill_\"深知公文写作\"_b59f6a0b_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_32",
+      "skill_sequence": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_wps-office-suite_52fa9beb"
+      ],
+      "skill_names": [
+        "\"深知公文写作\"",
+        "wps-office-suite",
+        "\"深知公文写作\"",
+        "wps-office-suite"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8226529341714583,
+      "avg_semantic_sim": 0.0017686227809724363,
+      "cycle_nodes": [
+        "skill_\"深知公文写作\"_b59f6a0b_action_0",
+        "skill_wps-office-suite_52fa9beb_action_191",
+        "skill_\"深知公文写作\"_b59f6a0b_action_1",
+        "skill_wps-office-suite_52fa9beb_action_169",
+        "skill_\"深知公文写作\"_b59f6a0b_action_0"
+      ],
+      "unique_skills": [
+        "skill_\"深知公文写作\"_b59f6a0b",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_33",
+      "skill_sequence": [
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_归藏PPT制作技能_1b1023c5",
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_归藏PPT制作技能_1b1023c5"
+      ],
+      "skill_names": [
+        "meeting-and-brief",
+        "归藏PPT制作技能",
+        "meeting-and-brief",
+        "归藏PPT制作技能"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8199999999999998,
+      "avg_semantic_sim": 0.0,
+      "cycle_nodes": [
+        "skill_meeting-and-brief_eabfbb2f_action_0",
+        "skill_归藏PPT制作技能_1b1023c5_action_2",
+        "skill_meeting-and-brief_eabfbb2f_action_1",
+        "skill_归藏PPT制作技能_1b1023c5_action_1",
+        "skill_meeting-and-brief_eabfbb2f_action_0"
+      ],
+      "unique_skills": [
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_归藏PPT制作技能_1b1023c5"
+      ]
+    },
+    {
+      "cycle_id": "cycle_34",
+      "skill_sequence": [
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_归藏PPT制作技能_1b1023c5",
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_归藏PPT制作技能_1b1023c5"
+      ],
+      "skill_names": [
+        "meeting-and-brief",
+        "归藏PPT制作技能",
+        "meeting-and-brief",
+        "归藏PPT制作技能"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8199999999999998,
+      "avg_semantic_sim": 0.0,
+      "cycle_nodes": [
+        "skill_meeting-and-brief_eabfbb2f_action_0",
+        "skill_归藏PPT制作技能_1b1023c5_action_2",
+        "skill_meeting-and-brief_eabfbb2f_action_1",
+        "skill_归藏PPT制作技能_1b1023c5_action_0",
+        "skill_meeting-and-brief_eabfbb2f_action_0"
+      ],
+      "unique_skills": [
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_归藏PPT制作技能_1b1023c5"
+      ]
+    },
+    {
+      "cycle_id": "cycle_36",
+      "skill_sequence": [
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_归藏PPT制作技能_1b1023c5",
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_归藏PPT制作技能_1b1023c5"
+      ],
+      "skill_names": [
+        "meeting-and-brief",
+        "归藏PPT制作技能",
+        "meeting-and-brief",
+        "归藏PPT制作技能"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8199999999999998,
+      "avg_semantic_sim": 0.0,
+      "cycle_nodes": [
+        "skill_meeting-and-brief_eabfbb2f_action_0",
+        "skill_归藏PPT制作技能_1b1023c5_action_1",
+        "skill_meeting-and-brief_eabfbb2f_action_1",
+        "skill_归藏PPT制作技能_1b1023c5_action_0",
+        "skill_meeting-and-brief_eabfbb2f_action_0"
+      ],
+      "unique_skills": [
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_归藏PPT制作技能_1b1023c5"
+      ]
+    },
+    {
+      "cycle_id": "cycle_38",
+      "skill_sequence": [
+        "skill_ppt-generator_9a9dadd8",
+        "skill_归藏PPT制作技能_1b1023c5",
+        "skill_ppt-generator_9a9dadd8",
+        "skill_归藏PPT制作技能_1b1023c5"
+      ],
+      "skill_names": [
+        "ppt-generator",
+        "归藏PPT制作技能",
+        "ppt-generator",
+        "归藏PPT制作技能"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8199999999999998,
+      "avg_semantic_sim": 0.0,
+      "cycle_nodes": [
+        "skill_ppt-generator_9a9dadd8_action_0",
+        "skill_归藏PPT制作技能_1b1023c5_action_2",
+        "skill_ppt-generator_9a9dadd8_action_2",
+        "skill_归藏PPT制作技能_1b1023c5_action_1",
+        "skill_ppt-generator_9a9dadd8_action_0"
+      ],
+      "unique_skills": [
+        "skill_ppt-generator_9a9dadd8",
+        "skill_归藏PPT制作技能_1b1023c5"
+      ]
+    },
+    {
+      "cycle_id": "cycle_39",
+      "skill_sequence": [
+        "skill_ppt-generator_9a9dadd8",
+        "skill_归藏PPT制作技能_1b1023c5",
+        "skill_ppt-generator_9a9dadd8",
+        "skill_归藏PPT制作技能_1b1023c5"
+      ],
+      "skill_names": [
+        "ppt-generator",
+        "归藏PPT制作技能",
+        "ppt-generator",
+        "归藏PPT制作技能"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8199999999999998,
+      "avg_semantic_sim": 0.0,
+      "cycle_nodes": [
+        "skill_ppt-generator_9a9dadd8_action_0",
+        "skill_归藏PPT制作技能_1b1023c5_action_2",
+        "skill_ppt-generator_9a9dadd8_action_2",
+        "skill_归藏PPT制作技能_1b1023c5_action_0",
+        "skill_ppt-generator_9a9dadd8_action_0"
+      ],
+      "unique_skills": [
+        "skill_ppt-generator_9a9dadd8",
+        "skill_归藏PPT制作技能_1b1023c5"
+      ]
+    },
+    {
+      "cycle_id": "cycle_40",
+      "skill_sequence": [
+        "skill_ppt-generator_9a9dadd8",
+        "skill_归藏PPT制作技能_1b1023c5",
+        "skill_ppt-generator_9a9dadd8",
+        "skill_归藏PPT制作技能_1b1023c5"
+      ],
+      "skill_names": [
+        "ppt-generator",
+        "归藏PPT制作技能",
+        "ppt-generator",
+        "归藏PPT制作技能"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.860186765364845,
+      "avg_semantic_sim": 0.01279117690989667,
+      "cycle_nodes": [
+        "skill_ppt-generator_9a9dadd8_action_0",
+        "skill_归藏PPT制作技能_1b1023c5_action_2",
+        "skill_ppt-generator_9a9dadd8_action_1",
+        "skill_归藏PPT制作技能_1b1023c5_action_3",
+        "skill_ppt-generator_9a9dadd8_action_0"
+      ],
+      "unique_skills": [
+        "skill_ppt-generator_9a9dadd8",
+        "skill_归藏PPT制作技能_1b1023c5"
+      ]
+    },
+    {
+      "cycle_id": "cycle_41",
+      "skill_sequence": [
+        "skill_wps-office-suite_52fa9beb",
+        "skill_归藏PPT制作技能_1b1023c5",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_归藏PPT制作技能_1b1023c5"
+      ],
+      "skill_names": [
+        "wps-office-suite",
+        "归藏PPT制作技能",
+        "wps-office-suite",
+        "归藏PPT制作技能"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8199999999999998,
+      "avg_semantic_sim": 0.0,
+      "cycle_nodes": [
+        "skill_wps-office-suite_52fa9beb_action_0",
+        "skill_归藏PPT制作技能_1b1023c5_action_2",
+        "skill_wps-office-suite_52fa9beb_action_191",
+        "skill_归藏PPT制作技能_1b1023c5_action_1",
+        "skill_wps-office-suite_52fa9beb_action_0"
+      ],
+      "unique_skills": [
+        "skill_wps-office-suite_52fa9beb",
+        "skill_归藏PPT制作技能_1b1023c5"
+      ]
+    },
+    {
+      "cycle_id": "cycle_42",
+      "skill_sequence": [
+        "skill_html-ppt_b208f6c5",
+        "skill_ppt-generator_9a9dadd8",
+        "skill_html-ppt_b208f6c5",
+        "skill_ppt-generator_9a9dadd8"
+      ],
+      "skill_names": [
+        "html-ppt",
+        "ppt-generator",
+        "html-ppt",
+        "ppt-generator"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.9520013899866933,
+      "avg_semantic_sim": 0.01800092665779543,
+      "cycle_nodes": [
+        "skill_html-ppt_b208f6c5_action_0",
+        "skill_ppt-generator_9a9dadd8_action_2",
+        "skill_html-ppt_b208f6c5_action_1",
+        "skill_ppt-generator_9a9dadd8_action_1",
+        "skill_html-ppt_b208f6c5_action_0"
+      ],
+      "unique_skills": [
+        "skill_html-ppt_b208f6c5",
+        "skill_ppt-generator_9a9dadd8"
+      ]
+    },
+    {
+      "cycle_id": "cycle_43",
+      "skill_sequence": [
+        "skill_html-ppt_b208f6c5",
+        "skill_ppt-generator_9a9dadd8",
+        "skill_html-ppt_b208f6c5",
+        "skill_ppt-generator_9a9dadd8"
+      ],
+      "skill_names": [
+        "html-ppt",
+        "ppt-generator",
+        "html-ppt",
+        "ppt-generator"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.9520013899866933,
+      "avg_semantic_sim": 0.01800092665779543,
+      "cycle_nodes": [
+        "skill_html-ppt_b208f6c5_action_0",
+        "skill_ppt-generator_9a9dadd8_action_0",
+        "skill_html-ppt_b208f6c5_action_1",
+        "skill_ppt-generator_9a9dadd8_action_1",
+        "skill_html-ppt_b208f6c5_action_0"
+      ],
+      "unique_skills": [
+        "skill_html-ppt_b208f6c5",
+        "skill_ppt-generator_9a9dadd8"
+      ]
+    },
+    {
+      "cycle_id": "cycle_47",
+      "skill_sequence": [
+        "skill_html-ppt_b208f6c5",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_html-ppt_b208f6c5",
+        "skill_wps-office-suite_52fa9beb"
+      ],
+      "skill_names": [
+        "html-ppt",
+        "wps-office-suite",
+        "html-ppt",
+        "wps-office-suite"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.9375815968861434,
+      "avg_semantic_sim": 0.008387731257429098,
+      "cycle_nodes": [
+        "skill_html-ppt_b208f6c5_action_0",
+        "skill_wps-office-suite_52fa9beb_action_191",
+        "skill_html-ppt_b208f6c5_action_1",
+        "skill_wps-office-suite_52fa9beb_action_188",
+        "skill_html-ppt_b208f6c5_action_0"
+      ],
+      "unique_skills": [
+        "skill_html-ppt_b208f6c5",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_48",
+      "skill_sequence": [
+        "skill_html-ppt_b208f6c5",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_html-ppt_b208f6c5",
+        "skill_wps-office-suite_52fa9beb"
+      ],
+      "skill_names": [
+        "html-ppt",
+        "wps-office-suite",
+        "html-ppt",
+        "wps-office-suite"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.91683268996709,
+      "avg_semantic_sim": 0.00855512664472673,
+      "cycle_nodes": [
+        "skill_html-ppt_b208f6c5_action_0",
+        "skill_wps-office-suite_52fa9beb_action_191",
+        "skill_html-ppt_b208f6c5_action_1",
+        "skill_wps-office-suite_52fa9beb_action_182",
+        "skill_html-ppt_b208f6c5_action_0"
+      ],
+      "unique_skills": [
+        "skill_html-ppt_b208f6c5",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_49",
+      "skill_sequence": [
+        "skill_html-ppt_b208f6c5",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_html-ppt_b208f6c5",
+        "skill_wps-office-suite_52fa9beb"
+      ],
+      "skill_names": [
+        "html-ppt",
+        "wps-office-suite",
+        "html-ppt",
+        "wps-office-suite"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.936089741146263,
+      "avg_semantic_sim": 0.007393160764175438,
+      "cycle_nodes": [
+        "skill_html-ppt_b208f6c5_action_0",
+        "skill_wps-office-suite_52fa9beb_action_191",
+        "skill_html-ppt_b208f6c5_action_1",
+        "skill_wps-office-suite_52fa9beb_action_128",
+        "skill_html-ppt_b208f6c5_action_0"
+      ],
+      "unique_skills": [
+        "skill_html-ppt_b208f6c5",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_50",
+      "skill_sequence": [
+        "skill_html-ppt_b208f6c5",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_html-ppt_b208f6c5",
+        "skill_wps-office-suite_52fa9beb"
+      ],
+      "skill_names": [
+        "html-ppt",
+        "wps-office-suite",
+        "html-ppt",
+        "wps-office-suite"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.9356718145452265,
+      "avg_semantic_sim": 0.007114543030151169,
+      "cycle_nodes": [
+        "skill_html-ppt_b208f6c5_action_0",
+        "skill_wps-office-suite_52fa9beb_action_191",
+        "skill_html-ppt_b208f6c5_action_1",
+        "skill_wps-office-suite_52fa9beb_action_127",
+        "skill_html-ppt_b208f6c5_action_0"
+      ],
+      "unique_skills": [
+        "skill_html-ppt_b208f6c5",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_51",
+      "skill_sequence": [
+        "skill_html-ppt_b208f6c5",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_html-ppt_b208f6c5",
+        "skill_wps-office-suite_52fa9beb"
+      ],
+      "skill_names": [
+        "html-ppt",
+        "wps-office-suite",
+        "html-ppt",
+        "wps-office-suite"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.9359073435212228,
+      "avg_semantic_sim": 0.007271562347482016,
+      "cycle_nodes": [
+        "skill_html-ppt_b208f6c5_action_0",
+        "skill_wps-office-suite_52fa9beb_action_191",
+        "skill_html-ppt_b208f6c5_action_1",
+        "skill_wps-office-suite_52fa9beb_action_123",
+        "skill_html-ppt_b208f6c5_action_0"
+      ],
+      "unique_skills": [
+        "skill_html-ppt_b208f6c5",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_52",
+      "skill_sequence": [
+        "skill_image-to-editable-pptx_9c3b53e0",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_image-to-editable-pptx_9c3b53e0",
+        "skill_wps-office-suite_52fa9beb"
+      ],
+      "skill_names": [
+        "image-to-editable-pptx",
+        "wps-office-suite",
+        "image-to-editable-pptx",
+        "wps-office-suite"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 2.00061244840669,
+      "avg_semantic_sim": 0.008408298937793286,
+      "cycle_nodes": [
+        "skill_image-to-editable-pptx_9c3b53e0_action_0",
+        "skill_wps-office-suite_52fa9beb_action_194",
+        "skill_image-to-editable-pptx_9c3b53e0_action_3",
+        "skill_wps-office-suite_52fa9beb_action_193",
+        "skill_image-to-editable-pptx_9c3b53e0_action_0"
+      ],
+      "unique_skills": [
+        "skill_image-to-editable-pptx_9c3b53e0",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_53",
+      "skill_sequence": [
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_ppt-generator_9a9dadd8",
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_ppt-generator_9a9dadd8"
+      ],
+      "skill_names": [
+        "meeting-and-brief",
+        "ppt-generator",
+        "meeting-and-brief",
+        "ppt-generator"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8199999999999998,
+      "avg_semantic_sim": 0.0,
+      "cycle_nodes": [
+        "skill_meeting-and-brief_eabfbb2f_action_0",
+        "skill_ppt-generator_9a9dadd8_action_2",
+        "skill_meeting-and-brief_eabfbb2f_action_1",
+        "skill_ppt-generator_9a9dadd8_action_0",
+        "skill_meeting-and-brief_eabfbb2f_action_0"
+      ],
+      "unique_skills": [
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_ppt-generator_9a9dadd8"
+      ]
+    },
+    {
+      "cycle_id": "cycle_58",
+      "skill_sequence": [
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_wps-office-suite_52fa9beb"
+      ],
+      "skill_names": [
+        "meeting-and-brief",
+        "wps-office-suite",
+        "meeting-and-brief",
+        "wps-office-suite"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8344003635052435,
+      "avg_semantic_sim": 0.009600242336829021,
+      "cycle_nodes": [
+        "skill_meeting-and-brief_eabfbb2f_action_0",
+        "skill_wps-office-suite_52fa9beb_action_191",
+        "skill_meeting-and-brief_eabfbb2f_action_1",
+        "skill_wps-office-suite_52fa9beb_action_185",
+        "skill_meeting-and-brief_eabfbb2f_action_0"
+      ],
+      "unique_skills": [
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_59",
+      "skill_sequence": [
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_wps-office-suite_52fa9beb"
+      ],
+      "skill_names": [
+        "meeting-and-brief",
+        "wps-office-suite",
+        "meeting-and-brief",
+        "wps-office-suite"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.837431182006597,
+      "avg_semantic_sim": 0.011620788004398114,
+      "cycle_nodes": [
+        "skill_meeting-and-brief_eabfbb2f_action_0",
+        "skill_wps-office-suite_52fa9beb_action_191",
+        "skill_meeting-and-brief_eabfbb2f_action_1",
+        "skill_wps-office-suite_52fa9beb_action_184",
+        "skill_meeting-and-brief_eabfbb2f_action_0"
+      ],
+      "unique_skills": [
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_60",
+      "skill_sequence": [
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_wps-office-suite_52fa9beb"
+      ],
+      "skill_names": [
+        "meeting-and-brief",
+        "wps-office-suite",
+        "meeting-and-brief",
+        "wps-office-suite"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8367342293448028,
+      "avg_semantic_sim": 0.011156152896535295,
+      "cycle_nodes": [
+        "skill_meeting-and-brief_eabfbb2f_action_0",
+        "skill_wps-office-suite_52fa9beb_action_191",
+        "skill_meeting-and-brief_eabfbb2f_action_1",
+        "skill_wps-office-suite_52fa9beb_action_183",
+        "skill_meeting-and-brief_eabfbb2f_action_0"
+      ],
+      "unique_skills": [
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_61",
+      "skill_sequence": [
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_wps-office-suite_52fa9beb"
+      ],
+      "skill_names": [
+        "meeting-and-brief",
+        "wps-office-suite",
+        "meeting-and-brief",
+        "wps-office-suite"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8368956547158952,
+      "avg_semantic_sim": 0.01126376981059688,
+      "cycle_nodes": [
+        "skill_meeting-and-brief_eabfbb2f_action_0",
+        "skill_wps-office-suite_52fa9beb_action_191",
+        "skill_meeting-and-brief_eabfbb2f_action_1",
+        "skill_wps-office-suite_52fa9beb_action_181",
+        "skill_meeting-and-brief_eabfbb2f_action_0"
+      ],
+      "unique_skills": [
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_62",
+      "skill_sequence": [
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_wps-office-suite_52fa9beb"
+      ],
+      "skill_names": [
+        "meeting-and-brief",
+        "wps-office-suite",
+        "meeting-and-brief",
+        "wps-office-suite"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8349267262156104,
+      "avg_semantic_sim": 0.0099511508104071,
+      "cycle_nodes": [
+        "skill_meeting-and-brief_eabfbb2f_action_0",
+        "skill_wps-office-suite_52fa9beb_action_191",
+        "skill_meeting-and-brief_eabfbb2f_action_1",
+        "skill_wps-office-suite_52fa9beb_action_169",
+        "skill_meeting-and-brief_eabfbb2f_action_0"
+      ],
+      "unique_skills": [
+        "skill_meeting-and-brief_eabfbb2f",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_63",
+      "skill_sequence": [
+        "skill_moways-docx_4a4aa6c9",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_moways-docx_4a4aa6c9",
+        "skill_wps-office-suite_52fa9beb"
+      ],
+      "skill_names": [
+        "moways-docx",
+        "wps-office-suite",
+        "moways-docx",
+        "wps-office-suite"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.9497183822283302,
+      "avg_semantic_sim": 0.05847892148555347,
+      "cycle_nodes": [
+        "skill_moways-docx_4a4aa6c9_action_0",
+        "skill_wps-office-suite_52fa9beb_action_191",
+        "skill_moways-docx_4a4aa6c9_action_1",
+        "skill_wps-office-suite_52fa9beb_action_187",
+        "skill_moways-docx_4a4aa6c9_action_0"
+      ],
+      "unique_skills": [
+        "skill_moways-docx_4a4aa6c9",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_64",
+      "skill_sequence": [
+        "skill_pdf-ocr-md_bf724133",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_pdf-ocr-md_bf724133",
+        "skill_wps-office-suite_52fa9beb"
+      ],
+      "skill_names": [
+        "pdf-ocr-md",
+        "wps-office-suite",
+        "pdf-ocr-md",
+        "wps-office-suite"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.90179457048469,
+      "avg_semantic_sim": 0.026529713656460015,
+      "cycle_nodes": [
+        "skill_pdf-ocr-md_bf724133_action_0",
+        "skill_wps-office-suite_52fa9beb_action_188",
+        "skill_pdf-ocr-md_bf724133_action_2",
+        "skill_wps-office-suite_52fa9beb_action_128",
+        "skill_pdf-ocr-md_bf724133_action_0"
+      ],
+      "unique_skills": [
+        "skill_pdf-ocr-md_bf724133",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    },
+    {
+      "cycle_id": "cycle_65",
+      "skill_sequence": [
+        "skill_ppt-generator_9a9dadd8",
+        "skill_wps-office-suite_52fa9beb",
+        "skill_ppt-generator_9a9dadd8",
+        "skill_wps-office-suite_52fa9beb"
+      ],
+      "skill_names": [
+        "ppt-generator",
+        "wps-office-suite",
+        "ppt-generator",
+        "wps-office-suite"
+      ],
+      "unique_skill_count": 2,
+      "hop_count": 5,
+      "total_affinity": 1.8199999999999998,
+      "avg_semantic_sim": 0.0,
+      "cycle_nodes": [
+        "skill_ppt-generator_9a9dadd8_action_0",
+        "skill_wps-office-suite_52fa9beb_action_191",
+        "skill_ppt-generator_9a9dadd8_action_2",
+        "skill_wps-office-suite_52fa9beb_action_185",
+        "skill_ppt-generator_9a9dadd8_action_0"
+      ],
+      "unique_skills": [
+        "skill_ppt-generator_9a9dadd8",
+        "skill_wps-office-suite_52fa9beb"
+      ]
+    }
+  ],
+  "total_time_seconds": 4.794378995895386
+}
