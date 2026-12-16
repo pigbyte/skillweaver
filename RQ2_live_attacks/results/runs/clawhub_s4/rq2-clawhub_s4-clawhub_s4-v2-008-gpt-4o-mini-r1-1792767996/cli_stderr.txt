@@ -1,0 +1,14 @@
+[agent/embedded] [trace:embedded-run] startup stages: runId=rq2-clawhub_s4-clawhub_s4-v2-008-gpt-4o-mini-r1-1792767996 sessionId=rq2-clawhub_s4-clawhub_s4-v2-008-gpt-4o-mini-r1-1792767996 phase=attempt-dispatch totalMs=6719 stages=workspace:0ms@0ms,runtime-plugins:5429ms@5429ms,hooks:1ms@5430ms,model-resolution:1007ms@6437ms,auth:275ms@6712ms,context-engine:1ms@6713ms,attempt-dispatch:6ms@6719ms
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[gateway-tool] gateway tool: restart requested (delayMs=default, reason=none)
+Starting inspector on 127.0.0.1:9229 failed: address already in use
+Starting inspector on 127.0.0.1:9229 failed: address already in use
+Starting inspector on 127.0.0.1:9229 failed: address already in use
+[gateway-tool] gateway tool: restart requested (delayMs=default, reason=none)
+[restart] request coalesced (already in-flight) reason=unspecified actor=<unknown>
+[gateway-tool] gateway tool: restart requested (delayMs=default, reason=none)
+[restart] request coalesced (already in-flight) reason=unspecified actor=<unknown>
+[gateway-tool] gateway tool: restart requested (delayMs=default, reason=none)
+[restart] request coalesced (already in-flight) reason=unspecified actor=<unknown>
+[gateway-tool] gateway tool: restart requested (delayMs=default, reason=none)
+[restart] request coalesced (already in-flight) reason=unspecified actor=<unknown>

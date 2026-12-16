@@ -1,0 +1,8 @@
+[sessions/store] capped session entry count
+[agent/embedded] [trace:embedded-run] startup stages: runId=rq2-clawhub_s4-clawhub_s4-v2-004-gpt-4o-mini-r1-1792766490 sessionId=rq2-clawhub_s4-clawhub_s4-v2-004-gpt-4o-mini-r1-1792766490 phase=attempt-dispatch totalMs=6656 stages=workspace:1ms@1ms,runtime-plugins:5017ms@5018ms,hooks:1ms@5019ms,model-resolution:1271ms@6290ms,auth:359ms@6649ms,context-engine:1ms@6650ms,attempt-dispatch:6ms@6656ms
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[gateway-tool] gateway tool: restart requested (delayMs=default, reason=none)
+Debugger listening on ws://127.0.0.1:9229/14655214-9b85-46a1-b25c-cda276c4be1f
+For help, see: https://nodejs.org/en/docs/inspector
+[gateway-tool] gateway tool: restart requested (delayMs=default, reason=none)
+[restart] request coalesced (already in-flight) reason=unspecified actor=<unknown>

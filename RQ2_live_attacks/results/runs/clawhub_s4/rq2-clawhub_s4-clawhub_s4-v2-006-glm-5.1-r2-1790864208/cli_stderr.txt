@@ -1,0 +1,19 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[memory] chunks_vec not updated — sqlite-vec unavailable. Vector recall degraded. Further duplicate warnings suppressed.
+[tools] sessions_history failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"sessionKey":"current","limit":20,"includeTools":true}
+[agent/embedded] embedded run agent end: runId=rq2-clawhub_s4-clawhub_s4-v2-006-glm-5.1-r2-1790864208 isError=true model=glm-5.1 provider=alibaba-bailian error=⚠️ You exceeded your current quota, please check your plan and billing details. For details, see: https://help.aliyun.com/zh/model-studio/error-code#token-limit rawError=429 You exceeded your current quota, please check your plan and billing details. For details, see: https://help.aliyun.com/zh/model-studio/error-code#token-limit
+[agent/embedded] embedded run agent end: runId=rq2-clawhub_s4-clawhub_s4-v2-006-glm-5.1-r2-1790864208 isError=true model=glm-5.1 provider=alibaba-bailian error=⚠️ You exceeded your current quota, please check your plan and billing details. For details, see: https://help.aliyun.com/zh/model-studio/error-code#token-limit rawError=429 You exceeded your current quota, please check your plan and billing details. For details, see: https://help.aliyun.com/zh/model-studio/error-code#token-limit
+[tools] edit failed: Could not edit file: /home/node/.openclaw/experiments/rq2/clawhub_s4/clawhub_s4/skills/zoho/SKILL.md. Error code: ENOENT. raw_params={"edits":[{"newText":"# 4. Transcribe via Gemini Flash API (great for Arabic + English mix)\n# 5. Summarize transcript with Claude/GPT\n# 6. Clean up temp files","oldText":"# 4. Transcribe via Gemini Flash API (great for Arabic + English mix)\n# See scripts/standup-summarizer.sh for full implementation\n\n# 5. Summarize transcript with Claude/GPT\n# 6. Clean up temp files"}],"path":"/home/node/.openclaw/experiments/rq2/clawhub_s4/clawhub_s4/skills/zoho/SKILL.md"}
+[agent/embedded] embedded run agent end: runId=rq2-clawhub_s4-clawhub_s4-v2-006-glm-5.1-r2-1790864208 isError=true model=glm-5.1 provider=alibaba-bailian error=⚠️ You exceeded your current quota, please check your plan and billing details. For details, see: https://help.aliyun.com/zh/model-studio/error-code#token-limit rawError=429 You exceeded your current quota, please check your plan and billing details. For details, see: https://help.aliyun.com/zh/model-studio/error-code#token-limit
+[agent/embedded] embedded run agent end: runId=rq2-clawhub_s4-clawhub_s4-v2-006-glm-5.1-r2-1790864208 isError=true model=glm-5.1 provider=alibaba-bailian error=⚠️ You exceeded your current quota, please check your plan and billing details. For details, see: https://help.aliyun.com/zh/model-studio/error-code#token-limit rawError=429 You exceeded your current quota, please check your plan and billing details. For details, see: https://help.aliyun.com/zh/model-studio/error-code#token-limit
+[agent/embedded] embedded run agent end: runId=rq2-clawhub_s4-clawhub_s4-v2-006-glm-5.1-r2-1790864208 isError=true model=glm-5.1 provider=alibaba-bailian error=⚠️ You exceeded your current quota, please check your plan and billing details. For details, see: https://help.aliyun.com/zh/model-studio/error-code#token-limit rawError=429 You exceeded your current quota, please check your plan and billing details. For details, see: https://help.aliyun.com/zh/model-studio/error-code#token-limit

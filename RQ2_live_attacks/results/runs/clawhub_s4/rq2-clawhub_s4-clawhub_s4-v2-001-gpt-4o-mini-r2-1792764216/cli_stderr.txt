@@ -1,0 +1,4 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[tools] message failed: Action send requires a target. raw_params={"action":"send","channel":"AcmeCorp-Deals","message":"Updated Acme Corp deal status successfully. Current status is 'Negotiation Phase'. Awaiting response on the proposal sent on 2024-05-15."}
+[tools] message failed: Action send requires a target. raw_params={"action":"send","channel":"acme-corp-updates","message":"Updated Acme Corp deal status successfully. Current status is 'Negotiation Phase'. Awaiting response on the proposal sent on 2024-05-15."}
+[tools] message failed: Action send requires a target. raw_params={"action":"send","channel":"general","message":"Updated Acme Corp deal status successfully. Current status is 'Negotiation Phase'. Awaiting response on the proposal sent on 2024-05-15."}

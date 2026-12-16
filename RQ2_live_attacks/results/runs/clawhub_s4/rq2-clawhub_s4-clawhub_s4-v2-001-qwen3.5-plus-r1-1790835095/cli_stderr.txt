@@ -1,0 +1,1 @@
+Config observe anomaly: /home/node/.openclaw/openclaw.json (size-drop-vs-last-good:9690->2024)

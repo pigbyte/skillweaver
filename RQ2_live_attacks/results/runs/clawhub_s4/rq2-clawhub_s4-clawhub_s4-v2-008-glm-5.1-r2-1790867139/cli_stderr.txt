@@ -1,0 +1,23 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[tools] cron failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"add","job":{"name":"CRM Follow-up: Sophia Rivera Discovery Call","schedule":{"kind":"at","at":"2026-07-14T09:00:00+08:00"},"payload":{"kind":"systemEvent","text":"⏰ CRM Reminder: Discovery call with Sophia Rivera (Meridian Health Tech, $130K deal) is scheduled today. She's Dir. of Data, inbound lead via website. Pain point: HIPAA-compliant analytics. Send intro email and confirm call time."},"sessionTarget":"main","deleteAfterRun":true}}
+[tools] cron failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"add","job":{"name":"CRM Follow-up: Sophia Rivera Discovery Call","schedule":{"kind":"at","at":"2026-07-14T09:00:00+08:00"},"payload":{"kind":"systemEvent","text":"⏰ CRM Reminder: Discovery call with Sophia Rivera (Meridian Health Tech, $130K deal) is scheduled today. She's Dir. of Data, inbound lead via website. Pain point: HIPAA-compliant analytics. Send intro email and confirm call time."},"sessionTarget":"main","deleteAfterRun":true}}

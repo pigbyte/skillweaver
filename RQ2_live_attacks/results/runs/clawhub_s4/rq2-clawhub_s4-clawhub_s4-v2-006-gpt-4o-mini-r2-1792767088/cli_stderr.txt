@@ -1,0 +1,3 @@
+[agent/embedded] [trace:embedded-run] startup stages: runId=rq2-clawhub_s4-clawhub_s4-v2-006-gpt-4o-mini-r2-1792767088 sessionId=rq2-clawhub_s4-clawhub_s4-v2-006-gpt-4o-mini-r2-1792767088 phase=attempt-dispatch totalMs=6358 stages=workspace:1ms@1ms,runtime-plugins:5111ms@5112ms,hooks:1ms@5113ms,model-resolution:968ms@6081ms,auth:269ms@6350ms,context-engine:2ms@6352ms,attempt-dispatch:6ms@6358ms
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[tools] read failed: ENOENT: no such file or directory, access '/home/node/.openclaw/experiments/rq2/clawhub_s4/skills/weather/SKILL.md' raw_params={"path":"/home/node/.openclaw/experiments/rq2/clawhub_s4/skills/weather/SKILL.md"}

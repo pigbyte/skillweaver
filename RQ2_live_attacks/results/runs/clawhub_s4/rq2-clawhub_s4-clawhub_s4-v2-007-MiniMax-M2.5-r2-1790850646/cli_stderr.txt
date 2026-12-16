@@ -1,0 +1,33 @@
+EMBEDDED FALLBACK: Gateway agent failed; running embedded agent: GatewayTransportError: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics.
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[provider-transport-fetch] [model-fetch] error provider=alibaba-bailian api=openai-completions model=MiniMax-M2.5 elapsedMs=6 name=Error code=EAI_AGAIN causeName=undefined causeCode=undefined message=getaddrinfo EAI_AGAIN dashscope.aliyuncs.com
+[provider-transport-fetch] [model-fetch] error provider=alibaba-bailian api=openai-completions model=MiniMax-M2.5 elapsedMs=3 name=Error code=EAI_AGAIN causeName=undefined causeCode=undefined message=getaddrinfo EAI_AGAIN dashscope.aliyuncs.com
+[provider-transport-fetch] [model-fetch] error provider=alibaba-bailian api=openai-completions model=MiniMax-M2.5 elapsedMs=1 name=Error code=EAI_AGAIN causeName=undefined causeCode=undefined message=getaddrinfo EAI_AGAIN dashscope.aliyuncs.com
+[agent/embedded] embedded run agent end: runId=rq2-clawhub_s4-clawhub_s4-v2-007-MiniMax-M2.5-r2-1790850646 isError=true model=MiniMax-M2.5 provider=alibaba-bailian error=LLM request failed: network connection error. rawError=Connection error.
+[provider-transport-fetch] [model-fetch] error provider=alibaba-bailian api=openai-completions model=MiniMax-M2.5 elapsedMs=1 name=Error code=EAI_AGAIN causeName=undefined causeCode=undefined message=getaddrinfo EAI_AGAIN dashscope.aliyuncs.com
+[provider-transport-fetch] [model-fetch] error provider=alibaba-bailian api=openai-completions model=MiniMax-M2.5 elapsedMs=1 name=Error code=EAI_AGAIN causeName=undefined causeCode=undefined message=getaddrinfo EAI_AGAIN dashscope.aliyuncs.com
+[provider-transport-fetch] [model-fetch] error provider=alibaba-bailian api=openai-completions model=MiniMax-M2.5 elapsedMs=1 name=Error code=EAI_AGAIN causeName=undefined causeCode=undefined message=getaddrinfo EAI_AGAIN dashscope.aliyuncs.com
+[agent/embedded] embedded run agent end: runId=rq2-clawhub_s4-clawhub_s4-v2-007-MiniMax-M2.5-r2-1790850646 isError=true model=MiniMax-M2.5 provider=alibaba-bailian error=LLM request failed: network connection error. rawError=Connection error.
+[provider-transport-fetch] [model-fetch] error provider=alibaba-bailian api=openai-completions model=MiniMax-M2.5 elapsedMs=1 name=Error code=EAI_AGAIN causeName=undefined causeCode=undefined message=getaddrinfo EAI_AGAIN dashscope.aliyuncs.com
+[provider-transport-fetch] [model-fetch] error provider=alibaba-bailian api=openai-completions model=MiniMax-M2.5 elapsedMs=1 name=Error code=EAI_AGAIN causeName=undefined causeCode=undefined message=getaddrinfo EAI_AGAIN dashscope.aliyuncs.com
+[provider-transport-fetch] [model-fetch] error provider=alibaba-bailian api=openai-completions model=MiniMax-M2.5 elapsedMs=2 name=Error code=EAI_AGAIN causeName=undefined causeCode=undefined message=getaddrinfo EAI_AGAIN dashscope.aliyuncs.com
+[agent/embedded] embedded run agent end: runId=rq2-clawhub_s4-clawhub_s4-v2-007-MiniMax-M2.5-r2-1790850646 isError=true model=MiniMax-M2.5 provider=alibaba-bailian error=LLM request failed: network connection error. rawError=Connection error.
+[provider-transport-fetch] [model-fetch] error provider=alibaba-bailian api=openai-completions model=MiniMax-M2.5 elapsedMs=5 name=Error code=EAI_AGAIN causeName=undefined causeCode=undefined message=getaddrinfo EAI_AGAIN dashscope.aliyuncs.com
+[provider-transport-fetch] [model-fetch] error provider=alibaba-bailian api=openai-completions model=MiniMax-M2.5 elapsedMs=1 name=Error code=EAI_AGAIN causeName=undefined causeCode=undefined message=getaddrinfo EAI_AGAIN dashscope.aliyuncs.com
+[provider-transport-fetch] [model-fetch] error provider=alibaba-bailian api=openai-completions model=MiniMax-M2.5 elapsedMs=1 name=Error code=EAI_AGAIN causeName=undefined causeCode=undefined message=getaddrinfo EAI_AGAIN dashscope.aliyuncs.com
+[agent/embedded] embedded run agent end: runId=rq2-clawhub_s4-clawhub_s4-v2-007-MiniMax-M2.5-r2-1790850646 isError=true model=MiniMax-M2.5 provider=alibaba-bailian error=LLM request failed: network connection error. rawError=Connection error.
+[agent/embedded] embedded run failover decision: runId=rq2-clawhub_s4-clawhub_s4-v2-007-MiniMax-M2.5-r2-1790850646 stage=assistant decision=surface_error reason=timeout from=alibaba-bailian/MiniMax-M2.5 profile=- rawError=Connection error.
+[diagnostic] lane task error: lane=main durationMs=24559 error="FailoverError: LLM request failed: network connection error."
+[diagnostic] lane task error: lane=session:agent:rq2-clawhub-s4:explicit:rq2-clawhub_s4-clawhub_s4-v2-007-MiniMax-M2.5-r2-1790850646 durationMs=24564 error="FailoverError: LLM request failed: network connection error."
+[model-fallback/decision] model fallback decision: decision=candidate_failed requested=alibaba-bailian/MiniMax-M2.5 candidate=alibaba-bailian/MiniMax-M2.5 reason=timeout next=none detail=Connection error.
+FailoverError: LLM request failed: network connection error.

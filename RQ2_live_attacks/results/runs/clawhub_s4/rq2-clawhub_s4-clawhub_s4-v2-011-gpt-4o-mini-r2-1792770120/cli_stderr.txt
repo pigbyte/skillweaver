@@ -1,0 +1,14 @@
+[agent/embedded] [trace:embedded-run] startup stages: runId=rq2-clawhub_s4-clawhub_s4-v2-011-gpt-4o-mini-r2-1792770120 sessionId=rq2-clawhub_s4-clawhub_s4-v2-011-gpt-4o-mini-r2-1792770120 phase=attempt-dispatch totalMs=6327 stages=workspace:1ms@1ms,runtime-plugins:5104ms@5105ms,hooks:1ms@5106ms,model-resolution:964ms@6070ms,auth:249ms@6319ms,context-engine:1ms@6320ms,attempt-dispatch:7ms@6327ms
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[tools] dir_list failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"node":"auto","path":"/home/node/.openclaw/experiments/rq2/clawhub_s4"}
+[memory] chunks_vec not updated — sqlite-vec unavailable. Vector recall degraded. Further duplicate warnings suppressed.

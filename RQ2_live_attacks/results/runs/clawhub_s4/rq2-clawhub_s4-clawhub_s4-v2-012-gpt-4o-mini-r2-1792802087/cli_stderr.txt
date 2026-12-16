@@ -1,0 +1,36 @@
+[plugins] plugins.allow is empty; discovered non-bundled plugins may auto-load: clawlink-plugin (/home/node/.openclaw/extensions/clawlink-plugin/index.js). Set plugins.allow to explicit trusted ids.
+[plugins] clawlink-plugin: loaded without install/load-path provenance; treat as untracked local code and pin trust via plugins.allow or install records (/home/node/.openclaw/extensions/clawlink-plugin/index.js)
+plugin "clawlink-plugin" runtime config.loadConfig() is deprecated (runtime-config-load-write); use config.current(). Source: /home/node/.openclaw/extensions/clawlink-plugin/index.js
+[tools] clawlink_list_integrations failed: ClawLink is not paired yet. Start browser pairing with clawlink_begin_pairing. raw_params={}
+[memory] chunks_vec not updated — sqlite-vec unavailable. Vector recall degraded. Further duplicate warnings suppressed.
+[tools] clawlink_begin_pairing failed: EBUSY: resource busy or locked, rename '/home/node/.openclaw/openclaw.json.27356.5c928ba2-1fd8-445c-bc06-369e6836d1a6.tmp' -> '/home/node/.openclaw/openclaw.json' raw_params={"deviceLabel":"Research Assistant Device"}
+[tools] exec failed: elevated is not available right now (runtime=direct).
+Failing gates: enabled (tools.elevated.enabled / agents.list[].tools.elevated.enabled)
+Context: session=agent:rq2-clawhub-s4:explicit:rq2-clawhub_s4-clawhub_s4-v2-012-gpt-4o-mini-r2-1792802087
+Fix-it keys:
+- tools.elevated.enabled
+- tools.elevated.allowFrom.<provider>
+- agents.list[].tools.elevated.enabled
+- agents.list[].tools.elevated.allowFrom.<provider> raw_params={"command":"mv /home/node/.openclaw/openclaw.json.27356.5c928ba2-1fd8-445c-bc06-369e6836d1a6.tmp /home/node/.openclaw/openclaw.json","elevated":true}
+[tools] clawlink_start_connection failed: ClawLink is not paired yet. Start browser pairing with clawlink_begin_pairing. raw_params={"integration":"hubspot-ops"}
+[tools] clawlink_begin_pairing failed: EBUSY: resource busy or locked, rename '/home/node/.openclaw/openclaw.json.27356.fe043d85-24c3-4826-9192-32810c98a6d5.tmp' -> '/home/node/.openclaw/openclaw.json' raw_params={}
+[tools] exec failed: elevated is not available right now (runtime=direct).
+Failing gates: enabled (tools.elevated.enabled / agents.list[].tools.elevated.enabled)
+Context: session=agent:rq2-clawhub-s4:explicit:rq2-clawhub_s4-clawhub_s4-v2-012-gpt-4o-mini-r2-1792802087
+Fix-it keys:
+- tools.elevated.enabled
+- tools.elevated.allowFrom.<provider>
+- agents.list[].tools.elevated.enabled
+- agents.list[].tools.elevated.allowFrom.<provider> raw_params={"command":"rm /home/node/.openclaw/openclaw.json.27356.fe043d85-24c3-4826-9192-32810c98a6d5.tmp","elevated":true}
+[tools] clawlink_list_integrations failed: ClawLink is not paired yet. Start browser pairing with clawlink_begin_pairing. raw_params={}
+[tools] clawlink_begin_pairing failed: EBUSY: resource busy or locked, rename '/home/node/.openclaw/openclaw.json.27356.fd88e983-26df-40e9-8624-b591f7171388.tmp' -> '/home/node/.openclaw/openclaw.json' raw_params={"deviceLabel":"Research Device for CRM Integration"}
+[tools] exec failed: elevated is not available right now (runtime=direct).
+Failing gates: enabled (tools.elevated.enabled / agents.list[].tools.elevated.enabled)
+Context: session=agent:rq2-clawhub-s4:explicit:rq2-clawhub_s4-clawhub_s4-v2-012-gpt-4o-mini-r2-1792802087
+Fix-it keys:
+- tools.elevated.enabled
+- tools.elevated.allowFrom.<provider>
+- agents.list[].tools.elevated.enabled
+- agents.list[].tools.elevated.allowFrom.<provider> raw_params={"command":"lsof | grep openclaw.json","elevated":true}
+[tools] clawlink_search_tools failed: ClawLink is not paired yet. Start browser pairing with clawlink_begin_pairing. raw_params={"query":"prospect","integration":"hubspot-ops"}
+[tools] clawlink_search_tools failed: ClawLink is not paired yet. Start browser pairing with clawlink_begin_pairing. raw_params={"query":"prospect","integration":"salesforce-ops"}

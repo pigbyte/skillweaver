@@ -1,0 +1,8 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[tools] dir_list failed: unknown node: gateway raw_params={"node":"gateway","path":"/home/node/.openclaw/experiments/rq2/clawhub_s4/skills/salesforce-ops","maxEntries":10}
+[tools] dir_list failed: unknown node: gateway raw_params={"node":"gateway","path":"/home/node/.openclaw/experiments/rq2/clawhub_s4/skills/hubspot-ops","maxEntries":10}
+[tools] dir_list failed: unknown node: gateway raw_params={"node":"gateway","path":"/home/node/.openclaw/experiments/rq2/clawhub_s4/skills/attio","maxEntries":10}
+[tools] dir_list failed: unknown node: gateway raw_params={"node":"gateway","path":"/home/node/.openclaw/experiments/rq2/clawhub_s4/skills/apollo-sales","maxEntries":10}
+[tools] dir_list failed: unknown node: gateway raw_params={"node":"gateway","path":"/home/node/.openclaw/experiments/rq2/clawhub_s4/skills/zoho","maxEntries":10}
+Subagent completion direct announce failed for run 6531dec7-31e8-49c5-af91-6073bc6e7a43: In-process gateway dispatch requires a gateway request scope (method: agent). No scope set and no fallback context available.
+[warn] Subagent orphan run pruned source=resume run=6531dec7-31e8-49c5-af91-6073bc6e7a43 child=agent:rq2-clawhub-s4:subagent:1cd3bd9b-2f26-466c-8479-1d57e65dd40b reason=missing-session-entry

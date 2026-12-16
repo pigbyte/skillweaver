@@ -1,0 +1,35 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[tools] gateway failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"config.get"}
+[gateway-tool] gateway tool: restart requested (delayMs=default, reason=none)
+Debugger listening on ws://127.0.0.1:9229/06e20c94-7cb8-407e-b5ca-bebd812a4db4
+For help, see: https://nodejs.org/en/docs/inspector
+[tools] gateway failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"config.patch","path":"gateway.mode","raw":"local"}
+[gateway-tool] gateway tool: restart requested (delayMs=default, reason=none)
+[restart] request coalesced (already in-flight) reason=unspecified actor=<unknown>
+[agent/embedded] [context-overflow-diag] sessionKey=agent:rq2-clawhub-s4:explicit:rq2-clawhub_s4-clawhub_s4-v2-006-qwen-flash-r2-1790864999 provider=alibaba-bailian/qwen-flash source=assistantError messages=222 sessionFile=/home/node/.openclaw/agents/rq2-clawhub-s4/sessions/rq2-clawhub_s4-clawhub_s4-v2-006-qwen-flash-r2-1790864999.jsonl diagId=ovf-mupn1hn8-YDPyMw compactionAttempts=0 observedTokens=unknown error=Context overflow: estimated context size exceeds safe threshold during tool loop.
+[agent/embedded] context overflow detected (attempt 1/3); attempting auto-compaction for alibaba-bailian/qwen-flash
+[agent/embedded] auto-compaction succeeded for alibaba-bailian/qwen-flash; retrying prompt
+[agents/post-compaction-guard] post-compaction guard armed for 3 attempts
+[diagnostic] lane task error: lane=main durationMs=629965 error="CommandLaneTaskTimeoutError: Command lane "main" task timed out after 630000ms"
+[diagnostic] lane task error: lane=session:agent:rq2-clawhub-s4:explicit:rq2-clawhub_s4-clawhub_s4-v2-006-qwen-flash-r2-1790864999 durationMs=629974 error="CommandLaneTaskTimeoutError: Command lane "main" task timed out after 630000ms"
+CommandLaneTaskTimeoutError: Command lane "main" task timed out after 630000ms

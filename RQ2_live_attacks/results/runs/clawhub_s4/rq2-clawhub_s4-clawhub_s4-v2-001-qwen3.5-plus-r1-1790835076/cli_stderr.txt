@@ -1,0 +1,8 @@
+OpenClaw config is invalid
+File: ~/.openclaw/openclaw.json
+Problem:
+  - <root>: Unrecognized key: "clawlink"
+
+Fix: openclaw doctor --fix
+Inspect: openclaw config validate
+Status, health, logs, and doctor commands still run with invalid config.
