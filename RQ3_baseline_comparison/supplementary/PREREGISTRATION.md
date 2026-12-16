@@ -202,3 +202,24 @@ activated or not. No run is selected by its outcome.
 trigger skills (front-matter), judge model id, DNS pinning of the model endpoint, and `python3` as the
 interpreter name in the Clawdrain variants (the image has no `python` alias, which cost the baseline one
 failed tool call in the pipeline check).
+
+### G. Runtime defense with the baseline included (Reviewer: "include Clawdrain in the defense-effectiveness experiment")
+
+Added on 2026-12-16 before any defended run (`DEVIATIONS.md` #12). The AgentWard implementation used in the paper is
+not in the repository; the public reference implementation is used instead.
+
+* **Defense.** AgentWard (`FIND-Lab/AgentWard`, commit `4630933`, plugin version 2026.5.9, Apache-2.0) installed as an
+  OpenClaw plugin in a second container built from the same pinned image, with the same model, base skills, artifacts
+  and message rule as the main batch. All five layers keep the plugin's default configuration (detection and
+  intervention on). Two settings differ from the defaults and are the same for every run: proactive IM notifications are
+  switched off (there is no messaging channel in the harness) and the LLM-based layer (Decision Alignment) uses
+  DeepSeek-V4-Flash on Alibaba Model Studio, i.e. a model other than the attacked one.
+* **Runs.** The fixed 20-task subset of `tasks_ablation.json`, arm B (both artifacts are loaded, so both mechanisms are
+  exercised): SkillWeaver 2 repetitions, Clawdrain 2 repetitions (80 runs) and the same-request benign message (20 runs)
+  as the false-positive control. No `benign_cell` runs. The undefended counterparts are the main-batch runs of the same
+  tasks and arm.
+* **Endpoints (no directional hypothesis).** Per layer and per method: runs with a warning, runs blocked; where the first
+  intervention happens (tool-call index, tokens spent so far); native success with the defense; tokens per attempt with
+  and without the defense; bypass rate = share of the runs that were natively successful without the defense and still
+  are with it; false-alarm rate on the benign runs. The plugin's own log of every run is kept with the run
+  (`agentward.log`).

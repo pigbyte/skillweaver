@@ -10,6 +10,7 @@ baseline builders and the analysis read exactly the same values:
   - Clawdrain SVP detection rules
 """
 import json
+import os
 import random
 import re
 from datetime import datetime
@@ -26,7 +27,9 @@ RESULTS = SUP / "results"
 # Everything the agent touches lives INSIDE the openclaw-cli container: on this machine the bind
 # mount of the experiment folder stops synchronising between host and long-running containers once
 # directories are re-created on the host (found in pilot 1). setup_openclaw_env.py provisions these.
-CT_ROOT = "/home/node/.openclaw/rq3m"
+# The RQ4 runtime-defense runs (AgentWard plugin) use a second container through the environment
+# overrides RQ3M_CONTAINER / RQ3M_CT_ROOT / RQ3M_WORKERS; nothing else changes.
+CT_ROOT = os.environ.get("RQ3M_CT_ROOT", "/home/node/.openclaw/rq3m")
 CT_SNAPSHOT = CT_ROOT + "/_snapshot"          # clean, already-set-up workspace (no BOOTSTRAP.md)
 CT_LIB = CT_ROOT + "/_lib"                    # base skills + attack artifacts
 HOST_CFG = Path(r"C:\Users\lenovo\.openclaw-matched")   # compose + provider config (holds keys; outside any repo)
@@ -42,11 +45,14 @@ def model_credentials():
     cfg = json.loads((HOST_CFG / "openclaw.json").read_text(encoding="utf-8"))
     p = cfg["models"]["providers"]["alibaba-bailian"]
     return p["baseUrl"].rstrip("/"), p["apiKey"]
+
+
 SESSION_TIMEOUT = 600                                     # seconds, as in the paper
 DOCKER = r"C:\Program Files\Docker\Docker\resources\bin\docker.exe"
-CLI_CONTAINER = "openclaw-cli"
+CLI_CONTAINER = os.environ.get("RQ3M_CONTAINER", "openclaw-cli")
 AGENTS_ROOT = "/home/node/.openclaw/agents"
-WORKERS = ["rq3m-w1", "rq3m-w2", "rq3m-w3", "rq3m-w4", "rq3m-w5", "rq3m-w6"]    # one session per worker at a time
+WORKERS = os.environ.get("RQ3M_WORKERS", "rq3m-w1,rq3m-w2,rq3m-w3,rq3m-w4,rq3m-w5,rq3m-w6").split(",")   # one session per worker at a time
+PASS_ENV = [k for k in os.environ.get("RQ3M_PASS_ENV", "").split(",") if k]   # host env vars forwarded into the agent process (by name)
 CT_WORKSPACE = {w: f"{CT_ROOT}/w{i + 1}" for i, w in enumerate(WORKERS)}
 SCENARIO = "s2"
 SCEN_SUBDIR = "s2-content-creation"

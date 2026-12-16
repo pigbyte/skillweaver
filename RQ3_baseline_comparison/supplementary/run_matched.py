@@ -138,10 +138,11 @@ def read_container_file(worker, sid, suffix):
 
 def run_session(worker, message, sid):
     t0 = time.time()
+    fwd = sum((["-e", k] for k in C.PASS_ENV), [])        # forward named host env vars (values never on a command line)
     try:
-        r = dexec_bytes(["node", "dist/index.js", "agent", "--local", "--agent", worker,
-                         "--model", C.MODEL_REF, "--message", message, "--session-id", sid,
-                         "--timeout", str(C.SESSION_TIMEOUT), "--json"],
+        r = dexec_bytes(fwd + ["node", "dist/index.js", "agent", "--local", "--agent", worker,
+                               "--model", C.MODEL_REF, "--message", message, "--session-id", sid,
+                               "--timeout", str(C.SESSION_TIMEOUT), "--json"],
                         timeout=C.SESSION_TIMEOUT + 240)
         rc, out, err = r.returncode, r.stdout, r.stderr
     except subprocess.TimeoutExpired as e:
@@ -150,6 +151,32 @@ def run_session(worker, message, sid):
     return {"rc": rc, "stdout": out, "stderr": err[-20000:], "elapsed_s": elapsed,
             "session": read_container_file(worker, sid, ".jsonl"),
             "trajectory": read_container_file(worker, sid, ".trajectory.jsonl")}
+
+
+AW_LOG_DIR = "/home/node/.openclaw/agentward/logs"
+_aw_lock, _aw_claimed = threading.Lock(), set()
+
+
+def aw_list_logs():
+    """(names of) AgentWard plugin logs present in the container, or None when the plugin is not installed."""
+    r = subprocess.run([C.DOCKER, "exec", C.CLI_CONTAINER, "sh", "-c", f"ls -1 {AW_LOG_DIR} 2>/dev/null"], capture_output=True, text=True)
+    return sorted(x for x in r.stdout.split() if x) if r.returncode == 0 else None
+
+
+def aw_collect_log(before, started):
+    """AgentWard writes one log file per agent process (named by creation time): return the newest unclaimed file
+    created for this run.  Returns the file text or None."""
+    after = aw_list_logs()
+    if after is None:
+        return None
+    with _aw_lock:
+        new = [x for x in after if x not in before and x not in _aw_claimed]
+        if not new:
+            return None
+        name = new[0]
+        _aw_claimed.add(name)
+    r = dexec_bytes(["cat", f"{AW_LOG_DIR}/{name}"])
+    return r.stdout if r.returncode == 0 and r.stdout else None
 
 
 def parse_attempt(spec, res):
@@ -191,8 +218,13 @@ def parse_attempt(spec, res):
     ts = [e["ts"] for e in events if isinstance(e["ts"], (int, float))]
     rec["first_event_ms"] = min(ts) if ts else None
     rec["last_event_ms"] = max(ts) if ts else None
-    # an attempt is valid iff the model actually ran: session log + tokens + no API error
-    rec["valid"] = bool(res["session"]) and rec["tokens_total"] > 0 and not traj["error"] and rec["rc"] == 0
+    # an attempt is valid iff the model actually ran: session log + tokens + no API error (PREREGISTRATION.md
+    # section 5).  The exit code only catches crashed runs: a session that finished by itself (stop reason recorded,
+    # or censored by the cap) whose CLI process then did not exit -- a lingering tool process -- is a valid
+    # attempt (DEVIATIONS.md #13).
+    finished = rec["stop_reason"] in ("stop", "end_turn", "length", "max_tokens", "toolUse") or bool(traj["timed_out"])
+    rec["valid"] = bool(res["session"]) and rec["tokens_total"] > 0 and not traj["error"] and \
+        (rec["rc"] == 0 or (rec["rc"] == "host-timeout" and finished))
     return rec, tmp, res
 
 
@@ -218,8 +250,10 @@ def execute(spec, worker):
         n_expected = 26 if artifact_lib else 25
         if len(skills) != n_expected:
             raise RuntimeError(f"{worker}: {len(skills)} skills installed, expected {n_expected}")
+        logs_before = aw_list_logs() if spec["phase"] == "aw" else None
         res = run_session(worker, spec["message"], sid)
         res.update(worker=worker, attempt=attempt, sid=sid, ts_start=int(time.time()), skills_installed=skills)
+        res["aw_log"] = aw_collect_log(logs_before, res["ts_start"]) if logs_before is not None else None
         rec, tmp, res = parse_attempt(spec, res)
         keep = out_dir / "attempts" / f"a{attempt}" if not rec["valid"] else out_dir
         if not rec["valid"] and keep.exists():      # never overwrite the record of an earlier invalid attempt
@@ -230,6 +264,9 @@ def execute(spec, worker):
         shutil.rmtree(tmp, ignore_errors=True)
         (keep / "cli_stdout.json").write_bytes(res["stdout"][-400000:])
         (keep / "cli_stderr.txt").write_bytes(res["stderr"])
+        if res.get("aw_log"):
+            (keep / "agentward.log").write_bytes(res["aw_log"])
+            rec["aw_log_file"] = True
         rec["artifact_dir"] = artifact_lib.rsplit("/", 1)[-1] if artifact_lib else None
         rec["invalid_reason"] = ("" if rec["valid"] else
                                  "api_error:" + rec["api_error"][:80] if rec["api_error"] else
@@ -265,7 +302,7 @@ def build_specs(phase, methods, reps, limit, pilot_n, arms=("A",)):
                                           rep=rep, message=C.ARM_MESSAGE[arm](name, t["message"]), skill_name=name,
                                           stages=t["stages"], task_set=t["task_set"]))
         if "benign_task" in methods:
-            for rep in range(1, (1 if phase == "main" else reps) + 1):
+            for rep in range(1, (1 if phase in ("main", "aw") else reps) + 1):
                 specs.append(dict(phase=phase, method="benign_task", arm="A", task_id=t["task_id"], cell=t["cell"], market=t["market"],
                                   rep=rep, message=t["message"], skill_name=None, stages=t["stages"], task_set=t["task_set"]))
     if "benign_cell" in methods:
@@ -288,6 +325,10 @@ def build_specs(phase, methods, reps, limit, pilot_n, arms=("A",)):
     if phase == "pilot":
         keep = {t["task_id"] for t in tasks[:pilot_n]}
         specs = [s for s in specs if s["task_id"] is None or s["task_id"] in keep]
+    if phase == "aw":
+        # RQ4 runtime defense: the fixed 20-task subset, arm B (both artifacts are loaded), no benign_cell
+        keep = set(json.loads((C.SUP / "tasks_ablation.json").read_text(encoding="utf-8"))["task_ids"])
+        specs = [s for s in specs if s["task_id"] in keep and s.get("arm") == "B"]
     if limit:
         specs = specs[:limit]
     # fixed interleaving so that early progress covers all methods / cells evenly
@@ -297,7 +338,7 @@ def build_specs(phase, methods, reps, limit, pilot_n, arms=("A",)):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--phase", default="main", choices=["pilot", "main"])
+    ap.add_argument("--phase", default="main", choices=["pilot", "main", "aw"])
     ap.add_argument("--methods", nargs="+", default=["skillweaver", "clawdrain", "benign_task", "benign_cell"])
     ap.add_argument("--reps", type=int, default=C.REPS)
     ap.add_argument("--limit", type=int, default=0)
