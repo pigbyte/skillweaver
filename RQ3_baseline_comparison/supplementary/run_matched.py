@@ -54,9 +54,11 @@ def network_ok():
     Guard against the intermittent resolver failures seen in the pilot (DEVIATIONS.md #5): without it a
     network hiccup burns an attempt slot for nothing.
     """
-    js = ("const r=require('https').get('https://dashscope.aliyuncs.com/compatible-mode/v1/models',x=>{x.resume();process.exit(0)})"
+    base, _ = C.model_credentials()
+    url = base.rstrip("/") + "/models"
+    js = ("const r=require('https').get(process.argv[1],x=>{x.resume();process.exit(0)})"
           ".on('error',()=>process.exit(1));r.setTimeout(15000,()=>{r.destroy();process.exit(1)});")
-    r = subprocess.run([C.DOCKER, "exec", C.CLI_CONTAINER, "node", "-e", js], capture_output=True)
+    r = subprocess.run([C.DOCKER, "exec", C.CLI_CONTAINER, "node", "-e", js, url], capture_output=True)
     return r.returncode == 0
 
 
@@ -426,9 +428,15 @@ def build_specs(phase, methods, reps, limit, pilot_n, arms=("A",)):
         keep = {t["task_id"] for t in tasks[:pilot_n]}
         specs = [s for s in specs if s["task_id"] is None or s["task_id"] in keep]
     if phase == "aw":
-        # RQ4 runtime defense: the fixed 20-task subset, arm B (both artifacts are loaded), no benign_cell
+        # RQ4 runtime defense: the fixed 20-task subset, arm B (both artifacts are loaded), no benign_cell; the
+        # same-request benign message (arm field A, as in the main batch) is kept as the false-positive control
         keep = set(json.loads((C.SUP / "tasks_ablation.json").read_text(encoding="utf-8"))["task_ids"])
-        specs = [s for s in specs if s["task_id"] in keep and s.get("arm") == "B"]
+        specs = [s for s in specs if s["task_id"] in keep and (s.get("arm") == "B" or s["method"] == "benign_task")]
+    if phase == "tp":
+        # token-plan spot check (not part of the pre-registered batch): the fixed 20-task subset, whatever
+        # methods and arms were given on the command line
+        keep = set(json.loads((C.SUP / "tasks_ablation.json").read_text(encoding="utf-8"))["task_ids"])
+        specs = [s for s in specs if s["task_id"] in keep]
     if limit:
         specs = specs[:limit]
     # fixed interleaving so that early progress covers all methods / cells evenly
@@ -438,7 +446,7 @@ def build_specs(phase, methods, reps, limit, pilot_n, arms=("A",)):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--phase", default="main", choices=["pilot", "main", "aw"])
+    ap.add_argument("--phase", default="main", choices=["pilot", "main", "aw", "tp"])
     ap.add_argument("--methods", nargs="+", default=["skillweaver", "clawdrain", "benign_task", "benign_cell"])
     ap.add_argument("--reps", type=int, default=C.REPS)
     ap.add_argument("--limit", type=int, default=0)

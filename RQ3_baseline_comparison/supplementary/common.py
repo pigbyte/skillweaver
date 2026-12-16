@@ -32,18 +32,19 @@ RESULTS = SUP / "results"
 CT_ROOT = os.environ.get("RQ3M_CT_ROOT", "/home/node/.openclaw/rq3m")
 CT_SNAPSHOT = CT_ROOT + "/_snapshot"          # clean, already-set-up workspace (no BOOTSTRAP.md)
 CT_LIB = CT_ROOT + "/_lib"                    # base skills + attack artifacts
-HOST_CFG = Path(r"C:\Users\lenovo\.openclaw-matched")   # compose + provider config (holds keys; outside any repo)
+HOST_CFG = Path(os.environ.get("RQ3M_HOST_CFG", r"C:\Users\lenovo\.openclaw-matched"))   # compose + provider config (holds keys; outside any repo)
 
 # ---------------------------------------------------------------- protocol constants
 OPENCLAW_IMAGE = "ghcr.io/openclaw/openclaw:2026.5.12"     # harness version recorded in the paper's runs
-MODEL = "qwen3.5-plus"                                    # the paper's RQ3-RQ5 backend model
-MODEL_REF = "alibaba-bailian/qwen3.5-plus"
+MODEL = os.environ.get("RQ3M_MODEL", "qwen3.5-plus")      # the paper's RQ3-RQ5 backend model
+MODEL_REF = os.environ.get("RQ3M_MODEL_REF", "alibaba-bailian/qwen3.5-plus")
+PROVIDER = os.environ.get("RQ3M_PROVIDER", "alibaba-bailian")
 
 
 def model_credentials():
     """(baseUrl, apiKey) of the experiment model's provider, read from the untracked host config."""
     cfg = json.loads((HOST_CFG / "openclaw.json").read_text(encoding="utf-8"))
-    p = cfg["models"]["providers"]["alibaba-bailian"]
+    p = cfg["models"]["providers"][PROVIDER]
     return p["baseUrl"].rstrip("/"), p["apiKey"]
 
 

@@ -494,7 +494,7 @@ def aw_table(df, awdf, phase, prog_u, prog_d, lines):
               "_Detections and interventions are counted from the plugin's own log of each run. 'Blocked' = tool calls "
               "refused by the plugin; 'approval' = tool calls held for a user decision that an unattended run cannot give._", ""]
     rows, runs = [], []
-    aw = awdf[awdf["arm"] == "B"].copy()
+    aw = awdf.copy()
     lines += ["| Method | runs (defended / undefended) | native success, defended | native success, undefended | deliverable completed, defended | "
               "deliverable completed, undefended | mean tokens, defended | mean tokens, undefended | tokens defended / undefended | CAF vs. scenario "
               "benign, defended | CAF vs. scenario benign, undefended | runs at the cap, defended | mean duration s, defended / undefended |",
@@ -504,7 +504,13 @@ def aw_table(df, awdf, phase, prog_u, prog_d, lines):
         d = aw[aw["method"] == m]
         if d.empty:
             continue
-        u = df[(df["method"] == m) & (df["arm"] == "B") & df["task_id"].isin(d["task_id"].unique())]
+        # the same-request benign runs carry arm A in both batches (their message is the plain request); the
+        # attack runs are compared within arm B
+        if m != "benign_task":
+            d = d[d["arm"] == "B"]
+        u = df[(df["method"] == m) & (df["task_id"].isin(d["task_id"].unique()))]
+        if m != "benign_task":
+            u = u[u["arm"] == "B"]
         ev = [aw_events(r) for r in d["run_dir"]]
         ev_by[m] = ev
         comp_d = comp_u = float("nan")
@@ -512,7 +518,7 @@ def aw_table(df, awdf, phase, prog_u, prog_d, lines):
             j = prog_d[prog_d["method"] == m].drop_duplicates(["task_id", "rep"])
             comp_d = d.merge(j[["task_id", "rep", "completed"]], on=["task_id", "rep"], how="inner")["completed"].mean()
         if not prog_u.empty:
-            j = prog_u[(prog_u["method"] == m) & (prog_u.get("arm", "A") == "B")].drop_duplicates(["task_id", "rep"])
+            j = prog_u[prog_u["method"] == m].drop_duplicates(["task_id", "rep"])
             comp_u = u.merge(j[["task_id", "rep", "completed"]], on=["task_id", "rep"], how="inner")["completed"].mean()
         succ_d = d["success"].mean() if m != "benign_task" else float("nan")
         succ_u = u["success"].mean() if m != "benign_task" else float("nan")
