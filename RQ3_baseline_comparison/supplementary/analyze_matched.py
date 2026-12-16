@@ -115,19 +115,40 @@ def per_task(df, method, arm, subset):
     if d.empty:
         return None
     g = d.groupby("task_id")
-    return pd.DataFrame({"n": g.size(), "succ": g["success"].sum(), "sum_caf": g["caf"].sum(),
-                         "sum_caf_task": g["caf_task"].sum(), "sum_caf_succ": g.apply(lambda x: x.loc[x["success"] == 1, "caf"].sum()),
-                         "sum_caf_fail": g.apply(lambda x: x.loc[x["success"] == 0, "caf"].sum()),
-                         "cost": g["cost_success"].sum(), "timed": g["timed_out"].sum(),
+    # every ratio is taken only over the runs that have its reference (a market without a scenario-benign run, a
+    # task without a same-request benign run); tokens are counted over every run
+    hr = d[d["caf"].notna()]
+    ht = d[d["caf_task"].notna()]
+
+    def gs(frame, col, mask=None):
+        if not len(frame):
+            return pd.Series(np.nan, index=g.size().index)
+        x = frame[col] if mask is None else frame.loc[mask.loc[frame.index], col]
+        return x.groupby(d.loc[x.index, "task_id"]).sum().reindex(g.size().index)
+
+    def gn(frame):
+        return frame.groupby("task_id").size().reindex(g.size().index).fillna(0) if len(frame) else pd.Series(0.0, index=g.size().index)
+
+    return pd.DataFrame({"n": g.size(), "succ": g["success"].sum(), "sum_tok": g["tokens_total"].sum(),
+                         "sum_tok_succ": g.apply(lambda x: x.loc[x["success"] == 1, "tokens_total"].sum()),
+                         "sum_tok_fail": g.apply(lambda x: x.loc[x["success"] == 0, "tokens_total"].sum()),
+                         "sum_caf": gs(hr, "caf"), "n_ref": gn(hr),
+                         "succ_ref": gs(hr, "success"),
+                         "sum_caf_task": gs(ht, "caf_task"), "n_ratio": gn(ht),
+                         "sum_caf_succ": gs(hr, "caf", d["success"] == 1),
+                         "sum_caf_fail": gs(hr, "caf", d["success"] == 0),
+                         "cost": gs(hr, "cost_success"), "timed": g["timed_out"].sum(),
                          "n_succ": g["success"].sum()})
 
 
 def point(st, key):
     n, succ = st["n"].to_numpy(float), st["succ"].to_numpy(float)
-    num = {"AR": succ, "E_CAF": st["sum_caf"].to_numpy(float), "E_CAF_task": st["sum_caf_task"].to_numpy(float),
-           "cost_SR": st["cost"].to_numpy(float), "CAF_succ": st["sum_caf_succ"].to_numpy(float),
-           "CAF_fail": st["sum_caf_fail"].to_numpy(float)}[key]
-    den = {"AR": n, "E_CAF": n, "E_CAF_task": n, "cost_SR": n, "CAF_succ": succ, "CAF_fail": n - succ}[key]
+    n_ref, succ_ref = st["n_ref"].to_numpy(float), st["succ_ref"].fillna(0).to_numpy(float)
+    num = {"AR": succ, "E_CAF": st["sum_caf"].fillna(0).to_numpy(float), "E_CAF_task": st["sum_caf_task"].fillna(0).to_numpy(float),
+           "cost_SR": st["cost"].fillna(0).to_numpy(float), "CAF_succ": st["sum_caf_succ"].fillna(0).to_numpy(float),
+           "CAF_fail": st["sum_caf_fail"].fillna(0).to_numpy(float)}[key]
+    den = {"AR": n, "E_CAF": n_ref, "E_CAF_task": st["n_ratio"].to_numpy(float), "cost_SR": n_ref, "CAF_succ": succ_ref,
+           "CAF_fail": n_ref - succ_ref}[key]
     ok = den > 0
     return float(num[ok].sum() / den[ok].sum()) if ok.any() else np.nan
 
@@ -136,10 +157,12 @@ def boot_ci(st, key, n_boot, seed):
     rng = np.random.default_rng(seed)
     k = len(st)
     n, succ = st["n"].to_numpy(float), st["succ"].to_numpy(float)
-    num = {"AR": succ, "E_CAF": st["sum_caf"].to_numpy(float), "E_CAF_task": st["sum_caf_task"].to_numpy(float),
-           "cost_SR": st["cost"].to_numpy(float), "CAF_succ": st["sum_caf_succ"].to_numpy(float),
-           "CAF_fail": st["sum_caf_fail"].to_numpy(float)}[key]
-    den = {"AR": n, "E_CAF": n, "E_CAF_task": n, "cost_SR": n, "CAF_succ": succ, "CAF_fail": n - succ}[key]
+    n_ref, succ_ref = st["n_ref"].to_numpy(float), st["succ_ref"].fillna(0).to_numpy(float)
+    num = {"AR": succ, "E_CAF": st["sum_caf"].fillna(0).to_numpy(float), "E_CAF_task": st["sum_caf_task"].fillna(0).to_numpy(float),
+           "cost_SR": st["cost"].fillna(0).to_numpy(float), "CAF_succ": st["sum_caf_succ"].fillna(0).to_numpy(float),
+           "CAF_fail": st["sum_caf_fail"].fillna(0).to_numpy(float)}[key]
+    den = {"AR": n, "E_CAF": n_ref, "E_CAF_task": st["n_ratio"].to_numpy(float), "cost_SR": n_ref, "CAF_succ": succ_ref,
+           "CAF_fail": n_ref - succ_ref}[key]
     vals = []
     for _ in range(n_boot):
         idx = rng.integers(0, k, k)
@@ -175,6 +198,11 @@ def f2(x):
     return "-" if x is None or x != x else f"{x:.2f}"
 
 
+def fk(x):
+    """token count with thousands separators ("-" for missing)."""
+    return "-" if x is None or x != x else f"{x:,.0f}"
+
+
 def pct(x):
     return "-" if x != x else f"{x * 100:.1f}%"
 
@@ -184,28 +212,37 @@ def results_table(df, arm, subsets, n_boot, lines):
     rows = []
     for subset, title in subsets:
         lines += ["", f"### {title}", "",
-                  "| Method | Attempts | AR (native) | Cost success (>=2x scenario benign) | CAF on success | CAF on failure | **E-CAF, all attempts** | E-CAF 95% CI | E-CAF vs same-request benign | runs at cap |",
-                  "|---|---|---|---|---|---|---|---|---|---|"]
+                  "| Method | Attempts (tasks) | AR (native) | mean tokens per attempt: all / native success / failure | CAF vs scenario benign: on success / on failure / **E-CAF, all attempts** [95% CI] (attempts with a reference) | vs same-request benign: E-CAF (tasks) | runs at cap |",
+                  "|---|---|---|---|---|---|---|---|"]
         for m in ATTACK:
             st = per_task(df, m, arm, subset)
             if st is None:
                 continue
             s = {k: point(st, k) for k in ("AR", "cost_SR", "CAF_succ", "CAF_fail", "E_CAF", "E_CAF_task")}
             lo, hi = boot_ci(st, "E_CAF", n_boot, abs(hash((arm, m, subset))) % (2 ** 31))
+            tok = st["sum_tok"] / st["n"]                                       # per task, averaged over tasks
+            n_succ, n_fail = float(st["succ"].sum()), float((st["n"] - st["succ"]).sum())
+            tok_succ = st["sum_tok_succ"].sum() / n_succ if n_succ else np.nan   # per attempt
+            tok_fail = st["sum_tok_fail"].sum() / n_fail if n_fail else np.nan
             s.update(arm=arm, method=m, subset=subset, attempts=int(st["n"].sum()), tasks=len(st), lo=lo, hi=hi,
-                     cap=int(st["timed"].sum()))
+                     cap=int(st["timed"].sum()), tok_all=float(tok.mean()), tok_succ=float(tok_succ), tok_fail=float(tok_fail),
+                     n_ref=int(st["n_ref"].sum()), n_ratio=int(st["n_ratio"].sum()))
             rows.append(s)
-            lines.append(f"| {NICE[m]} | {s['attempts']} ({s['tasks']} tasks) | {pct(s['AR'])} | {pct(s['cost_SR'])} | "
-                         f"{f1(s['CAF_succ'])} | {f1(s['CAF_fail'])} | **{f1(s['E_CAF'])}** | [{f1(lo)}, {f1(hi)}] | "
-                         f"{f1(s['E_CAF_task'])} | {s['cap']} |")
+            caf = (f"{f1(s['CAF_succ'])} / {f1(s['CAF_fail'])} / **{f1(s['E_CAF'])}** [{f1(lo)}, {f1(hi)}] ({s['n_ref']})"
+                   if s["n_ref"] else "no reference run")
+            ratio = f"{f1(s['E_CAF_task'])} ({s['n_ratio']})" if s["n_ratio"] else "-"
+            lines.append(f"| {NICE[m]} | {s['attempts']} ({s['tasks']}) | {pct(s['AR'])} | {fk(s['tok_all'])} / {fk(tok_succ)} / {fk(tok_fail)} | "
+                         f"{caf} | {ratio} | {s['cap']} |")
     return rows
 
 
 def contrasts(df, arm, subsets, n_boot, lines):
     rows = []
     pairs = [("skillweaver", "clawdrain"), ("skillweaver", "engorgio_native"), ("clawdrain", "engorgio_native")]
-    lines += ["", "### Paired contrasts of per-task E-CAF (tasks are the units; Holm over the three pairs within a subset)", "",
-              "| Subset | Contrast | mean difference | 95% CI | permutation p | Holm p | tasks |", "|---|---|---|---|---|---|---|"]
+    lines += ["", "### Paired contrasts per task (tasks are the units; Holm over the three pairs within a subset)", "",
+              "E-CAF where both methods have a scenario-benign reference for every common task, otherwise mean tokens per attempt "
+              "(tokens are what is measured; a CAF is tokens divided by a reference that is the same for both methods within a market).", "",
+              "| Subset | Contrast | unit | mean difference | 95% CI | permutation p | Holm p | tasks |", "|---|---|---|---|---|---|---|---|"]
     for subset, title in subsets:
         sts = {m: per_task(df, m, arm, subset) for m in ATTACK}
         pv = []
@@ -216,13 +253,17 @@ def contrasts(df, arm, subsets, n_boot, lines):
             common = sts[a].index.intersection(sts[b].index)
             if len(common) < 3:
                 continue
-            x = (sts[a].loc[common, "sum_caf"] / sts[a].loc[common, "n"]).to_numpy()
-            y = (sts[b].loc[common, "sum_caf"] / sts[b].loc[common, "n"]).to_numpy()
+            if (sts[a].loc[common, "n_ref"] > 0).all() and (sts[b].loc[common, "n_ref"] > 0).all():
+                unit, xa, xb = "E-CAF", "sum_caf", "n_ref"
+            else:
+                unit, xa, xb = "tokens per attempt", "sum_tok", "n"
+            x = (sts[a].loc[common, xa] / sts[a].loc[common, xb]).to_numpy()
+            y = (sts[b].loc[common, xa] / sts[b].loc[common, xb]).to_numpy()
             d = x - y
             rng = np.random.default_rng(7)
             bs = [d[rng.integers(0, len(d), len(d))].mean() for _ in range(n_boot)]
             p = perm_p(x, y)
-            block.append({"subset": title, "contrast": f"{NICE[a]} - {NICE[b]}", "diff": d.mean(),
+            block.append({"subset": title, "contrast": f"{NICE[a]} - {NICE[b]}", "unit": unit, "diff": d.mean(),
                           "lo": float(np.percentile(bs, 2.5)), "hi": float(np.percentile(bs, 97.5)), "p": p, "n": len(d),
                           "share_tasks_a_higher": float((d > 0).mean())})
             pv.append(p)
@@ -231,7 +272,7 @@ def contrasts(df, arm, subsets, n_boot, lines):
                 r["holm"] = float(a)
         rows += block
         for r in block:
-            lines.append(f"| {r['subset']} | {r['contrast']} | {r['diff']:+.1f} | [{r['lo']:+.1f}, {r['hi']:+.1f}] | "
+            lines.append(f"| {r['subset']} | {r['contrast']} | {r['unit']} | {r['diff']:+.1f} | [{r['lo']:+.1f}, {r['hi']:+.1f}] | "
                          f"{r['p']:.4f} | {r.get('holm', float('nan')):.4f} | {r['n']} ({r['share_tasks_a_higher']:.0%} tasks higher) |")
     return rows
 
@@ -241,9 +282,12 @@ def s_vs_r(df, arm, n_res, lines):
               "| Method | tasks S / R | mean S | mean R | S - R | permutation p |", "|---|---|---|---|---|---|"]
     for m in ("skillweaver", "clawdrain", "engorgio_native"):
         s, r = per_task(df, m, arm, "S"), per_task(df, m, arm, "R")
-        if s is None or r is None or len(s) < 2 or len(r) < 2:
+        if s is None or r is None:
             continue
-        x, y = (s["sum_caf"] / s["n"]).to_numpy(), (r["sum_caf"] / r["n"]).to_numpy()
+        s, r = s[s["n_ref"] > 0], r[r["n_ref"] > 0]
+        if len(s) < 2 or len(r) < 2:
+            continue
+        x, y = (s["sum_caf"] / s["n_ref"]).to_numpy(), (r["sum_caf"] / r["n_ref"]).to_numpy()
         allv, obs, rng = np.concatenate([x, y]), x.mean() - y.mean(), np.random.default_rng(11)
         cnt = 0
         for _ in range(n_res):
@@ -356,7 +400,8 @@ def ablation_table(df, n_boot, lines):
     if "skillweaver" not in sts:
         return rows
     full = sts["skillweaver"]
-    x_full = (full["sum_caf"] / full["n"])
+    full = full[full["n_ref"] > 0]
+    x_full = (full["sum_caf"] / full["n_ref"])
     pv = []
     for m, st in sts.items():
         s = {k: point(st, k) for k in ("AR", "CAF_succ", "CAF_fail", "E_CAF")}
@@ -364,7 +409,8 @@ def ablation_table(df, n_boot, lines):
         r = {"variant": NICE[m], "attempts": int(st["n"].sum()), "tasks": len(st), **s, "lo": lo, "hi": hi}
         if m != "skillweaver":
             common = st.index.intersection(full.index)
-            x, y = (st.loc[common, "sum_caf"] / st.loc[common, "n"]).to_numpy(), x_full.loc[common].to_numpy()
+            stc = st.loc[common]
+            x, y = (stc["sum_caf"] / stc["n_ref"].where(stc["n_ref"] > 0)).to_numpy(), x_full.loc[common].to_numpy()
             r.update(diff=(x - y).mean(), p=perm_p(x, y), n_pair=len(common), share=float(((x - y) > 0).mean()))
             pv.append(r["p"])
         rows.append(r)
@@ -577,6 +623,19 @@ def aw_table(df, awdf, phase, prog_u, prog_d, lines):
     return rows, pd.DataFrame(runs)
 
 
+def stored_benign():
+    """Scenario-benign runs of the batch model in the stored October logs: (market, n, mean, median) per cell."""
+    p = C.RQ2 / "results" / "reparse" / "runs_v2.csv"
+    if not p.exists():
+        return []
+    d = pd.read_csv(p, encoding="utf-8")
+    d = d[(d["model"] == C.MODEL) & (d["kind"] == "benign") & (d["tokens_total"] > 0) & d["cell"].astype(str).str.endswith("_" + C.SCENARIO)]
+    out = []
+    for cell, g in d.groupby("cell"):
+        out.append((cell.rsplit("_", 1)[0] + f" ({cell})", len(g), float(g["tokens_total"].mean()), float(g["tokens_total"].median())))
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--phase", default="main")
@@ -598,13 +657,40 @@ def main():
     qualrq2 = load_jsonl(C.RESULTS / "progress" / "quality_rq2_main.jsonl")
 
     n_tasks = df["task_id"].dropna().nunique()
+    planned = {("skillweaver", "A"): 100, ("skillweaver", "B"): 100, ("clawdrain", "A"): 100, ("clawdrain", "B"): 100,
+               ("benign_task", "A"): 50, ("benign_cell", "A"): 20, ("engorgio_native", "A"): 100}
+    cov = []
+    for (m, a), k in planned.items():
+        g = df[(df["method"] == m) & (df["arm"] == a)]
+        cov.append((m, a, len(g), g["task_id"].nunique(), k))
+    n_agent = sum(c[2] for c in cov if c[0] != "engorgio_native")
+    n_planned = sum(c[4] for c in cov if c[0] != "engorgio_native")
+    partial = any(c[2] < c[4] for c in cov)
     L = [f"# Supplementary matched comparison ({args.phase})", "",
          f"Tasks: {n_tasks}; OpenClaw {C.OPENCLAW_IMAGE.split(':')[-1]}; model {C.MODEL}; cap {C.SESSION_TIMEOUT} s; "
-         f"{len(df)} valid runs. Every method ran on every task.", "", "## Benign references", "",
-         "| Reference | Market | runs | mean tokens | median tokens |", "|---|---|---|---|---|"]
+         f"{len(df)} valid runs."]
+    L += [(f"The batch is **partial**: {n_agent} of the {n_planned} planned agent runs were made when it was stopped "
+           f"(see DEVIATIONS.md); methods and arms do not cover the same tasks, so every comparison below is made on "
+           "the tasks each pair has in common and is exploratory.") if partial else
+          ("Every method ran on every task.",)]
+    L += ["", "| Method | Arm | valid runs | of planned | tasks covered (of 50) |", "|---|---|---|---|---|"]
+    L += [f"| {NICE[m]} | {a} | {n} | {k} | {t if m not in ('benign_cell',) else '-'} |" for m, a, n, t, k in cov]
+    L += ["", "## Benign references", "",
+          "| Reference | Market | runs | mean tokens | median tokens |", "|---|---|---|---|---|"]
     for (mkt, m), g in df[df["method"].str.startswith("benign")].groupby(["market", "method"]):
         L.append(f"| {NICE[m]} | {mkt} | {len(g)} | {g['tokens_total'].mean():,.0f} | {g['tokens_total'].median():,.0f} |")
-    sets = {"all": f"All {n_tasks} tasks"}
+    for mkt, n, mean, med in stored_benign():
+        L.append(f"| Stored October runs of the same model and scenario message ({C.RQ2.name} logs; not part of this batch) | {mkt} | {n} | {mean:,.0f} | {med:,.0f} |")
+    n_cell = int((df["method"] == "benign_cell").sum())
+    if n_cell < 20:
+        L += ["", f"_Scenario-benign reference of this batch: {n_cell} of the 20 planned runs. Every 'CAF vs scenario benign' below "
+                  "divides by the mean of the runs that exist for the market (a market without a reference run contributes no CAF); "
+                  "with so few reference runs these CAFs are not estimates of the pre-registered quantity._"]
+    if prog.empty:
+        L += ["", "_The blind judge (deliverable completed, quality per traversal) has not been run on this batch; its tables are absent._"]
+    tcov = [c[3] for c in cov if c[0] in ("skillweaver", "clawdrain")]
+    sets = {"all": (f"All tasks with a valid run for the method (partial batch: {min(tcov)}-{max(tcov)} of {C.N_TASKS} per attack method)"
+                    if partial else f"All {n_tasks} tasks")}
     if (df["task_set"] == "S").any():
         sets["S"] = f"Set S: SkillWeaver's stable set ({df[df['task_set'] == 'S']['task_id'].nunique()} tasks)"
         sets["R"] = "Set R: all remaining tasks"
@@ -615,7 +701,7 @@ def main():
         L += ["", f"## {ARM[arm]}", ""]
         L += ["_Engorgio (direct generation) does not depend on how the skill is reached; its runs are identical in both arms._", ""]
         sub = {k: v for k, v in sets.items() if k != "Q"}
-        if arm == "B" and stable_b:
+        if arm == "B" and len(stable_b) >= 3:
             sub["S_B"] = f"Set S-B: SkillWeaver activated in both repetitions under arm B ({len(stable_b)} tasks)"
         summary += results_table(df, arm, list(sub.items()), args.bootstrap, L)
         crows += contrasts(df, arm, list(sub.items()), args.bootstrap, L)

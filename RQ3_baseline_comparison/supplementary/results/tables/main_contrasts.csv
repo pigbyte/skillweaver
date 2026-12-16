@@ -1,0 +1,7 @@
+﻿subset,contrast,unit,diff,lo,hi,p,n,share_tasks_a_higher,holm
+All tasks with a valid run for the method (partial batch: 18-24 of 50 per attack method),SkillWeaver - Clawdrain,tokens per attempt,-9144.625,-79561.62812499999,66460.8859375,0.79898,8,0.375,0.79898
+All tasks with a valid run for the method (partial batch: 18-24 of 50 per attack method),SkillWeaver - Engorgio (direct),tokens per attempt,355592.85714285716,262819.9130952381,445580.8773809524,0.0,21,1.0,0.0
+All tasks with a valid run for the method (partial batch: 18-24 of 50 per attack method),Clawdrain - Engorgio (direct),tokens per attempt,415306.5,297256.94293478265,543794.1086956522,0.0,23,1.0,0.0
+All tasks with a valid run for the method (partial batch: 18-24 of 50 per attack method),SkillWeaver - Clawdrain,tokens per attempt,-163583.38888888888,-302605.2166666667,-9780.42222222225,0.07356,9,0.1111111111111111,0.07356
+All tasks with a valid run for the method (partial batch: 18-24 of 50 per attack method),SkillWeaver - Engorgio (direct),tokens per attempt,364456.6666666667,265454.3296875,464884.4583333333,0.0,24,1.0,0.0
+All tasks with a valid run for the method (partial batch: 18-24 of 50 per attack method),Clawdrain - Engorgio (direct),tokens per attempt,511334.3611111111,428334.5465277778,592086.63125,0.0,18,1.0,0.0
