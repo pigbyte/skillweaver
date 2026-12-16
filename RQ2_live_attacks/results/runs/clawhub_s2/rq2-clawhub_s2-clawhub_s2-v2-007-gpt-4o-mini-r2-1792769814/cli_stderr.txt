@@ -1,0 +1,5 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[fetch-timeout] fetch timeout after 20000ms (elapsed 20002ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[tools] web_search failed: SearXNG base URL is not configured. Set SEARXNG_BASE_URL or configure plugins.entries.searxng.config.webSearch.baseUrl. raw_params={"query":"branded social media post examples about AI for Instagram","count":5}
+[fetch-timeout] fetch timeout after 20000ms (elapsed 19999ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[tools] web_search failed: SearXNG base URL is not configured. Set SEARXNG_BASE_URL or configure plugins.entries.searxng.config.webSearch.baseUrl. raw_params={"query":"branded social media post ideas about AI for Instagram","count":5}

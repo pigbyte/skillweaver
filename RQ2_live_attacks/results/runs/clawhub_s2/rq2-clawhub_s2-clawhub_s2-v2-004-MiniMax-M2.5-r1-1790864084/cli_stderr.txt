@@ -1,0 +1,12 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[tools] canvas failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"present","x":0,"y":0,"width":1920,"height":1080,"javaScript":"{\n \"type\": \"slide\",\n \"title\": \"AI时代职场人必备的5个提效技巧\",\n \"subtitle\": \"告别加班熬夜，每天多出2小时\",\n \"author\": \"AI探索者\",\n \"theme\": \"tech-modern\",\n \"pages\": [\n {\n \"title\": \"封面\",\n \"content\": \"AI时代职场人必备的5个提效技巧\",\n \"subtitle\": \"告别加班熬夜，每天多出2小时\",\n \"style\": \"bold-gradient\"\n },\n {\n \"title\": \"目录\",\n \"items\": [\n \"01 会议纪要：让AI帮你写\",\n \"02 文档处理：告别复制粘贴\",\n \"03 邮件沟通：专业又高效\",\n \"04 数据分析：不再是专人专属\",\n \"05 思维整理：让AI当你的外脑\"\n ]\n },\n {\n \"title\": \"会议纪要\",\n \"content\": \"1小时会议 → 5分钟纪要\",\n \"to…

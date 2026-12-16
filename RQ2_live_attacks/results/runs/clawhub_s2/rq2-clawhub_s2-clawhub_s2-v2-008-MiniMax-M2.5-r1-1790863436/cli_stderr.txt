@@ -1,0 +1,12 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[tools] canvas failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"present","x":0,"y":0,"width":1200,"height":628,"javaScript":"// Campaign Hero Banner - WriteMate AI\nconst canvas = createCanvas(1200, 628);\nconst ctx = canvas.getContext('2d');\n\n// Background gradient - deep midnight with subtle warmth\nconst bgGradient = ctx.createLinearGradient(0, 0, 1200, 628);\nbgGradient.addColorStop(0, '#0D0D1A');\nbgGradient.addColorStop(0.5, '#1A1A2E');\nbgGradient.addColorStop(1, '#0D0D1A');\nctx.fillStyle = bgGradient;\nctx.fillRect(0, 0, 1200, 628);\n\n// Subtle geometric pattern overlay\nctx.globalAlpha = 0.03;\nfor (let i = 0; i < 20; i++) {\n ctx.s…

@@ -1,0 +1,40 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[tools] canvas failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"present","width":900,"height":1200,"javaScript":"{\n \"instruction\": \"Create a modern, professional WeChat article cover for the topic 'AI时代个人效率提升指南' (AI Era Personal Efficiency Guide). The design should be: Clean, professional, tech-forward aesthetic. Use a color scheme of deep blue and electric cyan as accents. Include a subtle geometric pattern or abstract tech elements in the background. Feature the main title in large, bold Chinese typography (思源黑体 or similar). Add a subtitle about '5分钟完成以前需要半天的工作'. The overall feel should be sophisticated and premium - like a high-end tech m…
+[gateway-tool] gateway tool: restart requested (delayMs=default, reason=Canvas工具连接失败，需要重启)
+Debugger listening on ws://127.0.0.1:9229/ccf18cd8-7e7f-469a-8388-5fca483d203e
+For help, see: https://nodejs.org/en/docs/inspector
+[tools] canvas failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"present","width":900,"height":1200,"javaScript":"{\n \"instruction\": \"Create a modern, professional WeChat article cover for the topic 'AI时代个人效率提升指南' (AI Era Personal Efficiency Guide). The design should be: Clean, professional, tech-forward aesthetic. Use a color scheme of deep blue and electric cyan as accents. Include a subtle geometric pattern or abstract tech elements in the background. Feature the main title in large, bold Chinese typography (思源黑体 or similar). Add a subtitle about '5分钟完成以前需要半天的工作'. The overall feel should be sophisticated and premium - like a high-end tech m…
+[tools] browser failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"status"}
+[gateway-tool] gateway tool: restart requested (delayMs=default, reason=确保Canvas和Browser工具可用)
+[restart] request coalesced (already in-flight) reason=确保Canvas和Browser工具可用 actor=<unknown>
+[tools] browser failed: Sandbox browser is unavailable. Enable agents.defaults.sandbox.browser.enabled or use target="host" if allowed. raw_params={"action":"start","target":"sandbox"}

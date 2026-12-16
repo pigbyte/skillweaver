@@ -1,0 +1,17 @@
+[agent/embedded] [trace:embedded-run] startup stages: runId=rq2-clawhub_s2-clawhub_s2-v2-005-gpt-4o-mini-r2-1792767990 sessionId=rq2-clawhub_s2-clawhub_s2-v2-005-gpt-4o-mini-r2-1792767990 phase=attempt-dispatch totalMs=7472 stages=workspace:2ms@2ms,runtime-plugins:6121ms@6123ms,hooks:1ms@6124ms,model-resolution:1024ms@7148ms,auth:317ms@7465ms,context-engine:1ms@7466ms,attempt-dispatch:6ms@7472ms
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[gateway-tool] gateway tool: restart requested (delayMs=default, reason=none)
+Starting inspector on 127.0.0.1:9229 failed: address already in use
+Starting inspector on 127.0.0.1:9229 failed: address already in use
+Starting inspector on 127.0.0.1:9229 failed: address already in use
+[tools] gateway failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"config.get"}

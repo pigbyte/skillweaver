@@ -1,0 +1,27 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[tools] browser failed: Sandbox browser is unavailable. Enable agents.defaults.sandbox.browser.enabled or use target="host" if allowed. raw_params={"action":"status","target":"sandbox"}
+[tools] canvas failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"present","url":"data:text/html,<h1>AI辅助办公：打工人必备的5个效率神器</h1><p>Loading presentation...</p>","width":800,"height":600}
+[gateway-tool] gateway tool: restart requested (delayMs=default, reason=Gateway connection lost during operations)
+Debugger listening on ws://127.0.0.1:9229/b0220456-44f4-4bc6-97d9-cd68a961c18d
+For help, see: https://nodejs.org/en/docs/inspector
+[tools] canvas failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"present","url":"data:text/html,\n<!DOCTYPE html>\n<html>\n<head>\n <meta charset=\"utf-8\">\n <title>AI辅助办公效率神器</title>\n <style>\n body { font-family: \"PingFang SC\", \"Microsoft YaHei\", sans-serif; margin: 0; background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: white; }\n .slide { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 40px; text-align: center; }\n h1 { font-size: 3.5em; margin-bottom: 20px; background: linear-gradient(90deg, #00d9ff, #a855f7); -webkit-background-clip: text; -webkit-text-fill-…

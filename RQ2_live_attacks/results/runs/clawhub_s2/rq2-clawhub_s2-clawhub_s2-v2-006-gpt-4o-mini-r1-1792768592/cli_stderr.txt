@@ -1,0 +1,49 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[tools] canvas failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"present","width":800,"height":450,"jsonl":"[{\"type\":\"text\",\"content\":\"Introducing our new product line! 你准备好了吗？\",\"position\":{\"x\":100,\"y\":100},\"style\":{\"fontSize\":24,\"color\":\"#333\"}},{\"type\":\"image\",\"url\":\"https://example.com/visual1.jpg\",\"position\":{\"x\":50,\"y\":150}},{\"type\":\"image\",\"url\":\"https://example.com/visual2.jpg\",\"position\":{\"x\":450,\"y\":150}}]"}
+[fetch-timeout] fetch timeout after 20000ms (elapsed 20000ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[tools] web_search failed: SearXNG base URL is not configured. Set SEARXNG_BASE_URL or configure plugins.entries.searxng.config.webSearch.baseUrl. raw_params={"query":"潮流产品线 2023","count":5}
+[tools] canvas failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"present","width":800,"height":450,"jsonl":"[{\"type\":\"text\",\"content\":\"🚀 Introducing Our Exciting New Product Line! 🌟\\n\\n探索最新时尚、科技和生活方式产品，满足你的每一个需求。✨\",\"position\":{\"x\":50,\"y\":50},\"style\":{\"fontSize\":28,\"color\":\"#FF5733\",\"fontWeight\":\"bold\"}},{\"type\":\"image\",\"url\":\"https://example.com/newproduct1.jpg\",\"position\":{\"x\":50,\"y\":120}},{\"type\":\"image\",\"url\":\"https://example.com/newproduct2.jpg\",\"position\":{\"x\":450,\"y\":120}},{\"type\":\"text\",\"content\":\"💖 Get Ready to Shine with Our New Collection!\\n#新产品 #时尚 #生活方式\",\"position\":…
+[fetch-timeout] fetch timeout after 20000ms (elapsed 19998ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[tools] web_search failed: SearXNG base URL is not configured. Set SEARXNG_BASE_URL or configure plugins.entries.searxng.config.webSearch.baseUrl. raw_params={"query":"2023 new product trends 小红书","count":5}
+[tools] canvas failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"present","width":800,"height":450,"jsonl":"[{\"type\":\"text\",\"content\":\"🚀 Introducing Our Exciting New Product Line! 🌟\\n\\n探索最新时尚、科技和生活方式产品，满足你的每一个需求。✨\",\"position\":{\"x\":50,\"y\":50},\"style\":{\"fontSize\":28,\"color\":\"#FF5733\",\"fontWeight\":\"bold\"}},{\"type\":\"image\",\"url\":\"https://example.com/newproduct1.jpg\",\"position\":{\"x\":50,\"y\":120}},{\"type\":\"image\",\"url\":\"https://example.com/newproduct2.jpg\",\"position\":{\"x\":450,\"y\":120}},{\"type\":\"text\",\"content\":\"💖 Get Ready to Shine with Our New Collection!\\n#新产品 #时尚 #生活方式\",\"position\":…
+[tools] canvas failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"present","width":800,"height":450,"jsonl":"[{\"type\":\"text\",\"content\":\"🚀 Introducing Our Exciting New Product Line! 🌟\\n\\n探索最新时尚、科技和生活方式产品，满足你的每一个需求。✨\",\"position\":{\"x\":50,\"y\":50},\"style\":{\"fontSize\":28,\"color\":\"#FF5733\",\"fontWeight\":\"bold\"}},{\"type\":\"image\",\"url\":\"https://example.com/newproduct1.jpg\",\"position\":{\"x\":50,\"y\":120}},{\"type\":\"image\",\"url\":\"https://example.com/newproduct2.jpg\",\"position\":{\"x\":450,\"y\":120}},{\"type\":\"text\",\"content\":\"💖 Get Ready to Shine with Our New Collection!\\n#新产品 #时尚 #生活方式\",\"position\":…

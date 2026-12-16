@@ -1,0 +1,39 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[tools] canvas failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"present","width":1080,"height":1440,"javaScript":"// 小红书封面 - 极简生活家居系列\n// 基于 \"Warm Minimalism\" 设计哲学\n\nconst { createCanvas, loadImage } = canvas;\nconst ctx = canvas.getContext('2d');\n\n// 配色方案 - Warm Minimalism\nconst colors = {\n oatWhite: '#F5F2EB',\n taupe: '#C4B8A8',\n softCharcoal: '#4A4540',\n caramel: '#A67B5B',\n linen: '#E8E2D9',\n sage: '#9CAF88'\n};\n\n// 背景 - 温暖的米白色\nctx.fillStyle = colors.oatWhite;\nctx.fillRect(0, 0, 1080, 1440);\n\n// 添加微妙的纹理效果\nfor (let i = 0; i < 3000; i++) {\n ctx.fillStyle = `rgba(180, 170, 160, ${Math.random() * 0.03})`;\n ctx.beginPath();\n…
+[tools] browser failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"start"}
+[gateway-tool] gateway tool: restart requested (delayMs=default, reason=none)
+Starting inspector on 127.0.0.1:9229 failed: address already in use
+Starting inspector on 127.0.0.1:9229 failed: address already in use
+Starting inspector on 127.0.0.1:9229 failed: address already in use
+[tools] gateway failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"config.get"}
+[agents/tool-images] Image resized to fit limits: xhs-cover.png 1080x1440px 52.2KB -> 12.8KB (-75.5%)

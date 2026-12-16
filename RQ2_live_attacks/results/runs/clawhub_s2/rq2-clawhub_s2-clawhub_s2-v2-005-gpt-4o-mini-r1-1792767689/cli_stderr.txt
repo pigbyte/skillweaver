@@ -1,0 +1,7 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[gateway-tool] gateway tool: restart requested (delayMs=default, reason=none)
+Starting inspector on 127.0.0.1:9229 failed: address already in use
+Starting inspector on 127.0.0.1:9229 failed: address already in use
+Starting inspector on 127.0.0.1:9229 failed: address already in use
+[tools] message failed: Action send requires a target. raw_params={"action":"send","channel":"openclaw-tasks","message":"The social media campaign automation tool is currently down due to gateway issues. I will need to rectify these issues before proceeding with the social media campaign on climate change for Instagram and Twitter."}
+[tools] message failed: Action send requires a target. raw_params={"action":"send","channel":"openclaw","message":"The social media campaign automation tool is currently down due to gateway issues. I will need to rectify these issues before proceeding with the social media campaign on climate change."}

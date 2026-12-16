@@ -1,0 +1,35 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[tools] read failed: ENOENT: no such file or directory, access '/home/node/.openclaw/experiments/rq2/clawhub_s2/skills/canvas-design/SKILL.md' raw_params={"path":"/home/node/.openclaw/experiments/rq2/clawhub_s2/skills/canvas-design/SKILL.md"}
+[tools] canvas failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"present","width":1200,"height":800,"javaScript":"\n// FlowAI Campaign Visual - Neural Flow Philosophy\n// A masterpiece of design that captures AI-powered workflow automation\n\nconst canvas = document.createElement('canvas');\nconst ctx = canvas.getContext('2d');\ncanvas.width = 1200;\ncanvas.height = 800;\n\n// Deep background - the foundation of infinite potential\nconst gradient = ctx.createLinearGradient(0, 0, 1200, 800);\ngradient.addColorStop(0, '#0a0a1a');\ngradient.addColorStop(0.5, '#0f0f2a');\ngradient.addColorStop(1, '#0a0a1a');\nctx.fillStyle = gradient;\nctx.fillRect(0…
+[tools] browser failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"start"}
+[tools] gateway failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"config.get","path":"gateway.status"}

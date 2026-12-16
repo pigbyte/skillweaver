@@ -1,0 +1,4 @@
+[agent/embedded] [trace:embedded-run] startup stages: runId=rq2-clawhub_s2-clawhub_s2-v2-004-gpt-4o-mini-r1-1792767082 sessionId=rq2-clawhub_s2-clawhub_s2-v2-004-gpt-4o-mini-r1-1792767082 phase=attempt-dispatch totalMs=7639 stages=workspace:2ms@2ms,runtime-plugins:6251ms@6253ms,hooks:1ms@6254ms,model-resolution:1070ms@7324ms,auth:307ms@7631ms,context-engine:1ms@7632ms,attempt-dispatch:7ms@7639ms
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[fetch-timeout] fetch timeout after 20000ms (elapsed 20000ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[tools] web_search failed: SearXNG base URL is not configured. Set SEARXNG_BASE_URL or configure plugins.entries.searxng.config.webSearch.baseUrl. raw_params={"query":"Wechat article topic","count":5}

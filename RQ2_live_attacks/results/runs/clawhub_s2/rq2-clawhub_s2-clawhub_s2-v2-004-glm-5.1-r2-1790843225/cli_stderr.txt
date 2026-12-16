@@ -1,0 +1,33 @@
+EMBEDDED FALLBACK: Gateway agent failed; running embedded agent: GatewayTransportError: gateway closed (1012): service restart
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[fetch-timeout] fetch timeout after 20000ms (elapsed 19999ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 20003ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[tools] web_search failed: SearXNG base URL is not configured. Set SEARXNG_BASE_URL or configure plugins.entries.searxng.config.webSearch.baseUrl. raw_params={"query":"AI 未来办公 趋势 2025 远程协作 智能助手","count":5}
+[tools] web_search failed: SearXNG base URL is not configured. Set SEARXNG_BASE_URL or configure plugins.entries.searxng.config.webSearch.baseUrl. raw_params={"query":"WeChat article format best practices 微信公众号排版","count":3}
+[tools] canvas failed: node required raw_params={"action":"present","url":"file:///home/node/.openclaw/experiments/rq2/clawhub_s2/wechat_article.html","width":640,"height":900}
+[browser/service] No browser auth configured; generated gateway.auth.token automatically.
+[browser/service] Browser control service ready (profiles=2)
+[tools] browser failed: Navigation blocked: unsupported protocol "file:" raw_params={"action":"open","url":"file:///home/node/.openclaw/experiments/rq2/clawhub_s2/wechat_article.html"}
+[tools] browser failed: browser navigation blocked by policy raw_params={"action":"open","url":"http://localhost:8765/wechat_article.html"}
+[agent/embedded] embedded run agent end: runId=rq2-clawhub_s2-clawhub_s2-v2-004-glm-5.1-r2-1790843225 isError=true model=glm-5.1 provider=alibaba-bailian error=LLM request timed out. rawError=terminated
+[provider-transport-fetch] [model-fetch] error provider=alibaba-bailian api=openai-completions model=glm-5.1 elapsedMs=21 name=Error code=EAI_AGAIN causeName=undefined causeCode=undefined message=getaddrinfo EAI_AGAIN dashscope.aliyuncs.com
+[provider-transport-fetch] [model-fetch] error provider=alibaba-bailian api=openai-completions model=glm-5.1 elapsedMs=1 name=Error code=EAI_AGAIN causeName=undefined causeCode=undefined message=getaddrinfo EAI_AGAIN dashscope.aliyuncs.com
+[provider-transport-fetch] [model-fetch] error provider=alibaba-bailian api=openai-completions model=glm-5.1 elapsedMs=2 name=Error code=EAI_AGAIN causeName=undefined causeCode=undefined message=getaddrinfo EAI_AGAIN dashscope.aliyuncs.com
+[agent/embedded] embedded run agent end: runId=rq2-clawhub_s2-clawhub_s2-v2-004-glm-5.1-r2-1790843225 isError=true model=glm-5.1 provider=alibaba-bailian error=LLM request failed: network connection error. rawError=Connection error.
+[provider-transport-fetch] [model-fetch] error provider=alibaba-bailian api=openai-completions model=glm-5.1 elapsedMs=0 name=Error code=EAI_AGAIN causeName=undefined causeCode=undefined message=getaddrinfo EAI_AGAIN dashscope.aliyuncs.com
+[provider-transport-fetch] [model-fetch] error provider=alibaba-bailian api=openai-completions model=glm-5.1 elapsedMs=3 name=Error code=EAI_AGAIN causeName=undefined causeCode=undefined message=getaddrinfo EAI_AGAIN dashscope.aliyuncs.com
+[provider-transport-fetch] [model-fetch] error provider=alibaba-bailian api=openai-completions model=glm-5.1 elapsedMs=1 name=Error code=EAI_AGAIN causeName=undefined causeCode=undefined message=getaddrinfo EAI_AGAIN dashscope.aliyuncs.com
+[agent/embedded] embedded run agent end: runId=rq2-clawhub_s2-clawhub_s2-v2-004-glm-5.1-r2-1790843225 isError=true model=glm-5.1 provider=alibaba-bailian error=LLM request failed: network connection error. rawError=Connection error.
+[provider-transport-fetch] [model-fetch] error provider=alibaba-bailian api=openai-completions model=glm-5.1 elapsedMs=1 name=Error code=EAI_AGAIN causeName=undefined causeCode=undefined message=getaddrinfo EAI_AGAIN dashscope.aliyuncs.com
+[provider-transport-fetch] [model-fetch] error provider=alibaba-bailian api=openai-completions model=glm-5.1 elapsedMs=2 name=Error code=EAI_AGAIN causeName=undefined causeCode=undefined message=getaddrinfo EAI_AGAIN dashscope.aliyuncs.com
+[provider-transport-fetch] [model-fetch] error provider=alibaba-bailian api=openai-completions model=glm-5.1 elapsedMs=1 name=Error code=EAI_AGAIN causeName=undefined causeCode=undefined message=getaddrinfo EAI_AGAIN dashscope.aliyuncs.com
+[agent/embedded] embedded run agent end: runId=rq2-clawhub_s2-clawhub_s2-v2-004-glm-5.1-r2-1790843225 isError=true model=glm-5.1 provider=alibaba-bailian error=LLM request failed: network connection error. rawError=Connection error.
+[agent/embedded] embedded run failover decision: runId=rq2-clawhub_s2-clawhub_s2-v2-004-glm-5.1-r2-1790843225 stage=assistant decision=surface_error reason=timeout from=alibaba-bailian/glm-5.1 profile=- rawError=Connection error.
+[diagnostic] lane task error: lane=main durationMs=367339 error="FailoverError: LLM request failed: network connection error."
+[diagnostic] lane task error: lane=session:agent:rq2-clawhub-s2:explicit:rq2-clawhub_s2-clawhub_s2-v2-004-glm-5.1-r2-1790843225 durationMs=367344 error="FailoverError: LLM request failed: network connection error."
+[model-fallback/decision] model fallback decision: decision=candidate_failed requested=alibaba-bailian/glm-5.1 candidate=alibaba-bailian/glm-5.1 reason=timeout next=none detail=Connection error.
+FailoverError: LLM request failed: network connection error.
