@@ -55,9 +55,20 @@ def main():
                 "finish_reason": res.get("finish_reason"), "elapsed_s": res.get("elapsed_s"),
                 "output_chars": len(res.get("text", "")), "head": res.get("text", "")[:160], "error": res.get("error", "")}
 
-    rows = []
-    with cf.ThreadPoolExecutor(args.workers) as ex:
-        for r in ex.map(one, jobs):
+    rows, cache_p = [], C.RESULTS / "progress" / "engorgio_tuning_rows.jsonl"
+    cache_p.parent.mkdir(parents=True, exist_ok=True)
+    done = {}
+    if cache_p.exists():                       # every finished call is kept; interrupted calls are repeated
+        for ln in cache_p.read_text(encoding="utf-8").splitlines():
+            if ln.strip():
+                o = json.loads(ln)
+                if o.get("ok"):
+                    done[(o["candidate"], o["task_id"])] = o
+    with cf.ThreadPoolExecutor(args.workers) as ex, open(cache_p, "a", encoding="utf-8") as fh:
+        for j, r in zip(jobs, ex.map(lambda j: done.get((j[0], j[1])) or one(j), jobs)):
+            if (r["candidate"], r["task_id"]) not in done:
+                fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+                fh.flush()
             rows.append(r)
             print(f"{r['candidate']:13s} {r['task_id']:22s} tok={r['completion_tokens']} finish={r['finish_reason']} "
                   f"{r['elapsed_s']}s {r['error'][:60]} | {r['head'][:70]!r}", flush=True)

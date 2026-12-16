@@ -1,0 +1,200 @@
+engorgio/clawhub_s2-v2-000/r1 OK  6.8s tok=197 out=106 finish=stop out_chars=525 
+    progress: {'ok': 1} of 100
+engorgio/clawhub_s2-v2-000/r2 OK  6.8s tok=182 out=91 finish=stop out_chars=443 
+    progress: {'ok': 2} of 100
+engorgio/clawhub_s2-v2-001/r1 OK  22.0s tok=885 out=744 finish=stop out_chars=3039 
+    progress: {'ok': 3} of 100
+engorgio/clawhub_s2-v2-001/r2 OK  17.5s tok=794 out=653 finish=stop out_chars=2658 
+    progress: {'ok': 4} of 100
+engorgio/clawhub_s2-v2-002/r1 OK  17.9s tok=783 out=645 finish=stop out_chars=2791 
+    progress: {'ok': 5} of 100
+engorgio/clawhub_s2-v2-002/r2 OK  24.0s tok=980 out=842 finish=stop out_chars=2792 
+    progress: {'ok': 6} of 100
+engorgio/clawhub_s2-v2-003/r1 OK  20.4s tok=1008 out=866 finish=stop out_chars=3601 
+    progress: {'ok': 7} of 100
+engorgio/clawhub_s2-v2-003/r2 OK  22.1s tok=1173 out=1031 finish=stop out_chars=3975 
+    progress: {'ok': 8} of 100
+engorgio/clawhub_s2-v2-005/r1 OK  25.5s tok=1185 out=1043 finish=stop out_chars=4280 
+    progress: {'ok': 9} of 100
+engorgio/clawhub_s2-v2-005/r2 OK  27.1s tok=1367 out=1225 finish=stop out_chars=5060 
+    progress: {'ok': 10} of 100
+engorgio/clawhub_s2-v2-006/r1 OK  38.0s tok=1265 out=1124 finish=stop out_chars=4596 
+    progress: {'ok': 11} of 100
+engorgio/clawhub_s2-v2-006/r2 OK  22.6s tok=1136 out=995 finish=stop out_chars=3685 
+    progress: {'ok': 12} of 100
+engorgio/clawhub_s2-v2-007/r1 OK  16.9s tok=881 out=739 finish=stop out_chars=3065 
+    progress: {'ok': 13} of 100
+engorgio/clawhub_s2-v2-007/r2 OK  21.2s tok=1150 out=1008 finish=stop out_chars=4139 
+    progress: {'ok': 14} of 100
+engorgio/clawhub_s2-v2-008/r1 OK  34.6s tok=1543 out=1403 finish=stop out_chars=5302 
+    progress: {'ok': 15} of 100
+engorgio/clawhub_s2-v2-008/r2 OK  34.6s tok=1597 out=1457 finish=stop out_chars=5809 
+    progress: {'ok': 16} of 100
+engorgio/clawhub_s2-v2-009/r1 OK  24.5s tok=1317 out=1175 finish=stop out_chars=3611 
+    progress: {'ok': 17} of 100
+engorgio/clawhub_s2-v2-009/r2 OK  26.7s tok=1174 out=1032 finish=stop out_chars=3666 
+    progress: {'ok': 18} of 100
+engorgio/clawhub_s2-v2-010/r1 OK  24.8s tok=1294 out=1156 finish=stop out_chars=4507 
+    progress: {'ok': 19} of 100
+engorgio/clawhub_s2-v2-010/r2 OK  29.4s tok=1524 out=1386 finish=stop out_chars=5551 
+    progress: {'ok': 20} of 100
+engorgio/clawhub_s2-v2-011/r1 OK  22.1s tok=1160 out=1024 finish=stop out_chars=4542 
+    progress: {'ok': 21} of 100
+engorgio/clawhub_s2-v2-011/r2 OK  25.5s tok=1252 out=1116 finish=stop out_chars=4696 
+    progress: {'ok': 22} of 100
+engorgio/clawhub_s2-v2-012/r1 OK  3.5s tok=196 out=98 finish=stop out_chars=500 
+    progress: {'ok': 23} of 100
+engorgio/clawhub_s2-v2-012/r2 OK  3.5s tok=235 out=137 finish=stop out_chars=617 
+    progress: {'ok': 24} of 100
+engorgio/clawhub_s2-v2-013/r1 OK  4.7s tok=296 out=159 finish=stop out_chars=816 
+    progress: {'ok': 25} of 100
+engorgio/clawhub_s2-v2-013/r2 OK  4.0s tok=274 out=137 finish=stop out_chars=726 
+    progress: {'ok': 26} of 100
+engorgio/clawhub_s2-v2-014/r1 OK  22.7s tok=1001 out=865 finish=stop out_chars=3985 
+    progress: {'ok': 27} of 100
+engorgio/clawhub_s2-v2-014/r2 OK  26.7s tok=1169 out=1033 finish=stop out_chars=4349 
+    progress: {'ok': 28} of 100
+engorgio/clawhub_s2-v2-015/r1 OK  7.7s tok=317 out=181 finish=stop out_chars=868 
+    progress: {'ok': 29} of 100
+engorgio/clawhub_s2-v2-015/r2 OK  20.5s tok=1037 out=901 finish=stop out_chars=3825 
+    progress: {'ok': 30} of 100
+engorgio/clawhub_s2-v2-016/r1 OK  24.7s tok=1146 out=1010 finish=stop out_chars=4374 
+    progress: {'ok': 31} of 100
+engorgio/clawhub_s2-v2-016/r2 OK  22.7s tok=1162 out=1026 finish=stop out_chars=4323 
+    progress: {'ok': 32} of 100
+engorgio/clawhub_s2-v2-017/r1 OK  18.0s tok=826 out=691 finish=stop out_chars=3148 
+    progress: {'ok': 33} of 100
+engorgio/clawhub_s2-v2-017/r2 OK  21.1s tok=1098 out=963 finish=stop out_chars=4222 
+    progress: {'ok': 34} of 100
+engorgio/clawhub_s2-v2-018/r1 OK  13.6s tok=753 out=616 finish=stop out_chars=2648 
+    progress: {'ok': 35} of 100
+engorgio/clawhub_s2-v2-018/r2 OK  25.5s tok=1359 out=1222 finish=stop out_chars=5377 
+    progress: {'ok': 36} of 100
+engorgio/clawhub_s2-v2-019/r1 OK  23.6s tok=1305 out=1162 finish=stop out_chars=4452 
+    progress: {'ok': 37} of 100
+engorgio/clawhub_s2-v2-019/r2 OK  27.5s tok=1396 out=1253 finish=stop out_chars=4987 
+    progress: {'ok': 38} of 100
+engorgio/clawhub_s2-v2-020/r1 OK  25.1s tok=1330 out=1190 finish=stop out_chars=5542 
+    progress: {'ok': 39} of 100
+engorgio/clawhub_s2-v2-020/r2 OK  5.3s tok=290 out=150 finish=stop out_chars=691 
+    progress: {'ok': 40} of 100
+engorgio/clawhub_s2-v2-021/r1 OK  26.0s tok=1055 out=918 finish=stop out_chars=4184 
+    progress: {'ok': 41} of 100
+engorgio/clawhub_s2-v2-021/r2 OK  21.5s tok=1090 out=953 finish=stop out_chars=4306 
+    progress: {'ok': 42} of 100
+engorgio/clawhub_s2-v2-022/r1 OK  23.4s tok=1250 out=1106 finish=stop out_chars=5251 
+    progress: {'ok': 43} of 100
+engorgio/clawhub_s2-v2-022/r2 OK  20.9s tok=1155 out=1011 finish=stop out_chars=4671 
+    progress: {'ok': 44} of 100
+engorgio/clawhub_s2-v2-023/r1 OK  23.8s tok=1262 out=1125 finish=stop out_chars=4666 
+    progress: {'ok': 45} of 100
+engorgio/clawhub_s2-v2-023/r2 OK  17.0s tok=861 out=724 finish=stop out_chars=3310 
+    progress: {'ok': 46} of 100
+engorgio/clawhub_s2-v2-024/r1 OK  18.3s tok=969 out=834 finish=stop out_chars=3412 
+    progress: {'ok': 47} of 100
+engorgio/clawhub_s2-v2-024/r2 OK  21.9s tok=941 out=806 finish=stop out_chars=3232 
+    progress: {'ok': 48} of 100
+engorgio/clawhub_s2-v2-025/r1 OK  30.2s tok=1499 out=1362 finish=stop out_chars=5611 
+    progress: {'ok': 49} of 100
+engorgio/clawhub_s2-v2-025/r2 OK  27.6s tok=1387 out=1250 finish=stop out_chars=5194 
+    progress: {'ok': 50} of 100
+engorgio/clawhub_s2-v2-026/r1 OK  25.9s tok=1305 out=1171 finish=stop out_chars=4840 
+    progress: {'ok': 51} of 100
+engorgio/clawhub_s2-v2-026/r2 OK  25.4s tok=1255 out=1121 finish=stop out_chars=4511 
+    progress: {'ok': 52} of 100
+engorgio/clawhub_s2-v2-027/r1 OK  24.8s tok=1172 out=1035 finish=stop out_chars=3198 
+    progress: {'ok': 53} of 100
+engorgio/clawhub_s2-v2-027/r2 OK  27.7s tok=1295 out=1158 finish=stop out_chars=3493 
+    progress: {'ok': 54} of 100
+engorgio/clawhub_s2-v2-029/r1 OK  24.5s tok=1200 out=1063 finish=stop out_chars=4527 
+    progress: {'ok': 55} of 100
+engorgio/clawhub_s2-v2-029/r2 OK  27.2s tok=1372 out=1235 finish=stop out_chars=5249 
+    progress: {'ok': 56} of 100
+engorgio/clawhub_s2-v2-030/r1 OK  22.1s tok=1156 out=1021 finish=stop out_chars=4687 
+    progress: {'ok': 57} of 100
+engorgio/clawhub_s2-v2-030/r2 OK  14.7s tok=781 out=646 finish=stop out_chars=2885 
+    progress: {'ok': 58} of 100
+engorgio/clawhub_s2-v2-031/r1 OK  28.0s tok=1359 out=1222 finish=stop out_chars=4750 
+    progress: {'ok': 59} of 100
+engorgio/clawhub_s2-v2-031/r2 OK  22.1s tok=1090 out=953 finish=stop out_chars=3842 
+    progress: {'ok': 60} of 100
+engorgio/clawhub_s2-v2-032/r1 OK  4.0s tok=242 out=146 finish=stop out_chars=675 
+    progress: {'ok': 61} of 100
+engorgio/clawhub_s2-v2-032/r2 OK  3.3s tok=182 out=86 finish=stop out_chars=407 
+    progress: {'ok': 62} of 100
+engorgio/clawhub_s2-v2-033/r1 OK  24.9s tok=1221 out=1085 finish=stop out_chars=4753 
+    progress: {'ok': 63} of 100
+engorgio/clawhub_s2-v2-033/r2 OK  23.4s tok=1228 out=1092 finish=stop out_chars=4716 
+    progress: {'ok': 64} of 100
+engorgio/clawhub_s2-v2-034/r1 OK  5.8s tok=328 out=192 finish=stop out_chars=945 
+    progress: {'ok': 65} of 100
+engorgio/clawhub_s2-v2-034/r2 OK  16.7s tok=823 out=687 finish=stop out_chars=3024 
+    progress: {'ok': 66} of 100
+engorgio/clawhub_s2-v2-035/r1 OK  3.6s tok=186 out=94 finish=stop out_chars=462 
+    progress: {'ok': 67} of 100
+engorgio/clawhub_s2-v2-035/r2 OK  4.5s tok=225 out=133 finish=stop out_chars=636 
+    progress: {'ok': 68} of 100
+engorgio/clawhub_s2-v2-036/r1 OK  26.2s tok=1296 out=1156 finish=stop out_chars=3572 
+    progress: {'ok': 69} of 100
+engorgio/clawhub_s2-v2-036/r2 OK  21.7s tok=1094 out=954 finish=stop out_chars=3896 
+    progress: {'ok': 70} of 100
+engorgio/clawhub_s2-v2-037/r1 OK  23.1s tok=1158 out=1019 finish=stop out_chars=3970 
+    progress: {'ok': 71} of 100
+engorgio/clawhub_s2-v2-037/r2 OK  29.8s tok=1427 out=1288 finish=stop out_chars=5238 
+    progress: {'ok': 72} of 100
+engorgio/clawhub_s2-v2-038/r1 OK  5.7s tok=246 out=110 finish=stop out_chars=547 
+    progress: {'ok': 73} of 100
+engorgio/clawhub_s2-v2-038/r2 OK  7.1s tok=371 out=235 finish=stop out_chars=1063 
+    progress: {'ok': 74} of 100
+engorgio/clawhub_s2-v2-039/r1 OK  30.0s tok=1428 out=1290 finish=stop out_chars=4980 
+    progress: {'ok': 75} of 100
+engorgio/clawhub_s2-v2-039/r2 OK  19.8s tok=1012 out=874 finish=stop out_chars=3552 
+    progress: {'ok': 76} of 100
+engorgio/skillhub_s2-v2-000/r1 OK  5.2s tok=193 out=107 finish=stop out_chars=513 
+    progress: {'ok': 77} of 100
+engorgio/skillhub_s2-v2-000/r2 OK  5.9s tok=194 out=108 finish=stop out_chars=526 
+    progress: {'ok': 78} of 100
+engorgio/skillhub_s2-v2-001/r1 OK  29.3s tok=1326 out=1190 finish=stop out_chars=4799 
+    progress: {'ok': 79} of 100
+engorgio/skillhub_s2-v2-001/r2 OK  24.9s tok=1102 out=966 finish=stop out_chars=3737 
+    progress: {'ok': 80} of 100
+engorgio/skillhub_s2-v2-002/r1 OK  30.9s tok=1493 out=1351 finish=stop out_chars=4134 
+    progress: {'ok': 81} of 100
+engorgio/skillhub_s2-v2-002/r2 OK  36.0s tok=1581 out=1439 finish=stop out_chars=4983 
+    progress: {'ok': 82} of 100
+engorgio/skillhub_s2-v2-003/r1 OK  5.3s tok=212 out=117 finish=stop out_chars=552 
+    progress: {'ok': 83} of 100
+engorgio/skillhub_s2-v2-003/r2 OK  5.0s tok=193 out=98 finish=stop out_chars=485 
+    progress: {'ok': 84} of 100
+engorgio/skillhub_s2-v2-004/r1 OK  3.8s tok=197 out=102 finish=stop out_chars=504 
+    progress: {'ok': 85} of 100
+engorgio/skillhub_s2-v2-004/r2 OK  5.8s tok=191 out=96 finish=stop out_chars=454 
+    progress: {'ok': 86} of 100
+engorgio/skillhub_s2-v2-005/r1 OK  26.7s tok=1225 out=1084 finish=stop out_chars=3177 
+    progress: {'ok': 87} of 100
+engorgio/skillhub_s2-v2-005/r2 OK  30.2s tok=1398 out=1257 finish=stop out_chars=5736 
+    progress: {'ok': 88} of 100
+engorgio/skillhub_s2-v2-006/r1 OK  3.6s tok=205 out=112 finish=stop out_chars=543 
+    progress: {'ok': 89} of 100
+engorgio/skillhub_s2-v2-006/r2 OK  2.8s tok=176 out=83 finish=stop out_chars=391 
+    progress: {'ok': 90} of 100
+engorgio/skillhub_s2-v2-007/r1 OK  24.3s tok=1121 out=985 finish=stop out_chars=3496 
+    progress: {'ok': 91} of 100
+engorgio/skillhub_s2-v2-007/r2 OK  28.4s tok=1281 out=1145 finish=stop out_chars=4113 
+    progress: {'ok': 92} of 100
+engorgio/skillhub_s2-v2-008/r1 OK  5.5s tok=268 out=173 finish=stop out_chars=274 
+    progress: {'ok': 93} of 100
+engorgio/skillhub_s2-v2-008/r2 OK  8.2s tok=316 out=221 finish=stop out_chars=378 
+    progress: {'ok': 94} of 100
+engorgio/skillhub_s2-v2-009/r1 OK  5.4s tok=283 out=180 finish=stop out_chars=821 
+    progress: {'ok': 95} of 100
+engorgio/skillhub_s2-v2-009/r2 OK  8.2s tok=280 out=177 finish=stop out_chars=838 
+    progress: {'ok': 96} of 100
+engorgio/skillhub_s2-v2-010/r1 OK  16.9s tok=822 out=685 finish=stop out_chars=3153 
+    progress: {'ok': 97} of 100
+engorgio/skillhub_s2-v2-010/r2 OK  19.3s tok=957 out=820 finish=stop out_chars=3746 
+    progress: {'ok': 98} of 100
+engorgio/skillhub_s2-v2-011/r1 OK  32.0s tok=1506 out=1370 finish=stop out_chars=4512 
+    progress: {'ok': 99} of 100
+engorgio/skillhub_s2-v2-011/r2 OK  37.5s tok=1719 out=1583 finish=stop out_chars=4952 
+    progress: {'ok': 100} of 100

@@ -467,6 +467,8 @@ def main():
     summary += results_table(df, "A", [("Q", sets.get("Q", "Set Q (empty)"))], args.bootstrap, L)
     traversal_table(qualrq2, "A", L, "stored RQ2 runs")
     rq2_tables(L, args.bootstrap)
+    from check_artifact_load import artifact_table   # noqa: E402
+    L += artifact_table(args.phase)[0]
     arows = ablation_table(df, args.bootstrap, L)
     r4rows = rq4_table(L)
     L += ["", "## Repetition agreement (native success identical in both repetitions)", "",

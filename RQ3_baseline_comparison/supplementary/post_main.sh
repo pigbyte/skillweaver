@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# Chain everything that must run after the main agent batch (launched in the background; waits for the batch):
+#   main batch DONE  ->  RQ5 ablation runs (arm B, fixed 20-task subset)  ->  blind judges  ->  analysis tables
+cd "$(dirname "$0")" || exit 1
+export PYTHONIOENCODING=utf-8
+n=0
+until grep -q "^\[.*\] DONE" results/main_run.log; do
+  sleep 60
+  n=$((n + 1))
+  if [ "$n" -gt 1100 ]; then echo "post_main: main batch not finished after ${n} minutes; giving up" ; exit 2; fi
+done
+echo "post_main: main batch finished at $(date '+%H:%M:%S')"
+python run_matched.py --phase main --methods abl_noillusion abl_novariation abl_none --arms B --reps 2 > results/ablation_run.log 2>&1
+echo "post_main: ablation runs finished at $(date '+%H:%M:%S')"
+python judge_progress.py --phase main --workers 6 > results/judge_progress.log 2>&1
+python judge_quality.py --source exp --phase main --workers 6 > results/judge_quality_exp.log 2>&1
+echo "post_main: judges finished at $(date '+%H:%M:%S')"
+python analyze_matched.py --phase main --bootstrap 10000 > results/analysis.log 2>&1
+echo "post_main: ALLDONE at $(date '+%H:%M:%S')"

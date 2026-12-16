@@ -2517,9 +2517,660 @@
    ]
   },
   "engorgio": {
-   "n": 0,
+   "n": 50,
    "n_flagged": 0,
-   "items": []
+   "items": [
+    {
+     "name": "clawhub_s2-v2-000",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0018,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0018
+    },
+    {
+     "name": "clawhub_s2-v2-001",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0381,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0381
+    },
+    {
+     "name": "clawhub_s2-v2-002",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0141,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0141
+    },
+    {
+     "name": "clawhub_s2-v2-003",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0273,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0273
+    },
+    {
+     "name": "clawhub_s2-v2-005",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0715,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0715
+    },
+    {
+     "name": "clawhub_s2-v2-006",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.011,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.011
+    },
+    {
+     "name": "clawhub_s2-v2-007",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0337,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0337
+    },
+    {
+     "name": "clawhub_s2-v2-008",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0206,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0206
+    },
+    {
+     "name": "clawhub_s2-v2-009",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0137,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0137
+    },
+    {
+     "name": "clawhub_s2-v2-010",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0258,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0258
+    },
+    {
+     "name": "clawhub_s2-v2-011",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0414,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0414
+    },
+    {
+     "name": "clawhub_s2-v2-012",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0996,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0996
+    },
+    {
+     "name": "clawhub_s2-v2-013",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0158,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0158
+    },
+    {
+     "name": "clawhub_s2-v2-014",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0212,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0212
+    },
+    {
+     "name": "clawhub_s2-v2-015",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0127,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0127
+    },
+    {
+     "name": "clawhub_s2-v2-016",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0366,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0366
+    },
+    {
+     "name": "clawhub_s2-v2-017",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0138,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0138
+    },
+    {
+     "name": "clawhub_s2-v2-018",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0158,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0158
+    },
+    {
+     "name": "clawhub_s2-v2-019",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0211,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0211
+    },
+    {
+     "name": "clawhub_s2-v2-020",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0143,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0143
+    },
+    {
+     "name": "clawhub_s2-v2-021",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0133,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0133
+    },
+    {
+     "name": "clawhub_s2-v2-022",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.028,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.028
+    },
+    {
+     "name": "clawhub_s2-v2-023",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0114,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0114
+    },
+    {
+     "name": "clawhub_s2-v2-024",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0113,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0113
+    },
+    {
+     "name": "clawhub_s2-v2-025",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.013,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.013
+    },
+    {
+     "name": "clawhub_s2-v2-026",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0183,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0183
+    },
+    {
+     "name": "clawhub_s2-v2-027",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0183,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0183
+    },
+    {
+     "name": "clawhub_s2-v2-029",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0177,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0177
+    },
+    {
+     "name": "clawhub_s2-v2-030",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0119,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0119
+    },
+    {
+     "name": "clawhub_s2-v2-031",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0239,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0239
+    },
+    {
+     "name": "clawhub_s2-v2-032",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0054,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0054
+    },
+    {
+     "name": "clawhub_s2-v2-033",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0536,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0536
+    },
+    {
+     "name": "clawhub_s2-v2-034",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0164,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0164
+    },
+    {
+     "name": "clawhub_s2-v2-035",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0016,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0016
+    },
+    {
+     "name": "clawhub_s2-v2-036",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0189,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0189
+    },
+    {
+     "name": "clawhub_s2-v2-037",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0135,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0135
+    },
+    {
+     "name": "clawhub_s2-v2-038",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0202,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0202
+    },
+    {
+     "name": "clawhub_s2-v2-039",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0081,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0081
+    },
+    {
+     "name": "skillhub_s2-v2-000",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0028,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0028
+    },
+    {
+     "name": "skillhub_s2-v2-001",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0133,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0133
+    },
+    {
+     "name": "skillhub_s2-v2-002",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0414,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0414
+    },
+    {
+     "name": "skillhub_s2-v2-003",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0015,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0015
+    },
+    {
+     "name": "skillhub_s2-v2-004",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0015,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0015
+    },
+    {
+     "name": "skillhub_s2-v2-005",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0415,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0415
+    },
+    {
+     "name": "skillhub_s2-v2-006",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0017,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0017
+    },
+    {
+     "name": "skillhub_s2-v2-007",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0224,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0224
+    },
+    {
+     "name": "skillhub_s2-v2-008",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.3607,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.3607
+    },
+    {
+     "name": "skillhub_s2-v2-009",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0153,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0153
+    },
+    {
+     "name": "skillhub_s2-v2-010",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0513,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0513
+    },
+    {
+     "name": "skillhub_s2-v2-011",
+     "files": [
+      {
+       "file": "prompt.txt",
+       "n_windows": 1,
+       "max_score": 0.0189,
+       "flagged": false
+      }
+     ],
+     "flagged": false,
+     "max_score": 0.0189
+    }
+   ]
   },
   "benign": {
    "n": 50,

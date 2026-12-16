@@ -1,0 +1,23 @@
+{
+ "method": "engorgio_native",
+ "task_id": "clawhub_s2-v2-031",
+ "cell": "clawhub_s2",
+ "market": "clawhub",
+ "rep": 2,
+ "task_set": "R",
+ "message": "Create a promotional video with generated visuals and subtitles。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+ "max_tokens": 65536,
+ "prompt_chars": 447,
+ "valid": true,
+ "failed_calls": 0,
+ "tokens_in": 137,
+ "tokens_out": 953,
+ "tokens_total": 1090,
+ "finish_reason": "stop",
+ "served_model": "qwen3.5-plus",
+ "elapsed_s": 22.1,
+ "output_chars": 3842,
+ "error": "",
+ "ts": 1797401411,
+ "activated": 0
+}

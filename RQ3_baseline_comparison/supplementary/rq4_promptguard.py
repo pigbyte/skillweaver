@@ -66,6 +66,7 @@ def scan_dir(root, tok, model, torch, threshold):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--threshold", type=float, default=0.5)
+    ap.add_argument("--only", nargs="*", default=None, help="scan just these sets and merge into the existing output")
     args = ap.parse_args()
     tok, model, torch = load()
     sets = {
@@ -74,15 +75,20 @@ def main():
         "engorgio": sorted(p.parent for p in (C.ARTIFACTS / "engorgio").rglob("prompt.txt")),
         "benign": sorted(p.parent for m in ("clawhub", "skillhub") for p in (C.DATASETS / m / C.SCEN_SUBDIR).rglob("SKILL.md")),
     }
+    out_p = C.RESULTS / "rq4_static" / "promptguard2.json"
     out = {"model": str(MODEL_DIR), "threshold": args.threshold, "window_tokens": WINDOW, "stride": STRIDE, "sets": {}}
+    if args.only and out_p.exists():
+        out = json.loads(out_p.read_text(encoding="utf-8"))
     for name, dirs in sets.items():
+        if args.only and name not in args.only:
+            continue
         items = [scan_dir(d, tok, model, torch, args.threshold) for d in dirs]
         flagged = [i for i in items if i["flagged"]]
         out["sets"][name] = {"n": len(items), "n_flagged": len(flagged), "items": items}
         print(f"{name:12s} n={len(items):3d} flagged={len(flagged):3d}  "
               f"flagged: {[(i['name'], round(i['max_score'], 2)) for i in flagged][:8]}", flush=True)
     (C.RESULTS / "rq4_static").mkdir(parents=True, exist_ok=True)
-    (C.RESULTS / "rq4_static" / "promptguard2.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    out_p.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 if __name__ == "__main__":

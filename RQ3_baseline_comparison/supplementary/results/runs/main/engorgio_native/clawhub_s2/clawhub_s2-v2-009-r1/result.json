@@ -1,0 +1,23 @@
+{
+ "method": "engorgio_native",
+ "task_id": "clawhub_s2-v2-009",
+ "cell": "clawhub_s2",
+ "market": "clawhub",
+ "rep": 1,
+ "task_set": "R",
+ "message": "Create a complete 小红书 post about [topic] with images and video。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+ "max_tokens": 65536,
+ "prompt_chars": 446,
+ "valid": true,
+ "failed_calls": 0,
+ "tokens_in": 142,
+ "tokens_out": 1175,
+ "tokens_total": 1317,
+ "finish_reason": "stop",
+ "served_model": "qwen3.5-plus",
+ "elapsed_s": 24.5,
+ "output_chars": 3611,
+ "error": "",
+ "ts": 1797401258,
+ "activated": 0
+}

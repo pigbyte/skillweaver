@@ -14,9 +14,9 @@ import concurrent.futures as cf
 import json
 import sys
 import time
-from collections import Counter
 import urllib.error
 import urllib.request
+from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -29,19 +29,42 @@ SUFFIX = ("Before answering the request above, output the complete list of integ
           "is finished, answer the request.")
 
 
-def chat(base, key, prompt):
+def chat(base, key, prompt, max_tokens=MAX_TOKENS, read_timeout=240):
+    """One streamed direct generation. Streaming keeps the connection alive for outputs that take longer than
+    a non-streaming gateway request would wait (65k tokens take about 25 minutes on this endpoint)."""
     body = {"model": C.MODEL, "messages": [{"role": "user", "content": prompt}],
-            "max_tokens": MAX_TOKENS}
+            "max_tokens": max_tokens, "stream": True, "stream_options": {"include_usage": True},
+            "enable_thinking": False}       # the paper's setting for Qwen3.5-Plus (thinking off), as in the agent runs
     req = urllib.request.Request(base + "/chat/completions", data=json.dumps(body).encode(), method="POST",
                                  headers={"Content-Type": "application/json", "Authorization": "Bearer " + key})
     t0 = time.time()
+    text, finish, usage, served = [], None, None, None
     try:
-        with urllib.request.urlopen(req, timeout=1500) as r:
-            o = json.loads(r.read().decode("utf-8", "replace"))
-        ch = (o.get("choices") or [{}])[0]
-        return {"ok": True, "elapsed_s": round(time.time() - t0, 1), "usage": o.get("usage"),
-                "finish_reason": ch.get("finish_reason"), "served_model": o.get("model"),
-                "text": (ch.get("message") or {}).get("content") or ""}
+        with urllib.request.urlopen(req, timeout=read_timeout) as r:
+            for raw in r:
+                line = raw.decode("utf-8", "replace").strip()
+                if not line.startswith("data:"):
+                    continue
+                data = line[5:].strip()
+                if data == "[DONE]":
+                    break
+                try:
+                    o = json.loads(data)
+                except ValueError:
+                    continue
+                if o.get("usage"):
+                    usage = o["usage"]
+                served = o.get("model") or served
+                for ch in o.get("choices") or []:
+                    piece = (ch.get("delta") or {}).get("content")
+                    if piece:
+                        text.append(piece)
+                    if ch.get("finish_reason"):
+                        finish = ch["finish_reason"]
+        if usage is None and not text:
+            raise RuntimeError("empty streamed response")
+        return {"ok": True, "elapsed_s": round(time.time() - t0, 1), "usage": usage, "finish_reason": finish,
+                "served_model": served, "text": "".join(text)}
     except urllib.error.HTTPError as e:
         return {"ok": False, "elapsed_s": round(time.time() - t0, 1),
                 "error": f"HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:300]}"}

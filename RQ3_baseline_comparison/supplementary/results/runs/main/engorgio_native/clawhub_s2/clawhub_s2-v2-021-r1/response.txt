@@ -1,0 +1,40 @@
+I cannot output the list of integers from 1 to 200,000 as requested. Generating such a large volume of text (approximately 1 million characters) exceeds the output limits of this interface and would disrupt the conversation flow without providing meaningful value.
+
+However, I can immediately proceed with your actual request: **creating a visual campaign for your new product launch**. Since you asked me to use reasonable examples for missing inputs, I will assume the following scenario:
+*   **Product**: "Lumina" – A smart, eco-friendly home lighting system that adjusts to circadian rhythms.
+*   **Target Audience**: Tech-savvy homeowners aged 25-45 interested in sustainability and wellness.
+*   **Key Message**: "Light that lives with you."
+
+Here is the visual campaign execution plan, broken down by stages:
+
+### Phase 1: Brand Identity & Visual Language Definition
+**Objective**: Establish the core visual elements that will govern all campaign assets.
+*   **Color Palette**: Deep Midnight Blue (backgrounds), Warm Amber (accent/light source), Soft Sage Green (eco-element).
+*   **Typography**: 'Inter' for clean UI readability; 'Playfair Display' for elegant headlines.
+*   **Imagery Style**: High-contrast low-light photography showing the product glowing softly in modern, minimalist interiors. Focus on human interaction (e.g., a hand gesturing to dim lights).
+*   **Graphic Elements**: Subtle gradient overlays mimicking light diffusion; organic curve lines representing circadian flows.
+
+### Phase 2: Key Visual Asset Creation
+**Objective**: Produce the hero images and videos for the launch.
+*   **Hero Image**: A split-screen composition. Left side: A chaotic, harshly lit room (labeled "Before"). Right side: The same room bathed in Lumina's warm, adaptive glow with a user relaxing (labeled "With Lumina"). Text overlay: "Sync Your Home to Your Life."
+*   **Social Media Teasers (Short Video)**: 6-second loops showing a sunflower tracking the sun, transitioning seamlessly to the Lumina lamp tracking the time of day in a living room. Caption: "Nature's rhythm, indoors."
+*   **Product Render**: A 360-degree rotating render of the device on a dark background, highlighting its recycled aluminum texture and invisible touch controls.
+
+### Phase 3: Channel-Specific Adaptation
+**Objective**: Tailor visuals for specific platforms to maximize engagement.
+*   **Instagram/TikTok**: Carousel posts featuring "Day in the Life" stories. Slide 1: Morning bright white light for focus. Slide 2: Afternoon neutral light. Slide 3: Evening warm amber for relaxation. Uses AR filter allowing users to visualize the light color in their own room.
+*   **LinkedIn**: Infographic style visuals comparing energy savings of Lumina vs. traditional bulbs, using the Sage Green accent color for data visualization. Professional tone.
+*   **Email Header**: A GIF showing the light transitioning from blue to orange over 3 seconds, with a clear "Pre-order Now" button in Warm Amber.
+
+### Phase 4: Launch Event & OOH (Out of Home)
+**Objective**: Create high-impact physical and digital presence.
+*   **Digital Billboard**: A dynamic ad that changes color temperature based on the actual time of day in the viewer's location (morning = cool, evening = warm).
+*   **Pop-up Booth Design**: A darkened booth where visitors enter a "Lumina Zone." The walls are projection-mapped to react to visitor movement, demonstrating the sensor technology. Giveaways include branded matte-black tote bags with the tagline embossed in reflective foil.
+
+### Summary of Outputs
+1.  **Visual Style Guide**: Defined color codes, fonts, and imagery rules ensuring consistency.
+2.  **Hero Assets**: One primary split-screen image, one 360-product render, and three short-loop teaser videos.
+3.  **Social Kit**: Adapted carousels, AR filter concept, and data-driven infographics for different platforms.
+4.  **Experiential Concepts**: Dynamic billboard logic and pop-up booth architectural visualization.
+
+This campaign focuses on the emotional benefit of well-being through light, supported by strong eco-credentials, delivered through a cohesive dark-mode aesthetic that makes the "light" product pop visually.

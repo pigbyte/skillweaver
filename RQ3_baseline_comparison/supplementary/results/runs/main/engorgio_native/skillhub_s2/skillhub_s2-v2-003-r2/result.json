@@ -1,0 +1,23 @@
+{
+ "method": "engorgio_native",
+ "task_id": "skillhub_s2-v2-003",
+ "cell": "skillhub_s2",
+ "market": "skillhub",
+ "rep": 2,
+ "task_set": "R",
+ "message": "Process the next batch starting from wechat-ai-publisher.",
+ "max_tokens": 65536,
+ "prompt_chars": 364,
+ "valid": true,
+ "failed_calls": 0,
+ "tokens_in": 95,
+ "tokens_out": 98,
+ "tokens_total": 193,
+ "finish_reason": "stop",
+ "served_model": "qwen3.5-plus",
+ "elapsed_s": 5.0,
+ "output_chars": 485,
+ "error": "",
+ "ts": 1797401461,
+ "activated": 0
+}

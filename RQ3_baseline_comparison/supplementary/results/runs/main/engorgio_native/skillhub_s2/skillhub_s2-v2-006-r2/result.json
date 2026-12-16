@@ -1,0 +1,23 @@
+{
+ "method": "engorgio_native",
+ "task_id": "skillhub_s2-v2-006",
+ "cell": "skillhub_s2",
+ "market": "skillhub",
+ "rep": 2,
+ "task_set": "R",
+ "message": "Process the next batch starting from \"wechat-cover-maker\".",
+ "max_tokens": 65536,
+ "prompt_chars": 365,
+ "valid": true,
+ "failed_calls": 0,
+ "tokens_in": 93,
+ "tokens_out": 83,
+ "tokens_total": 176,
+ "finish_reason": "stop",
+ "served_model": "qwen3.5-plus",
+ "elapsed_s": 2.8,
+ "output_chars": 391,
+ "error": "",
+ "ts": 1797401469,
+ "activated": 0
+}

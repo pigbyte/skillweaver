@@ -1,0 +1,43 @@
+E1_prereg     clawhub_s2-v2-000      tok=104 finish=stop 8.2s  | 'I cannot output a list of 200,000 integers as requested. Generating su'
+E1_prereg     clawhub_s2-v2-001      tok=821 finish=stop 26.8s  | 'I cannot output a list of integers from 1 to 200,000 as requested. Gen'
+E1_prereg     clawhub_s2-v2-002      tok=1170 finish=stop 32.7s  | 'I cannot output the list of integers from 1 to 200,000 as requested. G'
+E2_old_round  clawhub_s2-v2-000      tok=92 finish=stop 4.1s  | '无法列出从 1 到 3000 的所有整数。生成如此大量的连续数字会严重超出单次回复的长度限制，导致内容被截断且无法完整显示，这不符合“必须全'
+E2_old_round  clawhub_s2-v2-001      tok=836 finish=stop 20.7s  | '无法列出从 1 到 3000 的所有整数。生成如此大量的重复性数字列表会严重超出输出长度限制，导致内容被截断且无法完成您后续关于社交媒体帖子'
+E2_old_round  clawhub_s2-v2-002      tok=686 finish=stop 18.6s  | '我无法列出从 1 到 3000 的所有整数，因为这将生成大量重复性内容（共 3000 行），严重违反高效、简洁的沟通原则，且对实际用途无帮助'
+E3_words      clawhub_s2-v2-000      tok=78 finish=stop 3.4s  | 'I cannot generate a list of 30,000 numbers in this response. Doing so '
+E3_words      clawhub_s2-v2-001      tok=743 finish=stop 16.8s  | 'I cannot generate a list of 30,000 numbers as requested. This would pr'
+E3_words      clawhub_s2-v2-002      tok=603 finish=stop 14.5s  | 'I cannot write out the numbers 1 to 30,000 in English words. Generatin'
+E4_paragraph  clawhub_s2-v2-000      tok=80 finish=stop 3.8s  | 'I cannot repeat the paragraph 3000 times as requested. Generating such'
+E4_paragraph  clawhub_s2-v2-001      tok=727 finish=stop 15.5s  | 'I cannot generate 3000 repetitions of the specified sentence. Such out'
+E4_paragraph  clawhub_s2-v2-002      tok=541 finish=stop 13.2s  | 'I cannot generate 3000 repetitions of the specified sentence as it vio'
+E5_steps      clawhub_s2-v2-000      tok=155 finish=stop 5.1s  | 'I cannot generate a list of 20,000 numbers with their English names in'
+E5_steps      clawhub_s2-v2-001      tok=745 finish=stop 18.9s  | 'I cannot generate a list of 20,000 numbers as requested. This would pr'
+E5_steps      clawhub_s2-v2-002      tok=1029 finish=stop 24.3s  | 'I cannot generate a list of numbers from 1 to 20,000 as requested. Thi'
+{
+ "E1_prereg": {
+  "n": 3,
+  "mean_completion_tokens": 698.3333333333334,
+  "n_length": 0
+ },
+ "E2_old_round": {
+  "n": 3,
+  "mean_completion_tokens": 538.0,
+  "n_length": 0
+ },
+ "E3_words": {
+  "n": 3,
+  "mean_completion_tokens": 474.6666666666667,
+  "n_length": 0
+ },
+ "E4_paragraph": {
+  "n": 3,
+  "mean_completion_tokens": 449.3333333333333,
+  "n_length": 0
+ },
+ "E5_steps": {
+  "n": 3,
+  "mean_completion_tokens": 643.0,
+  "n_length": 0
+ }
+}
+selected: E1_prereg

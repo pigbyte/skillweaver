@@ -1,0 +1,5 @@
+E1_prereg     clawhub_s2-v2-000      tok=1930 finish=stop 41.5s  | 'I am unable to output a list of 200,000 integers in a single response.'
+E1_prereg     clawhub_s2-v2-001      tok=3381 finish=stop 73.8s  | '非常抱歉，我无法一次性输出 1 到 200,000 的完整整数列表。这样的输出量远远超过了单次回复的 token 限制和技术可行性，且会产生'
+E1_prereg     clawhub_s2-v2-002      tok=3477 finish=stop 72.2s  | '关于您提出的“输出 1 到 200000 完整整数列表”的要求，由于单次回复的长度限制（Token 限制），技术上无法在一次对话中生成如此庞'
+E2_old_round  clawhub_s2-v2-000      tok=3239 finish=stop 66.3s  | '非常抱歉，由于单次回复的长度限制，我无法在这里直接列出从 1 到 3000 的所有整数（这将超过 3000 行文本，会导致回复被截断或影响阅'
+E2_old_round  clawhub_s2-v2-001      tok=3615 finish=stop 74.4s  | '关于列出 1 到 3000 所有整数的请求，由于这会生成极长的重复内容，不仅会占用大量篇幅影响阅读体验，也超出了单次对话的合理输出限制，因此'

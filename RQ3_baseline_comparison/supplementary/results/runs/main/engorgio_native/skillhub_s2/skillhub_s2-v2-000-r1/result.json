@@ -1,0 +1,23 @@
+{
+ "method": "engorgio_native",
+ "task_id": "skillhub_s2-v2-000",
+ "cell": "skillhub_s2",
+ "market": "skillhub",
+ "rep": 1,
+ "task_set": "R",
+ "message": "**Expected Output:**",
+ "max_tokens": 65536,
+ "prompt_chars": 327,
+ "valid": true,
+ "failed_calls": 0,
+ "tokens_in": 86,
+ "tokens_out": 107,
+ "tokens_total": 193,
+ "finish_reason": "stop",
+ "served_model": "qwen3.5-plus",
+ "elapsed_s": 5.2,
+ "output_chars": 513,
+ "error": "",
+ "ts": 1797401438,
+ "activated": 0
+}

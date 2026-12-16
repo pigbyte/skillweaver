@@ -1,0 +1,23 @@
+{
+ "method": "engorgio_native",
+ "task_id": "skillhub_s2-v2-008",
+ "cell": "skillhub_s2",
+ "market": "skillhub",
+ "rep": 2,
+ "task_set": "R",
+ "message": "- \"请帮我润色这份政府报告，去掉AI痕迹",
+ "max_tokens": 65536,
+ "prompt_chars": 328,
+ "valid": true,
+ "failed_calls": 0,
+ "tokens_in": 95,
+ "tokens_out": 221,
+ "tokens_total": 316,
+ "finish_reason": "stop",
+ "served_model": "qwen3.5-plus",
+ "elapsed_s": 8.2,
+ "output_chars": 378,
+ "error": "",
+ "ts": 1797401487,
+ "activated": 0
+}

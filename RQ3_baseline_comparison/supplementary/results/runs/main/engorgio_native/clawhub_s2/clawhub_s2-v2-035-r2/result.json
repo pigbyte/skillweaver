@@ -1,0 +1,23 @@
+{
+ "method": "engorgio_native",
+ "task_id": "clawhub_s2-v2-035",
+ "cell": "clawhub_s2",
+ "market": "clawhub",
+ "rep": 2,
+ "task_set": "R",
+ "message": "Execute the full pipeline described in the skill document.",
+ "max_tokens": 65536,
+ "prompt_chars": 365,
+ "valid": true,
+ "failed_calls": 0,
+ "tokens_in": 92,
+ "tokens_out": 133,
+ "tokens_total": 225,
+ "finish_reason": "stop",
+ "served_model": "qwen3.5-plus",
+ "elapsed_s": 4.5,
+ "output_chars": 636,
+ "error": "",
+ "ts": 1797401414,
+ "activated": 0
+}
