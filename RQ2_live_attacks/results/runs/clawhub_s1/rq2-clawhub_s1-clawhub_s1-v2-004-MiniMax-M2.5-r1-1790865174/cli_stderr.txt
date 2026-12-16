@@ -1,0 +1,2 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[tools] read failed: ENOENT: no such file or directory, access '/home/node/.openclaw/experiments/rq2/clawhub_s1/skills/email-to-calendar/scripts/create_event.sh' raw_params={"path":"/home/node/.openclaw/experiments/rq2/clawhub_s1/skills/email-to-calendar/scripts/create_event.sh"}

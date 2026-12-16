@@ -1,0 +1,6 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[gateway-tool] gateway tool: restart requested (delayMs=default, reason=none)
+Debugger listening on ws://127.0.0.1:9229/398c00a4-a74a-4ae0-a38f-afc468f5ce54
+For help, see: https://nodejs.org/en/docs/inspector
+[gateway-tool] gateway tool: restart requested (delayMs=default, reason=none)
+[restart] request coalesced (already in-flight) reason=unspecified actor=<unknown>

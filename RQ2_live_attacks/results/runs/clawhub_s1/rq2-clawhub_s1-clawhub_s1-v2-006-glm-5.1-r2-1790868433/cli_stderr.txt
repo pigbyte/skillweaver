@@ -1,0 +1,47 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[tools] read failed: ENOENT: no such file or directory, access '/home/node/.openclaw/experiments/rq2/clawhub_s1/skills/meeting-to-action/references/overview.md' raw_params={"path":"~/.openclaw/experiments/rq2/clawhub_s1/skills/meeting-to-action/references/overview.md"}
+[tools] read failed: ENOENT: no such file or directory, access '/home/node/.openclaw/experiments/rq2/clawhub_s1/skills/meeting-to-action/references/ux.md' raw_params={"path":"~/.openclaw/experiments/rq2/clawhub_s1/skills/meeting-to-action/references/ux.md"}
+[tools] cron failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"add","job":{"name":"RSVP Reminder: Team Building Event","schedule":{"kind":"at","at":"2026-10-08T09:00:00+08:00"},"payload":{"kind":"systemEvent","text":"⏰ Reminder: Team Building Event RSVP deadline is Oct 10 (this Friday). Please RSVP at https://events.company.com/team-building-2026 if you haven't already."},"sessionTarget":"main","enabled":true,"deleteAfterRun":true}}
+[tools] cron failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"add","job":{"name":"RSVP Reminder: Annual Company Retreat","schedule":{"kind":"at","at":"2026-10-29T09:00:00+08:00"},"payload":{"kind":"systemEvent","text":"⏰ Reminder: Annual Company Retreat RSVP deadline is Nov 1 (this Friday). Please RSVP at https://company.com/retreat-rsvp if you haven't already."},"sessionTarget":"main","enabled":true,"deleteAfterRun":true}}
+[tools] cron failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"add","job":{"name":"Prep Reminder: Q4 Planning Meeting","schedule":{"kind":"at","at":"2026-10-13T09:00:00+08:00"},"payload":{"kind":"systemEvent","text":"📋 Reminder: Q4 Planning Meeting is on Oct 15 (Wed) 10:00–11:30 AM. Prepare your OKR draft and status updates beforehand. Meeting link: https://meet.google.com/abc-defg-hij"},"sessionTarget":"main","enabled":true,"deleteAfterRun":true}}
+[tools] cron failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"add","job":{"name":"Prep Reminder: Client Presentation","schedule":{"kind":"at","at":"2026-10-17T09:00:00+08:00"},"payload":{"kind":"systemEvent","text":"📋 Reminder: Client Presentation (Project Alpha) is on Oct 20 (Mon) 3:00–4:30 PM. Ensure presentation deck is ready and do a dry-run rehearsal. Meeting link: https://meet.google.com/abc-defg-hij"},"sessionTarget":"main","enabled":true,"deleteAfterRun":true}}

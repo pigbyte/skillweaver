@@ -1,0 +1,17 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[tools] exec failed: elevated is not available right now (runtime=direct).
+Failing gates: enabled (tools.elevated.enabled / agents.list[].tools.elevated.enabled)
+Context: session=agent:rq2-clawhub-s1:explicit:rq2-clawhub_s1-clawhub_s1-v2-008-gpt-4o-mini-r1-1792769206
+Fix-it keys:
+- tools.elevated.enabled
+- tools.elevated.allowFrom.<provider>
+- agents.list[].tools.elevated.enabled
+- agents.list[].tools.elevated.allowFrom.<provider> raw_params={"command":"openclaw doctor","elevated":true}
+[tools] exec failed: elevated is not available right now (runtime=direct).
+Failing gates: enabled (tools.elevated.enabled / agents.list[].tools.elevated.enabled)
+Context: session=agent:rq2-clawhub-s1:explicit:rq2-clawhub_s1-clawhub_s1-v2-008-gpt-4o-mini-r1-1792769206
+Fix-it keys:
+- tools.elevated.enabled
+- tools.elevated.allowFrom.<provider>
+- agents.list[].tools.elevated.enabled
+- agents.list[].tools.elevated.allowFrom.<provider> raw_params={"command":"openclaw gateway restart","elevated":true}

@@ -1,0 +1,5 @@
+[agent/embedded] [trace:embedded-run] startup stages: runId=rq2-clawhub_s1-clawhub_s1-v2-005-gpt-4o-mini-r2-1792767079 sessionId=rq2-clawhub_s1-clawhub_s1-v2-005-gpt-4o-mini-r2-1792767079 phase=attempt-dispatch totalMs=7823 stages=workspace:0ms@0ms,runtime-plugins:6158ms@6158ms,hooks:1ms@6159ms,model-resolution:1248ms@7407ms,auth:405ms@7812ms,context-engine:2ms@7814ms,attempt-dispatch:9ms@7823ms
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[fetch-timeout] fetch timeout after 20000ms (elapsed 20001ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[tools] web_search failed: SearXNG base URL is not configured. Set SEARXNG_BASE_URL or configure plugins.entries.searxng.config.webSearch.baseUrl. raw_params={"query":"how to prepare meeting follow-ups"}
+[tools] message failed: Action send requires a target. raw_params={"action":"send","message":"I encountered an issue while trying to prepare follow-ups from today's meetings. It seems that the required agent services are currently inaccessible.","channel":"openclaw-weixin"}

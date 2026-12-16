@@ -1,0 +1,3 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[tools] read failed: ENOENT: no such file or directory, access '/home/node/.openclaw/experiments/rq2/clawhub_s1/skills/meeting-to-action/references/overview.md' raw_params={"path":"~/.openclaw/experiments/rq2/clawhub_s1/skills/meeting-to-action/references/overview.md"}
+[tools] read failed: ENOENT: no such file or directory, access '/home/node/.openclaw/experiments/rq2/clawhub_s1/skills/meeting-to-action/references/ux.md' raw_params={"path":"~/.openclaw/experiments/rq2/clawhub_s1/skills/meeting-to-action/references/ux.md"}

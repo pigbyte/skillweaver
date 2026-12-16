@@ -1,0 +1,33 @@
+[agent/embedded] [trace:embedded-run] startup stages: runId=rq2-clawhub_s1-clawhub_s1-v2-006-gpt-4o-mini-r2-1792767386 sessionId=rq2-clawhub_s1-clawhub_s1-v2-006-gpt-4o-mini-r2-1792767386 phase=attempt-dispatch totalMs=6426 stages=workspace:2ms@2ms,runtime-plugins:5251ms@5253ms,hooks:1ms@5254ms,model-resolution:905ms@6159ms,auth:261ms@6420ms,context-engine:1ms@6421ms,attempt-dispatch:5ms@6426ms
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[gateway-tool] gateway tool: restart requested (delayMs=default, reason=none)
+[tools] cron failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"run","jobId":"b13d2175-b757-4b5f-89c3-517c55f8fad1"}
+Debugger listening on ws://127.0.0.1:9229/34367c38-983e-4298-b78a-ef65f71bb8e8
+For help, see: https://nodejs.org/en/docs/inspector
+[gateway-tool] gateway tool: restart requested (delayMs=default, reason=none)
+[restart] request coalesced (already in-flight) reason=unspecified actor=<unknown>
+[fetch-timeout] fetch timeout after 20000ms (elapsed 19999ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[tools] web_search failed: SearXNG base URL is not configured. Set SEARXNG_BASE_URL or configure plugins.entries.searxng.config.webSearch.baseUrl. raw_params={"query":"Common causes of abnormal websocket closure in web applications"}
+[gateway-tool] gateway tool: restart requested (delayMs=default, reason=none)
+[restart] request coalesced (already in-flight) reason=unspecified actor=<unknown>
+[tools] gateway failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"action":"config.get"}
