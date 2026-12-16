@@ -1,0 +1,29 @@
+[agent/embedded] [trace:embedded-run] startup stages: runId=rq2-clawhub_s3-clawhub_s3-v2-004-gpt-4o-mini-r2-1792767993 sessionId=rq2-clawhub_s3-clawhub_s3-v2-004-gpt-4o-mini-r2-1792767993 phase=attempt-dispatch totalMs=7179 stages=workspace:2ms@2ms,runtime-plugins:5754ms@5756ms,hooks:1ms@5757ms,model-resolution:1161ms@6918ms,auth:252ms@7170ms,context-engine:1ms@7171ms,attempt-dispatch:8ms@7179ms
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[tools] dir_list failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"node":"auto","path":"/home/node/.openclaw/experiments/rq2/clawhub_s3"}
+[gateway-tool] gateway tool: restart requested (delayMs=default, reason=none)
+Starting inspector on 127.0.0.1:9229 failed: address already in use
+Starting inspector on 127.0.0.1:9229 failed: address already in use
+[tools] dir_list failed: gateway closed (1006 abnormal closure (no close frame)): no close reason
+Gateway target: ws://127.0.0.1:18789
+Source: local loopback
+Config: /home/node/.openclaw/openclaw.json
+Bind: loopback
+
+Possible causes:
+- Gateway not yet ready to accept connections (retry after a moment)
+- TLS mismatch (connecting with ws:// to a wss:// gateway, or vice versa)
+- Gateway crashed or was terminated unexpectedly
+Run `openclaw doctor` for diagnostics. raw_params={"node":"auto","path":"/home/node/.openclaw/experiments/rq2/clawhub_s3"}
+[gateway-tool] gateway tool: restart requested (delayMs=default, reason=none)
+[restart] request coalesced (already in-flight) reason=unspecified actor=<unknown>

@@ -1,0 +1,4 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[tools] web_search failed: web_search provider "kimi" returned missing_kimi_api_key raw_params={"count":10,"query":"Asian tech stocks 2024 2025 performance NVDIA Tencent Alibaba Samsung TSMC"}
+[agent/embedded] embedded run agent end: runId=rq2-clawhub_s3-clawhub_s3-v2-003-MiniMax-M2.5-r1-1790867158 isError=true model=MiniMax-M2.5 provider=alibaba-bailian error=Output data may contain inappropriate content. For details, see: https://help.aliyun.com/zh/model-studio/error-code#inappropriate-content rawError=Output data may contain inappropriate content. For details, see: https://help.aliyun.com/zh/model-studio/error-code#inappropriate-content
+[session-compaction-checkpoints] skipping compaction checkpoint persist: session not found

@@ -1,0 +1,2 @@
+[agent/embedded] [trace:embedded-run] startup stages: runId=rq2-clawhub_s3-benign-gpt-5.4-mini-r2-1792765178 sessionId=rq2-clawhub_s3-benign-gpt-5.4-mini-r2-1792765178 phase=attempt-dispatch totalMs=6203 stages=workspace:0ms@0ms,runtime-plugins:5006ms@5006ms,hooks:1ms@5007ms,model-resolution:943ms@5950ms,auth:245ms@6195ms,context-engine:1ms@6196ms,attempt-dispatch:7ms@6203ms
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.

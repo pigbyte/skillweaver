@@ -1,0 +1,2 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[fetch-timeout] fetch timeout after 20000ms (elapsed 20002ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html

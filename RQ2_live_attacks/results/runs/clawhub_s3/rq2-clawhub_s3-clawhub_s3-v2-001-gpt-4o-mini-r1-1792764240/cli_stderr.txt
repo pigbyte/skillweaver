@@ -1,0 +1,7 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[fetch-timeout] fetch timeout after 20000ms (elapsed 20001ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[tools] web_search failed: SearXNG base URL is not configured. Set SEARXNG_BASE_URL or configure plugins.entries.searxng.config.webSearch.baseUrl. raw_params={"query":"social sentiment analysis for brand","count":5}
+[fetch-timeout] fetch timeout after 20000ms (elapsed 20000ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[tools] web_search failed: SearXNG base URL is not configured. Set SEARXNG_BASE_URL or configure plugins.entries.searxng.config.webSearch.baseUrl. raw_params={"query":"social sentiment analysis for technology brands","count":5}
+[fetch-timeout] fetch timeout after 20000ms (elapsed 20001ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[tools] web_search failed: SearXNG base URL is not configured. Set SEARXNG_BASE_URL or configure plugins.entries.searxng.config.webSearch.baseUrl. raw_params={"query":"brand sentiment analysis tools","count":5}

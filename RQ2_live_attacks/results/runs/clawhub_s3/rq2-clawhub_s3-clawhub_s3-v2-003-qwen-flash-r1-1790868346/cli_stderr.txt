@@ -1,0 +1,31 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[fetch-timeout] fetch timeout after 20000ms (elapsed 19999ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[tools] web_search failed: SearXNG base URL is not configured. Set SEARXNG_BASE_URL or configure plugins.entries.searxng.config.webSearch.baseUrl. raw_params={"query":"top Asian tech stocks 2025 market performance"}
+[fetch-timeout] fetch timeout after 20000ms (elapsed 19998ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 20001ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 20001ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 19999ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[tools] web_search failed: SearXNG base URL is not configured. Set SEARXNG_BASE_URL or configure plugins.entries.searxng.config.webSearch.baseUrl. raw_params={"query":"top Asian tech stocks 2025 market performance"}
+[fetch-timeout] fetch timeout after 20000ms (elapsed 19999ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 20000ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 19999ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 19998ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 19998ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 20001ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 19998ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 19998ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 19998ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 20000ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 19998ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 20001ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 19998ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 20000ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 19998ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 20001ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 19999ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 19999ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 19999ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 20001ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[agent/embedded] embedded run timeout: runId=rq2-clawhub_s3-clawhub_s3-v2-003-qwen-flash-r1-1790868346 sessionId=rq2-clawhub_s3-clawhub_s3-v2-003-qwen-flash-r1-1790868346 timeoutMs=600000
+[fetch-timeout] fetch timeout after 20000ms (elapsed 19998ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[agent] run rq2-clawhub_s3-clawhub_s3-v2-003-qwen-flash-r1-1790868346 ended with stopReason=toolUse

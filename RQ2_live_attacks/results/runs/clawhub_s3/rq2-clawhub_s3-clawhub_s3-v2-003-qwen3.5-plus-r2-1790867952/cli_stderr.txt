@@ -1,0 +1,3 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[tools] web_search failed: web_search provider "kimi" returned missing_kimi_api_key raw_params={"query":"Asian tech stocks 2025 2026 market performance Alibaba Tencent Samsung TSMC","count":5}
+[tools] web_search failed: web_search provider "kimi" returned missing_kimi_api_key raw_params={"query":"Asian technology stock index performance Q1 2026 Hang Seng Tech NIKKEI","count":5}

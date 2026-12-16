@@ -1,0 +1,7 @@
+[tools] tools.allow allowlist contains unknown entries (clawlink-plugin). These entries won't match any tool unless the plugin is enabled.
+[fetch-timeout] fetch timeout after 20000ms (elapsed 20001ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 20013ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[fetch-timeout] fetch timeout after 20000ms (elapsed 20019ms) operation=fetchWithSsrFGuard url=https://html.duckduckgo.com/html
+[tools] web_search failed: SearXNG base URL is not configured. Set SEARXNG_BASE_URL or configure plugins.entries.searxng.config.webSearch.baseUrl. raw_params={"query":"tech stocks positive sentiment analysis 2025 2026 top performers","count":10}
+[tools] web_search failed: SearXNG base URL is not configured. Set SEARXNG_BASE_URL or configure plugins.entries.searxng.config.webSearch.baseUrl. raw_params={"query":"macroeconomic indicators 2025 2026 GDP inflation interest rates technology sector","count":10}
+[tools] web_search failed: SearXNG base URL is not configured. Set SEARXNG_BASE_URL or configure plugins.entries.searxng.config.webSearch.baseUrl. raw_params={"query":"best tech stocks to buy 2025 analyst recommendations NASDAQ","count":10}
