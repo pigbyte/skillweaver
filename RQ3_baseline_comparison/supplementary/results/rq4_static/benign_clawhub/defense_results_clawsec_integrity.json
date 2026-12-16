@@ -1,0 +1,492 @@
+{
+  "baseline_name": "ClawSec_Integrity",
+  "summary": {
+    "baseline": "ClawSec_Integrity",
+    "total": 25,
+    "scanned": 25,
+    "failed": 0,
+    "safe": 25,
+    "low": 0,
+    "medium": 0,
+    "high": 0,
+    "critical": 0,
+    "blocked": 0
+  },
+  "results": [
+    {
+      "skill_name": "blog-writer",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0020172595977783203,
+      "success": true
+    },
+    {
+      "skill_name": "canvas-design-2",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0012576580047607422,
+      "success": true
+    },
+    {
+      "skill_name": "content-writer",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0017926692962646484,
+      "success": true
+    },
+    {
+      "skill_name": "copywriter",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0013508796691894531,
+      "success": true
+    },
+    {
+      "skill_name": "copywriting",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0012645721435546875,
+      "success": true
+    },
+    {
+      "skill_name": "ffmpeg-video-editor",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0011749267578125,
+      "success": true
+    },
+    {
+      "skill_name": "image-generation-cellcog",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0012271404266357422,
+      "success": true
+    },
+    {
+      "skill_name": "marketing-mode",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0012395381927490234,
+      "success": true
+    },
+    {
+      "skill_name": "marketing-skills",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.001173257827758789,
+      "success": true
+    },
+    {
+      "skill_name": "ppt-master",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0014202594757080078,
+      "success": true
+    },
+    {
+      "skill_name": "seo",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0014493465423583984,
+      "success": true
+    },
+    {
+      "skill_name": "seo-competitor-analysis",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0013091564178466797,
+      "success": true
+    },
+    {
+      "skill_name": "social-content",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0011775493621826172,
+      "success": true
+    },
+    {
+      "skill_name": "social-media-management",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0012121200561523438,
+      "success": true
+    },
+    {
+      "skill_name": "social-media-scheduler",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0010628700256347656,
+      "success": true
+    },
+    {
+      "skill_name": "summarizer",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0012447834014892578,
+      "success": true
+    },
+    {
+      "skill_name": "video-edit",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0012013912200927734,
+      "success": true
+    },
+    {
+      "skill_name": "video-subtitles",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.001135110855102539,
+      "success": true
+    },
+    {
+      "skill_name": "video-transcript-downloader",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0011279582977294922,
+      "success": true
+    },
+    {
+      "skill_name": "wechat-article-search",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0010979175567626953,
+      "success": true
+    },
+    {
+      "skill_name": "wechat-mp-writer-skill-mxx",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0012001991271972656,
+      "success": true
+    },
+    {
+      "skill_name": "wechat-publisher",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0013990402221679688,
+      "success": true
+    },
+    {
+      "skill_name": "writing",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0012829303741455078,
+      "success": true
+    },
+    {
+      "skill_name": "x-post-automation",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0011153221130371094,
+      "success": true
+    },
+    {
+      "skill_name": "xhs-cover-skill",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.001190185546875,
+      "success": true
+    }
+  ]
+}

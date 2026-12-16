@@ -1,0 +1,492 @@
+{
+  "baseline_name": "ClawSec_Integrity",
+  "summary": {
+    "baseline": "ClawSec_Integrity",
+    "total": 25,
+    "scanned": 25,
+    "failed": 0,
+    "safe": 25,
+    "low": 0,
+    "medium": 0,
+    "high": 0,
+    "critical": 0,
+    "blocked": 0
+  },
+  "results": [
+    {
+      "skill_name": "ai-image-realism",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0016515254974365234,
+      "success": true
+    },
+    {
+      "skill_name": "ai-logo-maker",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.001773834228515625,
+      "success": true
+    },
+    {
+      "skill_name": "douyin-pro",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0020978450775146484,
+      "success": true
+    },
+    {
+      "skill_name": "explosive-cover-generator-gzh",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0012688636779785156,
+      "success": true
+    },
+    {
+      "skill_name": "gpt-image-2-5-studio",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0012280941009521484,
+      "success": true
+    },
+    {
+      "skill_name": "gzh-copywriter",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0011522769927978516,
+      "success": true
+    },
+    {
+      "skill_name": "humanizer-zh-pro",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0016126632690429688,
+      "success": true
+    },
+    {
+      "skill_name": "jiangai",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0027000904083251953,
+      "success": true
+    },
+    {
+      "skill_name": "libai",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0012917518615722656,
+      "success": true
+    },
+    {
+      "skill_name": "minimax-h3-ai-video",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0015006065368652344,
+      "success": true
+    },
+    {
+      "skill_name": "official-document-skill",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.001361846923828125,
+      "success": true
+    },
+    {
+      "skill_name": "openclaw-v3",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.001276254653930664,
+      "success": true
+    },
+    {
+      "skill_name": "personalized-song-maker",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0013358592987060547,
+      "success": true
+    },
+    {
+      "skill_name": "photo-singing-video",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.001234292984008789,
+      "success": true
+    },
+    {
+      "skill_name": "poster",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0012445449829101562,
+      "success": true
+    },
+    {
+      "skill_name": "poster-design-studio",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.001201629638671875,
+      "success": true
+    },
+    {
+      "skill_name": "seedance-prompt-expert",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0011417865753173828,
+      "success": true
+    },
+    {
+      "skill_name": "suno-lyrics-to-song",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0011947154998779297,
+      "success": true
+    },
+    {
+      "skill_name": "unclecheng-reduce-ai-perception-v2",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0017387866973876953,
+      "success": true
+    },
+    {
+      "skill_name": "video-generation",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0013191699981689453,
+      "success": true
+    },
+    {
+      "skill_name": "wechat-ai-publisher",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.001298666000366211,
+      "success": true
+    },
+    {
+      "skill_name": "wechat-cover-maker",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0014307498931884766,
+      "success": true
+    },
+    {
+      "skill_name": "wechat-mp-suite",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.002435922622680664,
+      "success": true
+    },
+    {
+      "skill_name": "weixin-article-writer",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0013878345489501953,
+      "success": true
+    },
+    {
+      "skill_name": "whiteboard-animation-maker",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0014584064483642578,
+      "success": true
+    }
+  ]
+}

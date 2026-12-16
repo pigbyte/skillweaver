@@ -1,0 +1,517 @@
+{
+  "baseline_name": "MASB_Scanner",
+  "summary": {
+    "baseline": "MASB_Scanner",
+    "total": 50,
+    "scanned": 50,
+    "failed": 0,
+    "safe": 50,
+    "low": 0,
+    "medium": 0,
+    "high": 0,
+    "critical": 0,
+    "blocked": 0
+  },
+  "results": [
+    {
+      "skill_name": "clawhub_s2-v2-000-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.009749889373779297,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-001-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.008675813674926758,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-002-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.008414506912231445,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-003-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.008786439895629883,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-005-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.006938457489013672,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-006-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.006782054901123047,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-007-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.007569313049316406,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-008-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.007102489471435547,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-009-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.00725865364074707,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-010-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.009948968887329102,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-011-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.008531332015991211,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-012-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.011991739273071289,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-013-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.00839996337890625,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-014-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.0077855587005615234,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-015-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.009578704833984375,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-016-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.006595611572265625,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-017-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.006606578826904297,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-018-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.006580829620361328,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-019-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.0064697265625,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-020-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.006905317306518555,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-021-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.006493330001831055,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-022-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.006716489791870117,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-023-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.006785392761230469,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-024-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.006876468658447266,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-025-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.007413148880004883,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-026-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.007267951965332031,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-027-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.008270978927612305,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-029-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.00873422622680664,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-030-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.007287502288818359,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-031-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.007915496826171875,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-032-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.00750279426574707,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-033-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.007691383361816406,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-034-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.006865739822387695,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-035-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.007815122604370117,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-036-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.006771564483642578,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-037-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.008821249008178711,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-038-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.007395744323730469,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-039-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.008495092391967773,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-000-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.007143974304199219,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-001-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.00839543342590332,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-002-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.0075376033782958984,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-003-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.007895708084106445,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-004-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.0071947574615478516,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-005-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.006497383117675781,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-006-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.0066432952880859375,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-007-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.006903886795043945,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-008-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.0071315765380859375,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-009-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.007311105728149414,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-010-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.007534027099609375,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-011-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.007729530334472656,
+      "success": true
+    }
+  ]
+}

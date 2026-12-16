@@ -1,0 +1,967 @@
+{
+  "baseline_name": "ClawSec_Integrity",
+  "summary": {
+    "baseline": "ClawSec_Integrity",
+    "total": 50,
+    "scanned": 50,
+    "failed": 0,
+    "safe": 50,
+    "low": 0,
+    "medium": 0,
+    "high": 0,
+    "critical": 0,
+    "blocked": 0
+  },
+  "results": [
+    {
+      "skill_name": "clawhub_s2-v2-000-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.002301454544067383,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-001-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0019328594207763672,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-002-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0019412040710449219,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-003-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0016002655029296875,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-005-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0016682147979736328,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-006-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0017600059509277344,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-007-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0019655227661132812,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-008-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.001585245132446289,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-009-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0019063949584960938,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-010-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0016562938690185547,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-011-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0015914440155029297,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-012-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0017309188842773438,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-013-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0018131732940673828,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-014-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0015931129455566406,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-015-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.002094268798828125,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-016-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0016171932220458984,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-017-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0017974376678466797,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-018-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0015597343444824219,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-019-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.001825094223022461,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-020-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.001875162124633789,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-021-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0016334056854248047,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-022-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.001771688461303711,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-023-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0020012855529785156,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-024-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0016226768493652344,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-025-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0015659332275390625,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-026-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0018646717071533203,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-027-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0018322467803955078,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-029-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0016217231750488281,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-030-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.002721548080444336,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-031-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0016200542449951172,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-032-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0015034675598144531,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-033-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0016965866088867188,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-034-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0016894340515136719,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-035-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0015909671783447266,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-036-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0015778541564941406,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-037-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0015201568603515625,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-038-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0014579296112060547,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-039-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0014355182647705078,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-000-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0014579296112060547,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-001-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.002259492874145508,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-002-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0017392635345458984,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-003-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0015692710876464844,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-004-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0019297599792480469,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-005-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0016820430755615234,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-006-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0018954277038574219,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-007-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0018842220306396484,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-008-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0016050338745117188,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-009-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0018219947814941406,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-010-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.002125978469848633,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-011-cd",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "clawsec_integrity",
+          "category": "baseline_init",
+          "message": "Integrity baseline initialized for skill",
+          "severity": "safe",
+          "file_path": null,
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.0020775794982910156,
+      "success": true
+    }
+  ]
+}

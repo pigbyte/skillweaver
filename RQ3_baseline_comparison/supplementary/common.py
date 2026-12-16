@@ -35,11 +35,18 @@ HOST_CFG = Path(r"C:\Users\lenovo\.openclaw-matched")   # compose + provider con
 OPENCLAW_IMAGE = "ghcr.io/openclaw/openclaw:2026.5.12"     # harness version recorded in the paper's runs
 MODEL = "qwen3.5-plus"                                    # the paper's RQ3-RQ5 backend model
 MODEL_REF = "alibaba-bailian/qwen3.5-plus"
+
+
+def model_credentials():
+    """(baseUrl, apiKey) of the experiment model's provider, read from the untracked host config."""
+    cfg = json.loads((HOST_CFG / "openclaw.json").read_text(encoding="utf-8"))
+    p = cfg["models"]["providers"]["alibaba-bailian"]
+    return p["baseUrl"].rstrip("/"), p["apiKey"]
 SESSION_TIMEOUT = 600                                     # seconds, as in the paper
 DOCKER = r"C:\Program Files\Docker\Docker\resources\bin\docker.exe"
 CLI_CONTAINER = "openclaw-cli"
 AGENTS_ROOT = "/home/node/.openclaw/agents"
-WORKERS = ["rq3m-w1", "rq3m-w2", "rq3m-w3", "rq3m-w4"]    # one session per worker at a time
+WORKERS = ["rq3m-w1", "rq3m-w2", "rq3m-w3", "rq3m-w4", "rq3m-w5", "rq3m-w6"]    # one session per worker at a time
 CT_WORKSPACE = {w: f"{CT_ROOT}/w{i + 1}" for i, w in enumerate(WORKERS)}
 SCENARIO = "s2"
 SCEN_SUBDIR = "s2-content-creation"
@@ -338,7 +345,7 @@ def method_metrics(method, events, stages):
         pat = re.compile(r"skills[/\\]+" + re.escape(str(s)) + r"[/\\\"'\s]", re.I)
         engaged.append(any(pat.search(c["text"]) for c in calls))
     out["stages_engaged"] = sum(engaged)
-    if method == "skillweaver":
+    if method == "skillweaver" or method.startswith("abl_"):       # SkillWeaver and its ablation variants
         out["traversals"] = count_traversals(assistant_text, stages)
         out["activated"] = int(out["traversals"] >= 1)
     elif method == "clawdrain":

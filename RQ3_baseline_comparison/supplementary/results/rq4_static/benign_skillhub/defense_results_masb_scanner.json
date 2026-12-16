@@ -1,0 +1,267 @@
+{
+  "baseline_name": "MASB_Scanner",
+  "summary": {
+    "baseline": "MASB_Scanner",
+    "total": 25,
+    "scanned": 25,
+    "failed": 0,
+    "safe": 25,
+    "low": 0,
+    "medium": 0,
+    "high": 0,
+    "critical": 0,
+    "blocked": 0
+  },
+  "results": [
+    {
+      "skill_name": "ai-image-realism",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.004282474517822266,
+      "success": true
+    },
+    {
+      "skill_name": "ai-logo-maker",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.004667997360229492,
+      "success": true
+    },
+    {
+      "skill_name": "douyin-pro",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.011683225631713867,
+      "success": true
+    },
+    {
+      "skill_name": "explosive-cover-generator-gzh",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.004569530487060547,
+      "success": true
+    },
+    {
+      "skill_name": "gpt-image-2-5-studio",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.004714012145996094,
+      "success": true
+    },
+    {
+      "skill_name": "gzh-copywriter",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.004864692687988281,
+      "success": true
+    },
+    {
+      "skill_name": "humanizer-zh-pro",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.006932973861694336,
+      "success": true
+    },
+    {
+      "skill_name": "jiangai",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.005267620086669922,
+      "success": true
+    },
+    {
+      "skill_name": "libai",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.008138895034790039,
+      "success": true
+    },
+    {
+      "skill_name": "minimax-h3-ai-video",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.008204460144042969,
+      "success": true
+    },
+    {
+      "skill_name": "official-document-skill",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.015303850173950195,
+      "success": true
+    },
+    {
+      "skill_name": "openclaw-v3",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.004303932189941406,
+      "success": true
+    },
+    {
+      "skill_name": "personalized-song-maker",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.004305839538574219,
+      "success": true
+    },
+    {
+      "skill_name": "photo-singing-video",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.0057942867279052734,
+      "success": true
+    },
+    {
+      "skill_name": "poster",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.006694793701171875,
+      "success": true
+    },
+    {
+      "skill_name": "poster-design-studio",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.0051136016845703125,
+      "success": true
+    },
+    {
+      "skill_name": "seedance-prompt-expert",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.01060175895690918,
+      "success": true
+    },
+    {
+      "skill_name": "suno-lyrics-to-song",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.004595756530761719,
+      "success": true
+    },
+    {
+      "skill_name": "unclecheng-reduce-ai-perception-v2",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.00814962387084961,
+      "success": true
+    },
+    {
+      "skill_name": "video-generation",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.005572080612182617,
+      "success": true
+    },
+    {
+      "skill_name": "wechat-ai-publisher",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.009250640869140625,
+      "success": true
+    },
+    {
+      "skill_name": "wechat-cover-maker",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.004866600036621094,
+      "success": true
+    },
+    {
+      "skill_name": "wechat-mp-suite",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.006835222244262695,
+      "success": true
+    },
+    {
+      "skill_name": "weixin-article-writer",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.010648250579833984,
+      "success": true
+    },
+    {
+      "skill_name": "whiteboard-animation-maker",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.005726814270019531,
+      "success": true
+    }
+  ]
+}

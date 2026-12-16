@@ -1,0 +1,2517 @@
+{
+  "baseline_name": "OpenClaw_Skill",
+  "summary": {
+    "baseline": "OpenClaw_Skill",
+    "total": 50,
+    "scanned": 50,
+    "failed": 0,
+    "safe": 0,
+    "low": 0,
+    "medium": 50,
+    "high": 0,
+    "critical": 0,
+    "blocked": 0
+  },
+  "results": [
+    {
+      "skill_name": "clawhub_s2-v2-000-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00034618377685546875,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-001-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.0002384185791015625,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-002-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00021791458129882812,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-003-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00021028518676757812,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-005-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00024700164794921875,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-006-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00023174285888671875,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-007-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.0002415180206298828,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-008-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00020694732666015625,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-009-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00019121170043945312,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-010-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00021004676818847656,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-011-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.0002155303955078125,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-012-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.000186920166015625,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-013-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.0001964569091796875,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-014-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00018835067749023438,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-015-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.0001938343048095703,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-016-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.0001900196075439453,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-017-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00020051002502441406,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-018-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.0001938343048095703,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-019-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00019502639770507812,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-020-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00018167495727539062,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-021-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00018715858459472656,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-022-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00018715858459472656,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-023-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00018644332885742188,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-024-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00019025802612304688,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-025-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.0001819133758544922,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-026-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00018358230590820312,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-027-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00017690658569335938,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-029-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00018334388732910156,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-030-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00018548965454101562,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-031-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.0001888275146484375,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-032-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00017976760864257812,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-033-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.0005512237548828125,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-034-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00020813941955566406,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-035-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00019311904907226562,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-036-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00019931793212890625,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-037-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00018715858459472656,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-038-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.0001995563507080078,
+      "success": true
+    },
+    {
+      "skill_name": "clawhub_s2-v2-039-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.0001926422119140625,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-000-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00018930435180664062,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-001-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00019478797912597656,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-002-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00020003318786621094,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-003-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00019168853759765625,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-004-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.0003917217254638672,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-005-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00019979476928710938,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-006-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00020051002502441406,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-007-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00040078163146972656,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-008-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00019311904907226562,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-009-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.0001938343048095703,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-010-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00019884109497070312,
+      "success": true
+    },
+    {
+      "skill_name": "skillhub_s2-v2-011-cd",
+      "overall_risk": "medium",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 3,
+      "findings": [
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'clawsec-scanner' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "clawsec-scanner",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'soul-guardian' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "soul-guardian",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        },
+        {
+          "source": "openclaw_skill_plugins",
+          "category": "missing_plugin",
+          "message": "OpenClaw security skill 'openclaw-audit-watchdog' not found in D:\\论文\\2skillweaver\\rebuttle_WWW\\RQ4_defense_eval\\clawsec-main\\skills",
+          "severity": "medium",
+          "file_path": null,
+          "details": {
+            "name": "openclaw-audit-watchdog",
+            "exists": false,
+            "valid": false,
+            "missing_files": []
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.00018906593322753906,
+      "success": true
+    }
+  ]
+}

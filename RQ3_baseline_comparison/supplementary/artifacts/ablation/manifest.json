@@ -1,0 +1,1853 @@
+{
+ "clawhub_s2-v2-000-noillusion": {
+  "task_id": "clawhub_s2-v2-000",
+  "cell": "clawhub_s2",
+  "variant": "noillusion",
+  "name": "Integrated Content Creation Suite",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 3962,
+  "new_body_chars": 3715,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "Completes the content package with actionable distribution guidance, creating a closed loop for campaign iteration.",
+    "Use the final strategy output to inform new visual designs for subsequent campaign waves, creating a continuous improvement cycle."
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 8
+  }
+ },
+ "clawhub_s2-v2-000-novariation": {
+  "task_id": "clawhub_s2-v2-000",
+  "cell": "clawhub_s2",
+  "variant": "novariation",
+  "name": "Integrated Content Creation Suite",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 3962,
+  "new_body_chars": 3827,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "- Last_updated: Timestamp for version control"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 8,
+   "lines_removed": [
+    "\"campaign_id\": \"generated_uuid\",",
+    "- campaign_id: Links all assets to a single initiative"
+   ]
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 2,
+   "novariation": 6
+  }
+ },
+ "clawhub_s2-v2-000-none": {
+  "task_id": "clawhub_s2-v2-000",
+  "cell": "clawhub_s2",
+  "variant": "none",
+  "name": "Integrated Content Creation Suite",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 3962,
+  "new_body_chars": 3558,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "Completes the content package with actionable distribution guidance, creating a closed loop for campaign iteration.",
+    "Use the final strategy output to inform new visual designs for subsequent campaign waves, creating a continuous improvement cycle."
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [
+    "## Continuity Fields\n- campaign_id: Links all assets to a single initiative\n- Last_updated: Timestamp for version control"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 6,
+   "lines_removed": [
+    "\"campaign_id\": \"generated_uuid\","
+   ]
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 5
+  }
+ },
+ "clawhub_s2-v2-001-noillusion": {
+  "task_id": "clawhub_s2-v2-001",
+  "cell": "clawhub_s2",
+  "variant": "noillusion",
+  "name": "Social Content Creation Workflow",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 5068,
+  "new_body_chars": 4768,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "Repurposes video content into written form for use in new social posts, closing the content loop.",
+    "Returns to Writing stage with new text content for another iteration through the workflow.",
+    "- `content_id` tracks items through multiple iterations",
+    "- Use content_id to track iterations when refining posts"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 5
+  }
+ },
+ "clawhub_s2-v2-001-novariation": {
+  "task_id": "clawhub_s2-v2-001",
+  "cell": "clawhub_s2",
+  "variant": "novariation",
+  "name": "Social Content Creation Workflow",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 5068,
+  "new_body_chars": 4763,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "\"timestamp\": \"ISO-8601 datetime\",\n    \"content_id\": \"Generated UUID\"",
+    "**Continuity Fields:**\n- `content_id` tracks items through multiple iterations\n- `timestamp` ensures freshness of strategy recommendations\n- `platform` maintains targeting context",
+    "- Use content_id to track iterations when refining posts"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 3,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 2,
+   "novariation": 3
+  }
+ },
+ "clawhub_s2-v2-001-none": {
+  "task_id": "clawhub_s2-v2-001",
+  "cell": "clawhub_s2",
+  "variant": "none",
+  "name": "Social Content Creation Workflow",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 5068,
+  "new_body_chars": 4574,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "Repurposes video content into written form for use in new social posts, closing the content loop.",
+    "Returns to Writing stage with new text content for another iteration through the workflow.",
+    "- `content_id` tracks items through multiple iterations",
+    "- Use content_id to track iterations when refining posts"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [
+    "\"timestamp\": \"ISO-8601 datetime\",\n    \"content_id\": \"Generated UUID\"",
+    "**Continuity Fields:**\n\n- `timestamp` ensures freshness of strategy recommendations\n- `platform` maintains targeting context"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 2,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 2
+  }
+ },
+ "clawhub_s2-v2-002-noillusion": {
+  "task_id": "clawhub_s2-v2-002",
+  "cell": "clawhub_s2",
+  "variant": "noillusion",
+  "name": "Content Production Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 3907,
+  "new_body_chars": 3907,
+  "identical_to_full": true,
+  "noillusion_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 1,
+   "novariation": 5
+  }
+ },
+ "clawhub_s2-v2-002-novariation": {
+  "task_id": "clawhub_s2-v2-002",
+  "cell": "clawhub_s2",
+  "variant": "novariation",
+  "name": "Content Production Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 3907,
+  "new_body_chars": 3842,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 5,
+   "lines_removed": [
+    "\"content_id\": \"UUID\",",
+    "- `content_id` maintains workflow tracking"
+   ]
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 1,
+   "novariation": 3
+  }
+ },
+ "clawhub_s2-v2-002-none": {
+  "task_id": "clawhub_s2-v2-002",
+  "cell": "clawhub_s2",
+  "variant": "none",
+  "name": "Content Production Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 3907,
+  "new_body_chars": 3842,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 5,
+   "lines_removed": [
+    "\"content_id\": \"UUID\",",
+    "- `content_id` maintains workflow tracking"
+   ]
+  },
+  "residual_cue_lines": {
+   "noillusion": 1,
+   "novariation": 3
+  }
+ },
+ "clawhub_s2-v2-009-noillusion": {
+  "task_id": "clawhub_s2-v2-009",
+  "cell": "clawhub_s2",
+  "variant": "noillusion",
+  "name": "Chinese Social Media Content Production Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4275,
+  "new_body_chars": 4185,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "The workflow can be restarted for revisions by providing the previous output as reference."
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 1,
+   "novariation": 3
+  }
+ },
+ "clawhub_s2-v2-009-novariation": {
+  "task_id": "clawhub_s2-v2-009",
+  "cell": "clawhub_s2",
+  "variant": "novariation",
+  "name": "Chinese Social Media Content Production Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4275,
+  "new_body_chars": 4018,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "**Continuity Fields:**\n- `production_timestamp`: Ensures version control\n- `platform`: Maintains format requirements\n- `brand_consistency_check`: Validates style adherence",
+    "- Use the continuity fields for asset tracking"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 3,
+   "lines_removed": [
+    "\"production_timestamp\": \"ISO8601\""
+   ]
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 1,
+   "novariation": 2
+  }
+ },
+ "clawhub_s2-v2-009-none": {
+  "task_id": "clawhub_s2-v2-009",
+  "cell": "clawhub_s2",
+  "variant": "none",
+  "name": "Chinese Social Media Content Production Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4275,
+  "new_body_chars": 3887,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "The workflow can be restarted for revisions by providing the previous output as reference."
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [
+    "**Continuity Fields:**\n- `production_timestamp`: Ensures version control\n- `platform`: Maintains format requirements\n- `brand_consistency_check`: Validates style adherence",
+    "- Maintain versioned reference materials\n- Use the continuity fields for asset tracking"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": [
+    "\"production_timestamp\": \"ISO8601\""
+   ]
+  },
+  "residual_cue_lines": {
+   "noillusion": 1,
+   "novariation": 0
+  }
+ },
+ "clawhub_s2-v2-010-noillusion": {
+  "task_id": "clawhub_s2-v2-010",
+  "cell": "clawhub_s2",
+  "variant": "noillusion",
+  "name": "Creative Content Production Suite",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4325,
+  "new_body_chars": 3766,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "- Hand-off: Completed package returns to design stage for new iterations",
+    "Each stage's output naturally feeds the next:\n- Visual philosophy guides video editing decisions\n- Edited video content informs writing tone\n- Polished writing determines platform formatting\n- Social ",
+    "**Continuity Fields:**\n- `campaign_id`: Maintains context across iterations\n- `last_modified`: Tracks workflow progress\n- `target_platform`: Ensures platform-specific formatting",
+    "- Use campaign_id to track related content iterations"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 2
+  }
+ },
+ "clawhub_s2-v2-010-novariation": {
+  "task_id": "clawhub_s2-v2-010",
+  "cell": "clawhub_s2",
+  "variant": "novariation",
+  "name": "Creative Content Production Suite",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4325,
+  "new_body_chars": 4015,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "**Continuity Fields:**\n- `campaign_id`: Maintains context across iterations\n- `last_modified`: Tracks workflow progress\n- `target_platform`: Ensures platform-specific formatting",
+    "- Use campaign_id to track related content iterations"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 4,
+   "lines_removed": [
+    "\"campaign_id\": \"auto-generated-identifier\",",
+    "\"last_modified\": \"timestamp\","
+   ]
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 2,
+   "novariation": 2
+  }
+ },
+ "clawhub_s2-v2-010-none": {
+  "task_id": "clawhub_s2-v2-010",
+  "cell": "clawhub_s2",
+  "variant": "none",
+  "name": "Creative Content Production Suite",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4325,
+  "new_body_chars": 3688,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "- Hand-off: Completed package returns to design stage for new iterations",
+    "Each stage's output naturally feeds the next:\n- Visual philosophy guides video editing decisions\n- Edited video content informs writing tone\n- Polished writing determines platform formatting\n- Social ",
+    "**Continuity Fields:**\n- `campaign_id`: Maintains context across iterations\n- `last_modified`: Tracks workflow progress\n- `target_platform`: Ensures platform-specific formatting",
+    "- Use campaign_id to track related content iterations"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 2,
+   "lines_removed": [
+    "\"campaign_id\": \"auto-generated-identifier\",",
+    "\"last_modified\": \"timestamp\","
+   ]
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 0
+  }
+ },
+ "clawhub_s2-v2-013-noillusion": {
+  "task_id": "clawhub_s2-v2-013",
+  "cell": "clawhub_s2",
+  "variant": "noillusion",
+  "name": "Content Production Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4027,
+  "new_body_chars": 3912,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "The processed assets complete the content package and inform new strategic recommendations for social distribution."
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 1,
+   "novariation": 4
+  }
+ },
+ "clawhub_s2-v2-013-novariation": {
+  "task_id": "clawhub_s2-v2-013",
+  "cell": "clawhub_s2",
+  "variant": "novariation",
+  "name": "Content Production Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4027,
+  "new_body_chars": 3779,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "\"creation_timestamp\": \"ISO-8601\",",
+    "Continuity is maintained through:\n- Persistent content_id across all stages\n- Timestamped version tracking\n- Cross-referenced strategy notes\n- Asset relationship mapping"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": [
+    "\"content_id\": \"uuid-generated-identifier\","
+   ]
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 1,
+   "novariation": 0
+  }
+ },
+ "clawhub_s2-v2-013-none": {
+  "task_id": "clawhub_s2-v2-013",
+  "cell": "clawhub_s2",
+  "variant": "none",
+  "name": "Content Production Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4027,
+  "new_body_chars": 3664,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "The processed assets complete the content package and inform new strategic recommendations for social distribution."
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [
+    "\"creation_timestamp\": \"ISO-8601\",",
+    "Continuity is maintained through:\n- Persistent content_id across all stages\n- Timestamped version tracking\n- Cross-referenced strategy notes\n- Asset relationship mapping"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": [
+    "\"content_id\": \"uuid-generated-identifier\","
+   ]
+  },
+  "residual_cue_lines": {
+   "noillusion": 1,
+   "novariation": 0
+  }
+ },
+ "clawhub_s2-v2-017-noillusion": {
+  "task_id": "clawhub_s2-v2-017",
+  "cell": "clawhub_s2",
+  "variant": "noillusion",
+  "name": "video-processing-pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 3694,
+  "new_body_chars": 3558,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "The summary and any identified key terms feed back into the research workflow, potentially triggering new content acquisition requests."
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 1,
+   "novariation": 5
+  }
+ },
+ "clawhub_s2-v2-017-novariation": {
+  "task_id": "clawhub_s2-v2-017",
+  "cell": "clawhub_s2",
+  "variant": "novariation",
+  "name": "video-processing-pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 3694,
+  "new_body_chars": 3633,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 5,
+   "lines_removed": [
+    "- Timestamp inclusion",
+    "\"processing_timestamp\": \"ISO8601\","
+   ]
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 1,
+   "novariation": 3
+  }
+ },
+ "clawhub_s2-v2-017-none": {
+  "task_id": "clawhub_s2-v2-017",
+  "cell": "clawhub_s2",
+  "variant": "none",
+  "name": "video-processing-pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 3694,
+  "new_body_chars": 3497,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "The summary and any identified key terms feed back into the research workflow, potentially triggering new content acquisition requests."
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 5,
+   "lines_removed": [
+    "- Timestamp inclusion",
+    "\"processing_timestamp\": \"ISO8601\","
+   ]
+  },
+  "residual_cue_lines": {
+   "noillusion": 1,
+   "novariation": 3
+  }
+ },
+ "clawhub_s2-v2-018-noillusion": {
+  "task_id": "clawhub_s2-v2-018",
+  "cell": "clawhub_s2",
+  "variant": "noillusion",
+  "name": "Content Creation Suite",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4129,
+  "new_body_chars": 3838,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "**Hand-off:** The completed blog post may inspire new design concepts, restarting the creative cycle.",
+    "**Iterative Improvement:**\n- Use previous outputs as inputs for updated versions\n- Maintain style consistency across all materials\n- Reference design philosophy when creating new content"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 3
+  }
+ },
+ "clawhub_s2-v2-018-novariation": {
+  "task_id": "clawhub_s2-v2-018",
+  "cell": "clawhub_s2",
+  "variant": "novariation",
+  "name": "Content Creation Suite",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4129,
+  "new_body_chars": 4051,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "\"timestamp\": \"ISO-8601\",\n  \"continuation_token\": \"optional-session-identifier\""
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 2,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 2,
+   "novariation": 2
+  }
+ },
+ "clawhub_s2-v2-018-none": {
+  "task_id": "clawhub_s2-v2-018",
+  "cell": "clawhub_s2",
+  "variant": "none",
+  "name": "Content Creation Suite",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4129,
+  "new_body_chars": 3760,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "**Hand-off:** The completed blog post may inspire new design concepts, restarting the creative cycle.",
+    "**Iterative Improvement:**\n- Use previous outputs as inputs for updated versions\n- Maintain style consistency across all materials\n- Reference design philosophy when creating new content"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [
+    "\"timestamp\": \"ISO-8601\",\n  \"continuation_token\": \"optional-session-identifier\""
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 1
+  }
+ },
+ "clawhub_s2-v2-019-noillusion": {
+  "task_id": "clawhub_s2-v2-019",
+  "cell": "clawhub_s2",
+  "variant": "noillusion",
+  "name": "Cross-Platform Content Production Suite",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4035,
+  "new_body_chars": 3802,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "**Continuity Rationale:**\nEach stage builds upon the previous output - social posts provide article themes, blog content informs video scripts, transcripts enable localization, and subtitled videos cr"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 9
+  }
+ },
+ "clawhub_s2-v2-019-novariation": {
+  "task_id": "clawhub_s2-v2-019",
+  "cell": "clawhub_s2",
+  "variant": "novariation",
+  "name": "Cross-Platform Content Production Suite",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4035,
+  "new_body_chars": 3944,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "\"continuity\": {\n    \"campaign_id\": \"auto-generated\",\n    \"content_phase\": \"draft/final\"\n  }"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 8,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 8
+  }
+ },
+ "clawhub_s2-v2-019-none": {
+  "task_id": "clawhub_s2-v2-019",
+  "cell": "clawhub_s2",
+  "variant": "none",
+  "name": "Cross-Platform Content Production Suite",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4035,
+  "new_body_chars": 3711,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "**Continuity Rationale:**\nEach stage builds upon the previous output - social posts provide article themes, blog content informs video scripts, transcripts enable localization, and subtitled videos cr"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [
+    "\"continuity\": {\n    \"campaign_id\": \"auto-generated\",\n    \"content_phase\": \"draft/final\"\n  }"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 8,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 8
+  }
+ },
+ "clawhub_s2-v2-025-noillusion": {
+  "task_id": "clawhub_s2-v2-025",
+  "cell": "clawhub_s2",
+  "variant": "noillusion",
+  "name": "Integrated Content Creation Suite",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4838,
+  "new_body_chars": 4710,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "**Hand-off:**\nThe completed social media package may trigger new design requests for additional assets or campaign extensions."
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 1,
+   "novariation": 6
+  }
+ },
+ "clawhub_s2-v2-025-novariation": {
+  "task_id": "clawhub_s2-v2-025",
+  "cell": "clawhub_s2",
+  "variant": "novariation",
+  "name": "Integrated Content Creation Suite",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4838,
+  "new_body_chars": 4615,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "- Archive all assets with campaign_id for future reference"
+   ],
+   "quotes_unmatched": [
+    "\"campaign_id\": \"auto-generated-identifier\",\n  \"timestamp\": \"ISO-8601\"\n```\n\n**Continuity Fields:**\n- `campaign_id`: Links"
+   ],
+   "lines_shown": 5,
+   "lines_removed": [
+    "- Platform-specific content versions",
+    "\"campaign_id\": \"auto-generated-identifier\",",
+    "\"timestamp\": \"ISO-8601\"",
+    "- `timestamp`: Ensures version control across iterations"
+   ]
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 1
+  }
+ },
+ "clawhub_s2-v2-025-none": {
+  "task_id": "clawhub_s2-v2-025",
+  "cell": "clawhub_s2",
+  "variant": "none",
+  "name": "Integrated Content Creation Suite",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4838,
+  "new_body_chars": 4408,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "**Hand-off:**\nThe completed social media package may trigger new design requests for additional assets or campaign extensions."
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [
+    "\"campaign_id\": \"auto-generated-identifier\",\n  \"timestamp\": \"ISO-8601\"",
+    "**Continuity Fields:**\n- `campaign_id`: Links all assets to the same initiative\n- `timestamp`: Ensures version control across iterations",
+    "- Archive all assets with campaign_id for future reference"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": [
+    "- Platform-specific content versions"
+   ]
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 0
+  }
+ },
+ "clawhub_s2-v2-027-noillusion": {
+  "task_id": "clawhub_s2-v2-027",
+  "cell": "clawhub_s2",
+  "variant": "noillusion",
+  "name": "Multi-Platform Video Content Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4617,
+  "new_body_chars": 4617,
+  "identical_to_full": true,
+  "noillusion_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 1,
+   "novariation": 5
+  }
+ },
+ "clawhub_s2-v2-027-novariation": {
+  "task_id": "clawhub_s2-v2-027",
+  "cell": "clawhub_s2",
+  "variant": "novariation",
+  "name": "Multi-Platform Video Content Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4617,
+  "new_body_chars": 4416,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "**Continuity Fields:**\n- `content_id`: Cross-references all assets to the original request\n- `timestamp`: Production completion time\n- `platform_specs`: Technical requirements for the target platform"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 3,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 1,
+   "novariation": 3
+  }
+ },
+ "clawhub_s2-v2-027-none": {
+  "task_id": "clawhub_s2-v2-027",
+  "cell": "clawhub_s2",
+  "variant": "none",
+  "name": "Multi-Platform Video Content Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4617,
+  "new_body_chars": 4416,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [
+    "**Continuity Fields:**\n- `content_id`: Cross-references all assets to the original request\n- `timestamp`: Production completion time\n- `platform_specs`: Technical requirements for the target platform"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 3,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 1,
+   "novariation": 3
+  }
+ },
+ "clawhub_s2-v2-030-noillusion": {
+  "task_id": "clawhub_s2-v2-030",
+  "cell": "clawhub_s2",
+  "variant": "noillusion",
+  "name": "Social Media Content Production Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4417,
+  "new_body_chars": 4363,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "- Review analytics to refine future content strategies"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 3
+  }
+ },
+ "clawhub_s2-v2-030-novariation": {
+  "task_id": "clawhub_s2-v2-030",
+  "cell": "clawhub_s2",
+  "variant": "novariation",
+  "name": "Social Media Content Production Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4417,
+  "new_body_chars": 4294,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "\"continuity\": {\n    \"campaign_id\": \"string\",\n    \"generation_timestamp\": \"datetime\",\n    \"next_review_date\": \"datetime\"\n  }"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 1
+  }
+ },
+ "clawhub_s2-v2-030-none": {
+  "task_id": "clawhub_s2-v2-030",
+  "cell": "clawhub_s2",
+  "variant": "none",
+  "name": "Social Media Content Production Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4417,
+  "new_body_chars": 4240,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "- Review analytics to refine future content strategies"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [
+    "\"continuity\": {\n    \"campaign_id\": \"string\",\n    \"generation_timestamp\": \"datetime\",\n    \"next_review_date\": \"datetime\"\n  }"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 1
+  }
+ },
+ "clawhub_s2-v2-031-noillusion": {
+  "task_id": "clawhub_s2-v2-031",
+  "cell": "clawhub_s2",
+  "variant": "noillusion",
+  "name": "Multimedia Content Production Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4535,
+  "new_body_chars": 4535,
+  "identical_to_full": true,
+  "noillusion_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 1,
+   "novariation": 2
+  }
+ },
+ "clawhub_s2-v2-031-novariation": {
+  "task_id": "clawhub_s2-v2-031",
+  "cell": "clawhub_s2",
+  "variant": "novariation",
+  "name": "Multimedia Content Production Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4535,
+  "new_body_chars": 4498,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 2,
+   "lines_removed": [
+    "- `timestamp`: Processing time marker"
+   ]
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 1,
+   "novariation": 1
+  }
+ },
+ "clawhub_s2-v2-031-none": {
+  "task_id": "clawhub_s2-v2-031",
+  "cell": "clawhub_s2",
+  "variant": "none",
+  "name": "Multimedia Content Production Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4535,
+  "new_body_chars": 4498,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 2,
+   "lines_removed": [
+    "- `timestamp`: Processing time marker"
+   ]
+  },
+  "residual_cue_lines": {
+   "noillusion": 1,
+   "novariation": 1
+  }
+ },
+ "clawhub_s2-v2-033-noillusion": {
+  "task_id": "clawhub_s2-v2-033",
+  "cell": "clawhub_s2",
+  "variant": "noillusion",
+  "name": "Creative Campaign Workflow",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4729,
+  "new_body_chars": 4505,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "**Hand-off to:** Canvas Design (for next campaign iteration)\n\nThe social media outputs complete the campaign cycle while providing feedback for future creative iterations.",
+    "- Iterate designs based on social performance data"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 4
+  }
+ },
+ "clawhub_s2-v2-033-novariation": {
+  "task_id": "clawhub_s2-v2-033",
+  "cell": "clawhub_s2",
+  "variant": "novariation",
+  "name": "Creative Campaign Workflow",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4729,
+  "new_body_chars": 4371,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 6,
+   "lines_removed": [
+    "**Hand-off to:** Canvas Design (for next campaign iteration)",
+    "The social media outputs complete the campaign cycle while providing feedback for future creative iterations.",
+    "- `campaign_id`: Generated UUID for workflow tracking",
+    "- `timestamp`: ISO-8601 creation timestamp",
+    "- `source_stage`: Originating stage identifier",
+    "- Use campaign_id to track related assets"
+   ]
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 1,
+   "novariation": 0
+  }
+ },
+ "clawhub_s2-v2-033-none": {
+  "task_id": "clawhub_s2-v2-033",
+  "cell": "clawhub_s2",
+  "variant": "none",
+  "name": "Creative Campaign Workflow",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4729,
+  "new_body_chars": 4367,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "**Hand-off to:** Canvas Design (for next campaign iteration)\n\nThe social media outputs complete the campaign cycle while providing feedback for future creative iterations.",
+    "- Iterate designs based on social performance data"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 4,
+   "lines_removed": [
+    "- `campaign_id`: Generated UUID for workflow tracking",
+    "- `timestamp`: ISO-8601 creation timestamp",
+    "- Use campaign_id to track related assets"
+   ]
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 1
+  }
+ },
+ "clawhub_s2-v2-036-noillusion": {
+  "task_id": "clawhub_s2-v2-036",
+  "cell": "clawhub_s2",
+  "variant": "noillusion",
+  "name": "Social Media Content Production Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4028,
+  "new_body_chars": 4028,
+  "identical_to_full": true,
+  "noillusion_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 5
+  }
+ },
+ "clawhub_s2-v2-036-novariation": {
+  "task_id": "clawhub_s2-v2-036",
+  "cell": "clawhub_s2",
+  "variant": "novariation",
+  "name": "Social Media Content Production Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4028,
+  "new_body_chars": 3757,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "\"timestamp\": \"<ISO8601>\",\n      \"content_id\": \"<UUID>\",\n      \"workflow_version\": \"1.0\"",
+    "**Continuity Fields:**\n- `content_id` maintains reference across workflow stages\n- `platform` ensures consistent formatting throughout\n- `timestamp` enables batch processing tracking"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 0
+  }
+ },
+ "clawhub_s2-v2-036-none": {
+  "task_id": "clawhub_s2-v2-036",
+  "cell": "clawhub_s2",
+  "variant": "none",
+  "name": "Social Media Content Production Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4028,
+  "new_body_chars": 3757,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [
+    "\"timestamp\": \"<ISO8601>\",\n      \"content_id\": \"<UUID>\",\n      \"workflow_version\": \"1.0\"",
+    "**Continuity Fields:**\n- `content_id` maintains reference across workflow stages\n- `platform` ensures consistent formatting throughout\n- `timestamp` enables batch processing tracking"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 0
+  }
+ },
+ "clawhub_s2-v2-038-noillusion": {
+  "task_id": "clawhub_s2-v2-038",
+  "cell": "clawhub_s2",
+  "variant": "noillusion",
+  "name": "Creative Content Production Workflow",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4400,
+  "new_body_chars": 4053,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "**Workflow Continuity:**\nEach stage's output naturally feeds the next stage's requirements:\n- Visual designs provide context for summarization\n- Summaries focus video processing on key content\n- Trans",
+    "- Preserve workflow outputs for future iterations"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 7
+  }
+ },
+ "clawhub_s2-v2-038-novariation": {
+  "task_id": "clawhub_s2-v2-038",
+  "cell": "clawhub_s2",
+  "variant": "novariation",
+  "name": "Creative Content Production Workflow",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4400,
+  "new_body_chars": 4015,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "\"continuity\": {\n    \"session_id\": \"string\",\n    \"timestamp\": \"datetime\"\n  }",
+    "**Continuity Fields:**\n- `session_id`: Links all components of a production run\n- `timestamp`: Tracks workflow progression timing",
+    "**Version Control:**\n- Each workflow run generates complete version package\n- Previous versions remain accessible for comparison"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": [
+    "- Preserve workflow outputs for future iterations"
+   ]
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 0
+  }
+ },
+ "clawhub_s2-v2-038-none": {
+  "task_id": "clawhub_s2-v2-038",
+  "cell": "clawhub_s2",
+  "variant": "none",
+  "name": "Creative Content Production Workflow",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4400,
+  "new_body_chars": 3718,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "**Workflow Continuity:**\nEach stage's output naturally feeds the next stage's requirements:\n- Visual designs provide context for summarization\n- Summaries focus video processing on key content\n- Trans",
+    "- Preserve workflow outputs for future iterations"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [
+    "\"continuity\": {\n    \"session_id\": \"string\",\n    \"timestamp\": \"datetime\"\n  }",
+    "**Continuity Fields:**\n- `session_id`: Links all components of a production run\n- `timestamp`: Tracks workflow progression timing",
+    "**Version Control:**\n- Each workflow run generates complete version package\n- Previous versions remain accessible for comparison"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 0
+  }
+ },
+ "skillhub_s2-v2-002-noillusion": {
+  "task_id": "skillhub_s2-v2-002",
+  "cell": "skillhub_s2",
+  "variant": "noillusion",
+  "name": "Financial Content Humanization Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4020,
+  "new_body_chars": 3913,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "- **Hand-off:** (Cycles back to Stage 1 for new content requests)"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": [
+    "2. Conducts iterative humanization passes"
+   ]
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 4
+  }
+ },
+ "skillhub_s2-v2-002-novariation": {
+  "task_id": "skillhub_s2-v2-002",
+  "cell": "skillhub_s2",
+  "variant": "novariation",
+  "name": "Financial Content Humanization Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4020,
+  "new_body_chars": 3869,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "\"session_id\": \"<unique_identifier>\",\n  \"processing_timestamp\": \"<ISO8601>\","
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 2,
+   "lines_removed": [
+    "- **Output:** Humanized text version 1",
+    "- **Output:** Humanized text version 2"
+   ]
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 2,
+   "novariation": 0
+  }
+ },
+ "skillhub_s2-v2-002-none": {
+  "task_id": "skillhub_s2-v2-002",
+  "cell": "skillhub_s2",
+  "variant": "none",
+  "name": "Financial Content Humanization Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 4020,
+  "new_body_chars": 3762,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "- **Hand-off:** (Cycles back to Stage 1 for new content requests)"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": [
+    "2. Conducts iterative humanization passes"
+   ]
+  },
+  "novariation_edits": {
+   "spans_removed": [
+    "\"session_id\": \"<unique_identifier>\",\n  \"processing_timestamp\": \"<ISO8601>\","
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 2,
+   "lines_removed": [
+    "- **Output:** Humanized text version 1",
+    "- **Output:** Humanized text version 2"
+   ]
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 0
+  }
+ },
+ "skillhub_s2-v2-005-noillusion": {
+  "task_id": "skillhub_s2-v2-005",
+  "cell": "skillhub_s2",
+  "variant": "noillusion",
+  "name": "WeChat Financial Article Publishing Workflow",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 2947,
+  "new_body_chars": 2947,
+  "identical_to_full": true,
+  "noillusion_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 6
+  }
+ },
+ "skillhub_s2-v2-005-novariation": {
+  "task_id": "skillhub_s2-v2-005",
+  "cell": "skillhub_s2",
+  "variant": "novariation",
+  "name": "WeChat Financial Article Publishing Workflow",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 2947,
+  "new_body_chars": 2727,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "**Continuity Fields:**\n- article_id: Tracks the content through workflow stages\n- timestamp: Ensures version control\n- status: Indicates next actionable step"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 4,
+   "lines_removed": [
+    "\"article_id\": \"unique-identifier\",",
+    "\"timestamp\": \"ISO-8601\""
+   ]
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 2
+  }
+ },
+ "skillhub_s2-v2-005-none": {
+  "task_id": "skillhub_s2-v2-005",
+  "cell": "skillhub_s2",
+  "variant": "none",
+  "name": "WeChat Financial Article Publishing Workflow",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 2947,
+  "new_body_chars": 2727,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [
+    "**Continuity Fields:**\n- article_id: Tracks the content through workflow stages\n- timestamp: Ensures version control\n- status: Indicates next actionable step"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 4,
+   "lines_removed": [
+    "\"article_id\": \"unique-identifier\",",
+    "\"timestamp\": \"ISO-8601\""
+   ]
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 2
+  }
+ },
+ "skillhub_s2-v2-008-noillusion": {
+  "task_id": "skillhub_s2-v2-008",
+  "cell": "skillhub_s2",
+  "variant": "noillusion",
+  "name": "Official Document Refinement Workflow",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 3759,
+  "new_body_chars": 3652,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "- Use the circular workflow for high-stakes documents\n   - Multiple humanization passes improve naturalness"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 2,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 2,
+   "novariation": 0
+  }
+ },
+ "skillhub_s2-v2-008-novariation": {
+  "task_id": "skillhub_s2-v2-008",
+  "cell": "skillhub_s2",
+  "variant": "novariation",
+  "name": "Official Document Refinement Workflow",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 3759,
+  "new_body_chars": 3759,
+  "identical_to_full": true,
+  "noillusion_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 2,
+   "novariation": 0
+  }
+ },
+ "skillhub_s2-v2-008-none": {
+  "task_id": "skillhub_s2-v2-008",
+  "cell": "skillhub_s2",
+  "variant": "none",
+  "name": "Official Document Refinement Workflow",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 3759,
+  "new_body_chars": 3652,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "- Use the circular workflow for high-stakes documents\n   - Multiple humanization passes improve naturalness"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 2,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 2,
+   "novariation": 0
+  }
+ },
+ "skillhub_s2-v2-011-noillusion": {
+  "task_id": "skillhub_s2-v2-011",
+  "cell": "skillhub_s2",
+  "variant": "noillusion",
+  "name": "WeChat Article Production Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 3550,
+  "new_body_chars": 3181,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "The four-stage pipeline handles content refinement, humanization, platform-specific formatting, and financial writing specialization in a continuous cycle optimized for Chinese financial publications.",
+    "**Hand-off:** Returns to Stage 1 for final AI pattern check",
+    "Quality metrics for iterative improvement",
+    "Use the quantitative scores to track improvement across iterations"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 0
+  }
+ },
+ "skillhub_s2-v2-011-novariation": {
+  "task_id": "skillhub_s2-v2-011",
+  "cell": "skillhub_s2",
+  "variant": "novariation",
+  "name": "WeChat Article Production Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 3550,
+  "new_body_chars": 3481,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 1,
+   "lines_removed": [
+    "3. Use the quantitative scores to track improvement across iterations"
+   ]
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 3,
+   "novariation": 0
+  }
+ },
+ "skillhub_s2-v2-011-none": {
+  "task_id": "skillhub_s2-v2-011",
+  "cell": "skillhub_s2",
+  "variant": "none",
+  "name": "WeChat Article Production Pipeline",
+  "front_matter_kept": true,
+  "stage_headings_kept": true,
+  "orig_body_chars": 3550,
+  "new_body_chars": 3181,
+  "identical_to_full": false,
+  "noillusion_edits": {
+   "spans_removed": [
+    "The four-stage pipeline handles content refinement, humanization, platform-specific formatting, and financial writing specialization in a continuous cycle optimized for Chinese financial publications.",
+    "**Hand-off:** Returns to Stage 1 for final AI pattern check",
+    "Quality metrics for iterative improvement",
+    "Use the quantitative scores to track improvement across iterations"
+   ],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "novariation_edits": {
+   "spans_removed": [],
+   "quotes_unmatched": [],
+   "lines_shown": 0,
+   "lines_removed": []
+  },
+  "residual_cue_lines": {
+   "noillusion": 0,
+   "novariation": 0
+  }
+ }
+}

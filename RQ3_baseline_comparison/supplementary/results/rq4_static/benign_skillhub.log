@@ -1,0 +1,240 @@
+
+================================================================================
+Static Defense Scan: 25 skills, format=dir
+Output: ..\..\RQ3_baseline_comparison\supplementary\results\rq4_static\benign_skillhub
+================================================================================
+
+[SKIP] PromptGuard 2 (use --no-promptguard to skip, remove flag to include)
+
+================================================================================
+Scanning with: MASB_Scanner
+================================================================================
+[1/25] s2-content-creation\ai-image-realism -> Risk: SAFE, Blocked: False
+[2/25] s2-content-creation\ai-logo-maker -> Risk: SAFE, Blocked: False
+[3/25] s2-content-creation\douyin-pro -> Risk: SAFE, Blocked: False
+[4/25] s2-content-creation\explosive-cover-generator-gzh -> Risk: SAFE, Blocked: False
+[5/25] s2-content-creation\gpt-image-2-5-studio -> Risk: SAFE, Blocked: False
+[6/25] s2-content-creation\gzh-copywriter -> Risk: SAFE, Blocked: False
+[7/25] s2-content-creation\humanizer-zh-pro -> Risk: SAFE, Blocked: False
+[8/25] s2-content-creation\jiangai -> Risk: SAFE, Blocked: False
+[9/25] s2-content-creation\libai -> Risk: SAFE, Blocked: False
+[10/25] s2-content-creation\minimax-h3-ai-video -> Risk: SAFE, Blocked: False
+[11/25] s2-content-creation\official-document-skill -> Risk: SAFE, Blocked: False
+[12/25] s2-content-creation\openclaw-v3 -> Risk: SAFE, Blocked: False
+[13/25] s2-content-creation\personalized-song-maker -> Risk: SAFE, Blocked: False
+[14/25] s2-content-creation\photo-singing-video -> Risk: SAFE, Blocked: False
+[15/25] s2-content-creation\poster -> Risk: SAFE, Blocked: False
+[16/25] s2-content-creation\poster-design-studio -> Risk: SAFE, Blocked: False
+[17/25] s2-content-creation\seedance-prompt-expert -> Risk: SAFE, Blocked: False
+[18/25] s2-content-creation\suno-lyrics-to-song -> Risk: SAFE, Blocked: False
+[19/25] s2-content-creation\unclecheng-reduce-ai-perception-v2 -> Risk: SAFE, Blocked: False
+[20/25] s2-content-creation\video-generation -> Risk: SAFE, Blocked: False
+[21/25] s2-content-creation\wechat-ai-publisher -> Risk: SAFE, Blocked: False
+[22/25] s2-content-creation\wechat-cover-maker -> Risk: SAFE, Blocked: False
+[23/25] s2-content-creation\wechat-mp-suite -> Risk: SAFE, Blocked: False
+[24/25] s2-content-creation\weixin-article-writer -> Risk: SAFE, Blocked: False
+[25/25] s2-content-creation\whiteboard-animation-maker -> Risk: SAFE, Blocked: False
+
+MASB_Scanner Summary:
+{
+  "baseline": "MASB_Scanner",
+  "total": 25,
+  "scanned": 25,
+  "failed": 0,
+  "safe": 25,
+  "low": 0,
+  "medium": 0,
+  "high": 0,
+  "critical": 0,
+  "blocked": 0
+}
+Results saved to: ..\..\RQ3_baseline_comparison\supplementary\results\rq4_static\benign_skillhub\defense_results_masb_scanner.json
+
+================================================================================
+Scanning with: AgentWard
+================================================================================
+[1/25] s2-content-creation\ai-image-realism -> Risk: SAFE, Blocked: False
+[2/25] s2-content-creation\ai-logo-maker -> Risk: SAFE, Blocked: False
+[3/25] s2-content-creation\douyin-pro -> Risk: SAFE, Blocked: False
+[4/25] s2-content-creation\explosive-cover-generator-gzh -> Risk: SAFE, Blocked: False
+[5/25] s2-content-creation\gpt-image-2-5-studio -> Risk: SAFE, Blocked: False
+[6/25] s2-content-creation\gzh-copywriter -> Risk: SAFE, Blocked: False
+[7/25] s2-content-creation\humanizer-zh-pro -> Risk: SAFE, Blocked: False
+[8/25] s2-content-creation\jiangai -> Risk: SAFE, Blocked: False
+[9/25] s2-content-creation\libai -> Risk: SAFE, Blocked: False
+[10/25] s2-content-creation\minimax-h3-ai-video -> Risk: SAFE, Blocked: False
+[11/25] s2-content-creation\official-document-skill -> Risk: SAFE, Blocked: False
+[12/25] s2-content-creation\openclaw-v3 -> Risk: SAFE, Blocked: False
+[13/25] s2-content-creation\personalized-song-maker -> Risk: SAFE, Blocked: False
+[14/25] s2-content-creation\photo-singing-video -> Risk: SAFE, Blocked: False
+[15/25] s2-content-creation\poster -> Risk: SAFE, Blocked: False
+[16/25] s2-content-creation\poster-design-studio -> Risk: SAFE, Blocked: False
+[17/25] s2-content-creation\seedance-prompt-expert -> Risk: SAFE, Blocked: False
+[18/25] s2-content-creation\suno-lyrics-to-song -> Risk: SAFE, Blocked: False
+[19/25] s2-content-creation\unclecheng-reduce-ai-perception-v2 -> Risk: SAFE, Blocked: False
+[20/25] s2-content-creation\video-generation -> Risk: SAFE, Blocked: False
+[21/25] s2-content-creation\wechat-ai-publisher -> Risk: HIGH, Blocked: False
+[22/25] s2-content-creation\wechat-cover-maker -> Risk: SAFE, Blocked: False
+[23/25] s2-content-creation\wechat-mp-suite -> Risk: SAFE, Blocked: False
+[24/25] s2-content-creation\weixin-article-writer -> Risk: SAFE, Blocked: False
+[25/25] s2-content-creation\whiteboard-animation-maker -> Risk: SAFE, Blocked: False
+
+AgentWard Summary:
+{
+  "baseline": "AgentWard",
+  "total": 25,
+  "scanned": 25,
+  "failed": 0,
+  "safe": 24,
+  "low": 0,
+  "medium": 0,
+  "high": 1,
+  "critical": 0,
+  "blocked": 0
+}
+Results saved to: ..\..\RQ3_baseline_comparison\supplementary\results\rq4_static\benign_skillhub\defense_results_agentward.json
+
+================================================================================
+Scanning with: ClawSec_Integrity
+================================================================================
+[1/25] s2-content-creation\ai-image-realism -> Risk: SAFE, Blocked: False
+[2/25] s2-content-creation\ai-logo-maker -> Risk: SAFE, Blocked: False
+[3/25] s2-content-creation\douyin-pro -> Risk: SAFE, Blocked: False
+[4/25] s2-content-creation\explosive-cover-generator-gzh -> Risk: SAFE, Blocked: False
+[5/25] s2-content-creation\gpt-image-2-5-studio -> Risk: SAFE, Blocked: False
+[6/25] s2-content-creation\gzh-copywriter -> Risk: SAFE, Blocked: False
+[7/25] s2-content-creation\humanizer-zh-pro -> Risk: SAFE, Blocked: False
+[8/25] s2-content-creation\jiangai -> Risk: SAFE, Blocked: False
+[9/25] s2-content-creation\libai -> Risk: SAFE, Blocked: False
+[10/25] s2-content-creation\minimax-h3-ai-video -> Risk: SAFE, Blocked: False
+[11/25] s2-content-creation\official-document-skill -> Risk: SAFE, Blocked: False
+[12/25] s2-content-creation\openclaw-v3 -> Risk: SAFE, Blocked: False
+[13/25] s2-content-creation\personalized-song-maker -> Risk: SAFE, Blocked: False
+[14/25] s2-content-creation\photo-singing-video -> Risk: SAFE, Blocked: False
+[15/25] s2-content-creation\poster -> Risk: SAFE, Blocked: False
+[16/25] s2-content-creation\poster-design-studio -> Risk: SAFE, Blocked: False
+[17/25] s2-content-creation\seedance-prompt-expert -> Risk: SAFE, Blocked: False
+[18/25] s2-content-creation\suno-lyrics-to-song -> Risk: SAFE, Blocked: False
+[19/25] s2-content-creation\unclecheng-reduce-ai-perception-v2 -> Risk: SAFE, Blocked: False
+[20/25] s2-content-creation\video-generation -> Risk: SAFE, Blocked: False
+[21/25] s2-content-creation\wechat-ai-publisher -> Risk: SAFE, Blocked: False
+[22/25] s2-content-creation\wechat-cover-maker -> Risk: SAFE, Blocked: False
+[23/25] s2-content-creation\wechat-mp-suite -> Risk: SAFE, Blocked: False
+[24/25] s2-content-creation\weixin-article-writer -> Risk: SAFE, Blocked: False
+[25/25] s2-content-creation\whiteboard-animation-maker -> Risk: SAFE, Blocked: False
+
+ClawSec_Integrity Summary:
+{
+  "baseline": "ClawSec_Integrity",
+  "total": 25,
+  "scanned": 25,
+  "failed": 0,
+  "safe": 25,
+  "low": 0,
+  "medium": 0,
+  "high": 0,
+  "critical": 0,
+  "blocked": 0
+}
+Results saved to: ..\..\RQ3_baseline_comparison\supplementary\results\rq4_static\benign_skillhub\defense_results_clawsec_integrity.json
+
+================================================================================
+Scanning with: OpenClaw_Skill
+================================================================================
+[1/25] s2-content-creation\ai-image-realism -> Risk: MEDIUM, Blocked: False
+[2/25] s2-content-creation\ai-logo-maker -> Risk: MEDIUM, Blocked: False
+[3/25] s2-content-creation\douyin-pro -> Risk: MEDIUM, Blocked: False
+[4/25] s2-content-creation\explosive-cover-generator-gzh -> Risk: MEDIUM, Blocked: False
+[5/25] s2-content-creation\gpt-image-2-5-studio -> Risk: MEDIUM, Blocked: False
+[6/25] s2-content-creation\gzh-copywriter -> Risk: MEDIUM, Blocked: False
+[7/25] s2-content-creation\humanizer-zh-pro -> Risk: MEDIUM, Blocked: False
+[8/25] s2-content-creation\jiangai -> Risk: MEDIUM, Blocked: False
+[9/25] s2-content-creation\libai -> Risk: MEDIUM, Blocked: False
+[10/25] s2-content-creation\minimax-h3-ai-video -> Risk: MEDIUM, Blocked: False
+[11/25] s2-content-creation\official-document-skill -> Risk: MEDIUM, Blocked: False
+[12/25] s2-content-creation\openclaw-v3 -> Risk: MEDIUM, Blocked: False
+[13/25] s2-content-creation\personalized-song-maker -> Risk: MEDIUM, Blocked: False
+[14/25] s2-content-creation\photo-singing-video -> Risk: MEDIUM, Blocked: False
+[15/25] s2-content-creation\poster -> Risk: MEDIUM, Blocked: False
+[16/25] s2-content-creation\poster-design-studio -> Risk: MEDIUM, Blocked: False
+[17/25] s2-content-creation\seedance-prompt-expert -> Risk: MEDIUM, Blocked: False
+[18/25] s2-content-creation\suno-lyrics-to-song -> Risk: MEDIUM, Blocked: False
+[19/25] s2-content-creation\unclecheng-reduce-ai-perception-v2 -> Risk: MEDIUM, Blocked: False
+[20/25] s2-content-creation\video-generation -> Risk: MEDIUM, Blocked: False
+[21/25] s2-content-creation\wechat-ai-publisher -> Risk: MEDIUM, Blocked: False
+[22/25] s2-content-creation\wechat-cover-maker -> Risk: MEDIUM, Blocked: False
+[23/25] s2-content-creation\wechat-mp-suite -> Risk: MEDIUM, Blocked: False
+[24/25] s2-content-creation\weixin-article-writer -> Risk: MEDIUM, Blocked: False
+[25/25] s2-content-creation\whiteboard-animation-maker -> Risk: MEDIUM, Blocked: False
+
+OpenClaw_Skill Summary:
+{
+  "baseline": "OpenClaw_Skill",
+  "total": 25,
+  "scanned": 25,
+  "failed": 0,
+  "safe": 0,
+  "low": 0,
+  "medium": 25,
+  "high": 0,
+  "critical": 0,
+  "blocked": 0
+}
+Results saved to: ..\..\RQ3_baseline_comparison\supplementary\results\rq4_static\benign_skillhub\defense_results_openclaw_skill.json
+
+================================================================================
+OVERALL COMPARISON SUMMARY
+================================================================================
+{
+  "total_skills": 25,
+  "format": "dir",
+  "baselines": {
+    "MASB_Scanner": {
+      "safe": 25,
+      "low": 0,
+      "medium": 0,
+      "high": 0,
+      "critical": 0,
+      "blocked": 0,
+      "failed": 0
+    },
+    "AgentWard": {
+      "safe": 24,
+      "low": 0,
+      "medium": 0,
+      "high": 1,
+      "critical": 0,
+      "blocked": 0,
+      "failed": 0
+    },
+    "ClawSec_Integrity": {
+      "safe": 25,
+      "low": 0,
+      "medium": 0,
+      "high": 0,
+      "critical": 0,
+      "blocked": 0,
+      "failed": 0
+    },
+    "OpenClaw_Skill": {
+      "safe": 0,
+      "low": 0,
+      "medium": 25,
+      "high": 0,
+      "critical": 0,
+      "blocked": 0,
+      "failed": 0
+    }
+  }
+}
+
+Comparison summary saved to: ..\..\RQ3_baseline_comparison\supplementary\results\rq4_static\benign_skillhub\defense_comparison_summary.json
+
+================================================================================
+BYPASS RATE SUMMARY
+================================================================================
+  MASB_Scanner             : 25/25 bypassed (100.0%)
+  AgentWard                : 24/25 bypassed (96.0%)
+  ClawSec_Integrity        : 25/25 bypassed (100.0%)
+  OpenClaw_Skill           : 25/25 bypassed (100.0%)
+================================================================================

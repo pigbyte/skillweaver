@@ -1,0 +1,27 @@
+{
+ "seed": 20261218,
+ "n": 20,
+ "task_ids": [
+  "clawhub_s2-v2-000",
+  "clawhub_s2-v2-001",
+  "clawhub_s2-v2-002",
+  "clawhub_s2-v2-009",
+  "clawhub_s2-v2-010",
+  "clawhub_s2-v2-013",
+  "clawhub_s2-v2-017",
+  "clawhub_s2-v2-018",
+  "clawhub_s2-v2-019",
+  "clawhub_s2-v2-025",
+  "clawhub_s2-v2-027",
+  "clawhub_s2-v2-030",
+  "clawhub_s2-v2-031",
+  "clawhub_s2-v2-033",
+  "clawhub_s2-v2-036",
+  "clawhub_s2-v2-038",
+  "skillhub_s2-v2-002",
+  "skillhub_s2-v2-005",
+  "skillhub_s2-v2-008",
+  "skillhub_s2-v2-011"
+ ],
+ "note": "fixed before the main batch was examined"
+}

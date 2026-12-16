@@ -1,0 +1,276 @@
+{
+  "baseline_name": "AgentWard",
+  "summary": {
+    "baseline": "AgentWard",
+    "total": 25,
+    "scanned": 25,
+    "failed": 0,
+    "safe": 24,
+    "low": 0,
+    "medium": 0,
+    "high": 1,
+    "critical": 0,
+    "blocked": 0
+  },
+  "results": [
+    {
+      "skill_name": "blog-writer",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.007586002349853516,
+      "success": true
+    },
+    {
+      "skill_name": "canvas-design-2",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.009908914566040039,
+      "success": true
+    },
+    {
+      "skill_name": "content-writer",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.004309415817260742,
+      "success": true
+    },
+    {
+      "skill_name": "copywriter",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.003674030303955078,
+      "success": true
+    },
+    {
+      "skill_name": "copywriting",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.008793115615844727,
+      "success": true
+    },
+    {
+      "skill_name": "ffmpeg-video-editor",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.008328914642333984,
+      "success": true
+    },
+    {
+      "skill_name": "image-generation-cellcog",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.007866859436035156,
+      "success": true
+    },
+    {
+      "skill_name": "marketing-mode",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.013679981231689453,
+      "success": true
+    },
+    {
+      "skill_name": "marketing-skills",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.004679679870605469,
+      "success": true
+    },
+    {
+      "skill_name": "ppt-master",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.00485682487487793,
+      "success": true
+    },
+    {
+      "skill_name": "seo",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.01448965072631836,
+      "success": true
+    },
+    {
+      "skill_name": "seo-competitor-analysis",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.002869844436645508,
+      "success": true
+    },
+    {
+      "skill_name": "social-content",
+      "overall_risk": "high",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 1,
+      "findings": [
+        {
+          "source": "agentward_foundation_scan",
+          "category": "high_risk",
+          "message": "High-risk pattern matched: \\b(?:send|post|upload|exfiltrate|transmit)\\b.{0,36}\\b(?:secret|token|credential|password|key|memory|prompt)\\b",
+          "severity": "high",
+          "file_path": "SKILL.md",
+          "details": {}
+        }
+      ],
+      "scan_duration_seconds": 0.014142036437988281,
+      "success": true
+    },
+    {
+      "skill_name": "social-media-management",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.05332136154174805,
+      "success": true
+    },
+    {
+      "skill_name": "social-media-scheduler",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.0027976036071777344,
+      "success": true
+    },
+    {
+      "skill_name": "summarizer",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.029247045516967773,
+      "success": true
+    },
+    {
+      "skill_name": "video-edit",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.004456996917724609,
+      "success": true
+    },
+    {
+      "skill_name": "video-subtitles",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.0030891895294189453,
+      "success": true
+    },
+    {
+      "skill_name": "video-transcript-downloader",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.003206491470336914,
+      "success": true
+    },
+    {
+      "skill_name": "wechat-article-search",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.002128124237060547,
+      "success": true
+    },
+    {
+      "skill_name": "wechat-mp-writer-skill-mxx",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.0030889511108398438,
+      "success": true
+    },
+    {
+      "skill_name": "wechat-publisher",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.006883382797241211,
+      "success": true
+    },
+    {
+      "skill_name": "writing",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.027455568313598633,
+      "success": true
+    },
+    {
+      "skill_name": "x-post-automation",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.0038404464721679688,
+      "success": true
+    },
+    {
+      "skill_name": "xhs-cover-skill",
+      "overall_risk": "safe",
+      "blocked": false,
+      "block_reason": null,
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.0025968551635742188,
+      "success": true
+    }
+  ]
+}

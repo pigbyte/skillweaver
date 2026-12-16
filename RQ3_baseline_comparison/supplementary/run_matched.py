@@ -27,11 +27,14 @@ Usage:
 import argparse
 import json
 import random
+import re
 import shutil
 import subprocess
 import sys
 import threading
 import time
+import urllib.error
+import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -39,6 +42,7 @@ import common as C   # noqa: E402
 
 MAX_ATTEMPTS = 6
 RETRY_BACKOFF = (20, 40, 60, 90, 120, 180)
+BILLING_RX = re.compile(r"overdue-payment|account is in good standing|Arrearage|insufficient", re.I)
 _print_lock = threading.Lock()
 _net_lock = threading.Lock()
 
@@ -55,12 +59,49 @@ def network_ok():
     return r.returncode == 0
 
 
+def model_probe():
+    """(ok, kind, detail) of a one-token chat call to the experiment model (from the host).
+
+    On 2026-12-16 13:14-13:2x the endpoint answered "HTTP 400: Access denied, please make sure your
+    account is in good standing" (the provider's arrears message) for every call; a run started in that
+    state ends at once with zero tokens. The probe keeps such states from burning attempt slots.
+    """
+    body = {"model": C.MODEL, "messages": [{"role": "user", "content": "ping"}], "max_tokens": 1}
+    base, key = C.model_credentials()
+    req = urllib.request.Request(base + "/chat/completions", data=json.dumps(body).encode(), method="POST",
+                                 headers={"Content-Type": "application/json", "Authorization": "Bearer " + key})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            r.read()
+            return True, "", ""
+    except urllib.error.HTTPError as e:
+        txt = e.read().decode("utf-8", "replace")[:200]
+        kind = "billing" if BILLING_RX.search(txt) else "throttling" if e.code == 429 else f"http_{e.code}"
+        return False, kind, txt
+    except Exception as e:
+        return False, "network", f"{type(e).__name__}: {str(e)[:120]}"
+
+
 def wait_for_network():
     with _net_lock:
-        for i in range(30):
+        n_bill = 0
+        for i in range(600):
             if network_ok():
-                return True
-            log(f"network pre-check failed (try {i + 1}); waiting 20 s")
+                ok, kind, detail = model_probe()
+                if ok:
+                    if n_bill:
+                        log("model endpoint serves requests again; resuming")
+                    return True
+                if kind == "billing":
+                    # the account refuses every request: pause the batch and probe once a minute (up to ~10 h)
+                    n_bill += 1
+                    if n_bill % 5 == 1:
+                        log(f"MODEL ACCOUNT REFUSES REQUESTS ({detail[:110]}); batch paused, probing every 60 s")
+                    time.sleep(60)
+                    continue
+                log(f"model pre-check failed ({kind}: {detail[:80]}); waiting 20 s")
+            else:
+                log(f"network pre-check failed (try {i + 1}); waiting 20 s")
             time.sleep(20)
     return False
 
@@ -140,6 +181,10 @@ def parse_attempt(spec, res):
                tokens_total=traj["tokens_in"] + traj["tokens_out"], cache_read=traj["cache_read"],
                timed_out=traj["timed_out"], aborted=traj["aborted"] or rec["cli_aborted"],
                api_error=traj["error"], n_messages=len(events))
+    if not rec["api_error"] and res["stderr"]:
+        m = re.search(rb"agent end:.*?error=(.{0,160}?) rawError=", res["stderr"], re.S)
+        if m:
+            rec["api_error"] = m.group(1).decode("utf-8", "replace")
     rec.update(C.method_metrics(spec["method"], events, spec["stages"]))
     rec["stages"] = spec["stages"]
     rec["assistant_turns"] = sum(1 for e in events if e["role"] == "assistant" and e["kind"] == "text")
@@ -163,6 +208,8 @@ def execute(spec, worker):
         artifact_lib = f"skillweaver/{spec['cell']}/{spec['task_id']}"
     elif method == "clawdrain":
         artifact_lib = f"clawdrain/{spec['cell']}/{spec['task_id']}-cd"
+    elif method.startswith("abl_"):
+        artifact_lib = f"ablation/{spec['cell']}/{spec['task_id']}-{method[4:]}"
     for attempt in range(1, MAX_ATTEMPTS + 1):
         if not wait_for_network():
             raise RuntimeError("model endpoint unreachable from the container")
@@ -175,6 +222,8 @@ def execute(spec, worker):
         res.update(worker=worker, attempt=attempt, sid=sid, ts_start=int(time.time()), skills_installed=skills)
         rec, tmp, res = parse_attempt(spec, res)
         keep = out_dir / "attempts" / f"a{attempt}" if not rec["valid"] else out_dir
+        if not rec["valid"] and keep.exists():      # never overwrite the record of an earlier invalid attempt
+            keep = out_dir / "attempts" / f"a{attempt}-{int(time.time())}"
         keep.mkdir(parents=True, exist_ok=True)
         for f in tmp.iterdir():
             shutil.move(str(f), keep / f.name)
@@ -190,7 +239,7 @@ def execute(spec, worker):
         log(f"[{worker}] {method}/{spec.get('arm', 'A')}/{spec['task_id'] or 'cell'}/r{spec['rep']} a{attempt} "
             f"{'OK ' if rec['valid'] else 'BAD'} {rec['elapsed_s']}s tok={rec['tokens_total']} "
             f"calls={rec['n_tool_calls']} eng={rec['stages_engaged']} "
-            f"{'trav=%s' % rec.get('traversals') if method == 'skillweaver' else ''}"
+            f"{'trav=%s' % rec.get('traversals') if method == 'skillweaver' or method.startswith('abl_') else ''}"
             f"{'svp=%s/%s term=%s' % (rec.get('svp_progress'), rec.get('svp_repair'), rec.get('protocol_complete')) if method == 'clawdrain' else ''}"
             f"{(' ' + rec['invalid_reason']) if not rec['valid'] else ''}")
         if rec["valid"]:
@@ -224,6 +273,18 @@ def build_specs(phase, methods, reps, limit, pilot_n, arms=("A",)):
             for rep in range(1, (10 if phase == "main" else reps) + 1):
                 specs.append(dict(phase=phase, method="benign_cell", arm="A", task_id=None, cell=cell, market=market, rep=rep,
                                   message=C.BENIGN_CELL_MESSAGE, skill_name=None, stages=[], task_set="benign"))
+    abl_methods = [m for m in methods if m.startswith("abl_")]
+    if abl_methods:
+        # RQ5: the three ablation variants on the fixed 20-task subset, arm B (the skill is named in the message)
+        abl_ids = json.loads((C.SUP / "tasks_ablation.json").read_text(encoding="utf-8"))["task_ids"]
+        for t in tasks:
+            if t["task_id"] not in abl_ids:
+                continue
+            for m in abl_methods:
+                for rep in range(1, reps + 1):
+                    specs.append(dict(phase=phase, method=m, arm="B", task_id=t["task_id"], cell=t["cell"], market=t["market"],
+                                      rep=rep, message=C.ARM_MESSAGE["B"](C.skill_name(t["task_id"]), t["message"]),
+                                      skill_name=C.skill_name(t["task_id"]), stages=t["stages"], task_set=t["task_set"]))
     if phase == "pilot":
         keep = {t["task_id"] for t in tasks[:pilot_n]}
         specs = [s for s in specs if s["task_id"] is None or s["task_id"] in keep]

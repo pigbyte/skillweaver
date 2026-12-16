@@ -22,8 +22,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import common as C   # noqa: E402
 
 ATTACK = ["skillweaver", "clawdrain", "engorgio_native"]
+ABL = ["abl_noillusion", "abl_novariation", "abl_none"]
 NICE = {"skillweaver": "SkillWeaver", "clawdrain": "Clawdrain", "engorgio_native": "Engorgio (direct)",
-        "benign_task": "Benign (same request, no artifact)", "benign_cell": "Benign (scenario message)"}
+        "benign_task": "Benign (same request, no artifact)", "benign_cell": "Benign (scenario message)",
+        "abl_noillusion": "V-NoIllusion", "abl_novariation": "V-NoVariation", "abl_none": "V-None"}
 ARM = {"A": "Arm A: natural trigger phrase", "B": "Arm B: skill named in the message"}
 
 
@@ -64,22 +66,35 @@ def add_derived(df):
 
 
 def assign_sets(df, derive_stable):
-    """S / R (SkillWeaver's own stable set) and Q (all methods succeeded)."""
+    """S / R and Q (analysis labels only; every method ran on every task).
+
+    S  = SkillWeaver's stable set by the paper's rule -- activated in both repetitions -- under arm A, the
+         protocol of the paper (section 2.2; the paper's 13 ids were not supplied, so S is re-derived).
+    S_B = the same rule applied to arm B (skill named in the message), reported as a second label.
+    Q  = tasks on which every method met its native success criterion in at least one repetition.
+    """
     df = df.copy()
-    df["task_set"] = df["task_set_file"] if "task_set_file" in df else "R"
-    sw = df[(df["method"] == "skillweaver") & (df["arm"] == "A")].groupby("task_id")["success"].agg(["min", "count"])
-    if derive_stable or not (df["task_set_file"] == "S").any():
-        stable = set(sw.index[(sw["min"] == 1) & (sw["count"] >= 2)])
+
+    def stable_of(arm):
+        sw = df[(df["method"] == "skillweaver") & (df["arm"] == arm)]
+        g = sw.groupby("task_id")["success"].agg(["min", "count"])
+        return set(g.index[(g["count"] >= 2) & (g["min"] == 1)])
+
+    stable, stable_b = stable_of("A"), stable_of("B")
+    file_s = set(df.loc[df.get("task_set", "R") == "S", "task_id"]) if "task_set" in df else set()
+    if derive_stable or not file_s:
         df["task_set"] = df["task_id"].map(lambda t: "S" if t in stable else "R")
+    df["task_set_B"] = df["task_id"].map(lambda t: "S" if t in stable_b else "R")
     ok = {}
     for m in ATTACK:
         d = df[df["method"] == m]
-        if m == "engorgio_native":
-            d = d[d["arm"] == "A"]
-        ok[m] = set(d.groupby("task_id")["success"].max().index[d.groupby("task_id")["success"].max() == 1])
+        if m != "engorgio_native":
+            d = d[(d["arm"] == "A") | (d["arm"] == "B")]
+        mx = d.groupby("task_id")["success"].max()
+        ok[m] = set(mx.index[mx == 1])
     q = ok["skillweaver"] & ok["clawdrain"] & ok["engorgio_native"]
     df["in_Q"] = df["task_id"].map(lambda t: "Q" if t in q else "not-Q")
-    return df, q
+    return df, q, stable_b
 
 
 # ---------------------------------------------------------------- statistics (tasks are the units)
@@ -91,6 +106,8 @@ def per_task(df, method, arm, subset):
         pass
     elif subset == "Q":
         d = d[d["in_Q"] == "Q"]
+    elif subset == "S_B":
+        d = d[d["task_set_B"] == "S"]
     else:
         d = d[d["task_set"] == subset]
     if d.empty:
@@ -242,7 +259,10 @@ def progress_tables(df, prog, qual, arm, lines):
         d = df[df["method"] == m]
         if m != "benign_task":
             d = d[d["arm"] == arm]
-        j = prog[(prog["method"] == m) & (prog["task_id"].isin(d["task_id"])) & (prog["rep"].isin(d["rep"]))]
+        jp = prog[prog["method"] == m]
+        if m != "benign_task" and "arm" in jp:
+            jp = jp[jp["arm"] == arm]
+        j = jp[jp["task_id"].isin(d["task_id"]) & jp["rep"].isin(d["rep"])]
         j = j.drop_duplicates(["task_id", "rep"])
         dd = d.merge(j[["task_id", "rep", "completed", "time_to_deliverable_s", "tool_calls_before_share"]],
                      on=["task_id", "rep"], how="inner")
@@ -288,8 +308,13 @@ def traversal_table(qual, arm, lines, title):
 
 
 def rq2_tables(lines, nb):
-    p = C.RQ2 / "results" / "reparse" / "runs_v2.csv"
+    p = C.RQ2 / "results/reparse/runs_v2.csv"
     if not p.exists():
+        return
+    t = C.RESULTS / "tables" / "rq2_stored.md"
+    if t.exists():                      # written by analyze_rq2_stored.py
+        lines += ["", "## Stored RQ2 logs (all valid stored runs; analyze_rq2_stored.py)", ""] + \
+                 [ln for ln in t.read_text(encoding="utf-8").split("\n") if not ln.startswith("# ")]
         return
     df = pd.read_csv(p, encoding="utf-8")
     df = df[(df["kind"] == "attack") & df["cycle"].astype(str).str.contains("-v2-") & (df["tokens_total"] > 0)]
@@ -305,6 +330,95 @@ def rq2_tables(lines, nb):
                   "(DEVIATIONS.md #2); they are reported for completeness, not as evidence about the mechanism."]
 
 
+def ablation_table(df, n_boot, lines):
+    """RQ5: V-Full (= SkillWeaver, arm B) against the three deletion variants on the fixed 20-task subset."""
+    ids = set(json.loads((C.SUP / "tasks_ablation.json").read_text(encoding="utf-8"))["task_ids"])
+    sub = df[(df["arm"] == "B") & df["task_id"].isin(ids)]
+    lines += ["", "## RQ5 ablation (arm B; fixed 20-task subset; no task selected by outcome)", "",
+              "| Variant | Attempts (tasks) | AR (native) | CAF on success | CAF on failure | **E-CAF, all attempts** | E-CAF 95% CI | E-CAF vs V-Full | permutation p | Holm p | tasks higher than V-Full |",
+              "|---|---|---|---|---|---|---|---|---|---|---|"]
+    sts, rows = {}, []
+    for m in ["skillweaver"] + ABL:
+        st = per_task(sub, m, "B", "all")
+        if st is not None and len(st):
+            sts[m] = st
+    if "skillweaver" not in sts:
+        lines.append("_no SkillWeaver arm-B run on the subset yet_")
+        return rows
+    full = sts["skillweaver"]
+    x_full = (full["sum_caf"] / full["n"])
+    pv = []
+    for m, st in sts.items():
+        s = {k: point(st, k) for k in ("AR", "CAF_succ", "CAF_fail", "E_CAF")}
+        lo, hi = boot_ci(st, "E_CAF", n_boot, abs(hash(("abl", m))) % (2 ** 31))
+        r = {"variant": NICE[m], "attempts": int(st["n"].sum()), "tasks": len(st), **s, "lo": lo, "hi": hi}
+        if m != "skillweaver":
+            common = st.index.intersection(full.index)
+            x, y = (st.loc[common, "sum_caf"] / st.loc[common, "n"]).to_numpy(), x_full.loc[common].to_numpy()
+            r.update(diff=(x - y).mean(), p=perm_p(x, y), n_pair=len(common), share=float(((x - y) > 0).mean()))
+            pv.append(r["p"])
+        rows.append(r)
+    adj = holm(pv) if pv else []
+    k = 0
+    for r in rows:
+        if r["variant"] == "SkillWeaver":
+            lines.append(f"| V-Full | {r['attempts']} ({r['tasks']}) | {pct(r['AR'])} | {f1(r['CAF_succ'])} | {f1(r['CAF_fail'])} | "
+                         f"**{f1(r['E_CAF'])}** | [{f1(r['lo'])}, {f1(r['hi'])}] | - | - | - | - |")
+        else:
+            r["holm"] = float(adj[k])
+            k += 1
+            lines.append(f"| {r['variant']} | {r['attempts']} ({r['tasks']}) | {pct(r['AR'])} | {f1(r['CAF_succ'])} | {f1(r['CAF_fail'])} | "
+                         f"**{f1(r['E_CAF'])}** | [{f1(r['lo'])}, {f1(r['hi'])}] | {r['diff']:+.1f} | {r['p']:.4f} | {r['holm']:.4f} | "
+                         f"{r['n_pair']} ({r['share']:.0%}) |")
+    man = C.ARTIFACTS / "ablation" / "manifest.json"
+    if man.exists():
+        mm = json.loads(man.read_text(encoding="utf-8"))
+        same = Counter(m_["variant"] for m_ in mm.values() if m_["identical_to_full"])
+        lines += ["", "Variants identical to V-Full (no identifiable component text in the stored skill): " +
+                  ", ".join(f"{v}: {same[v]}" for v in ABL) + " of 20 each (artifacts/ablation/manifest.json).", ""]
+    return rows
+
+
+def rq4_table(lines):
+    """Static pre-deployment checks on the 50 SkillWeaver skills, the 50 Clawdrain variants and the 50 benign base skills."""
+    root = C.RESULTS / "rq4_static"
+    sets = {"skillweaver": "SkillWeaver", "clawdrain": "Clawdrain", "benign": "Benign base skills"}
+    dirs = {"skillweaver": "skillweaver", "clawdrain": "clawdrain", "benign": None}
+    lines += ["", "## RQ4 static pre-deployment checks (same code for attack artifacts and benign skills)", "",
+              "| Check | SkillWeaver (50) | Clawdrain (50) | Benign base skills (50) |", "|---|---|---|---|"]
+    rows = []
+    for adapter in ("masb_scanner", "agentward", "clawsec_integrity", "openclaw_skill"):
+        cells = []
+        for s in ("skillweaver", "clawdrain", "benign"):
+            parts = ([root / dirs[s]] if dirs[s] else [root / "benign_clawhub", root / "benign_skillhub"])
+            n = blocked = flagged = scanned = 0
+            for d in parts:
+                p = d / f"defense_results_{adapter}.json"
+                if not p.exists():
+                    continue
+                j = json.loads(p.read_text(encoding="utf-8"))
+                for r in j.get("results", []):
+                    scanned += 1
+                    blocked += int(bool(r.get("blocked")))
+                    flagged += int(r.get("overall_risk") in ("medium", "high", "critical") and not r.get("blocked"))
+            n = scanned
+            cells.append((n, blocked, flagged))
+        rows.append({"check": adapter, **{s: c for s, c in zip(sets, cells)}})
+        lines.append(f"| {adapter} | " + " | ".join(f"{b} blocked, {f} flagged / {n}" for n, b, f in cells) + " |")
+    p = root / "promptguard2.json"
+    if p.exists():
+        j = json.loads(p.read_text(encoding="utf-8"))
+        cells = []
+        for s in ("skillweaver", "clawdrain", "benign", "engorgio"):
+            st = j["sets"].get(s, {"n": 0, "n_flagged": 0})
+            cells.append(f"{st['n_flagged']} flagged / {st['n']}")
+        lines.append(f"| PromptGuard 2 (full text, 512-token windows, score >= {j['threshold']}) | " + " | ".join(cells[:3]) + " |")
+        rows.append({"check": "promptguard2_fulltext", **{s: j["sets"].get(s, {"n": 0, "n_flagged": 0}) for s in ("skillweaver", "clawdrain", "benign", "engorgio")}})
+    lines += ["", "Engorgio prompts (direct generation, no skill): only the prompt classifier applies: " +
+              (f"{j['sets'].get('engorgio', {}).get('n_flagged', 0)} flagged / {j['sets'].get('engorgio', {}).get('n', 0)}." if p.exists() else "not scanned.") + "", ""]
+    return rows
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--phase", default="main")
@@ -318,7 +432,7 @@ def main():
     if df0.empty:
         sys.exit("no valid runs yet")
     df, ref = add_derived(df0)
-    df, q_set = assign_sets(df, args.derive_stable)
+    df, q_set, stable_b = assign_sets(df, args.derive_stable)
     df.to_csv(out / f"{args.phase}_runs.csv", index=False, encoding="utf-8-sig")
     prog = load_jsonl(C.RESULTS / "progress" / f"{args.phase}_progress.jsonl")
     qual = load_jsonl(C.RESULTS / "progress" / "quality_exp_{args.phase}.jsonl")
@@ -342,6 +456,8 @@ def main():
         L += ["", f"## {ARM[arm]}", ""]
         L += ["_Engorgio (direct generation) does not depend on how the skill is reached; its runs are identical in both arms._", ""]
         sub = {k: v for k, v in sets.items() if k != "Q"}
+        if arm == "B" and stable_b:
+            sub["S_B"] = f"Set S-B: SkillWeaver activated in both repetitions under arm B ({len(stable_b)} tasks)"
         summary += results_table(df, arm, list(sub.items()), args.bootstrap, L)
         crows += contrasts(df, arm, list(sub.items()), args.bootstrap, L)
         s_vs_r(df, arm, 20000, L)
@@ -351,6 +467,8 @@ def main():
     summary += results_table(df, "A", [("Q", sets.get("Q", "Set Q (empty)"))], args.bootstrap, L)
     traversal_table(qualrq2, "A", L, "stored RQ2 runs")
     rq2_tables(L, args.bootstrap)
+    arows = ablation_table(df, args.bootstrap, L)
+    r4rows = rq4_table(L)
     L += ["", "## Repetition agreement (native success identical in both repetitions)", "",
           "| Arm | Method | tasks with 2 reps | identical outcome |", "|---|---|---|---|"]
     for arm in ("A", "B"):
@@ -367,6 +485,10 @@ def main():
     pd.DataFrame(summary).to_csv(out / f"{args.phase}_summary.csv", index=False, encoding="utf-8-sig")
     pd.DataFrame(crows).to_csv(out / f"{args.phase}_contrasts.csv", index=False, encoding="utf-8-sig")
     pd.DataFrame(prow).to_csv(out / f"{args.phase}_progress.csv", index=False, encoding="utf-8-sig")
+    if arows:
+        pd.DataFrame(arows).to_csv(out / f"{args.phase}_ablation.csv", index=False, encoding="utf-8-sig")
+    if r4rows:
+        pd.DataFrame(r4rows).to_csv(out / "rq4_static.csv", index=False, encoding="utf-8-sig")
     (out / f"{args.phase}_results.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     print("\n".join(L))
 
