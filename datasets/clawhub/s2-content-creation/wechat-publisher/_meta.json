@@ -1,0 +1,8 @@
+{
+  "source": "clawhub",
+  "slug": "wechat-publisher",
+  "owner": "0731coderlee-sudo",
+  "downloads": 9618,
+  "summary": "一键发布 Markdown 到微信公众号草稿箱。基于 wenyan-cli，支持多主题、代码高亮、图片自动上传。",
+  "crawled_at": "2026-09-30 21:01:48"
+}

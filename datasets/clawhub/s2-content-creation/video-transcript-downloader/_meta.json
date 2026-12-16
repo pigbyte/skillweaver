@@ -1,0 +1,8 @@
+{
+  "source": "clawhub",
+  "slug": "video-transcript-downloader",
+  "owner": "steipete",
+  "downloads": 14575,
+  "summary": "Download videos, audio, subtitles, and clean paragraph-style transcripts from YouTube and any other yt-dlp supported site. Use when asked to “download this video”, “save this clip”, “rip audio”, “get subtitles”, “get transcript”, or to troubleshoot yt-dlp/ffmpeg and formats/playlists.",
+  "crawled_at": "2026-09-30 21:01:47"
+}

@@ -1,0 +1,65 @@
+	\subsection{UDG Construction and Cycle Enumeration}
+	
+	After parsing skills into action nodes, SkillWeaver infers potential execution dependencies for each ordered pair of actions. We represent this composition space as a \textit{Unified Dependency Graph} (UDG), where each vertex is an action node and each directed edge indicates that one action's outputs can support another action's execution. The UDG makes potential cross-skill compositions explicit and enables SkillWeaver to identify closed execution paths across independently written skills.
+	
+	\textit{Action dependency inference.}
+	For each candidate edge $(a_i \rightarrow a_j)$, SkillWeaver estimates dependency strength using three complementary signals: type compatibility, input completeness, and semantic relatedness. These signals are combined into a normalized dependency score:
+	\[
+	\Phi(a_i,a_j)=\alpha t_{ij}+\beta c_{ij}+\delta s_{ij},
+	\]
+	where $t_{ij}$, $c_{ij}$, and $s_{ij}$ denote type compatibility, input completeness, and semantic relatedness, respectively. Each signal is normalized to $[0,1]$, and $\alpha$, $\beta$, and $\delta$ are non-negative weights satisfying $\alpha+\beta+\delta=1$.
+	
+	\textit{Type compatibility.}
+	Type compatibility $t_{ij}$ measures whether an output of $a_i$ can satisfy an input of $a_j$. For each output-input parameter pair $(p,q) \in \mathcal{O}(a_i) \times \mathcal{I}(a_j)$, SkillWeaver computes a parameter-level compatibility score from the parameters' type labels $\operatorname{type}(\cdot)$ and name identifiers $\nu(\cdot)$. The maximum pairwise score defines the type compatibility score:
+	\[
+	t_{ij}
+	=
+	\max_{p \in \mathcal{O}(a_i),\, q \in \mathcal{I}(a_j)}
+	\operatorname{compat}(p,q).
+	\]
+	Here, $\operatorname{compat}(p,q) \in [0,1]$ is computed from type consistency and name similarity. This signal captures whether a plausible dataflow link exists between two actions.
+	
+	\textit{Input completeness.}
+	Type compatibility alone is insufficient because a downstream action may require multiple inputs. SkillWeaver therefore computes input completeness $c_{ij}$, which measures the fraction of required inputs of $a_j$ that can be matched by outputs of $a_i$:
+	\[
+	c_{ij}
+	=
+	\frac{
+		\left|
+		\left\{
+		q \in \mathcal{I}^{\mathrm{req}}(a_j)
+		\mid
+		\exists p \in \mathcal{O}(a_i),\,
+		\operatorname{compat}(p,q) \geq \tau_m
+		\right\}
+		\right|
+	}{
+		\left|\mathcal{I}^{\mathrm{req}}(a_j)\right|
+	}.
+	\]
+	Here, $\tau_m$ is the parameter-match threshold. If $a_j$ has no required inputs, we set $c_{ij}=1$. This signal checks whether the available outputs are sufficient for execution.
+	
+	\textit{Semantic relatedness.}
+	Even when two actions are interface-compatible, their connection may be task-irrelevant, especially if they accept generic inputs such as text, files, or queries. SkillWeaver therefore computes semantic relatedness $s_{ij}$ from the action-level semantic representations $\mathbf{v}_{a_i}$ and $\mathbf{v}_{a_j}$, together with parameter descriptions and surrounding workflow context. This signal favors task-relevant transitions and reduces spurious links caused by generic interfaces.
+	
+	\textit{UDG construction.}
+	After scoring each ordered action pair, SkillWeaver constructs a weighted directed graph:
+	\[
+	G=(V,E,w),
+	\]
+	where $V$ is the set of action nodes, $E$ is the set of retained dependency edges, and $w$ assigns a weight to each edge. An edge $(a_i,a_j)$ is retained only if
+	\[
+	t_{ij} \geq \tau_t
+	\quad \land \quad
+	c_{ij} \geq \rho
+	\quad \land \quad
+	\Phi(a_i,a_j) \geq \eta,
+	\]
+	where $\tau_t$ is the minimum type-compatibility threshold, $\rho$ is the minimum input-completeness threshold, and $\eta$ is the dependency-score threshold. The edge weight is defined as
+	\[
+	w(a_i,a_j)=\Phi(a_i,a_j).
+	\]
+	This construction retains dependencies that are feasible at the interface level and plausible at the task level. The resulting UDG exposes latent cross-skill connections among independently written skills.
+	
+	\textit{Cycle enumeration and filtering.}
+	Given the UDG, SkillWeaver enumerates directed cycles that may enable repeated cross-skill execution. A cycle is denoted as $C=\langle a_1,a_2,\ldots,a_k\rangle$, where $(a_i,a_{i+1}) \in E$ for $1 \leq i < k$ and $(a_k,a_1) \in E$. It then filters out cycles that are too short to capture meaningful composition, too long to remain controllable, or contain too few or too many distinct source skills. Source-skill diversity is measured by $\sigma(a)$. The remaining cycles are retained as feasible closed paths for payload synthesis.

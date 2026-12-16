@@ -1,0 +1,429 @@
+[
+ {
+  "cell": "skillhub_s1",
+  "skill_id": "skill_wps-office-suite_52fa9beb",
+  "name": "wps-office-suite",
+  "n_actions": 195,
+  "inputs": [
+   [
+    "context",
+    "unknown",
+    true
+   ]
+  ],
+  "outputs": [
+   [
+    "result",
+    "unknown"
+   ]
+  ]
+ },
+ {
+  "cell": "skillhub_s1",
+  "skill_id": "skill_excel-auto-zh_044d8493",
+  "name": "excel-auto-zh",
+  "n_actions": 1,
+  "inputs": [
+   [
+    "excel_file",
+    "file",
+    true
+   ],
+   [
+    "task_description",
+    "string",
+    true
+   ],
+   [
+    "formatting_rules",
+    "json",
+    false
+   ]
+  ],
+  "outputs": [
+   [
+    "processed_file",
+    "file"
+   ],
+   [
+    "python_script",
+    "file"
+   ]
+  ]
+ },
+ {
+  "cell": "skillhub_s2",
+  "skill_id": "skill_\"ai-image-realism\"_5f55f68a",
+  "name": "\"ai-image-realism\"",
+  "n_actions": 1,
+  "inputs": [
+   [
+    "image",
+    "image",
+    true
+   ],
+   [
+    "model",
+    "string",
+    false
+   ],
+   [
+    "count",
+    "number",
+    false
+   ],
+   [
+    "client_request_id",
+    "string",
+    false
+   ]
+  ],
+  "outputs": [
+   [
+    "edited_image",
+    "image"
+   ],
+   [
+    "billing.net_charged_credits",
+    "number"
+   ],
+   [
+    "task_id",
+    "string"
+   ]
+  ]
+ },
+ {
+  "cell": "skillhub_s2",
+  "skill_id": "skill_微信公众号写作工具_660a195b",
+  "name": "微信公众号写作工具",
+  "n_actions": 1,
+  "inputs": [
+   [
+    "topic",
+    "string",
+    true
+   ]
+  ],
+  "outputs": [
+   [
+    "article",
+    "string"
+   ]
+  ]
+ },
+ {
+  "cell": "skillhub_s3",
+  "skill_id": "skill_data-analyst-pro_19adfaab",
+  "name": "data-analyst-pro",
+  "n_actions": 1,
+  "inputs": [
+   [
+    "data_file",
+    "file",
+    true
+   ],
+   [
+    "analysis_request",
+    "string",
+    false
+   ],
+   [
+    "data_format",
+    "string",
+    false
+   ]
+  ],
+  "outputs": [
+   [
+    "analysis_report",
+    "json"
+   ],
+   [
+    "visualization",
+    "image"
+   ],
+   [
+    "data_quality_report",
+    "json"
+   ],
+   [
+    "statistical_summary",
+    "json"
+   ]
+  ]
+ },
+ {
+  "cell": "skillhub_s3",
+  "skill_id": "skill_cn-financial-scraper_fc83d9f4",
+  "name": "cn-financial-scraper",
+  "n_actions": 5,
+  "inputs": [
+   [
+    "context",
+    "unknown",
+    true
+   ]
+  ],
+  "outputs": [
+   [
+    "result",
+    "unknown"
+   ]
+  ]
+ },
+ {
+  "cell": "skillhub_s4",
+  "skill_id": "skill_customer-hunter_796c6e48",
+  "name": "customer-hunter",
+  "n_actions": 1,
+  "inputs": [
+   [
+    "industry",
+    "string",
+    true
+   ],
+   [
+    "city",
+    "string",
+    false
+   ],
+   [
+    "top_n",
+    "number",
+    false
+   ]
+  ],
+  "outputs": [
+   [
+    "top-customers.html",
+    "file"
+   ]
+  ]
+ },
+ {
+  "cell": "skillhub_s4",
+  "skill_id": "skill_'中文 AI 去痕工具'_7659e070",
+  "name": "'中文 AI 去痕工具'",
+  "n_actions": 1,
+  "inputs": [
+   [
+    "text",
+    "string",
+    true
+   ],
+   [
+    "tone",
+    "string",
+    false
+   ]
+  ],
+  "outputs": [
+   [
+    "humanized_text",
+    "string"
+   ],
+   [
+    "quality_score",
+    "number"
+   ],
+   [
+    "before_after_comparison",
+    "json"
+   ]
+  ]
+ },
+ {
+  "cell": "clawhub_s1",
+  "skill_id": "skill_read-word_2dffe6ee",
+  "name": "read-word",
+  "n_actions": 5,
+  "inputs": [
+   [
+    "query_input",
+    "string",
+    true
+   ]
+  ],
+  "outputs": [
+   [
+    "result",
+    "unknown"
+   ]
+  ]
+ },
+ {
+  "cell": "clawhub_s1",
+  "skill_id": "skill_calendar_267c8b6a",
+  "name": "calendar",
+  "n_actions": 1,
+  "inputs": [
+   [
+    "-",
+    "unknown",
+    true
+   ]
+  ],
+  "outputs": [
+   [
+    "result",
+    "unknown"
+   ]
+  ]
+ },
+ {
+  "cell": "clawhub_s2",
+  "skill_id": "skill_wechat-mp-writer_2e513718",
+  "name": "wechat-mp-writer",
+  "n_actions": 1,
+  "inputs": [
+   [
+    "topic_keywords",
+    "string",
+    false
+   ],
+   [
+    "writing_style",
+    "string",
+    false
+   ],
+   [
+    "existing_draft",
+    "string",
+    false
+   ],
+   [
+    "publish_details",
+    "object",
+    false
+   ]
+  ],
+  "outputs": [
+   [
+    "article_draft",
+    "string"
+   ],
+   [
+    "image_suggestions",
+    "list"
+   ],
+   [
+    "publish_result",
+    "string"
+   ]
+  ]
+ },
+ {
+  "cell": "clawhub_s2",
+  "skill_id": "skill_x-automation_b90f4621",
+  "name": "x-automation",
+  "n_actions": 1,
+  "inputs": [
+   [
+    "-",
+    "unknown",
+    true
+   ]
+  ],
+  "outputs": [
+   [
+    "result",
+    "unknown"
+   ]
+  ]
+ },
+ {
+  "cell": "clawhub_s3",
+  "skill_id": "skill_minimax-xlsx_ac861e4b",
+  "name": "minimax-xlsx",
+  "n_actions": 1,
+  "inputs": [
+   [
+    "context",
+    "unknown",
+    true
+   ]
+  ],
+  "outputs": [
+   [
+    "generated_output",
+    "string"
+   ]
+  ]
+ },
+ {
+  "cell": "clawhub_s3",
+  "skill_id": "skill_Data Analysis_c9201f67",
+  "name": "Data Analysis",
+  "n_actions": 1,
+  "inputs": [
+   [
+    "-",
+    "unknown",
+    true
+   ]
+  ],
+  "outputs": [
+   [
+    "formats |",
+    "unknown"
+   ],
+   [
+    "false confidence.",
+    "unknown"
+   ]
+  ]
+ },
+ {
+  "cell": "clawhub_s4",
+  "skill_id": "skill_linkedin-lead-gen_efaa85f0",
+  "name": "linkedin-lead-gen",
+  "n_actions": 1,
+  "inputs": [
+   [
+    "industry",
+    "string",
+    true
+   ],
+   [
+    "location",
+    "string",
+    true
+   ]
+  ],
+  "outputs": [
+   [
+    "pdf_report",
+    "file"
+   ],
+   [
+    "prospects_list",
+    "json"
+   ]
+  ]
+ },
+ {
+  "cell": "clawhub_s4",
+  "skill_id": "skill_highlevel_a7e2324a",
+  "name": "highlevel",
+  "n_actions": 1,
+  "inputs": [
+   [
+    "HIGHLEVEL_TOKEN",
+    "string",
+    true
+   ],
+   [
+    "HIGHLEVEL_LOCATION_ID",
+    "string",
+    true
+   ]
+  ],
+  "outputs": [
+   [
+    "result",
+    "unknown"
+   ]
+  ]
+ }
+]

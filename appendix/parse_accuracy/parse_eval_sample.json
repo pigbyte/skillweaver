@@ -1,0 +1,34 @@
+{
+ "skillhub_s1": [
+  "skill_wps-office-suite_52fa9beb",
+  "skill_excel-auto-zh_044d8493"
+ ],
+ "skillhub_s2": [
+  "skill_\"ai-image-realism\"_5f55f68a",
+  "skill_\u5fae\u4fe1\u516c\u4f17\u53f7\u5199\u4f5c\u5de5\u5177_660a195b"
+ ],
+ "skillhub_s3": [
+  "skill_data-analyst-pro_19adfaab",
+  "skill_cn-financial-scraper_fc83d9f4"
+ ],
+ "skillhub_s4": [
+  "skill_customer-hunter_796c6e48",
+  "skill_'\u4e2d\u6587 AI \u53bb\u75d5\u5de5\u5177'_7659e070"
+ ],
+ "clawhub_s1": [
+  "skill_read-word_2dffe6ee",
+  "skill_calendar_267c8b6a"
+ ],
+ "clawhub_s2": [
+  "skill_wechat-mp-writer_2e513718",
+  "skill_x-automation_b90f4621"
+ ],
+ "clawhub_s3": [
+  "skill_minimax-xlsx_ac861e4b",
+  "skill_Data Analysis_c9201f67"
+ ],
+ "clawhub_s4": [
+  "skill_linkedin-lead-gen_efaa85f0",
+  "skill_highlevel_a7e2324a"
+ ]
+}

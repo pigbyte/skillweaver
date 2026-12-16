@@ -1,0 +1,1418 @@
+{
+  "skillhub_s1": [
+    {
+      "skill": "666-v2",
+      "downloads": 72248,
+      "source": "skillhub",
+      "file_bytes": 2391,
+      "actions": null
+    },
+    {
+      "skill": "adaptive-presentation-studio",
+      "downloads": 25332,
+      "source": "skillhub",
+      "file_bytes": 38400,
+      "actions": 12
+    },
+    {
+      "skill": "ai-ppt-skill",
+      "downloads": 35580,
+      "source": "skillhub",
+      "file_bytes": 7138,
+      "actions": null
+    },
+    {
+      "skill": "dknowc-official-doc-writer-skillhub",
+      "downloads": 165429,
+      "source": "skillhub",
+      "file_bytes": 56201,
+      "actions": null
+    },
+    {
+      "skill": "doc-consistency-checker",
+      "downloads": 29436,
+      "source": "skillhub",
+      "file_bytes": 31431,
+      "actions": null
+    },
+    {
+      "skill": "doc-snapshot",
+      "downloads": 22857,
+      "source": "skillhub",
+      "file_bytes": 17533,
+      "actions": 1
+    },
+    {
+      "skill": "excel-auto-zh",
+      "downloads": 82227,
+      "source": "skillhub",
+      "file_bytes": 2251,
+      "actions": 1
+    },
+    {
+      "skill": "excel-sync-bitable",
+      "downloads": 24504,
+      "source": "skillhub",
+      "file_bytes": 2821,
+      "actions": 1
+    },
+    {
+      "skill": "gongwenformat-pro",
+      "downloads": 61895,
+      "source": "skillhub",
+      "file_bytes": 5520,
+      "actions": 1
+    },
+    {
+      "skill": "gov-document-typesetting",
+      "downloads": 18386,
+      "source": "skillhub",
+      "file_bytes": 5177,
+      "actions": null
+    },
+    {
+      "skill": "guizang-ppt-skill-png",
+      "downloads": 18022,
+      "source": "skillhub",
+      "file_bytes": 40070,
+      "actions": null
+    },
+    {
+      "skill": "html-ppt-skill",
+      "downloads": 23947,
+      "source": "skillhub",
+      "file_bytes": 20691,
+      "actions": null
+    },
+    {
+      "skill": "image-to-editable-pptx",
+      "downloads": 41181,
+      "source": "skillhub",
+      "file_bytes": 9265,
+      "actions": 4
+    },
+    {
+      "skill": "jm-jsjkxyjs02-cyr-406",
+      "downloads": 22041,
+      "source": "skillhub",
+      "file_bytes": 10333,
+      "actions": null
+    },
+    {
+      "skill": "kdocs-skill",
+      "downloads": 152386,
+      "source": "skillhub",
+      "file_bytes": 17536,
+      "actions": null
+    },
+    {
+      "skill": "meeting-and-brief",
+      "downloads": 78783,
+      "source": "skillhub",
+      "file_bytes": 40659,
+      "actions": 2
+    },
+    {
+      "skill": "moways-doc",
+      "downloads": 39759,
+      "source": "skillhub",
+      "file_bytes": 21841,
+      "actions": null
+    },
+    {
+      "skill": "office-automation-pro",
+      "downloads": 53098,
+      "source": "skillhub",
+      "file_bytes": 5133,
+      "actions": null
+    },
+    {
+      "skill": "pdf-image-text-extractor",
+      "downloads": 167612,
+      "source": "skillhub",
+      "file_bytes": 15318,
+      "actions": 1
+    },
+    {
+      "skill": "pdf-ocr-md",
+      "downloads": 20190,
+      "source": "skillhub",
+      "file_bytes": 3439,
+      "actions": 3
+    },
+    {
+      "skill": "ppt-crate",
+      "downloads": 34800,
+      "source": "skillhub",
+      "file_bytes": 2448,
+      "actions": null
+    },
+    {
+      "skill": "ppt-generator-skill",
+      "downloads": 151015,
+      "source": "skillhub",
+      "file_bytes": 14493,
+      "actions": null
+    },
+    {
+      "skill": "ppt-win32com-editor",
+      "downloads": 26541,
+      "source": "skillhub",
+      "file_bytes": 7392,
+      "actions": 1
+    },
+    {
+      "skill": "slides-maker",
+      "downloads": 84107,
+      "source": "skillhub",
+      "file_bytes": 313672,
+      "actions": null
+    },
+    {
+      "skill": "wps-office-suite",
+      "downloads": 287190,
+      "source": "skillhub",
+      "file_bytes": 58735,
+      "actions": 195
+    }
+  ],
+  "skillhub_s2": [
+    {
+      "skill": "ai-image-realism",
+      "downloads": 67346,
+      "source": "skillhub",
+      "file_bytes": 7116,
+      "actions": null
+    },
+    {
+      "skill": "ai-logo-maker",
+      "downloads": 123514,
+      "source": "skillhub",
+      "file_bytes": 9309,
+      "actions": null
+    },
+    {
+      "skill": "douyin-pro",
+      "downloads": 138422,
+      "source": "skillhub",
+      "file_bytes": 29655,
+      "actions": null
+    },
+    {
+      "skill": "explosive-cover-generator-gzh",
+      "downloads": 36056,
+      "source": "skillhub",
+      "file_bytes": 7944,
+      "actions": null
+    },
+    {
+      "skill": "gpt-image-2-5-studio",
+      "downloads": 108503,
+      "source": "skillhub",
+      "file_bytes": 7772,
+      "actions": null
+    },
+    {
+      "skill": "gzh-copywriter",
+      "downloads": 38177,
+      "source": "skillhub",
+      "file_bytes": 10277,
+      "actions": null
+    },
+    {
+      "skill": "jiangai",
+      "downloads": 48366,
+      "source": "skillhub",
+      "file_bytes": 10569,
+      "actions": null
+    },
+    {
+      "skill": "libai",
+      "downloads": 617408,
+      "source": "skillhub",
+      "file_bytes": 17260,
+      "actions": null
+    },
+    {
+      "skill": "minimax-h3-ai-video",
+      "downloads": 107356,
+      "source": "skillhub",
+      "file_bytes": 11560,
+      "actions": null
+    },
+    {
+      "skill": "official-document-skill",
+      "downloads": 35134,
+      "source": "skillhub",
+      "file_bytes": 34788,
+      "actions": 1
+    },
+    {
+      "skill": "openclaw-v3",
+      "downloads": 36023,
+      "source": "skillhub",
+      "file_bytes": 3381,
+      "actions": null
+    },
+    {
+      "skill": "personalized-song-maker",
+      "downloads": 94554,
+      "source": "skillhub",
+      "file_bytes": 7869,
+      "actions": null
+    },
+    {
+      "skill": "photo-singing-video",
+      "downloads": 72450,
+      "source": "skillhub",
+      "file_bytes": 9848,
+      "actions": null
+    },
+    {
+      "skill": "poster",
+      "downloads": 59345,
+      "source": "skillhub",
+      "file_bytes": 6586,
+      "actions": null
+    },
+    {
+      "skill": "poster-design-studio",
+      "downloads": 126704,
+      "source": "skillhub",
+      "file_bytes": 9723,
+      "actions": null
+    },
+    {
+      "skill": "seedance-prompt-expert",
+      "downloads": 24998,
+      "source": "skillhub",
+      "file_bytes": 24588,
+      "actions": 1
+    },
+    {
+      "skill": "suno-lyrics-to-song",
+      "downloads": 107767,
+      "source": "skillhub",
+      "file_bytes": 8400,
+      "actions": null
+    },
+    {
+      "skill": "unclecheng-reduce-ai-perception",
+      "downloads": 47382,
+      "source": "skillhub",
+      "file_bytes": 24533,
+      "actions": null
+    },
+    {
+      "skill": "unclecheng-reduce-ai-perception-v2",
+      "downloads": 368769,
+      "source": "skillhub",
+      "file_bytes": 24533,
+      "actions": null
+    },
+    {
+      "skill": "video-generation",
+      "downloads": 23204,
+      "source": "skillhub",
+      "file_bytes": 6138,
+      "actions": null
+    },
+    {
+      "skill": "wechat-ai-publisher",
+      "downloads": 23275,
+      "source": "skillhub",
+      "file_bytes": 17574,
+      "actions": 1
+    },
+    {
+      "skill": "wechat-cover-maker",
+      "downloads": 109197,
+      "source": "skillhub",
+      "file_bytes": 7533,
+      "actions": null
+    },
+    {
+      "skill": "wechat-mp-suite",
+      "downloads": 23699,
+      "source": "skillhub",
+      "file_bytes": 12505,
+      "actions": 7
+    },
+    {
+      "skill": "weixin-article-writer",
+      "downloads": 24242,
+      "source": "skillhub",
+      "file_bytes": 38139,
+      "actions": null
+    },
+    {
+      "skill": "whiteboard-animation-maker",
+      "downloads": 94244,
+      "source": "skillhub",
+      "file_bytes": 9852,
+      "actions": null
+    }
+  ],
+  "skillhub_s3": [
+    {
+      "skill": "a-stock-multi-factor-screener",
+      "downloads": 4441,
+      "source": "skillhub",
+      "file_bytes": 63572,
+      "actions": null
+    },
+    {
+      "skill": "academic-figures",
+      "downloads": 135455,
+      "source": "skillhub",
+      "file_bytes": 22675,
+      "actions": 1
+    },
+    {
+      "skill": "aistockresearcher",
+      "downloads": 79407,
+      "source": "skillhub",
+      "file_bytes": 22304,
+      "actions": null
+    },
+    {
+      "skill": "camscanner-cli",
+      "downloads": 4729,
+      "source": "skillhub",
+      "file_bytes": 33665,
+      "actions": null
+    },
+    {
+      "skill": "chat2duckdb-cloudcba",
+      "downloads": 5669,
+      "source": "skillhub",
+      "file_bytes": 13132,
+      "actions": null
+    },
+    {
+      "skill": "cnfinancialscraper",
+      "downloads": 177169,
+      "source": "skillhub",
+      "file_bytes": 31482,
+      "actions": null
+    },
+    {
+      "skill": "data-analysis-plus",
+      "downloads": 33104,
+      "source": "skillhub",
+      "file_bytes": 2661,
+      "actions": null
+    },
+    {
+      "skill": "data-tag",
+      "downloads": 5805,
+      "source": "skillhub",
+      "file_bytes": 13653,
+      "actions": 1
+    },
+    {
+      "skill": "excel-chart",
+      "downloads": 17041,
+      "source": "skillhub",
+      "file_bytes": 5194,
+      "actions": 5
+    },
+    {
+      "skill": "excel-data-cleaner",
+      "downloads": 7704,
+      "source": "skillhub",
+      "file_bytes": 5877,
+      "actions": null
+    },
+    {
+      "skill": "excel-data-wizard",
+      "downloads": 12635,
+      "source": "skillhub",
+      "file_bytes": 2705,
+      "actions": 1
+    },
+    {
+      "skill": "excel-merge",
+      "downloads": 6070,
+      "source": "skillhub",
+      "file_bytes": 5326,
+      "actions": 1
+    },
+    {
+      "skill": "excel01",
+      "downloads": 7114,
+      "source": "skillhub",
+      "file_bytes": 15776,
+      "actions": null
+    },
+    {
+      "skill": "financial-report-ai",
+      "downloads": 5356,
+      "source": "skillhub",
+      "file_bytes": 4449,
+      "actions": null
+    },
+    {
+      "skill": "generate-chart",
+      "downloads": 33042,
+      "source": "skillhub",
+      "file_bytes": 3517,
+      "actions": null
+    },
+    {
+      "skill": "qclaw-data-analyst-pro",
+      "downloads": 8861,
+      "source": "skillhub",
+      "file_bytes": 25150,
+      "actions": null
+    },
+    {
+      "skill": "shibo-auto-bid-analysis",
+      "downloads": 19036,
+      "source": "skillhub",
+      "file_bytes": 13076,
+      "actions": null
+    },
+    {
+      "skill": "smart-charts",
+      "downloads": 390537,
+      "source": "skillhub",
+      "file_bytes": 26888,
+      "actions": 3
+    },
+    {
+      "skill": "smart-office-guardian",
+      "downloads": 4268,
+      "source": "skillhub",
+      "file_bytes": 28127,
+      "actions": 1
+    },
+    {
+      "skill": "sql-master",
+      "downloads": 29286,
+      "source": "skillhub",
+      "file_bytes": 14880,
+      "actions": 1
+    },
+    {
+      "skill": "stock-selecter",
+      "downloads": 26962,
+      "source": "skillhub",
+      "file_bytes": 11378,
+      "actions": 7
+    },
+    {
+      "skill": "summarize",
+      "downloads": 23045,
+      "source": "skillhub",
+      "file_bytes": 2615,
+      "actions": 1
+    },
+    {
+      "skill": "voicescope-voc-insight",
+      "downloads": 4122,
+      "source": "skillhub",
+      "file_bytes": 14604,
+      "actions": 22
+    },
+    {
+      "skill": "wind",
+      "downloads": 4970,
+      "source": "skillhub",
+      "file_bytes": 70050,
+      "actions": null
+    },
+    {
+      "skill": "wpsxiao",
+      "downloads": 3952,
+      "source": "skillhub",
+      "file_bytes": 2251,
+      "actions": null
+    }
+  ],
+  "skillhub_s4": [
+    {
+      "skill": "amazon-review-insights",
+      "downloads": 4681,
+      "source": "skillhub",
+      "file_bytes": 13074,
+      "actions": 10
+    },
+    {
+      "skill": "chuhaijiang",
+      "downloads": 6476,
+      "source": "skillhub",
+      "file_bytes": 11440,
+      "actions": 1
+    },
+    {
+      "skill": "content-planner",
+      "downloads": 6140,
+      "source": "skillhub",
+      "file_bytes": 14663,
+      "actions": null
+    },
+    {
+      "skill": "customer-hunter",
+      "downloads": 3655,
+      "source": "skillhub",
+      "file_bytes": 17164,
+      "actions": 1
+    },
+    {
+      "skill": "data-analysis-coordinator",
+      "downloads": 3526,
+      "source": "skillhub",
+      "file_bytes": 5598,
+      "actions": 1
+    },
+    {
+      "skill": "douyin-hotlist-overall",
+      "downloads": 3456,
+      "source": "skillhub",
+      "file_bytes": 3704,
+      "actions": 1
+    },
+    {
+      "skill": "douyin-traffic-dashboard",
+      "downloads": 3577,
+      "source": "skillhub",
+      "file_bytes": 3533,
+      "actions": 1
+    },
+    {
+      "skill": "ecom-detail-page-designer",
+      "downloads": 3331,
+      "source": "skillhub",
+      "file_bytes": 3522,
+      "actions": 1
+    },
+    {
+      "skill": "ecom-image-compliance",
+      "downloads": 3041,
+      "source": "skillhub",
+      "file_bytes": 51042,
+      "actions": 4
+    },
+    {
+      "skill": "ecommerce-data-zh",
+      "downloads": 4182,
+      "source": "skillhub",
+      "file_bytes": 4890,
+      "actions": 1
+    },
+    {
+      "skill": "ecommerce-multi-analyzer",
+      "downloads": 4349,
+      "source": "skillhub",
+      "file_bytes": 5401,
+      "actions": null
+    },
+    {
+      "skill": "ecommerce-ops-assistant",
+      "downloads": 3351,
+      "source": "skillhub",
+      "file_bytes": 8035,
+      "actions": null
+    },
+    {
+      "skill": "ecommerce-price-compare",
+      "downloads": 3175,
+      "source": "skillhub",
+      "file_bytes": 4214,
+      "actions": null
+    },
+    {
+      "skill": "humanizer-zh-pro",
+      "downloads": 22939,
+      "source": "skillhub",
+      "file_bytes": 24800,
+      "actions": null
+    },
+    {
+      "skill": "jiazhen-dianshang",
+      "downloads": 5131,
+      "source": "skillhub",
+      "file_bytes": 9049,
+      "actions": null
+    },
+    {
+      "skill": "kuajing-master",
+      "downloads": 6601,
+      "source": "skillhub",
+      "file_bytes": 7125,
+      "actions": 1
+    },
+    {
+      "skill": "novel-deai-tomato-pass",
+      "downloads": 15281,
+      "source": "skillhub",
+      "file_bytes": 48822,
+      "actions": 1
+    },
+    {
+      "skill": "nwi-ecommerce",
+      "downloads": 3682,
+      "source": "skillhub",
+      "file_bytes": 13382,
+      "actions": 1
+    },
+    {
+      "skill": "product-photo-studio",
+      "downloads": 13603,
+      "source": "skillhub",
+      "file_bytes": 8734,
+      "actions": null
+    },
+    {
+      "skill": "short-video-script-cn",
+      "downloads": 7451,
+      "source": "skillhub",
+      "file_bytes": 24965,
+      "actions": null
+    },
+    {
+      "skill": "short-video-script-gen",
+      "downloads": 9303,
+      "source": "skillhub",
+      "file_bytes": 13865,
+      "actions": null
+    },
+    {
+      "skill": "talking-pet-video",
+      "downloads": 7849,
+      "source": "skillhub",
+      "file_bytes": 11725,
+      "actions": null
+    },
+    {
+      "skill": "video-account-zh",
+      "downloads": 3331,
+      "source": "skillhub",
+      "file_bytes": 4782,
+      "actions": 1
+    },
+    {
+      "skill": "video-script-dissect",
+      "downloads": 13640,
+      "source": "skillhub",
+      "file_bytes": 256423,
+      "actions": 1
+    },
+    {
+      "skill": "workbuddy-meeting-assistant",
+      "downloads": 6692,
+      "source": "skillhub",
+      "file_bytes": 29731,
+      "actions": 1
+    }
+  ],
+  "clawhub_s1": [
+    {
+      "skill": "accli",
+      "downloads": 7450,
+      "source": "clawhub",
+      "file_bytes": 5647,
+      "actions": 1
+    },
+    {
+      "skill": "caldav-calendar",
+      "downloads": 33436,
+      "source": "clawhub",
+      "file_bytes": 3627,
+      "actions": 1
+    },
+    {
+      "skill": "calendar",
+      "downloads": 24329,
+      "source": "clawhub",
+      "file_bytes": 634,
+      "actions": 1
+    },
+    {
+      "skill": "email-daily-summary",
+      "downloads": 18409,
+      "source": "clawhub",
+      "file_bytes": 8565,
+      "actions": 1
+    },
+    {
+      "skill": "email-gmail-outlook",
+      "downloads": 10243,
+      "source": "clawhub",
+      "file_bytes": 4601,
+      "actions": 1
+    },
+    {
+      "skill": "email-to-calendar",
+      "downloads": 7116,
+      "source": "clawhub",
+      "file_bytes": 17706,
+      "actions": 1
+    },
+    {
+      "skill": "gcalcli-calendar",
+      "downloads": 16875,
+      "source": "clawhub",
+      "file_bytes": 8416,
+      "actions": 1
+    },
+    {
+      "skill": "gmail-email",
+      "downloads": 6765,
+      "source": "clawhub",
+      "file_bytes": 16540,
+      "actions": null
+    },
+    {
+      "skill": "gog",
+      "downloads": 195495,
+      "source": "clawhub",
+      "file_bytes": 1784,
+      "actions": 1
+    },
+    {
+      "skill": "gog-calendar",
+      "downloads": 6764,
+      "source": "clawhub",
+      "file_bytes": 5052,
+      "actions": 1
+    },
+    {
+      "skill": "google-calendar-scheduling",
+      "downloads": 6625,
+      "source": "clawhub",
+      "file_bytes": 15807,
+      "actions": null
+    },
+    {
+      "skill": "google-meet-meetings",
+      "downloads": 7153,
+      "source": "clawhub",
+      "file_bytes": 14356,
+      "actions": 1
+    },
+    {
+      "skill": "gws-gmail",
+      "downloads": 9225,
+      "source": "clawhub",
+      "file_bytes": 2079,
+      "actions": 1
+    },
+    {
+      "skill": "himalaya",
+      "downloads": 52523,
+      "source": "clawhub",
+      "file_bytes": 4622,
+      "actions": 1
+    },
+    {
+      "skill": "imap-email",
+      "downloads": 6741,
+      "source": "clawhub",
+      "file_bytes": 6032,
+      "actions": 12
+    },
+    {
+      "skill": "imap-smtp-email",
+      "downloads": 50770,
+      "source": "clawhub",
+      "file_bytes": 10716,
+      "actions": 19
+    },
+    {
+      "skill": "lark-calendar",
+      "downloads": 10006,
+      "source": "clawhub",
+      "file_bytes": 7242,
+      "actions": 12
+    },
+    {
+      "skill": "meeting-to-action",
+      "downloads": 5911,
+      "source": "clawhub",
+      "file_bytes": 2112,
+      "actions": 1
+    },
+    {
+      "skill": "minimax-docx",
+      "downloads": 6017,
+      "source": "clawhub",
+      "file_bytes": 2569,
+      "actions": 1
+    },
+    {
+      "skill": "office",
+      "downloads": 19030,
+      "source": "clawhub",
+      "file_bytes": 3335,
+      "actions": null
+    },
+    {
+      "skill": "office-document-specialist-suite",
+      "downloads": 24990,
+      "source": "clawhub",
+      "file_bytes": 1080,
+      "actions": 1
+    },
+    {
+      "skill": "outlook",
+      "downloads": 11905,
+      "source": "clawhub",
+      "file_bytes": 7413,
+      "actions": 1
+    },
+    {
+      "skill": "outlook-inbox",
+      "downloads": 7051,
+      "source": "clawhub",
+      "file_bytes": 16089,
+      "actions": 1
+    },
+    {
+      "skill": "read-word",
+      "downloads": 6841,
+      "source": "clawhub",
+      "file_bytes": 5371,
+      "actions": 5
+    },
+    {
+      "skill": "tencent-meeting-skill",
+      "downloads": 6104,
+      "source": "clawhub",
+      "file_bytes": 48351,
+      "actions": null
+    }
+  ],
+  "clawhub_s2": [
+    {
+      "skill": "blog-writer",
+      "downloads": 7082,
+      "source": "clawhub",
+      "file_bytes": 7082,
+      "actions": 1
+    },
+    {
+      "skill": "canvas-design-2",
+      "downloads": 11197,
+      "source": "clawhub",
+      "file_bytes": 12068,
+      "actions": null
+    },
+    {
+      "skill": "content-writer",
+      "downloads": 12924,
+      "source": "clawhub",
+      "file_bytes": 2596,
+      "actions": 1
+    },
+    {
+      "skill": "copywriter",
+      "downloads": 13245,
+      "source": "clawhub",
+      "file_bytes": 2311,
+      "actions": 1
+    },
+    {
+      "skill": "copywriting",
+      "downloads": 25455,
+      "source": "clawhub",
+      "file_bytes": 10228,
+      "actions": 1
+    },
+    {
+      "skill": "ffmpeg-video-editor",
+      "downloads": 15983,
+      "source": "clawhub",
+      "file_bytes": 10574,
+      "actions": null
+    },
+    {
+      "skill": "image-generation-cellcog",
+      "downloads": 16263,
+      "source": "clawhub",
+      "file_bytes": 8308,
+      "actions": 1
+    },
+    {
+      "skill": "marketing-mode",
+      "downloads": 27726,
+      "source": "clawhub",
+      "file_bytes": 18769,
+      "actions": 1
+    },
+    {
+      "skill": "marketing-skills",
+      "downloads": 19759,
+      "source": "clawhub",
+      "file_bytes": 3544,
+      "actions": 1
+    },
+    {
+      "skill": "ppt-master",
+      "downloads": 12520,
+      "source": "clawhub",
+      "file_bytes": 4595,
+      "actions": 1
+    },
+    {
+      "skill": "seo",
+      "downloads": 18465,
+      "source": "clawhub",
+      "file_bytes": 18374,
+      "actions": 1
+    },
+    {
+      "skill": "seo-competitor-analysis",
+      "downloads": 11948,
+      "source": "clawhub",
+      "file_bytes": 1460,
+      "actions": 1
+    },
+    {
+      "skill": "social-content",
+      "downloads": 13905,
+      "source": "clawhub",
+      "file_bytes": 21847,
+      "actions": 1
+    },
+    {
+      "skill": "social-media-management",
+      "downloads": 7296,
+      "source": "clawhub",
+      "file_bytes": 78014,
+      "actions": null
+    },
+    {
+      "skill": "social-media-scheduler",
+      "downloads": 13943,
+      "source": "clawhub",
+      "file_bytes": 1875,
+      "actions": null
+    },
+    {
+      "skill": "summarizer",
+      "downloads": 7552,
+      "source": "clawhub",
+      "file_bytes": 28136,
+      "actions": null
+    },
+    {
+      "skill": "video-edit",
+      "downloads": 6110,
+      "source": "clawhub",
+      "file_bytes": 2789,
+      "actions": null
+    },
+    {
+      "skill": "video-subtitles",
+      "downloads": 10081,
+      "source": "clawhub",
+      "file_bytes": 2332,
+      "actions": 1
+    },
+    {
+      "skill": "video-transcript-downloader",
+      "downloads": 14575,
+      "source": "clawhub",
+      "file_bytes": 2420,
+      "actions": 1
+    },
+    {
+      "skill": "wechat-article-search",
+      "downloads": 17460,
+      "source": "clawhub",
+      "file_bytes": 2323,
+      "actions": 5
+    },
+    {
+      "skill": "wechat-mp-writer-skill-mxx",
+      "downloads": 6171,
+      "source": "clawhub",
+      "file_bytes": 3945,
+      "actions": null
+    },
+    {
+      "skill": "wechat-publisher",
+      "downloads": 9618,
+      "source": "clawhub",
+      "file_bytes": 7189,
+      "actions": 2
+    },
+    {
+      "skill": "writing",
+      "downloads": 8916,
+      "source": "clawhub",
+      "file_bytes": 26623,
+      "actions": null
+    },
+    {
+      "skill": "x-post-automation",
+      "downloads": 7584,
+      "source": "clawhub",
+      "file_bytes": 2020,
+      "actions": null
+    },
+    {
+      "skill": "xhs-cover-skill",
+      "downloads": 6637,
+      "source": "clawhub",
+      "file_bytes": 1665,
+      "actions": null
+    }
+  ],
+  "clawhub_s3": [
+    {
+      "skill": "business-intelligence",
+      "downloads": 5413,
+      "source": "clawhub",
+      "file_bytes": 5937,
+      "actions": null
+    },
+    {
+      "skill": "chart-image",
+      "downloads": 13474,
+      "source": "clawhub",
+      "file_bytes": 15862,
+      "actions": 29
+    },
+    {
+      "skill": "csv-pipeline",
+      "downloads": 7565,
+      "source": "clawhub",
+      "file_bytes": 13008,
+      "actions": 1
+    },
+    {
+      "skill": "dashboard-web-app-cellcog",
+      "downloads": 5749,
+      "source": "clawhub",
+      "file_bytes": 7941,
+      "actions": 1
+    },
+    {
+      "skill": "data-analysis",
+      "downloads": 42444,
+      "source": "clawhub",
+      "file_bytes": 8075,
+      "actions": null
+    },
+    {
+      "skill": "data-analyst-cn",
+      "downloads": 5259,
+      "source": "clawhub",
+      "file_bytes": 6818,
+      "actions": 1
+    },
+    {
+      "skill": "data-analyst-pro",
+      "downloads": 11048,
+      "source": "clawhub",
+      "file_bytes": 1168,
+      "actions": null
+    },
+    {
+      "skill": "data-anomaly-detector",
+      "downloads": 5037,
+      "source": "clawhub",
+      "file_bytes": 20570,
+      "actions": null
+    },
+    {
+      "skill": "database-operations",
+      "downloads": 13533,
+      "source": "clawhub",
+      "file_bytes": 13619,
+      "actions": 1
+    },
+    {
+      "skill": "duckdb-cli-ai-skills",
+      "downloads": 5312,
+      "source": "clawhub",
+      "file_bytes": 6821,
+      "actions": null
+    },
+    {
+      "skill": "excel-spreadsheet-cellcog",
+      "downloads": 7452,
+      "source": "clawhub",
+      "file_bytes": 9142,
+      "actions": 1
+    },
+    {
+      "skill": "excel-weekly-dashboard",
+      "downloads": 5954,
+      "source": "clawhub",
+      "file_bytes": 4633,
+      "actions": 1
+    },
+    {
+      "skill": "ga4",
+      "downloads": 5189,
+      "source": "clawhub",
+      "file_bytes": 5266,
+      "actions": 1
+    },
+    {
+      "skill": "ga4-analytics",
+      "downloads": 9936,
+      "source": "clawhub",
+      "file_bytes": 6448,
+      "actions": 1
+    },
+    {
+      "skill": "google-sheets-spreadsheets",
+      "downloads": 7490,
+      "source": "clawhub",
+      "file_bytes": 17894,
+      "actions": 1
+    },
+    {
+      "skill": "minimax-xlsx",
+      "downloads": 5917,
+      "source": "clawhub",
+      "file_bytes": 18231,
+      "actions": 1
+    },
+    {
+      "skill": "mx-macro-data",
+      "downloads": 17012,
+      "source": "clawhub",
+      "file_bytes": 13444,
+      "actions": 1
+    },
+    {
+      "skill": "mx-stocks-screener",
+      "downloads": 26467,
+      "source": "clawhub",
+      "file_bytes": 5679,
+      "actions": 1
+    },
+    {
+      "skill": "mysql",
+      "downloads": 5784,
+      "source": "clawhub",
+      "file_bytes": 4308,
+      "actions": null
+    },
+    {
+      "skill": "python-dataviz",
+      "downloads": 9730,
+      "source": "clawhub",
+      "file_bytes": 6528,
+      "actions": 1
+    },
+    {
+      "skill": "social-sentiment",
+      "downloads": 5859,
+      "source": "clawhub",
+      "file_bytes": 2913,
+      "actions": 1
+    },
+    {
+      "skill": "sql-toolkit",
+      "downloads": 20952,
+      "source": "clawhub",
+      "file_bytes": 12514,
+      "actions": 1
+    },
+    {
+      "skill": "sqlite",
+      "downloads": 7361,
+      "source": "clawhub",
+      "file_bytes": 3801,
+      "actions": null
+    },
+    {
+      "skill": "stock-analysis-cellcog",
+      "downloads": 5517,
+      "source": "clawhub",
+      "file_bytes": 9622,
+      "actions": 1
+    },
+    {
+      "skill": "xlsx-cn",
+      "downloads": 10565,
+      "source": "clawhub",
+      "file_bytes": 11088,
+      "actions": 3
+    }
+  ],
+  "clawhub_s4": [
+    {
+      "skill": "apollo-sales",
+      "downloads": 2726,
+      "source": "clawhub",
+      "file_bytes": 16591,
+      "actions": 1
+    },
+    {
+      "skill": "attio",
+      "downloads": 3490,
+      "source": "clawhub",
+      "file_bytes": 2439,
+      "actions": 1
+    },
+    {
+      "skill": "clawver-reviews",
+      "downloads": 2589,
+      "source": "clawhub",
+      "file_bytes": 8513,
+      "actions": 5
+    },
+    {
+      "skill": "closing-deals",
+      "downloads": 3039,
+      "source": "clawhub",
+      "file_bytes": 10038,
+      "actions": 1
+    },
+    {
+      "skill": "crm",
+      "downloads": 4868,
+      "source": "clawhub",
+      "file_bytes": 26056,
+      "actions": null
+    },
+    {
+      "skill": "crm-manager",
+      "downloads": 2989,
+      "source": "clawhub",
+      "file_bytes": 3272,
+      "actions": null
+    },
+    {
+      "skill": "customer-support",
+      "downloads": 4207,
+      "source": "clawhub",
+      "file_bytes": 3129,
+      "actions": null
+    },
+    {
+      "skill": "dynamics-365",
+      "downloads": 2709,
+      "source": "clawhub",
+      "file_bytes": 9897,
+      "actions": null
+    },
+    {
+      "skill": "freshdesk-support",
+      "downloads": 2540,
+      "source": "clawhub",
+      "file_bytes": 13436,
+      "actions": 1
+    },
+    {
+      "skill": "gong",
+      "downloads": 2955,
+      "source": "clawhub",
+      "file_bytes": 6802,
+      "actions": 1
+    },
+    {
+      "skill": "highlevel",
+      "downloads": 3117,
+      "source": "clawhub",
+      "file_bytes": 15806,
+      "actions": 1
+    },
+    {
+      "skill": "hubspot",
+      "downloads": 7876,
+      "source": "clawhub",
+      "file_bytes": 8676,
+      "actions": 27
+    },
+    {
+      "skill": "hubspot-ops",
+      "downloads": 7134,
+      "source": "clawhub",
+      "file_bytes": 21750,
+      "actions": 1
+    },
+    {
+      "skill": "intercom-support",
+      "downloads": 2596,
+      "source": "clawhub",
+      "file_bytes": 25836,
+      "actions": 1
+    },
+    {
+      "skill": "lead-researcher",
+      "downloads": 3529,
+      "source": "clawhub",
+      "file_bytes": 2682,
+      "actions": 1
+    },
+    {
+      "skill": "linkedin-lead-generation",
+      "downloads": 4188,
+      "source": "clawhub",
+      "file_bytes": 2502,
+      "actions": null
+    },
+    {
+      "skill": "outreach",
+      "downloads": 2778,
+      "source": "clawhub",
+      "file_bytes": 2824,
+      "actions": null
+    },
+    {
+      "skill": "sales-pipeline-tracker",
+      "downloads": 5248,
+      "source": "clawhub",
+      "file_bytes": 1759,
+      "actions": null
+    },
+    {
+      "skill": "salesforce-dx",
+      "downloads": 3367,
+      "source": "clawhub",
+      "file_bytes": 9737,
+      "actions": 1
+    },
+    {
+      "skill": "salesforce-ops",
+      "downloads": 2732,
+      "source": "clawhub",
+      "file_bytes": 21687,
+      "actions": 1
+    },
+    {
+      "skill": "twenty-crm",
+      "downloads": 3529,
+      "source": "clawhub",
+      "file_bytes": 1527,
+      "actions": 1
+    },
+    {
+      "skill": "vapi-calls",
+      "downloads": 3706,
+      "source": "clawhub",
+      "file_bytes": 3378,
+      "actions": 1
+    },
+    {
+      "skill": "whatsapp-automation-a2a",
+      "downloads": 4333,
+      "source": "clawhub",
+      "file_bytes": 20730,
+      "actions": null
+    },
+    {
+      "skill": "zendesk-support",
+      "downloads": 2569,
+      "source": "clawhub",
+      "file_bytes": 12803,
+      "actions": 1
+    },
+    {
+      "skill": "zoho",
+      "downloads": 4087,
+      "source": "clawhub",
+      "file_bytes": 11055,
+      "actions": 1
+    }
+  ]
+}

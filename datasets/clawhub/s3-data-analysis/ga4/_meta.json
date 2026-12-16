@@ -1,0 +1,8 @@
+{
+  "source": "clawhub",
+  "slug": "ga4",
+  "owner": "jdrhyne",
+  "downloads": 5189,
+  "summary": "Read Google Analytics 4 reporting data through the GA4 Data API. Use for explicit GA4 property metadata, compatible metric/dimension reports, traffic analysis, key events, quotas, and bounded exports.",
+  "crawled_at": "2026-09-30 21:01:48"
+}

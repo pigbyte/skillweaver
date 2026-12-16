@@ -1,0 +1,8 @@
+{
+  "source": "clawhub",
+  "slug": "ga4-analytics",
+  "owner": "adamkristopher",
+  "downloads": 9936,
+  "summary": "Google Analytics 4, Search Console, and Indexing API toolkit. Analyze website traffic, page performance, user demographics, real-time visitors, search queries, and SEO metrics. Use when the user asks to: check site traffic, analyze page views, see traffic sources, view user demographics, get real-time visitor data, check search console queries, analyze SEO performance, request URL re-indexing, inspect index status, compare date ranges, check bounce rates, view conversion data, or get e-commerce revenue. Requires a Google Cloud service account with GA4 and Search Console access.",
+  "crawled_at": "2026-09-30 21:01:48"
+}

@@ -1,0 +1,8 @@
+{
+  "source": "clawhub",
+  "slug": "database-operations",
+  "owner": "jgarrison929",
+  "downloads": 13533,
+  "summary": "Use when designing database schemas, writing migrations, optimizing SQL queries, fixing N+1 problems, creating indexes, setting up PostgreSQL, configuring EF Core, implementing caching, partitioning tables, or any database performance question.",
+  "crawled_at": "2026-09-30 21:01:48"
+}

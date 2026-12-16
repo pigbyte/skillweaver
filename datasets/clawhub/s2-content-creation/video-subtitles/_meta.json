@@ -1,0 +1,8 @@
+{
+  "source": "clawhub",
+  "slug": "video-subtitles",
+  "owner": "ngutman",
+  "downloads": 10081,
+  "summary": "Generate SRT subtitles from video/audio with translation support. Transcribes Hebrew (ivrit.ai) and English (whisper), translates between languages, burns subtitles into video. Use for creating captions, transcripts, or hardcoded subtitles for WhatsApp/social media.",
+  "crawled_at": "2026-09-30 21:01:48"
+}

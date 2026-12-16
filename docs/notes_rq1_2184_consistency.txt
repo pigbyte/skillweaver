@@ -1,0 +1,69 @@
+对。如果现在你确认 **2,184 才是 $\eta=0.56,\tau_m=0.30$ 默认配置直接得到的正确结果**，那么就不应该再保留任何 `1,652 → augmentation → 2,184` 的逻辑。这样反而更干净，而且正文 Tables I–II 本来就是 669 + 1,515 = 2,184，与新的默认结果完全一致。sp2027_rcisg
+
+但按这个新前提，我重新检查后，**有两处旧数据残留必须改，一处措辞建议改**：
+
+- **Table X 的 2,184 保持不动。** 现在 `0.30 (default) = 2,184, quality = 2.01` 是正确的；`0.50 = 780, quality = 2.10` 也可以继续保留。RQ1 正文总数也是 2,184，因此现在这条链是完全一致的：`default configuration → 2,184 → Tables I/II → RQ1 corpus = 2,184`。正文也明确报告总计 2,184 个 closed loops。sp2027_rcisg
+- **Appendix 里的 “SkillHub S1 ... single-digit counts” 必须删或改。** 这是旧 sensitivity 数据留下来的。因为正文 Table I 现在明确写 SkillHub S1 有 **352 cycles**，不是 single-digit。sp2027_rcisg 如果 RQ1 就是默认 $\eta=0.56,\tau_m=0.30$，那么 Appendix 再说同一设置下 SkillHub S1 只有个位数就是直接矛盾。
+- **“reduces SkillHub yield by four orders of magnitude” 也不建议继续写。** 这个也是从旧的 `$\sim10^6 \rightarrow 137$` 推出来的。如果新的 $\eta=0.56$ 结果对应 Table I 的 SkillHub 总计 669，那么从 $\sim10^6$ 到 669 大约是 3 个数量级，不是严格的 4 个数量级。最安全、最准确的写法就是 `causes a sharp drop in SkillHub yield`，不要写具体几个 orders，除非你重新从原始 sweep 数据确认。
+
+所以 Appendix 第一段后半部分我建议直接改成下面这样，避免留下任何旧数字：
+
+```latex
+The results exhibit a clear plateau--cliff pattern. For both
+$\tau_m$ settings, quality peaks at $\eta=0.560$, reaching 2.01
+for $\tau_m=0.30$ and 2.10 for $\tau_m=0.50$. However, increasing
+$\eta$ from 0.555 to 0.560 causes a sharp drop in SkillHub yield.
+This transition reflects the concentration of many SkillHub
+edge-affinity scores in the narrow $[0.55,0.56)$ range, largely
+due to generic \texttt{file\_path}-style interfaces. Beyond
+$\eta=0.560$, yield continues to decrease without further
+quality improvement.
+```
+
+这样把两个有问题的旧结论都解决了：
+
+```text
+删掉：by four orders of magnitude
+删掉：SkillHub S1 ... single-digit counts
+```
+
+第二段现在反而可以非常简单，不要再出现 augmentation、reservoir sampling 或 1.82：
+
+```latex
+The other parameters show either threshold or plateau behavior.
+Setting $\tau_m\geq0.55$ sharply reduces retained cycles across
+all scenarios, whereas varying $\tau_t\in[0.3,0.6]$ or
+$\rho\in[0.3,1.0]$ leaves the counts unchanged. W3, which assigns
+the largest weight to semantic relatedness, yields no cycles,
+indicating that semantic similarity alone is insufficient to form
+closed dependency loops. We therefore use $\eta=0.560$ and
+$\tau_m=0.30$ as the default setting, which achieves near-peak
+quality (2.01) while retaining substantially more cycles than
+$\tau_m=0.50$ (2,184 vs.\ 780). This configuration directly yields
+the 2,184-cycle corpus reported in RQ1
+(Tables~\ref{tab:cycles-skillhub} and~\ref{tab:cycles-clawhub}).
+```
+
+这里我特别建议加上 **`directly yields`**。因为它明确告诉 reviewer：
+
+> 没有补样本，没有换配置，没有 reservoir sampling；2,184 就是 default configuration 的直接结果。
+
+还有正文 Section V 的这一句仍然应该改：
+
+```latex
+where it achieves the best trade-off between cycle quality and recall.
+```
+
+改成：
+
+```latex
+where it achieves the best trade-off between cycle quality and yield.
+```
+
+因为 Appendix 实际衡量的是 retained-cycle count，也就是 yield，并没有定义一个 ground-truth recall。正文目前确实写的是 `cycle quality and recall`。sp2027_rcisg
+
+所以按照你现在确认的 **新 2,184 数据**，最终应该是：
+
+**2,184 不改；780 不改；552 不改；24 不改；2.01/2.10 不改；删除 1,652、augmentation、reservoir sampling、mean quality 1.82；删除 SkillHub S1 “single-digit” 的旧描述；最好删掉 “four orders of magnitude”；正文 recall → yield。**
+
+这样 Appendix A 和 RQ1 的数据链就会干净很多，也不会再有 reviewer 能直接看出来的数字冲突。

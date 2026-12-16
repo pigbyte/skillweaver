@@ -1,0 +1,8 @@
+{
+  "source": "clawhub",
+  "slug": "social-sentiment",
+  "owner": "atyachin",
+  "downloads": 5859,
+  "summary": "Sentiment analysis for brands and products across Twitter, Reddit, and Instagram. Monitor public opinion, track brand reputation, detect PR crises, surface complaints and praise at scale — analyze 70K+ posts with bulk CSV export and Python/pandas. Social listening and brand monitoring powered by 1.5B+ indexed posts.",
+  "crawled_at": "2026-09-30 21:01:48"
+}

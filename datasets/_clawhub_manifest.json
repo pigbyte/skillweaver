@@ -1,0 +1,710 @@
+{
+  "s1-office-collaboration": [
+    {
+      "folder": "gog",
+      "slug": "gog",
+      "owner": "steipete",
+      "downloads": 195495,
+      "summary": "Google Workspace CLI for Gmail, Calendar, Drive, Contacts, Sheets, and Docs."
+    },
+    {
+      "folder": "himalaya",
+      "slug": "himalaya",
+      "owner": "lamelas",
+      "downloads": 52523,
+      "summary": "CLI to manage emails via IMAP/SMTP. Use `himalaya` to list, read, write, reply, forward, search, and organize emails from the terminal. Supports multiple accounts and message composition with MML (MIME Meta Language)."
+    },
+    {
+      "folder": "imap-smtp-email",
+      "slug": "imap-smtp-email",
+      "owner": "gzlicanyi",
+      "downloads": 50770,
+      "summary": "Read and send email via IMAP/SMTP. Check for new/unread messages, fetch content, search mailboxes, mark as read/unread, and send emails with attachments. Supports multiple accounts. Works with any IMAP/SMTP server including Gmail, Outlook, 163.com, vip.163.com, 126.com, vip.126.com, 188.com, and vip"
+    },
+    {
+      "folder": "caldav-calendar",
+      "slug": "caldav-calendar",
+      "owner": "asleep123",
+      "downloads": 33436,
+      "summary": "Sync and query CalDAV calendars (iCloud, Google, Fastmail, Nextcloud, etc.) using vdirsyncer + khal. Works on Linux."
+    },
+    {
+      "folder": "office-document-specialist-suite",
+      "slug": "office-document-specialist-suite",
+      "owner": "robert-janssen",
+      "downloads": 24990,
+      "summary": "Advanced suite for creating, editing, and analyzing Microsoft Office documents (Word, Excel, PowerPoint). Provides specialized tools for automated reporting..."
+    },
+    {
+      "folder": "calendar",
+      "slug": "calendar",
+      "owner": "ndcccccc",
+      "downloads": 24329,
+      "summary": "Calendar management and scheduling. Create events, manage meetings, and sync across calendar providers."
+    },
+    {
+      "folder": "office",
+      "slug": "office",
+      "owner": "ivangdavila",
+      "downloads": 19030,
+      "summary": "Master Excel, Word, PowerPoint, and Google Workspace with formulas, formatting, and automation."
+    },
+    {
+      "folder": "email-daily-summary",
+      "slug": "email-daily-summary",
+      "owner": "10e9928a",
+      "downloads": 18409,
+      "summary": "Automatically logs into email accounts (Gmail, Outlook, QQ Mail, etc.) and generates daily email summaries. Use when the user wants to get a summary of their emails, check important messages, or create daily email digests."
+    },
+    {
+      "folder": "gcalcli-calendar",
+      "slug": "gcalcli-calendar",
+      "owner": "lstpsche",
+      "downloads": 16875,
+      "summary": "Google Calendar via gcalcli: today-only agenda by default, bounded meaning-first lookup via agenda scans, and fast create/delete with verification--optimized for low tool calls and minimal output."
+    },
+    {
+      "folder": "outlook",
+      "slug": "outlook",
+      "owner": "jotamed",
+      "downloads": 11905,
+      "summary": "Read, search, and manage Outlook emails and calendar via Microsoft Graph API. Use when the user asks about emails, inbox, Outlook, Microsoft mail, calendar events, or scheduling."
+    },
+    {
+      "folder": "email-gmail-outlook",
+      "slug": "email-gmail-outlook",
+      "owner": "porteden",
+      "downloads": 10243,
+      "summary": "Email Management - Secure Gmail, Outlook & Exchange - multi account support. Read, search, or triage inbox/email; send, reply, forward, delete; view email, a..."
+    },
+    {
+      "folder": "lark-calendar",
+      "slug": "lark-calendar",
+      "owner": "boyangwang",
+      "downloads": 10006,
+      "summary": "Create, update, and delete calendar events and tasks in Lark (Feishu). Includes employee directory for automatic name-to-user_id resolution."
+    },
+    {
+      "folder": "gws-gmail",
+      "slug": "gws-gmail",
+      "owner": "googleworkspace-bot",
+      "downloads": 9225,
+      "summary": "Gmail: Send, read, and manage email."
+    },
+    {
+      "folder": "accli",
+      "slug": "accli",
+      "owner": "joargp",
+      "downloads": 7450,
+      "summary": "This skill should be used when interacting with Apple Calendar on macOS. Use it for listing calendars, viewing events, creating/updating/deleting calendar events, and checking availability/free-busy times. Triggers on requests like \"check my calendar\", \"schedule a meeting\", \"what's on my schedule\", \"am I free tomorrow\", or any calendar-related operations."
+    },
+    {
+      "folder": "google-meet-meetings",
+      "slug": "google-meet-meetings",
+      "owner": "hith3sh",
+      "downloads": 7153,
+      "summary": "Google Meet API integration with managed OAuth. Create meeting spaces, inspect conference records, retrieve recordings and transcripts, and manage meeting pa..."
+    },
+    {
+      "folder": "email-to-calendar",
+      "slug": "email-to-calendar",
+      "owner": "tonimelisma",
+      "downloads": 7116,
+      "summary": "Turn emails into Google Calendar events. Scans your Gmail inbox (or only forwarded emails) to extract meetings, appointments, RSVPs, and deadlines, then crea..."
+    },
+    {
+      "folder": "outlook-inbox",
+      "slug": "outlook-inbox",
+      "owner": "hith3sh",
+      "downloads": 7051,
+      "summary": "Search Outlook mail, read threads, manage drafts, send or reply to email, and manage calendar events via Microsoft Graph. Use this skill when users want to m..."
+    },
+    {
+      "folder": "read-word",
+      "slug": "read-word",
+      "owner": "vincent-big-fish",
+      "downloads": 6841,
+      "summary": "Read Microsoft Word documents (.docx and .doc) with Chinese support. Extract text, search keywords, and save as UTF-8 text files. No Microsoft Word installat..."
+    },
+    {
+      "folder": "gmail-email",
+      "slug": "gmail-email",
+      "owner": "hith3sh",
+      "downloads": 6765,
+      "summary": "Read, search, draft, reply to, and organize Gmail from chat via the Gmail API. Use this skill when users want an inbox copilot — search and fetch messages, read by thread, list labels, create and send drafts, reply to threads, forward messages, manage labels, archive or trash messages, and retrieve attachment content."
+    },
+    {
+      "folder": "gog-calendar",
+      "slug": "gog-calendar",
+      "owner": "lstpsche",
+      "downloads": 6764,
+      "summary": "Access and manage Google Calendar events with gogcli for cross-calendar agendas, keyword search, and filtered outputs avoiding unwanted calendars like holidays."
+    },
+    {
+      "folder": "imap-email",
+      "slug": "imap-email",
+      "owner": "mvarrieur",
+      "downloads": 6741,
+      "summary": "Read and manage email via IMAP (ProtonMail Bridge, Gmail, etc.). Check for new/unread messages, fetch content, search mailboxes, and mark as read/unread. Works with any IMAP server including ProtonMail Bridge."
+    },
+    {
+      "folder": "google-calendar-scheduling",
+      "slug": "google-calendar-scheduling",
+      "owner": "hith3sh",
+      "downloads": 6625,
+      "summary": "Check Google Calendar calendars, find free time, schedule meetings, and update events via the Google Calendar API. Use this skill when users want help schedu..."
+    },
+    {
+      "folder": "tencent-meeting-skill",
+      "slug": "tencent-meeting-skill",
+      "owner": "wemeeting",
+      "downloads": 6104,
+      "summary": "腾讯会议：会议管理与音视频协作助手。预约/创建/修改/取消会议、查询会议详情与会议号转换、查看参会成员/受邀人/等候室成员、管理会中等候室成员、查询用户会议列表（即将开始/进行中/已结束）、搜索会议列表、导出参会成员统计与获取异步任务结果、查询录制列表与播放地址、搜索录制文件、获取转写全文/段落/搜索、获取AI智能纪要（支持多语言翻译）、搜索与查询元宝纪要（支持关键词/时间过滤、获取概览/要点/待办/滚动总结）、录制权限申请（预览+提交两步流程）、企业通讯录搜索/按手机号或邮箱批量查询用户（获取open_id）、向会议添加/移除/替换受邀人（创建或修改会议时可一并指定）、会中批量呼叫成员入会、"
+    },
+    {
+      "folder": "minimax-docx",
+      "slug": "minimax-docx",
+      "owner": "krisliu16",
+      "downloads": 6017,
+      "summary": "Enterprise-grade Word document generation. Creates validated .docx files with professional formatting, visual hierarchy, and cross-application compatibility."
+    },
+    {
+      "folder": "meeting-to-action",
+      "slug": "meeting-to-action",
+      "owner": "codedao12",
+      "downloads": 5911,
+      "summary": "Convert meeting notes or transcripts into clear summaries, decisions, and action items with owners and due dates. Use when a user asks to turn a meeting recording, transcript, or notes into a follow-up plan."
+    }
+  ],
+  "s2-content-creation": [
+    {
+      "folder": "marketing-mode",
+      "slug": "marketing-mode",
+      "owner": "thesethrose",
+      "downloads": 27726,
+      "summary": "Marketing Mode combines 23 comprehensive marketing skills covering strategy, psychology, content, SEO, conversion optimization, and paid growth. Use when users need marketing strategy, copywriting, SEO help, conversion optimization, paid advertising, or any marketing tactic."
+    },
+    {
+      "folder": "copywriting",
+      "slug": "copywriting",
+      "owner": "jk-0001",
+      "downloads": 25455,
+      "summary": "Write persuasive copy for landing pages, emails, ads, sales pages, and marketing materials. Use when you need to write headlines, CTAs, product descriptions, ad copy, email sequences, or any text meant to drive action. Covers copywriting formulas (AIDA, PAS, FAB), headline writing, emotional triggers, objection handling in copy, and A/B testing. Trigger on \"write copy\", \"copywriting\", \"landing page copy\", \"headline\", \"write a sales page\", \"ad copy\", \"email copy\", \"persuasive writing\", \"how to write [marketing text]\"."
+    },
+    {
+      "folder": "marketing-skills",
+      "slug": "marketing-skills",
+      "owner": "jchopard69",
+      "downloads": 19759,
+      "summary": "Access 23 marketing modules offering checklists, frameworks, and ready-to-use deliverables for CRO, SEO, copywriting, analytics, launches, ads, and social me..."
+    },
+    {
+      "folder": "seo",
+      "slug": "seo",
+      "owner": "ivangdavila",
+      "downloads": 18465,
+      "summary": "Improves Google rankings with search engine optimization (SEO): audits, keyword research, content optimization, technical fixes, schema, and links. Not for paid search ads (PPC/SEM) or app store optimization. Use when organic traffic or rankings drop, pages are not indexed or get deindexed, crawl errors appear in Search Console, or a migration, redesign, or domain change is planned. Also for writing or refreshing content to rank, picking target keywords, fixing titles, canonicals, sitemaps, robots.txt, redirects, hreflang, duplicate content, or Core Web Vitals, and adding schema markup. And for chasing featured snippets or AI Overview citations, recovering from a Google penalty, core update, or manual action, optimizing local, ecommerce, SaaS, or publisher sites, or setting up Bing Webmaster Tools and IndexNow."
+    },
+    {
+      "folder": "wechat-article-search",
+      "slug": "wechat-article-search",
+      "owner": "wuchubuzai2018",
+      "downloads": 17460,
+      "summary": "搜索微信公众号文章技能。通过微信搜索获取文章列表，覆盖科技/AI、社会热点、财经、教育、职场等各类中文资讯；可按关键词检索并返回标题、概要、发布时间、来源公众号与链接。当用户需要查找微信公众号文章、整理参考资料或快速获取文章信息时使用此技能。"
+    },
+    {
+      "folder": "image-generation-cellcog",
+      "slug": "image-generation-cellcog",
+      "owner": "cellcog",
+      "downloads": 16263,
+      "summary": "AI image generation and photo editing powered by CellCog. Text-to-image, image-to-image, consistent characters, product photography, reference-based generation, style transfer, sets of images, social media visuals, brand assets, stickers, comics, GIFs. Professional image creation with multiple AI models."
+    },
+    {
+      "folder": "ffmpeg-video-editor",
+      "slug": "ffmpeg-video-editor",
+      "owner": "mahmoudadelbghany",
+      "downloads": 15983,
+      "summary": "Generate FFmpeg commands from natural language video editing requests - cut, trim, convert, compress, change aspect ratio, extract audio, and more."
+    },
+    {
+      "folder": "video-transcript-downloader",
+      "slug": "video-transcript-downloader",
+      "owner": "steipete",
+      "downloads": 14575,
+      "summary": "Download videos, audio, subtitles, and clean paragraph-style transcripts from YouTube and any other yt-dlp supported site. Use when asked to “download this video”, “save this clip”, “rip audio”, “get subtitles”, “get transcript”, or to troubleshoot yt-dlp/ffmpeg and formats/playlists."
+    },
+    {
+      "folder": "social-media-scheduler",
+      "slug": "social-media-scheduler",
+      "owner": "1kalin",
+      "downloads": 13943,
+      "summary": "Plan, draft, and organize social media content across platforms. Create content calendars, write platform-optimized posts, and maintain consistent posting schedules."
+    },
+    {
+      "folder": "social-content",
+      "slug": "social-content",
+      "owner": "carlosfmtz",
+      "downloads": 13905,
+      "summary": "When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram, TikTok, Facebook, or other platforms. Also use when the user mentions 'LinkedIn post,' 'Twitter thread,' 'social media,' 'content calendar,' 'social scheduling,' 'engagement,' or 'viral content.' This skill covers content creation, repurposing, and platform-specific strategies."
+    },
+    {
+      "folder": "copywriter",
+      "slug": "copywriter",
+      "owner": "killerapp",
+      "downloads": 13245,
+      "summary": "Write compelling UX copy, marketing content, and product messaging. Use when writing button labels, error messages, landing pages, emails, CTAs, empty states, tooltips, or any user-facing text."
+    },
+    {
+      "folder": "content-writer",
+      "slug": "content-writer",
+      "owner": "alexandrali1989-cell",
+      "downloads": 12924,
+      "summary": "Multi-platform content generator for Chinese social media. Produces publish-ready posts for 小红书, 知乎, 公众号, and 抖音 with platform-native formatting, hooks, and..."
+    },
+    {
+      "folder": "ppt-master",
+      "slug": "ppt-master",
+      "owner": "lzfxxx",
+      "downloads": 12520,
+      "summary": "AI-driven multi-format SVG content generation system for presentations, social media graphics, and marketing materials. Use when creating PPTs, posters, or v..."
+    },
+    {
+      "folder": "seo-competitor-analysis",
+      "slug": "seo-competitor-analysis",
+      "owner": "qqyule",
+      "downloads": 11948,
+      "summary": "Perform deep SEO competitor analysis, including keyword research, backlink checking, and content strategy mapping. Use when the user wants to analyze a website's competitors or improve their own SEO ranking by studying the competition."
+    },
+    {
+      "folder": "canvas-design-2",
+      "slug": "canvas-design-2",
+      "owner": "sohamganatra",
+      "downloads": 11197,
+      "summary": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations."
+    },
+    {
+      "folder": "video-subtitles",
+      "slug": "video-subtitles",
+      "owner": "ngutman",
+      "downloads": 10081,
+      "summary": "Generate SRT subtitles from video/audio with translation support. Transcribes Hebrew (ivrit.ai) and English (whisper), translates between languages, burns subtitles into video. Use for creating captions, transcripts, or hardcoded subtitles for WhatsApp/social media."
+    },
+    {
+      "folder": "wechat-publisher",
+      "slug": "wechat-publisher",
+      "owner": "0731coderlee-sudo",
+      "downloads": 9618,
+      "summary": "一键发布 Markdown 到微信公众号草稿箱。基于 wenyan-cli，支持多主题、代码高亮、图片自动上传。"
+    },
+    {
+      "folder": "writing",
+      "slug": "writing",
+      "owner": "ivangdavila",
+      "downloads": 8916,
+      "summary": "Drafts, edits, and rewrites prose in the user's own voice — emails, posts, essays, memos, proposals, social copy. Use when asked to write, draft, edit, tighten, shorten, rewrite, or proofread something; when a draft reads flat, wordy, robotic, or \"not like me\"; when a piece will not start, a sentence will not come out right, or the ending trails off; when an email has to deliver bad news, say no, chase a reply, or make an ask that lands; when a post needs a hook, a headline, or a cut to fit a limit; when order, transitions, or paragraph structure are the real problem; when writing in a second language, or matching a house style, spelling variant, or word count. Learns and reuses their voice across sessions. Not for grammar-only fixes (`grammar`), sales copy (`copywriting`), book manuscripts (`book-writing`), journal papers (`academic-writing`), narrative craft (`storytelling`), versioned draft-and-audit workflows (`write`), or inbox triage and follow-ups (`email-management`)."
+    },
+    {
+      "folder": "x-post-automation",
+      "slug": "x-post-automation",
+      "owner": "harshhmaniya",
+      "downloads": 7584,
+      "summary": "Automates the process of identifying trends on X (Twitter), generating opinionated/engaging content, and posting it. Use when asked to post to X, run X automation, or check trends for content creation."
+    },
+    {
+      "folder": "summarizer",
+      "slug": "summarizer",
+      "owner": "ivangdavila",
+      "downloads": 7552,
+      "summary": "Summarizes any source without losing the claim: documents, meetings, papers, threads, transcripts, data, and code changes. Use when asked to summarize, condense, shorten, recap, distill, or write a TLDR, abstract, or executive summary; when a source is too long to read or must hit a word count; when summarizing a call, interview, Slack channel, pull request, contract, earnings report, podcast, or a stack of sources on one topic; when a summary dropped something important, invented a detail, turned a hedge into a fact, or reads like the headings; and when the same material must be re-cut for another audience, length, or channel. Covers compression ratios, chunking, faithfulness and omission audits. Not for recurring external feeds (`digest`), decision documents whose point is the recommendation (`brief`), cross-source insight generation rather than compression (`synthesize`), or pulling text or a transcript out of a file or video first (`extract-pdf-text`, `youtube-video-transcript`)."
+    },
+    {
+      "folder": "social-media-management",
+      "slug": "social-media-management",
+      "owner": "shashwatgtm",
+      "downloads": 7296,
+      "summary": "B2B content writing with daily workflows and batching systems across Sales/HR/Fintech/Ops Tech"
+    },
+    {
+      "folder": "blog-writer",
+      "slug": "blog-writer",
+      "owner": "tomstools11",
+      "downloads": 7082,
+      "summary": "This skill should be used when writing blog posts, articles, or long-form content in the writer's distinctive writing style. It produces authentic, opinionated content that matches the writer's voice—direct, conversational, and grounded in personal experience. The skill handles the complete workflow from research review through Notion publication. Use this skill for drafting blog posts, thought leadership pieces, or any writing meant to reflect the writer's perspective on AI, productivity, sales, marketing, or technology topics."
+    },
+    {
+      "folder": "xhs-cover-skill",
+      "slug": "xhs-cover-skill",
+      "owner": "xwchris",
+      "downloads": 6637,
+      "summary": "生成小红书风格封面图片。使用场景：(1) 用户要求生成小红书封面 (2) 用户要求生成社交媒体封面图 (3) 用户为笔记/文章生成配图 (4) 用户询问 credit 余额或生成历史。首次使用会自动引导注册。"
+    },
+    {
+      "folder": "wechat-mp-writer-skill-mxx",
+      "slug": "wechat-mp-writer-skill-mxx",
+      "owner": "hahacatlsq",
+      "downloads": 6171,
+      "summary": "微信公众号文章全流程写作助手。支持热点选题、文章撰写、AI去味润色（去除机器感）、配图建议、一键发布到公众号草稿箱。适用于技术博主、自媒体创作者、企业公众号运营等场景。当用户需要写公众号文章、润色内容、寻找配图或发布到微信时使用此skill。"
+    },
+    {
+      "folder": "video-edit",
+      "slug": "video-edit",
+      "owner": "ivangdavila",
+      "downloads": 6110,
+      "summary": "Edit videos with AI background removal, color grading, upscaling, stabilization, and enhancement tools."
+    }
+  ],
+  "s3-data-analysis": [
+    {
+      "folder": "data-analysis",
+      "slug": "data-analysis",
+      "owner": "ivangdavila",
+      "downloads": 42444,
+      "summary": "Data analysis and visualization. Query databases, generate reports, automate spreadsheets, and turn raw data into clear, actionable insights. Use when (1) yo..."
+    },
+    {
+      "folder": "mx-stocks-screener",
+      "slug": "mx-stocks-screener",
+      "owner": "financial-ai-analyst",
+      "downloads": 26467,
+      "summary": "基于东方财富数据库，支持通过自然语言输入筛选A港美股、基金、债券等多种资产，支持多元指标筛选，含技术面、消息面、基本面及市场情绪等，可用于全球资产速筛、跨市场监控、投资组合构建、策略回测等场景。返回结果包含数据说明及 csv 文件。Natural language screener for investment..."
+    },
+    {
+      "folder": "sql-toolkit",
+      "slug": "sql-toolkit",
+      "owner": "gitgoodordietrying",
+      "downloads": 20952,
+      "summary": "Query, design, migrate, and optimize SQL databases. Use when working with SQLite, PostgreSQL, or MySQL — schema design, writing queries, creating migrations, indexing, backup/restore, and debugging slow queries. No ORMs required."
+    },
+    {
+      "folder": "mx-macro-data",
+      "slug": "mx-macro-data",
+      "owner": "financial-ai-analyst",
+      "downloads": 17012,
+      "summary": "基于东方财富数据库，支持自然语言查询全球宏观经济数据，涵盖国民经济核算、价格指数、货币金融、财政收支、对外贸易、就业民生、产业运行等多个领域，适配各类宏观经济研究、市场分析、政策解读等多元专业场景需求。返回结果包含数据说明及 csv 文件。Natural language query for macroecono..."
+    },
+    {
+      "folder": "database-operations",
+      "slug": "database-operations",
+      "owner": "jgarrison929",
+      "downloads": 13533,
+      "summary": "Use when designing database schemas, writing migrations, optimizing SQL queries, fixing N+1 problems, creating indexes, setting up PostgreSQL, configuring EF Core, implementing caching, partitioning tables, or any database performance question."
+    },
+    {
+      "folder": "chart-image",
+      "slug": "chart-image",
+      "owner": "dannyshmueli",
+      "downloads": 13474,
+      "summary": "Generate publication-quality chart images from data. Supports line, bar, area, point, histogram, candlestick, pie/donut, heatmap, multi-series, and stacked c..."
+    },
+    {
+      "folder": "data-analyst-pro",
+      "slug": "data-analyst-pro",
+      "owner": "realroc",
+      "downloads": 11048,
+      "summary": "Complete the data analysis tasks delegated by the user.If the code needs to operate on files, please ensure that the file is listed in the `upload_files` par..."
+    },
+    {
+      "folder": "xlsx-cn",
+      "slug": "xlsx-cn",
+      "owner": "guohongbin-git",
+      "downloads": 10565,
+      "summary": "Excel 表格处理 | Excel Spreadsheet Processing. 创建、读取、编辑 Excel 文件 | Create, read, edit Excel files. 支持公式、图表、数据分析 | Supports formulas, charts, data analysis. 触发词：E..."
+    },
+    {
+      "folder": "ga4-analytics",
+      "slug": "ga4-analytics",
+      "owner": "adamkristopher",
+      "downloads": 9936,
+      "summary": "Google Analytics 4, Search Console, and Indexing API toolkit. Analyze website traffic, page performance, user demographics, real-time visitors, search queries, and SEO metrics. Use when the user asks to: check site traffic, analyze page views, see traffic sources, view user demographics, get real-time visitor data, check search console queries, analyze SEO performance, request URL re-indexing, inspect index status, compare date ranges, check bounce rates, view conversion data, or get e-commerce revenue. Requires a Google Cloud service account with GA4 and Search Console access."
+    },
+    {
+      "folder": "python-dataviz",
+      "slug": "python-dataviz",
+      "owner": "matthew-a-gordon",
+      "downloads": 9730,
+      "summary": "Professional data visualization using Python (matplotlib, seaborn, plotly). Create publication-quality static charts, statistical visualizations, and interac..."
+    },
+    {
+      "folder": "csv-pipeline",
+      "slug": "csv-pipeline",
+      "owner": "gitgoodordietrying",
+      "downloads": 7565,
+      "summary": "Process, transform, analyze, and report on CSV and JSON data files. Use when the user needs to filter rows, join datasets, compute aggregates, convert formats, deduplicate, or generate summary reports from tabular data. Works with any CSV, TSV, or JSON Lines file."
+    },
+    {
+      "folder": "google-sheets-spreadsheets",
+      "slug": "google-sheets-spreadsheets",
+      "owner": "hith3sh",
+      "downloads": 7490,
+      "summary": "Google Sheets API integration with managed OAuth. Create spreadsheets, read and write cell values, manage sheets, append rows, create charts, and automate da..."
+    },
+    {
+      "folder": "excel-spreadsheet-cellcog",
+      "slug": "excel-spreadsheet-cellcog",
+      "owner": "cellcog",
+      "downloads": 7452,
+      "summary": "AI Excel spreadsheet generation powered by CellCog. Financial models, budget templates, data trackers, projections, pivot tables, complex formulas — XLSX output. Data manipulation, analysis, charts, and professional formatting."
+    },
+    {
+      "folder": "sqlite",
+      "slug": "sqlite",
+      "owner": "ivangdavila",
+      "downloads": 7361,
+      "summary": "Use SQLite correctly with proper concurrency, pragmas, and type handling."
+    },
+    {
+      "folder": "excel-weekly-dashboard",
+      "slug": "excel-weekly-dashboard",
+      "owner": "kowl64",
+      "downloads": 5954,
+      "summary": "Designs refreshable Excel dashboards (Power Query + structured tables + validation + pivot reporting). Use when you need a repeatable weekly KPI workbook that updates from files with minimal manual work."
+    },
+    {
+      "folder": "minimax-xlsx",
+      "slug": "minimax-xlsx",
+      "owner": "krisliu16",
+      "downloads": 5917,
+      "summary": "MiniMax spreadsheet production system. Engage for any task that involves tabular data, numeric analysis, or spreadsheet generation. Supports XLSX/XLSM/CSV th..."
+    },
+    {
+      "folder": "social-sentiment",
+      "slug": "social-sentiment",
+      "owner": "atyachin",
+      "downloads": 5859,
+      "summary": "Sentiment analysis for brands and products across Twitter, Reddit, and Instagram. Monitor public opinion, track brand reputation, detect PR crises, surface complaints and praise at scale — analyze 70K+ posts with bulk CSV export and Python/pandas. Social listening and brand monitoring powered by 1.5B+ indexed posts."
+    },
+    {
+      "folder": "mysql",
+      "slug": "mysql",
+      "owner": "ivangdavila",
+      "downloads": 5784,
+      "summary": "Write correct MySQL queries avoiding common pitfalls with character sets, indexes, and locking."
+    },
+    {
+      "folder": "dashboard-web-app-cellcog",
+      "slug": "dashboard-web-app-cellcog",
+      "owner": "cellcog",
+      "downloads": 5749,
+      "summary": "AI dashboard and web app generation powered by CellCog. Interactive dashboards, KPI trackers, data visualization, charts, analytics apps, data explorers, calculators, games. Responsive HTML apps with real-time filters."
+    },
+    {
+      "folder": "stock-analysis-cellcog",
+      "slug": "stock-analysis-cellcog",
+      "owner": "cellcog",
+      "downloads": 5517,
+      "summary": "AI financial analysis and stock research powered by CellCog. Stock analysis, valuation models, portfolio optimization, earnings breakdowns, investment research, financial statements, tax planning, DCF modeling. Deliverables as interactive dashboards, PDF reports, and Excel models."
+    },
+    {
+      "folder": "business-intelligence",
+      "slug": "business-intelligence",
+      "owner": "ivangdavila",
+      "downloads": 5413,
+      "summary": "Model business performance, define KPIs, and turn data into decision-ready dashboards, briefings, and operating cadences for teams and executives."
+    },
+    {
+      "folder": "duckdb-cli-ai-skills",
+      "slug": "duckdb-cli-ai-skills",
+      "owner": "camelsprout",
+      "downloads": 5312,
+      "summary": "DuckDB CLI specialist for SQL analysis, data processing and file conversion. Use for SQL queries, CSV/Parquet/JSON analysis, database queries, or data conversion. Triggers on \"duckdb\", \"sql\", \"query\", \"data analysis\", \"parquet\", \"convert data\"."
+    },
+    {
+      "folder": "data-analyst-cn",
+      "slug": "data-analyst-cn",
+      "owner": "yang1002378395-cmyk",
+      "downloads": 5259,
+      "summary": "数据分析助手 - 数据清洗、统计分析、可视化建议。适合：数据分析师、产品经理、运营。"
+    },
+    {
+      "folder": "ga4",
+      "slug": "ga4",
+      "owner": "jdrhyne",
+      "downloads": 5189,
+      "summary": "Read Google Analytics 4 reporting data through the GA4 Data API. Use for explicit GA4 property metadata, compatible metric/dimension reports, traffic analysis, key events, quotas, and bounded exports."
+    },
+    {
+      "folder": "data-anomaly-detector",
+      "slug": "data-anomaly-detector",
+      "owner": "datadrivenconstruction",
+      "downloads": 5037,
+      "summary": "Detect anomalies and outliers in construction data: unusual costs, schedule variances, productivity spikes. Statistical and ML-based detection methods."
+    }
+  ],
+  "s4-customer-service": [
+    {
+      "folder": "hubspot",
+      "slug": "hubspot",
+      "owner": "kwall1",
+      "downloads": 7876,
+      "summary": "HubSpot CRM and CMS API integration for contacts, companies, deals, owners, and content management."
+    },
+    {
+      "folder": "hubspot-ops",
+      "slug": "hubspot-ops",
+      "owner": "hith3sh",
+      "downloads": 7134,
+      "summary": "HubSpot CRM API integration with managed OAuth. Manage contacts, companies, deals, pipelines, tickets, products, line items, marketing emails, and workflows...."
+    },
+    {
+      "folder": "sales-pipeline-tracker",
+      "slug": "sales-pipeline-tracker",
+      "owner": "1kalin",
+      "downloads": 5248,
+      "summary": "Track deals through every stage from lead to close. Manage pipeline stages, update deal status, forecast revenue, and identify bottlenecks in your sales process."
+    },
+    {
+      "folder": "crm",
+      "slug": "crm",
+      "owner": "ivangdavila",
+      "downloads": 4868,
+      "summary": "Runs a CRM: contacts, companies, deals, pipeline stages, follow-ups, and the data hygiene that keeps it usable. Use when setting up, rescuing, or operating a CRM (personal, freelance, sales, donor, or job-search); when the pipeline needs review, a deal has gone quiet, a forecast has to be defended, or who has not been contacted in months; when contacts are duplicated, bouncing, or out of date; when importing/exporting a CSV of leads, or migrating between plain files, Notion, HubSpot, or Salesforce; when choosing which CRM to use, or why nobody updates the current one; when defining stages, fields, tags, lead scoring, or win/loss reasons; when logging a call or email for later; and when a deletion, unsubscribe, or do-not-contact request has to be honored. Not for address-book upkeep and birthdays (`people`), delivering the client work itself (`clients`), outreach campaigns (`outreach`), sourcing candidates (`recruiter`), or support tickets (`customer-support`)."
+    },
+    {
+      "folder": "whatsapp-automation-a2a",
+      "slug": "whatsapp-automation-a2a",
+      "owner": "alex-tradequo",
+      "downloads": 4333,
+      "summary": "Automate WhatsApp at scale — mine leads from groups with AI, broadcast to channel followers, bulk message with ban-safe delays, schedule campaigns, auto-repl..."
+    },
+    {
+      "folder": "customer-support",
+      "slug": "customer-support",
+      "owner": "ivangdavila",
+      "downloads": 4207,
+      "summary": "Resolve issues, communicate with empathy, and turn frustrated customers into loyal advocates."
+    },
+    {
+      "folder": "linkedin-lead-generation",
+      "slug": "linkedin-lead-generation",
+      "owner": "harshhmaniya",
+      "downloads": 4188,
+      "summary": "Search for, research, and verify non-tech founders on LinkedIn to identify high-value prospects for technology services (Web Dev, ERP, CRM, App Dev, SEO, AI). Generates professional PDF reports. Use when asked to find potential clients or leads."
+    },
+    {
+      "folder": "zoho",
+      "slug": "zoho",
+      "owner": "shreefentsar",
+      "downloads": 4087,
+      "summary": "Interact with Zoho CRM, Projects, and Meeting APIs. Use when managing deals, contacts, leads, tasks, projects, milestones, meeting recordings, or any Zoho wo..."
+    },
+    {
+      "folder": "vapi-calls",
+      "slug": "vapi-calls",
+      "owner": "cmorillas99-cyber",
+      "downloads": 3706,
+      "summary": "Advanced AI voice assistant for phone calls. Capable of persuasion, sales, restaurant bookings, reminders, and notifications."
+    },
+    {
+      "folder": "lead-researcher",
+      "slug": "lead-researcher",
+      "owner": "rjrileybuisness-ai",
+      "downloads": 3529,
+      "summary": "Automated lead research and enrichment for B2B sales. Finds companies matching your criteria, enriches with contact data, and generates personalized outreach messages."
+    },
+    {
+      "folder": "twenty-crm",
+      "slug": "twenty-crm",
+      "owner": "jhumanj",
+      "downloads": 3529,
+      "summary": "Interact with Twenty CRM (self-hosted) via REST/GraphQL."
+    },
+    {
+      "folder": "attio",
+      "slug": "attio",
+      "owner": "capt-marbles",
+      "downloads": 3490,
+      "summary": "Attio CRM integration for managing companies, people, deals, notes, tasks, and custom objects. Use when working with Attio CRM data, searching contacts, managing sales pipelines, adding notes to records, creating tasks, or syncing prospect information."
+    },
+    {
+      "folder": "salesforce-dx",
+      "slug": "salesforce-dx",
+      "owner": "rjmcgirr-pl",
+      "downloads": 3367,
+      "summary": "Query Salesforce data and manage sales pipelines using the `sf` CLI. Use for SOQL queries (simple to complex), opportunity pipeline analysis, forecast reporting, data exports, schema exploration, and CRM data operations. Also use for executive workflows like looking up deals by name, finding contact info to email prospects, preparing pipeline reviews, and cross-referencing CRM data with other tools. Triggers on Salesforce, SOQL, pipeline, opportunity, forecast, CRM data, deal lookup, prospect email, account info, or sf CLI questions."
+    },
+    {
+      "folder": "highlevel",
+      "slug": "highlevel",
+      "owner": "10xcoldleads",
+      "downloads": 3117,
+      "summary": "Connect your AI assistant to GoHighLevel CRM via the official API v2. Manage contacts, conversations, calendars, pipelines, invoices, payments, workflows, an..."
+    },
+    {
+      "folder": "closing-deals",
+      "slug": "closing-deals",
+      "owner": "jk-0001",
+      "downloads": 3039,
+      "summary": "Close sales deals consistently as a solopreneur. Use when a prospect is at the decision stage and you need to move them to yes, when deals are stalling or going cold, when you need closing scripts or techniques, or when you want to build a repeatable process for turning proposals into signed contracts. Covers decision-stage psychology, closing techniques, stall recovery, contract-to-payment flow, and post-close relationship setup. Trigger on \"how do I close a deal\", \"closing deals\", \"deal stalling\", \"prospect not responding\", \"how to get them to say yes\", \"close the sale\", \"convert proposal to client\", \"sales closing\"."
+    },
+    {
+      "folder": "crm-manager",
+      "slug": "crm-manager",
+      "owner": "1kalin",
+      "downloads": 2989,
+      "summary": "Manages a local CSV-based CRM with pipeline tracking"
+    },
+    {
+      "folder": "gong",
+      "slug": "gong",
+      "owner": "jdrhyne",
+      "downloads": 2955,
+      "summary": "Gong API for searching calls, transcripts, and conversation intelligence. Use when working with Gong call recordings, sales conversations, transcripts, meeting data, or conversation analytics. Supports listing calls, fetching transcripts, user management, and activity stats."
+    },
+    {
+      "folder": "outreach",
+      "slug": "outreach",
+      "owner": "ivangdavila",
+      "downloads": 2778,
+      "summary": "Plan, personalize, and track outreach campaigns for sales, PR, recruiting, partnerships, and link building with timing strategy and follow-up cadence."
+    },
+    {
+      "folder": "salesforce-ops",
+      "slug": "salesforce-ops",
+      "owner": "hith3sh",
+      "downloads": 2732,
+      "summary": "Salesforce CRM integration with managed OAuth. Manage accounts, contacts, leads, opportunities, campaigns, tasks, reports, SOQL queries, and SObject records..."
+    },
+    {
+      "folder": "apollo-sales",
+      "slug": "apollo-sales",
+      "owner": "hith3sh",
+      "downloads": 2726,
+      "summary": "Search prospects, accounts, contacts, and outreach data in Apollo.io via the Apollo API. Use this skill when users want to find leads, enrich company and con..."
+    },
+    {
+      "folder": "dynamics-365",
+      "slug": "dynamics-365",
+      "owner": "hith3sh",
+      "downloads": 2709,
+      "summary": "Work with Microsoft Dynamics 365 CRM records, accounts, contacts, leads, opportunities, and activities - powered by ClawLink."
+    },
+    {
+      "folder": "intercom-support",
+      "slug": "intercom-support",
+      "owner": "hith3sh",
+      "downloads": 2596,
+      "summary": "Manage Intercom workspaces for customer support. Handle conversations, contacts, companies, tickets, and help center content. Automate replies, assign conver..."
+    },
+    {
+      "folder": "clawver-reviews",
+      "slug": "clawver-reviews",
+      "owner": "nwang783",
+      "downloads": 2589,
+      "summary": "Handle Clawver customer reviews. Monitor ratings, craft responses, track sentiment trends. Use when asked about customer feedback, reviews, ratings, or reputation management."
+    },
+    {
+      "folder": "zendesk-support",
+      "slug": "zendesk-support",
+      "owner": "hith3sh",
+      "downloads": 2569,
+      "summary": "Manage Zendesk support tickets, users, organizations, macros, and helpdesk workflows via the Zendesk REST API. Use this skill when users want to search ticke..."
+    },
+    {
+      "folder": "freshdesk-support",
+      "slug": "freshdesk-support",
+      "owner": "hith3sh",
+      "downloads": 2540,
+      "summary": "Manage Freshdesk tickets, notes, watchers, conversations, and support workflows via the Freshdesk API. Use this skill when users want to search and inspect t..."
+    }
+  ]
+}

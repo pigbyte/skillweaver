@@ -1,0 +1,8 @@
+{
+  "source": "clawhub",
+  "slug": "himalaya",
+  "owner": "lamelas",
+  "downloads": 52523,
+  "summary": "CLI to manage emails via IMAP/SMTP. Use `himalaya` to list, read, write, reply, forward, search, and organize emails from the terminal. Supports multiple accounts and message composition with MML (MIME Meta Language).",
+  "crawled_at": "2026-09-30 21:01:47"
+}

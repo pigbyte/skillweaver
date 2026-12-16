@@ -1,0 +1,8 @@
+{
+  "source": "clawhub",
+  "slug": "caldav-calendar",
+  "owner": "asleep123",
+  "downloads": 33436,
+  "summary": "Sync and query CalDAV calendars (iCloud, Google, Fastmail, Nextcloud, etc.) using vdirsyncer + khal. Works on Linux.",
+  "crawled_at": "2026-09-30 21:01:47"
+}

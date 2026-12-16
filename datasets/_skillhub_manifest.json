@@ -1,0 +1,710 @@
+{
+  "s1-office-collaboration": [
+    {
+      "folder": "wps-office-suite",
+      "slug": "wps-office-suite",
+      "downloads": 287190,
+      "category": "office-efficiency",
+      "desc": "WPS Office 全家桶 - 四引擎（WPS/MS Office/LibreOffice/纯Python）智能识别用户已安装软件，纯Python模式支持排序/筛选/图表/公式/统计，含文档模板（代码生成）、最佳实践案例、故障排除大章（20+避坑+15 FAQ+15错误ID 统一索引）、自动重试、硬件自适应、环境自检、Skill更新提醒；v5.1新增：kingdoc云端桥接（白名单探测+配置预检"
+    },
+    {
+      "folder": "pdf-image-text-extractor",
+      "slug": "pdf-image-text-extractor",
+      "downloads": 167612,
+      "category": "office-efficiency",
+      "desc": "从图片或 PDF 文档中识别并提取文字内容，支持多种图片格式和 PDF 文件，自动判断是否包含文字并保留原始格式输出结构化结果；v2.1 采用零额外依赖方案：扫描版 PDF 自动渲染为图片交由 AI 视觉识别（无需 tesseract/rapidocr）、表格用 pymupdf 内置 find_tables 结构化提取（无需 pdfplumber）、批量处理目录（PDF+图片一次性提取）；当用户需"
+    },
+    {
+      "folder": "dknowc-official-doc-writer-skillhub",
+      "slug": "dknowc-official-doc-writer-skillhub",
+      "downloads": 165429,
+      "category": "office-efficiency",
+      "desc": "深知公文写作，是面向单位办公室、综合岗、文秘、材料岗和企事业单位用户的正式材料写作助手。核心用于公文写作、正式文书起草、汇报材料整理、讲话稿撰写、工作总结和方案报告生成，帮助用户把零散想法、会议记录、工作素材、调研资料或初稿，整理成结构清楚、表达稳妥、逻辑完整、可直接修改使用的正式文稿。支持通知、请示、报告、函、复函、批复、会议纪要、通报、通告、公告、意见、方案、总结、管理办法、汇报材料、发言稿、"
+    },
+    {
+      "folder": "kdocs-skill",
+      "slug": "kdocs-skill",
+      "downloads": 152386,
+      "category": "office-efficiency",
+      "desc": "操作金山文档（WPS 云文档 / Kdocs / 365.kdocs.cn / www.kdocs.cn）云文档的官方 Skill。核心能力覆盖云端新建、读取、编辑、搜索、分享、整理在线文档（智能文档、Word、Excel、PDF、PPT、演示文稿、智能表格、多维表格）及个人知识库。当用户的任务涉及云文档操作时使用，包括但不限于：写周报/日报/工作汇报、处理合同/发票、创建报名表/登记表、网页剪藏"
+    },
+    {
+      "folder": "ppt-generator-skill",
+      "slug": "ppt-generator-skill",
+      "downloads": 151015,
+      "category": "office-efficiency",
+      "desc": ""
+    },
+    {
+      "folder": "slides-maker",
+      "slug": "slides-maker",
+      "downloads": 84107,
+      "category": "office-efficiency",
+      "desc": "Build, redesign, and critique clean, presentation-grade slide decks (.pptx) for any audience — research/lab meetings, work status updates, conference talks, stakeholder readouts, thesis defenses, teac"
+    },
+    {
+      "folder": "excel-auto-zh",
+      "slug": "excel-auto-zh",
+      "downloads": 82227,
+      "category": "office-efficiency",
+      "desc": "Excel / WPS 表格自动化处理工具。用 openpyxl 创建格式专业的报表、解析含宏的复杂 xlsm 文件、批量合并多工作表数据。适用于财务报表生成、考勤汇总、销售数据整理、人力资源 批量处理等场景。解决\"Excel重复操作太耗时\"、\"WPS自动化\"、\"批量处理表格\"、 \"xlsm文件解析\"等问题。兼容 Windows / macOS，WPS Office 与 Microsoft Exc"
+    },
+    {
+      "folder": "meeting-and-brief",
+      "slug": "meeting-and-brief",
+      "downloads": 78783,
+      "category": "office-efficiency",
+      "desc": "会议纪要 + 工作简报一体化 skill。把原始会议文字稿智能整理为结构化正式纪要 docx（议题、结论、待办、责任人、截止日期）， 自动入库归档、支持跨会议检索；月底一键聚合多场会议为正式信函式月度工作简报 docx；随时问询输出 5 项优先级清单或 3 桶交付清单。 按管理咨询交付标准打磨（正式模板、客户代号脱敏、人审门），覆盖销售/经营分析/项目管理/调研/参观/流程梳理/制度设计 8 类会"
+    },
+    {
+      "folder": "666-v2",
+      "slug": "666-v2",
+      "downloads": 72248,
+      "category": "office-efficiency",
+      "desc": "生成专业PPT演示文稿。当用户要求创建PPT、幻灯片、演示文稿时使用。适用于工作汇报、项目展示、商业计划、培训课件等场景。"
+    },
+    {
+      "folder": "gongwenformat-pro",
+      "slug": "gongwenformat-pro",
+      "downloads": 61895,
+      "category": "office-efficiency",
+      "desc": "党政机关公文标准排版Pro版(GB/T 9704-2012)。将Markdown/TXT/DOCX文本转换为符合国标排版的Word文档。当用户提到以下任何关键词或场景时必须使用此技能:公文排版、标准格式、Word文件、排版、写成Word、生成docx、发文格式、材料排版、红头文件、正式文件、排版成Word、帮我排个版、公文格式、公文、政府文件、机关公文、通知格式、请示格式、报告格式、函的格式、会议"
+    },
+    {
+      "folder": "office-automation-pro",
+      "slug": "office-automation-pro",
+      "downloads": 53098,
+      "category": "office-efficiency",
+      "desc": ""
+    },
+    {
+      "folder": "image-to-editable-pptx",
+      "slug": "image-to-editable-pptx",
+      "downloads": 41181,
+      "category": "office-efficiency",
+      "desc": "Convert one or many screenshots, posters, infographics, organization charts or dashboards into visually faithful editable PowerPoint files. Use for batch image-to-PPT conversion, complex photographic "
+    },
+    {
+      "folder": "moways-doc",
+      "slug": "moways-doc",
+      "downloads": 39759,
+      "category": "office-efficiency",
+      "desc": "一键规范 Word 报告排版：页面设置、字体字号、标题层级、行距段距、页码页眉、 目录、三线表、图表标题、封面附件、署名日期，全部自动刷成标准格式。 独家修复 AI 写作中最隐蔽的\"半角冒充全角\"标点问题（半角逗号、直引号、半角括号、 连字符冒充破折号、三个英文点冒充省略号），严格执行中文标点国标 GB/T 15834-2011。 三种模式：自动排版（一键刷格式+标点）、排版审查（只出问题清单不改"
+    },
+    {
+      "folder": "ai-ppt-skill",
+      "slug": "ai-ppt-skill",
+      "downloads": 35580,
+      "category": "office-efficiency",
+      "desc": "专业PPT生成技能，支持20种图表类型、8大类别温和色系、5阶段交互工作流，生成可直接编辑的.pptx文件"
+    },
+    {
+      "folder": "ppt-crate",
+      "slug": "ppt-crate",
+      "downloads": 34800,
+      "category": "office-efficiency",
+      "desc": ""
+    },
+    {
+      "folder": "doc-consistency-checker",
+      "slug": "doc-consistency-checker",
+      "downloads": 29436,
+      "category": "office-efficiency",
+      "desc": ""
+    },
+    {
+      "folder": "ppt-win32com-editor",
+      "slug": "ppt-win32com-editor",
+      "downloads": 26541,
+      "category": "office-efficiency",
+      "desc": "使用 win32com（PowerPoint COM 接口）就地修改已有 .pptx 文件，保留所有原始布局、图片、形状、渐变背景和特效。当用户要求\"修改/美化/调整/优化 PPT 文件\"、\"更改字体/颜色/段落间距\"、\"在原文件基础上编辑 PowerPoint\"时使用。注意：新建 PPT 请使用 pptx-generator skill；本 skill 专用于已有 PPT 的就地修改，不重建文件"
+    },
+    {
+      "folder": "adaptive-presentation-studio",
+      "slug": "adaptive-presentation-studio",
+      "downloads": 25332,
+      "category": "office-efficiency",
+      "desc": "当用户需要把 Word、Excel、CSV、PDF、PPT、Markdown、TXT、JSON 或图片做成演示文稿时使用。默认采用“一次生成、AI内部闭环审校、直接定稿”流程；保留人工框架确认模式作为可选高级模式。默认锁定融合自用户 Keynote 模板的「深蓝鎏金风」参考视觉（深色封面 + 浅色正文双层体系），并强制「文字配图标」与「有数据就出原生可编辑图表」；同时通过智能视觉路由在 Power"
+    },
+    {
+      "folder": "excel-sync-bitable",
+      "slug": "excel-sync-bitable",
+      "downloads": 24504,
+      "category": "office-efficiency",
+      "desc": "Safely import Excel/CSV data into a new or existing Feishu Base, or export a Base table to Excel/CSV. Use when a user needs Excel/CSV and Feishu Base synchronization, especially keyed upserts with a p"
+    },
+    {
+      "folder": "html-ppt-skill",
+      "slug": "html-ppt-skill",
+      "downloads": 23947,
+      "category": "office-efficiency",
+      "desc": "全场景演示文稿技能（v2.3）：HTML 为核心交付物，可编辑 PPTX 按需转换。 收到\"做 PPT / 幻灯片 / 演示文稿\"一律先产出高保真自包含 .html（18 套主题、字体与字号硬约束、 视口安全 16:9、全键位导航、打印导 PDF）；仅当用户明确要\"可编辑的文件 / pptx\"时才启动 PPTX 分支， 此时自动检测是否处于 WorkBuddy 环境并委派 tencent-pptx"
+    },
+    {
+      "folder": "doc-snapshot",
+      "slug": "doc-snapshot",
+      "downloads": 22857,
+      "category": "office-efficiency",
+      "desc": "文档版本快照管理，为非技术用户提供目录级版本控制。AI 每完成一轮文档修改（PRD、需求文档、方案等）后自动保存带版本号的快照；支持列出版本历史、秒级回退到任意版本、对比两版差异。当用户提到\"存个版本、保存快照、版本号、回到第几版、回退、撤销修改、版本历史\"时使用；AI 完成任何一轮文档修改后应主动使用。适用于 macOS 与 Windows，零依赖。"
+    },
+    {
+      "folder": "jm-jsjkxyjs02-cyr-406",
+      "slug": "jm-jsjkxyjs02-cyr-406",
+      "downloads": 22041,
+      "category": "office-efficiency",
+      "desc": "熟练使用Word、Excel、PPT办公软件，快速完成文档排版、数据处理和演示文档制作。使用场景：(1)需要排版Word文档、制作报告或标书；(2)需要处理Excel数据、制作图表或报表；(3)需要制作或优化PPT演示文稿；(4)需要三件套协同完成办公任务。"
+    },
+    {
+      "folder": "pdf-ocr-md",
+      "slug": "pdf-ocr-md",
+      "downloads": 20190,
+      "category": "office-efficiency",
+      "desc": "当用户需要从 PDF、图片、扫描件中提取文字内容时使用。适合处理合同、发票、报告等文档，尤其是中文扫描件、手机拍照的弯曲页面、歪斜的文档。支持 PP-OCRv6 三档模型 (Tiny/Small/Medium)。"
+    },
+    {
+      "folder": "gov-document-typesetting",
+      "slug": "gov-document-typesetting",
+      "downloads": 18386,
+      "category": "office-efficiency",
+      "desc": ""
+    },
+    {
+      "folder": "guizang-ppt-skill-png",
+      "slug": "guizang-ppt-skill-png",
+      "downloads": 18022,
+      "category": "office-efficiency",
+      "desc": "归藏PPT制作技能 — AI Agent 专业技能包，多平台兼容"
+    }
+  ],
+  "s2-content-creation": [
+    {
+      "folder": "libai",
+      "slug": "libai",
+      "downloads": 617408,
+      "category": "content-creation",
+      "desc": "李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写和质控流水线，确保最终文本通过人工审查。"
+    },
+    {
+      "folder": "unclecheng-reduce-ai-perception-v2",
+      "slug": "unclecheng-reduce-ai-perception-v2",
+      "downloads": 368769,
+      "category": "content-creation",
+      "desc": "去除文本中的AI写作痕迹，让文字读起来更像人类写作。当用户要求'去AI味'、'降AI味'、'让回复更像人话'、'润色'、'改写得更自然'时使用。检测并修复：AI高频词汇、过度结构化、虚假客观性、机械化连接词、完美主义陷阱、公式化结尾、过度修饰、情感缺失、'不是而是'假靶子/同义替换、莫名其妙的比喻、高频堆叠副词等问题。"
+    },
+    {
+      "folder": "douyin-pro",
+      "slug": "douyin-pro",
+      "downloads": 138422,
+      "category": "design-media",
+      "desc": "抖音短视频双路径生产体系（单 Skill 版）。Path A[付费·高质量]：策略大脑→（可选：素材混剪/AI高光提取）→脚本优化→AI生图/素材准备→配音渲染（百炼/GPT-SoVITS/CosyVoice/VoxCPM2+剪映/Remotion/ffmpeg/数字人）。Path B[免费·动画风]：采集热点→脚本→edge-tts免费配音+HyperFrames开源渲染→MP4，零云费开箱快。"
+    },
+    {
+      "folder": "poster-design-studio",
+      "slug": "poster-design-studio",
+      "downloads": 126704,
+      "category": "design-media",
+      "desc": "将一段活动描述、一张产品照片或品牌参考图，转化为抓人眼球的活动海报、宣传 banner 或社交媒体配图。这款 AI海报设计与制作工具生成图片丰富的海报，搭配清晰视觉层级、按品类匹配的风格和预留文字区域，覆盖活动、音乐节、电影、产品发布和促销场景。你可以把它当作 AI宣传单制作工具来制作促销宣传单，当作活动海报设计工具，当作电影海报生成器，当作音乐节海报设计工具，当作产品发布会海报的 banner设"
+    },
+    {
+      "folder": "ai-logo-maker",
+      "slug": "ai-logo-maker",
+      "downloads": 123514,
+      "category": "design-media",
+      "desc": "输入品牌名称、行业方向或参考图,生成专业 AI Logo、品牌标识和应用图标。这款 AI logo 设计工具从你的品牌简报出发——公司名、行业气质、配色偏好——先探索多个设计方向,再用精确品牌色、简洁几何和可缩放构图精修最强概念。制作企业 logo、创业公司标志、字母标、徽章和组合标识,从网站 favicon 到门头招牌都清晰可辨。从文字描述出发,将已有草图和品牌素材转化为精致标识,或在已认可草稿"
+    },
+    {
+      "folder": "wechat-cover-maker",
+      "slug": "wechat-cover-maker",
+      "downloads": 109197,
+      "category": "design-media",
+      "desc": "输入文章标题、主题、摘要或参考图，生成公众号封面、微信公众号封面图、微信文章封面、文章首图、公众号头图和公众号推文封面，也可作为公众号图片生成器，为文章制作主题一致的公众号图片与配图。面向公众号运营、自媒体和品牌内容，用 AI封面生成与公众号封面设计把文章重点转成清晰视觉钩子，可制作标题入图的公众号爆款封面，也可生成无字背景并预留标题安全区；支持 Logo、人物、商品和品牌参考，继续精修构图、焦点"
+    },
+    {
+      "folder": "gpt-image-2-5-studio",
+      "slug": "gpt-image-2-5-studio",
+      "downloads": 108503,
+      "category": "design-media",
+      "desc": "GPT Image 2.5生图用 GPT-Image-2.5 和 ChatGPT Images 2.5 出一张图。GPT Image 2.5 Studio 支持 gpt-image-2.5-flare 与 gpt-image-2.5-sunburst，可文生图或参考图生图，做中文海报、商品图、信息图和社媒画面。"
+    },
+    {
+      "folder": "suno-lyrics-to-song",
+      "slug": "suno-lyrics-to-song",
+      "downloads": 107767,
+      "category": "content-creation",
+      "desc": "输入完整歌词、歌词草稿、零散歌词行或一个 hook，把歌词变成歌。这个 Suno 歌词成曲流程可选择保留模式完整保留原词，也可选择优化模式改善措辞、节奏、押韵、hook 和演唱流畅度；再整理主歌、副歌、桥段与重复结构，确定曲风、情绪、编曲和人声方向，用 Suno 自定义歌词生成可试听歌曲。适合 Suno 歌词生成歌曲、歌词生成歌曲、用歌词生成音乐、中文歌词生成歌曲、歌词草稿成歌、歌词谱曲、歌词配乐"
+    },
+    {
+      "folder": "minimax-h3-ai-video",
+      "slug": "minimax-h3-ai-video",
+      "downloads": 107356,
+      "category": "design-media",
+      "desc": "用 MiniMax H3 创作高质感 2K AI 视频。从文字创意出发完成文生视频，让静态图片自然动起来，用首尾画面设计完整转场，也可以结合图片、视频和音频参考塑造统一场景。适合 AI 广告视频、电商产品视频、品牌宣传视频、动态海报、游戏 UI、电影片头和社交短视频创作，形成电影感画面与同步的原生立体声。使用 Beatra 账号即可开始，创作进度与成片集中管理。"
+    },
+    {
+      "folder": "personalized-song-maker",
+      "slug": "personalized-song-maker",
+      "downloads": 94554,
+      "category": "content-creation",
+      "desc": "把一个人的故事、场合和必须写进歌里的细节，变成原创歌词和一首全新生成的歌曲。这个 AI 定制歌曲制作和专属歌曲生成器工作流会先收集收件人、关系、场合、回忆和必须包含的细节，起草标题、歌词、段落结构、曲风和情绪供你确认，然后生成一首完整的原创歌曲，并在交付后检查故事准确度、名字发音、副歌、歌词呈现和演唱效果。适合定制生日歌、婚礼歌曲、纪念日歌曲、表白求婚歌曲、家庭纪念歌曲以及企业或团队司歌，每次只用"
+    },
+    {
+      "folder": "whiteboard-animation-maker",
+      "slug": "whiteboard-animation-maker",
+      "downloads": 94244,
+      "category": "content-creation",
+      "desc": "把一个概念、一份写好的口播稿，或一条要对标的社媒视频，变成 1080×1920 竖屏白板手绘讲解片（白底黑线）。这个白板动画制作工具支持汉字与英文单词逐笔手绘、流程卡片等多种画面，支持口播配音与声音克隆，还能先读取小红书、抖音、TikTok、YouTube、Instagram 或 X 上的对标视频再拆解结构。适用于白板动画、手绘讲解视频、手绘视频、概念科普、什么是 X、口播配音等需求。"
+    },
+    {
+      "folder": "photo-singing-video",
+      "slug": "photo-singing-video",
+      "downloads": 72450,
+      "category": "design-media",
+      "desc": "用一张清晰人像照片和一段简短的歌曲片段，让照片开口唱歌。这个 AI 照片唱歌视频和人像唱歌视频工作流可以把单张人像变成一段有表情的唱歌短片，只需要一张照片和一段歌曲片段，并在交付后检查人物特征、嘴型和面部动作、演唱表现力、声音呈现和同步效果。适合老照片唱歌、生日祝福、卡通人物唱歌、趣味分享、歌曲宣传和有纪念意义的留言，每次只用一张照片和一段已确认的音频片段，并如实复盘成片效果。"
+    },
+    {
+      "folder": "ai-image-realism",
+      "slug": "ai-image-realism",
+      "downloads": 67346,
+      "category": "design-media",
+      "desc": "已有AI图片整体满意，却被塑料皮肤、畸形手或六指、面部破绽、重复纹理和光影违和暴露生成感？这项AI图片修复会先找出最影响观感的问题，再通过局部AI修图或整体AI图片精修改善真实感。无论是想让图片去AI味、降低AI图片的生成感，还是进行AI人像去塑料感、AI手指与六指修复、商品图去AI感处理，都尽量保留人物特征、商品外形、品牌细节和原有构图，让人像、商品图、营销图和社交封面更自然可信。"
+    },
+    {
+      "folder": "poster",
+      "slug": "poster",
+      "downloads": 59345,
+      "category": "design-media",
+      "desc": ""
+    },
+    {
+      "folder": "jiangai",
+      "slug": "jiangai",
+      "downloads": 48366,
+      "category": "content-creation",
+      "desc": "采用五层爆破法和多轮迭代策略有效降AI率、去AI味，同时保留原意、事实准确性和逻辑完整性。给出优化结果同时输出改造日志和五项量化自评分。"
+    },
+    {
+      "folder": "unclecheng-reduce-ai-perception",
+      "slug": "unclecheng-reduce-ai-perception",
+      "downloads": 47382,
+      "category": "content-creation",
+      "desc": "去除文本中的AI写作痕迹，让文字读起来更像人类写作。当用户要求'去AI味'、'降AI味'、'让回复更像人话'、'润色'、'改写得更自然'时使用。检测并修复：AI高频词汇、过度结构化、虚假客观性、机械化连接词、完美主义陷阱、公式化结尾、过度修饰、情感缺失、'不是而是'假靶子/同义替换、莫名其妙的比喻、高频堆叠副词等问题。"
+    },
+    {
+      "folder": "gzh-copywriter",
+      "slug": "gzh-copywriter",
+      "downloads": 38177,
+      "category": "content-creation",
+      "desc": "公众号文案创作工具。基于红狐数据公众号爆款雷达每日收录的热门文章，按关键词检索爆款、分析流量规律、生成可发布的完整文章。当用户写公众号文章、生成公众号文案、查找爆款文章、分析爆款规律时使用。触发词：公众号文案、公众号爆款、爆款文章、公众号写作、公众号文章生成。"
+    },
+    {
+      "folder": "explosive-cover-generator-gzh",
+      "slug": "explosive-cover-generator-gzh",
+      "downloads": 36056,
+      "category": "design-media",
+      "desc": "公众号爆款封面AI设计工具。基于全网每日收录的10w+文章数据，获取同赛道爆款封面视觉元素，通过AI分析总结高转化视觉规律，生成贴合文章内容、符合平台流量审美的封面设计方案。当用户设计公众号封面、生成封面方案、查询爆款封面规律时使用。触发词：公众号封面、封面设计、爆款封面、封面方案、封面生图。"
+    },
+    {
+      "folder": "openclaw-v3",
+      "slug": "openclaw-v3",
+      "downloads": 36023,
+      "category": "design-media",
+      "desc": ""
+    },
+    {
+      "folder": "official-document-skill",
+      "slug": "official-document-skill",
+      "downloads": 35134,
+      "category": "content-creation",
+      "desc": "Draft, revise, polish, humanize, and quality-check Chinese official documents and government-style practical writing (公文、党政机关公文、事务文书、申论应用文、人民日报风格政务表达), producing deliverable drafts with correct docume"
+    },
+    {
+      "folder": "seedance-prompt-expert",
+      "slug": "seedance-prompt-expert",
+      "downloads": 24998,
+      "category": "content-creation",
+      "desc": "Seedance 2.0 视频生成提示词专家 Skill。\n基于女娲方法论蒸馏的专业级 Seedance 2.0 提示词编写能力，覆盖导演思维映射、四层结构法、@语法交互逻辑、黄金公式及反模式。\n\n触发词：Seedance、seedance、2.0提示词、视频生成提示词、导演指令、AI视频创作、写Seedance提示词、视频脚本生成、@语法使用、小云雀生视频\n\n核心功能：\n1. 结构化提示词编写（"
+    },
+    {
+      "folder": "weixin-article-writer",
+      "slug": "weixin-article-writer",
+      "downloads": 24242,
+      "category": "content-creation",
+      "desc": "微信公众号财经投资类文章写作。输出1500-2000字财经公众号文章，采用财新网文章风格——以新闻专业主义为根基，独立、理性、客观、中立，以数据驱动深度叙事，用冷静克制的正式书面语体呈现高信息密度的财经分析。先审视选题再写作，优化手机阅读体验，去AI味。核心特性：五条品质底线（真实性/合理性/诚实性/专业性/可读性）、推断纪律、反向验证、财新网文章风格规范。触发词：写公众号、公众号文章、财经文章、"
+    },
+    {
+      "folder": "wechat-mp-suite",
+      "slug": "wechat-mp-suite",
+      "downloads": 23699,
+      "category": "content-creation",
+      "desc": "微信公众号终极工作台 — 集成搜索、爬虫、写作（刘润风格/爆款推文/真人写作）、洗稿、AI配图、专业排版、发布（本地/远程MCP）八大模块。当用户需要公众号全流程创作时使用。"
+    },
+    {
+      "folder": "wechat-ai-publisher",
+      "slug": "wechat-ai-publisher",
+      "downloads": 23275,
+      "category": "content-creation",
+      "desc": "微信公众号内容的采集、选题、撰写、去AI味、排版、发布全链路 skill。附 8 句可直接复制的开场白，复制一句话就能开始，不用记参数和流程。输入素材/选题/链接，输出一篇能直接进草稿箱的排版好的文章：素材采集 → 四维选题打分 → 按模板撰写 → 去AI味 → 标题优化 → 配图压缩上传 → 排版 → 自动建草稿 → 归档。内置 4 套写作模板（资讯速递/深度解读/工具实测/观点专栏）、四维选题"
+    },
+    {
+      "folder": "video-generation",
+      "slug": "video-generation",
+      "downloads": 23204,
+      "category": "design-media",
+      "desc": "当用户上传图片并要求生成视频、制作视频、把图片做成视频、做一段动态效果时触发。也涵盖如下说法：'用这张图生成一个视频''把这几张图做成视频''帮我做个短视频''图生视频''参考生视频'等，无论是否明确说'生成视频'。"
+    }
+  ],
+  "s3-data-analysis": [
+    {
+      "folder": "smart-charts",
+      "slug": "smart-charts",
+      "downloads": 390537,
+      "category": "data-analysis",
+      "desc": "将数据文件（CSV/TSV/TXT/XLSX/XLS/JSON）转化为独立交互式 ECharts HTML 图表——32 类图表、3 套主题，全离线无需 CDN。出图前可先取数据画像（--profile：每列 dtype/基数/缺失/样本/统计、实体粒度、候选洞察信号、疑似非数据行），让 agent 在用户没说想看什么时自己读懂数据并决定出什么图——哪列是 ID、哪列是维度、出什么图，全部由 ag"
+    },
+    {
+      "folder": "cnfinancialscraper",
+      "slug": "cnfinancialscraper",
+      "downloads": 177169,
+      "category": "data-analysis",
+      "desc": "中国金融机构数据爬取与分析综合 Skill v10.0.0。2334家/43大类机构名单、60+财经媒体源舆情、\nA股报告/公告/研报、60+种查询9适配器金融数据（akshare/东财/yfinance/RSS/Tushare/CoinGecko/ExchangeRate 自动降级 + 缓存）、\n爬取调度中心（智能选源 + 增量 + 断点续爬）、网页操作增强（Shadow DOM / ifram"
+    },
+    {
+      "folder": "academic-figures",
+      "slug": "academic-figures",
+      "downloads": 135455,
+      "category": "data-analysis",
+      "desc": "论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级图表。22 种图表 （柱状/分组柱/散点/热力图/森林图/KM 生存曲线/ROC/小提琴/箱线/组合图/ PRISMA 流程图/漏斗/BA 一致性/PCA/韦恩 2~4 集合/聚类热图/双轴/Cox 多因素 回归森林图），9 套配色（含色盲安全 Okabe-Ito 与 NEJM/Lancet/Science 期刊 色板），9 种"
+    },
+    {
+      "folder": "aistockresearcher",
+      "slug": "aistockresearcher",
+      "downloads": 79407,
+      "category": "data-analysis",
+      "desc": "全球智能投研工具 v11.0 — 多源数据强化 + AI 期货/资金流/指数/组合深度分析 + 金融六日 MCP 桥接。\n叠加 v10.0 多源金融数据 + v9.8 知识库 12 适配器 + v9.5 大佬圆桌。\n全资产量化 + 真实数据源，覆盖 12 个全球市场，零依赖核心（纯 stdlib）。\n\n🆕 v11.0 量化锋刃（11 大变更）：\n数据：data_multi_source.py 新增"
+    },
+    {
+      "folder": "data-analysis-plus",
+      "slug": "data-analysis-plus",
+      "downloads": 33104,
+      "category": "data-analysis",
+      "desc": "全球跨区域数据分析专家，精通多平台数据采集、整合与解读，擅长市场调研数据处理、跨区域舆情监控、全链路ROI分析。当用户需要数据报告、舆情监控、竞品数据调研、ROI分析、市场趋势可视化时触发。适用场景：品牌数据报告、社交媒体舆情监控、营销ROI分析、市场趋势预测、用户反馈分析。"
+    },
+    {
+      "folder": "generate-chart",
+      "slug": "generate-chart",
+      "downloads": 33042,
+      "category": "data-analysis",
+      "desc": ""
+    },
+    {
+      "folder": "sql-master",
+      "slug": "sql-master",
+      "downloads": 29286,
+      "category": "data-analysis",
+      "desc": ""
+    },
+    {
+      "folder": "stock-selecter",
+      "slug": "stock-selecter",
+      "downloads": 26962,
+      "category": "data-analysis",
+      "desc": ""
+    },
+    {
+      "folder": "summarize",
+      "slug": "summarize",
+      "downloads": 23045,
+      "category": "knowledge-management",
+      "desc": "智能内容摘要工具，支持长文本、文档、网页内容自动摘要，提取核心要点、关键词，支持自定义摘要长度。"
+    },
+    {
+      "folder": "shibo-auto-bid-analysis",
+      "slug": "shibo-auto-bid-analysis",
+      "downloads": 19036,
+      "category": "data-analysis",
+      "desc": "招投标数据自动化分析助手。需配置世舶科技 API Key 使用。用于自动化检索、批量分析、趋势摘要和商机筛选。当用户需要自动化分析、批量查询、趋势分析、商机筛选、定时任务时触发，基于世舶科技全国全行业招投标数据 API，支持全国全行业招投标数据、年度更新6600万+招投标数据、实时日更新30万+招投标商机、招投标数据API、政府采购网招投标数据、78个高级字段（含清单、型号、价格）和全国招投标数据"
+    },
+    {
+      "folder": "excel-chart",
+      "slug": "excel-chart",
+      "downloads": 17041,
+      "category": "data-analysis",
+      "desc": "从 Excel 文件读取数据并生成统计图表，支持柱状图、折线图、饼图、散点图、箱线图、热力图等多种图表类型，输出 HTML 交互图表或静态图片。"
+    },
+    {
+      "folder": "excel-data-wizard",
+      "slug": "excel-data-wizard",
+      "downloads": 12635,
+      "category": "search:data",
+      "desc": "Excel数据处理神器。读取、分析、合并、拆分、格式化Excel/CSV文件，支持批量操作、数据透视、公式计算、图表生成、多表合并、条件筛选、去重、格式转换。当用户需要处理Excel/CSV数据、做数据分析、合并多个表格、筛选特定数据、生成数据报表时触发。"
+    },
+    {
+      "folder": "qclaw-data-analyst-pro",
+      "slug": "qclaw-data-analyst-pro",
+      "downloads": 8861,
+      "category": "search:data",
+      "desc": "通用表格数据分析与可视化，覆盖10大场景，场景路由+六阶分析法+快慢车道双层诊断+四维质量评分"
+    },
+    {
+      "folder": "excel-data-cleaner",
+      "slug": "excel-data-cleaner",
+      "downloads": 7704,
+      "category": "search:data",
+      "desc": "智能清洗Excel脏数据——去重、缺失值处理、格式标准化、异常值检测、数据分列合并、多表汇总。面向数据分析师、财务、运营人员的必备效率工具，省去90%的手动预处理时间。"
+    },
+    {
+      "folder": "excel01",
+      "slug": "excel01",
+      "downloads": 7114,
+      "category": "search:excel",
+      "desc": ""
+    },
+    {
+      "folder": "excel-merge",
+      "slug": "excel-merge",
+      "downloads": 6070,
+      "category": "search:excel",
+      "desc": "Excel多文件智能合并工具；自动对齐表头、过滤空行、适配列数；支持并行读取/分块处理/高效写入/格式保留；当用户需要合并多个Excel、汇总表格数据或整理报表时使用"
+    },
+    {
+      "folder": "data-tag",
+      "slug": "data-tag",
+      "downloads": 5805,
+      "category": "search:excel",
+      "desc": ""
+    },
+    {
+      "folder": "chat2duckdb-cloudcba",
+      "slug": "chat2duckdb-cloudcba",
+      "downloads": 5669,
+      "category": "search:sql",
+      "desc": ""
+    },
+    {
+      "folder": "financial-report-ai",
+      "slug": "financial-report-ai",
+      "downloads": 5356,
+      "category": "search:excel",
+      "desc": "财务报表AI解读 — 上传 Excel/CSV/PDF 财务报表，AI 自动生成经营分析报告（收入结构/成本异常/利润/现金流/资产负债/KPI/异常预警）。支持 Free/Standard/Pro/Max 套餐体系，Token 验证接入 api.yk-global.com/v1/verify。触发词：财务报表、财务分析、报表解读、利润表、资产负债表、现金流量表"
+    },
+    {
+      "folder": "wind",
+      "slug": "wind",
+      "downloads": 4970,
+      "category": "search:excel",
+      "desc": "Alice Financial Copilot「万得AI Alice金融专家」专业技能是 Wind 官方金融专家 Agent 和金融投研总入口，连接 Wind 结构化金融数据库、行情数据、新闻/研报/公告/财报语料和专业投研工作流。凡用户问题涉及全球股票、全球金融资产证券、上市公司、财报/公告/研报/新闻、估值/可比公司、行情价格与指数点位、债券/信用/违约概率/利率、基金/ETF/财富管理、宏观"
+    },
+    {
+      "folder": "camscanner-cli",
+      "slug": "camscanner-cli",
+      "downloads": 4729,
+      "category": "search:excel",
+      "desc": "扫描全能王官方 Skill，提供文档扫描、OCR、格式转换、Office 文档转换、图片增强、PDF 处理和云文档管理。"
+    },
+    {
+      "folder": "a-stock-multi-factor-screener",
+      "slug": "a-stock-multi-factor-screener",
+      "downloads": 4441,
+      "category": "search:excel",
+      "desc": "OneQuant 4.0 量化交易系统 — A股本地量化平台，Windows/macOS/Linux全平台支持(Docker)。5种调用方式：①Web界面(浏览器点点点) ②REST API(Python/requests程序化) ③CLI命令行 ④批量脚本(多股票并行回测) ⑤Docker容器化。102个API端点，支持AkShare/JQData/RQData三数据源热切换。覆盖：策略回测(M"
+    },
+    {
+      "folder": "smart-office-guardian",
+      "slug": "smart-office-guardian",
+      "downloads": 4268,
+      "category": "search:excel",
+      "desc": "覆盖WPS和Office全家桶（Word/文档、Excel/表格、PowerPoint/演示）的智能高效办公守护技能。基于\"万物互爱安好\"哲学体系，将五维安全框架（法思僭越、诗心荒漠化、和的想象力缺失、神-物固化、聚合-舒展节律）深度融入文档创建、编辑、格式化、转换与管理的全流程。此技能应在以下场景被触发：(1) 用户要求创建、编辑、格式化或转换本地Office/WPS文件（doc/docx/wp"
+    },
+    {
+      "folder": "voicescope-voc-insight",
+      "slug": "voicescope-voc-insight",
+      "downloads": 4122,
+      "category": "search:excel",
+      "desc": "VoiceScope VOC 客户反馈分析：自动登录 VoiceScope，上传反馈数据（CSV/Excel/TXT）， 观点提取与聚类，生成/校验标签体系，批量打标签，逐行通用分析（情感判断/关键词提取/ 摘要/场景/行动），取回结果并生成洞察摘要。 当用户要分析客户反馈、用户评论、投诉、问卷开放题，或提到“打标签”“标签体系”“VOC” “反馈分类”“观点提取”“观点聚类”“高频观点”“情感判"
+    },
+    {
+      "folder": "wpsxiao",
+      "slug": "wpsxiao",
+      "downloads": 3952,
+      "category": "search:excel",
+      "desc": "Excel / WPS 表格自动化处理工具。用 openpyxl 创建格式专业的报表、解析含宏的复杂 xlsm 文件、批量合并多工作表数据。适用于财务报表生成、考勤汇总、销售数据整理、人力资源 批量处理等场景。解决\"Excel重复操作太耗时\"、\"WPS自动化\"、\"批量处理表格\"、 \"xlsm文件解析\"等问题。兼容 Windows / macOS，WPS Office 与 Microsoft Exc"
+    }
+  ],
+  "s4-customer-service": [
+    {
+      "folder": "humanizer-zh-pro",
+      "slug": "humanizer-zh-pro",
+      "downloads": 22939,
+      "category": "search:客户",
+      "desc": "中文AI文本去痕Skill。去除文本中的AI生成痕迹，让内容听起来更自然、更像人类书写。\n基于维基百科\"AI写作特征\"指南，检测并修复24种AI写作模式。\n\n**触发场景**（满足任一即触发）：\n1. 用户需要编辑或审阅文本，去除AI写作痕迹\n2. 文本包含夸大的象征意义、宣传性语言\n3. 文本有破折号过度使用、三段式法则等AI特征\n4. 用户希望让AI生成的中文内容更口语化\n5. 用户需要优化公"
+    },
+    {
+      "folder": "novel-deai-tomato-pass",
+      "slug": "novel-deai-tomato-pass",
+      "downloads": 15281,
+      "category": "search:工单",
+      "desc": "小说去AI味道并过番茄小说审核+8万字推荐评估+大流量获取的辅助工具。当用户需要把网文/小说去除AI写作痕迹，对照番茄小说（及同类网文平台）审核红线——低俗色情/种马后宫、未成年人负面导向、内容不适合收录、封面/标题不合适、内容易引起不适、内容不适合发布、版权瑕疵——进行修改使其通过章节审核时使用；覆盖8万字推荐评估的自查与避坑（开篇钩子/剧情节奏/原创质量/排版/验证期日更）、评估不过后的直接修"
+    },
+    {
+      "folder": "video-script-dissect",
+      "slug": "video-script-dissect",
+      "downloads": 13640,
+      "category": "search:工单",
+      "desc": "视频号爆款拆解与二创。接收视频时先确认需求归属（拆解爆款二创 / 八维自分析）。当用户提供视频号链接、短视频文件或逐字稿，需要整理逐字稿、拆解拍摄脚本与钩子观点、提炼内容结构框架并分析，再举一反三生成多个同类型短视频文案与拍摄脚本时使用；也支持用户自有短视频的八维角度自分析（指出文案/拍摄手法/BGM 等影响播放量、完播率的待优化环节并给改进建议）。二创脚本是否生成、内容是否进入选题库两项决策须交"
+    },
+    {
+      "folder": "product-photo-studio",
+      "slug": "product-photo-studio",
+      "downloads": 13603,
+      "category": "search:电商",
+      "desc": "将真实产品照片转化为影棚级电商主图、场景图或面向市场平台的高清商品图。这款 AI 商品图工作室可替换背景、改善光效、搭建场景，并以原图中的商品外观特征为依据——从一张手机随拍制作白底主图、生活场景图和高级广告图。适用于亚马逊白底产品图、淘宝主图、Shopify 产品大图和社交媒体商品图。从一张产品照片出发，组合多张参考图，或在选定草稿上做定向精修，完成适合上架使用的成品。"
+    },
+    {
+      "folder": "short-video-script-gen",
+      "slug": "short-video-script-gen",
+      "downloads": 9303,
+      "category": "search:回访",
+      "desc": "贴一条爆款视频链接/口播稿/文案，1 分钟拆出它的爆点结构、黄金3秒钩子与情绪曲线，并直接复刻成你自己的可拍摄脚本六件套（选题+脚本+分镜+口播+标题+封面），交付结构化HTML拍摄卡。内置12套爆款结构模板（黄金3秒、反差、测评、种草、剧情、口播、vlog、好物、知识、探店、直播预热、节日），支持短视频、图文种草社区、中长视频社区、海外视频平台多平台适配。当用户提出以下需求时应使用本技能：「短视"
+    },
+    {
+      "folder": "talking-pet-video",
+      "slug": "talking-pet-video",
+      "downloads": 7849,
+      "category": "search:工单",
+      "desc": "用一张清晰的宠物照片和一段简短留言或录好的配音，让宠物开口说话。这个 AI 宠物说话视频和宠物说话生成器工作流可以把单张宠物照片变成一段可分享的、会说话的宠物短片，狗狗、猫咪和异宠都能开口，只需要一张宠物照片和一句简短台词，并在交付后检查品种和面部特征、嘴部动作、语音清晰度和同步效果。适合宠物祝福、宠物搞笑配音、狗狗说话视频、猫咪说话视频、宠物反应、宠物故事、节日宠物留言和萌宠内容创作。"
+    },
+    {
+      "folder": "short-video-script-cn",
+      "slug": "short-video-script-cn",
+      "downloads": 7451,
+      "category": "search:工单",
+      "desc": "跨平台短视频脚本生成引擎，内置 150+ 爆款结构库，输出选题+脚本+分镜+口播+标题+封面六件套。v2.1 核心升级「通用语音输入总线」：不绑定任何单一录音硬件或转写技能，8 类语音通道（录音卡/手机录音/自有会议纪要/自有采访素材/语音输入法/字幕文件/任意 STT 服务/自有长口播）全部兼容，靠统一的转写文本契约自动识别来源并路由解析，粘贴即用。同时开放「通道互换协议」，向上对接转写类技能、"
+    },
+    {
+      "folder": "workbuddy-meeting-assistant",
+      "slug": "workbuddy-meeting-assistant",
+      "downloads": 6692,
+      "category": "search:工单",
+      "desc": "WorkBuddy 会议助手——会议价值不该散会就流失。它把会议的采集、提炼、确认、分发串成一条流水线：从腾讯会议 / 飞书 / 钉钉 / IMA / 企业微信多端取料，按 15 类场景模板自动提炼成结构化纪要，你过目确认后一键分发到钉钉（群或文档）、飞书（群或文档）、腾讯文档或企业微信。已适配最新「人机双写」：纪要推到腾讯文档后，你和 Buddy 同文档并肩编辑——你框选校准，它按批注或选中内容"
+    },
+    {
+      "folder": "kuajing-master",
+      "slug": "kuajing-master",
+      "downloads": 6601,
+      "category": "search:电商",
+      "desc": "跨境电商全链路专家，覆盖Amazon/Shopee/TikTok等平台运营、选品分析、合规税务、物流仓储、收款支付及多语言本地化策略。触发词：想做跨境、怎么选品、亚马逊运营、VAT注册、物流方案、listing优化、成本核算"
+    },
+    {
+      "folder": "chuhaijiang",
+      "slug": "chuhaijiang",
+      "downloads": 6476,
+      "category": "search:电商",
+      "desc": "出海匠（Chuhaijiang）TikTok 电商与内容运营助手。用于查询商品、达人、视频、店铺、广告和直播数据，完成选品、竞品与达人分析；商业通道还可查询 Amazon。支持生成带货视频、商品图、脚本和评论分析，操作 SaaS AI 画布与视频剪辑，以及管理社媒账号、发布、评论、私信和 TikTok Shop 店铺。"
+    },
+    {
+      "folder": "content-planner",
+      "slug": "content-planner",
+      "downloads": 6140,
+      "category": "search:客户",
+      "desc": "围着一件事策划：开业、开门红、周年庆、新设备进厂、新品上市、节日促销、参展、出差学习、讲课、客户到访……先认场景、两道选择题问清关键信息，再出公域/朋友圈/私聊三条线、按事前当天事后排开的选题地图和当天拍摄清单；回编号才写完整文案。客户视角，不是老板视角。"
+    },
+    {
+      "folder": "jiazhen-dianshang",
+      "slug": "jiazhen-dianshang",
+      "downloads": 5131,
+      "category": "search:电商",
+      "desc": "选品不知道能不能做？爆款不知道怎么打？18年实战专家帮你用确定性×差异化×数量公式，\n12步跑通爆品全链路。适用于电商选品分析、爆品策略制定、品牌操盘、\n内容电商、货架电商全链路运营、项目可行性评估、竞品分析、团队管理等场景。"
+    },
+    {
+      "folder": "amazon-review-insights",
+      "slug": "amazon-review-insights",
+      "downloads": 4681,
+      "category": "search:support",
+      "desc": "Amazon product review intelligence analysis tool for global e-commerce sellers. Fetch Amazon reviews, run AI-powered negative review analysis, quantify high-frequency issues, discover hidden negative "
+    },
+    {
+      "folder": "ecommerce-multi-analyzer",
+      "slug": "ecommerce-multi-analyzer",
+      "downloads": 4349,
+      "category": "search:电商",
+      "desc": "电商多平台商品数据分析助手。输入任意主流电商平台商品链接（淘宝/天猫/京东/拼多多/抖音电商/1688），自动抓取商品详情、搜索跨平台同款商品、对比价格/评分/评价，生成交互式可视化HTML分析报告。触发词：电商分析, 商品分析, 比价, 多平台对比, 帮我看看这个商品, 分析这个链接, 这个值不值, ecommerce analyzer, 商品对比报告, 价格分析, 同款比价。"
+    },
+    {
+      "folder": "ecommerce-data-zh",
+      "slug": "ecommerce-data-zh",
+      "downloads": 4182,
+      "category": "search:电商",
+      "desc": "把淘宝、天猫、抖店、快手小店、视频号小店的经营数据整理成运营看板和诊断结论。 核心模块：GMV 拆解、流量漏斗、商品分析、用户复购、异常预警。触发：用户提到 电商数据、GMV、转化率、客单价、复购率、看板。"
+    },
+    {
+      "folder": "nwi-ecommerce",
+      "slug": "nwi-ecommerce",
+      "downloads": 3682,
+      "category": "search:电商",
+      "desc": "NWi诺舟智数提供的跨境电商数据洞察（Amazon/Shopee/Lazada/TikTok/Ozon）。触发词：电商数据、销量、销额、品类分布、品牌排行、店铺排行、东南亚市场、俄罗斯电商、评论分析、达人分析"
+    },
+    {
+      "folder": "customer-hunter",
+      "slug": "customer-hunter",
+      "downloads": 3655,
+      "category": "search:customer",
+      "desc": "腾讯云销售获客 Skill。从企查查、百度百科、BOSS 直聘三个数据源挖掘**外部目标客户**（不是查现有客户、不是 CRM 操作、不是访谈对象招募），按\"有钱 / 有需求 / 合作意愿\"三维评分并生成可交付的 HTML 报告。当用户说\"找客户\"、\"挖掘客户\"、\"目标客户名单\"、\"获客\"、\"高价值线索\"、\"行业潜在客户分析\"、\"某行业某城市潜在客户\"、\"销售线索挖掘\"时应触发；当用户说\"查我的客"
+    },
+    {
+      "folder": "douyin-traffic-dashboard",
+      "slug": "douyin-traffic-dashboard",
+      "downloads": 3577,
+      "category": "search:电商",
+      "desc": "从 AI Skills 官网 https://ai-skills.ai 获取的 API Key，用于运行导出的技能调用。"
+    },
+    {
+      "folder": "data-analysis-coordinator",
+      "slug": "data-analysis-coordinator",
+      "downloads": 3526,
+      "category": "search:销售",
+      "desc": "分析 Excel/CSV 文件并生成带图表的业务报告，适用于销售、财务、运营、月度复盘、客户分群、趋势、对比、排名、预算执行和异常波动等场景；完成输入预检、数据质量检查、聚合分析、图表选择、洞察与建议，并交付 DOCX 和 Markdown。用户提供 .xlsx/.xls/.csv 并要求分析、复盘、洞察或报表时使用；纯格式转换、纯清洗、数据库直连、SQL 或机器学习建模不使用。"
+    },
+    {
+      "folder": "douyin-hotlist-overall",
+      "slug": "douyin-hotlist-overall",
+      "downloads": 3456,
+      "category": "search:电商",
+      "desc": "从 AI Skills 官网 https://ai-skills.ai 获取的 API Key，用于运行导出的技能调用。"
+    },
+    {
+      "folder": "ecommerce-ops-assistant",
+      "slug": "ecommerce-ops-assistant",
+      "downloads": 3351,
+      "category": "search:客服",
+      "desc": "电商卖家一站式运营助手。当用户需要优化商品标题、写主图文案、写详情页文案、设计促销活动方案、生成客服话术、分析竞品、写短视频脚本、做直播话术、处理差评回复、生成朋友圈/小红书种草文案时使用此技能。适用于淘宝、天猫、拼多多、京东、抖音小店、快手小店等平台的卖家。也适用于用户说\"帮我写个商品标题\"、\"优化一下详情页\"、\"想个促销方案\"、\"怎么写客服回复\"等口语化表达。"
+    },
+    {
+      "folder": "video-account-zh",
+      "slug": "video-account-zh",
+      "downloads": 3331,
+      "category": "search:预约",
+      "desc": "为微信视频号做内容选题、直播预热、公众号联动、社群转发和私域沉淀。 核心模块：账号定位、选题库、脚本、公众号联动、私域转化。触发：用户提到 视频号、微信生态、直播预约、公众号联动、私域。"
+    },
+    {
+      "folder": "ecom-detail-page-designer",
+      "slug": "ecom-detail-page-designer",
+      "downloads": 3331,
+      "category": "search:电商",
+      "desc": "输入商品资料、目标人群、品牌素材和平台尺寸，产出详情页信息架构、页面文案、视觉指令与验收清单，适合电商设计师、商品运营和品牌团队。用于电商详情页设计任务，并输出证据、风险和验收状态。"
+    },
+    {
+      "folder": "ecommerce-price-compare",
+      "slug": "ecommerce-price-compare",
+      "downloads": 3175,
+      "category": "search:电商",
+      "desc": "Powered by AgentKey：聚合淘宝、京东、亚马逊、1688、抖音电商等平台，生成可复核的价格、SKU 与性价比对比。"
+    },
+    {
+      "folder": "ecom-image-compliance",
+      "slug": "ecom-image-compliance",
+      "downloads": 3041,
+      "category": "search:电商",
+      "desc": "电商图片违禁词检测与 AI 替换出图技能（中文名：电商图片合规检测助手）。自动识别电商主图 /\nbanner / 详情页等图片上的《广告法》违禁词（绝对化用语、虚假/功效宣称、谐音规避等），\n覆盖家居日用、数码配件、美妆护肤、运动户外、儿童玩具、休闲零食、箱包皮具、母婴童装、\n纸品家消、时尚饰品等十大品类，用 AI 生成合规替换词，并把图片里对应的文字区域修复后\n叠加中文安全词，输出修正后的图片。"
+    }
+  ]
+}

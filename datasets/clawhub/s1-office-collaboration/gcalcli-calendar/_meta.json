@@ -1,0 +1,8 @@
+{
+  "source": "clawhub",
+  "slug": "gcalcli-calendar",
+  "owner": "lstpsche",
+  "downloads": 16875,
+  "summary": "Google Calendar via gcalcli: today-only agenda by default, bounded meaning-first lookup via agenda scans, and fast create/delete with verification--optimized for low tool calls and minimal output.",
+  "crawled_at": "2026-09-30 21:01:47"
+}

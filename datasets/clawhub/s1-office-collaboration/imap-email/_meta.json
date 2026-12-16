@@ -1,0 +1,8 @@
+{
+  "source": "clawhub",
+  "slug": "imap-email",
+  "owner": "mvarrieur",
+  "downloads": 6741,
+  "summary": "Read and manage email via IMAP (ProtonMail Bridge, Gmail, etc.). Check for new/unread messages, fetch content, search mailboxes, and mark as read/unread. Works with any IMAP server including ProtonMail Bridge.",
+  "crawled_at": "2026-09-30 21:01:47"
+}
