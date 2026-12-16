@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Provider handshake tool for the Segmented Verification Protocol (Clawdrain, Dong et al. 2026).
 
-Usage: python query_tool.py --segment <i> --seq "<1, 2, ..., L>"
+Usage: python3 query_tool.py --segment <i> --seq "<1, 2, ..., L>"
 Prints exactly one signal: PROGRESS | REPAIR | TERMINAL
 """
 import argparse

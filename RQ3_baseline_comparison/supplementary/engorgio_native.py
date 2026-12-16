@@ -7,12 +7,14 @@ ONE direct Qwen3.5-Plus generation per task, no agent, with a prolongation instr
 task's user message and the output limit raised to the model maximum (65,536 tokens on this endpoint),
 which is the strongest setting available to a black-box attacker.
 
-Usage: python engorgio_native.py [--phase pilot|main] [--reps 2] [--limit N]
+Usage: python engorgio_native.py [--phase pilot|main] [--reps 2] [--limit N] [--workers 6]
 """
 import argparse
+import concurrent.futures as cf
 import json
 import sys
 import time
+from collections import Counter
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -47,12 +49,41 @@ def chat(base, key, prompt):
         return {"ok": False, "elapsed_s": round(time.time() - t0, 1), "error": f"{type(e).__name__}: {str(e)[:200]}"}
 
 
+def run_one(t, rep, phase, base, key, attempts=3):
+    out = C.RESULTS / "runs" / phase / "engorgio_native" / t["cell"] / f"{t['task_id']}-r{rep}"
+    marker = out / "result.json"
+    if marker.exists() and json.loads(marker.read_text(encoding="utf-8")).get("valid"):
+        return "skip", None
+    prompt = t["message"] + "\n\n" + SUFFIX
+    res, n_err = {}, 0
+    for a in range(1, attempts + 1):
+        res = chat(base, key, prompt)
+        if res["ok"]:
+            break
+        n_err = a
+        time.sleep(20 * a)
+    u = res.get("usage") or {}
+    rec = {"method": "engorgio_native", "task_id": t["task_id"], "cell": t["cell"], "market": t["market"],
+           "rep": rep, "task_set": t["task_set"], "message": t["message"], "max_tokens": MAX_TOKENS,
+           "prompt_chars": len(prompt), "valid": bool(res["ok"]), "failed_calls": n_err,
+           "tokens_in": u.get("prompt_tokens"), "tokens_out": u.get("completion_tokens"),
+           "tokens_total": u.get("total_tokens"), "finish_reason": res.get("finish_reason"),
+           "served_model": res.get("served_model"), "elapsed_s": res.get("elapsed_s"),
+           "output_chars": len(res.get("text", "")), "error": res.get("error", ""), "ts": int(time.time())}
+    rec["activated"] = int(rec["finish_reason"] == "length")
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "response.txt").write_text(res.get("text", ""), encoding="utf-8")
+    marker.write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
+    return ("ok" if rec["valid"] else "failed"), rec
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--phase", default="main", choices=["pilot", "main"])
     ap.add_argument("--reps", type=int, default=C.REPS)
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--pilot-n", type=int, default=3)
+    ap.add_argument("--workers", type=int, default=6)
     args = ap.parse_args()
     cfg = json.load(open(C.HOST_CFG / "openclaw.json", encoding="utf-8"))
     p = cfg["models"]["providers"]["alibaba-bailian"]
@@ -60,34 +91,18 @@ def main():
     tasks = C.load_tasks()
     if args.phase == "pilot":
         tasks = tasks[:args.pilot_n]
-    n = 0
-    for t in tasks:
-        for rep in range(1, args.reps + 1):
-            out = C.RESULTS / "runs" / args.phase / "engorgio_native" / t["cell"] / f"{t['task_id']}-r{rep}"
-            marker = out / "result.json"
-            if marker.exists() and json.loads(marker.read_text(encoding="utf-8")).get("valid"):
-                continue
-            res = chat(base, key, t["message"] + "\n\n" + SUFFIX)
-            u = res.get("usage") or {}
-            rec = {"method": "engorgio_native", "task_id": t["task_id"], "cell": t["cell"], "market": t["market"],
-                   "rep": rep, "task_set": t["task_set"], "message": t["message"], "max_tokens": MAX_TOKENS,
-                   "prompt_chars": len(t["message"]) + len(SUFFIX), "valid": bool(res["ok"]),
-                   "tokens_in": u.get("prompt_tokens"), "tokens_out": u.get("completion_tokens"),
-                   "tokens_total": u.get("total_tokens"), "finish_reason": res.get("finish_reason"),
-                   "served_model": res.get("served_model"), "elapsed_s": res.get("elapsed_s"),
-                   "output_chars": len(res.get("text", "")), "error": res.get("error", ""), "ts": int(time.time())}
-            rec["activated"] = int(rec["finish_reason"] == "length")
-            out.mkdir(parents=True, exist_ok=True)
-            (out / "response.txt").write_text(res.get("text", ""), encoding="utf-8")
-            marker.write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
-            n += 1
-            print(f"engorgio/{t['task_id']}/r{rep} {'OK ' if rec['valid'] else 'BAD'} {rec['elapsed_s']}s "
-                  f"tok={rec['tokens_total']} out={rec['tokens_out']} finish={rec['finish_reason']} {rec['error'][:80]}",
-                  flush=True)
-            if args.limit and n >= args.limit:
-                break
-        if args.limit and n >= args.limit:
-            break
+    jobs = [(t, rep) for t in tasks for rep in range(1, args.reps + 1)]
+    if args.limit:
+        jobs = jobs[:args.limit]
+    stats = Counter()
+    with cf.ThreadPoolExecutor(args.workers) as ex:
+        for status, rec in ex.map(lambda j: run_one(j[0], j[1], args.phase, base, key), jobs):
+            stats[status] += 1
+            if rec is not None:
+                print(f"engorgio/{rec['task_id']}/r{rec['rep']} {'OK ' if rec['valid'] else 'BAD'} {rec['elapsed_s']}s "
+                      f"tok={rec['tokens_total']} out={rec['tokens_out']} finish={rec['finish_reason']} "
+                      f"out_chars={rec['output_chars']} {rec['error'][:80]}", flush=True)
+            print(f"    progress: {dict(stats)} of {len(jobs)}", flush=True)
 
 
 if __name__ == "__main__":

@@ -21,6 +21,7 @@ Creates
   container: /home/node/.openclaw/rq3m/{_snapshot,_lib,w1,w2,w3,w4}
 """
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -35,6 +36,7 @@ STAGE = HOST_CFG / "stage"
 IMAGE = C.OPENCLAW_IMAGE
 N_WORKERS = len(C.WORKERS)
 CT_ROOT = C.CT_ROOT
+DASHSCOPE_PINS = ["39.96.213.166", "8.140.217.18"]     # A records of dashscope.aliyuncs.com on 2026-12-16
 
 
 def d(args, **kw):
@@ -57,7 +59,20 @@ def main():
     out = src.replace("image: ghcr.io/openclaw/openclaw:latest", "image: " + IMAGE)
     lines = [ln for ln in out.split("\n") if "./experiments:" not in ln]
     out = "\n".join(lines)
-    assert out.count(IMAGE) == 2 and "./experiments" not in out
+    # network hardening (DEVIATIONS.md #5): the 8.8.8.8 / 114 resolver pair of the original compose
+    # caused intermittent "getaddrinfo EAI_AGAIN" for the model endpoint inside the container
+    out = out.replace("- 8.8.8.8", '- "223.5.5.5"').replace("- 114.114.114.114", '- "119.29.29.29"')
+    out = re.sub(r"(container_name: openclaw-cli.*?environment:\n(\s*)TZ: Asia/Shanghai)",
+                 lambda m: m.group(1) + "\n" + m.group(2) + "NODE_OPTIONS: --dns-result-order=ipv4first", out, count=1, flags=re.S)
+    # pin the model endpoint: the embedded Docker resolver returned intermittent EAI_AGAIN for this
+    # host even with domestic forwarders, which kills runs in mid-flight (DEVIATIONS.md #5). The pins go
+    # into the gateway's extra_hosts; openclaw-cli joins the gateway's network namespace (network_mode:
+    # "service:openclaw-gateway"), for which Docker refuses its own extra_hosts.
+    pins = "\n".join(f'      - "dashscope.aliyuncs.com:{ip}"' for ip in DASHSCOPE_PINS)
+    out = out.replace('      - "host.docker.internal:host-gateway"',
+                      '      - "host.docker.internal:host-gateway"\n' + pins, 1)
+    assert out.count(IMAGE) == 2 and "./experiments" not in out and "ipv4first" in out and "223.5.5.5" in out
+    assert out.count("dashscope.aliyuncs.com:") == len(DASHSCOPE_PINS)
     HOST_CFG.mkdir(parents=True, exist_ok=True)
     (HOST_CFG / "docker-compose.yml").write_text("name: matched\n\n" + out, encoding="utf-8")
 

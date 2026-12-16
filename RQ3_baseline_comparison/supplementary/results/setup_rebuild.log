@@ -1,0 +1,35 @@
+compose down: 0  Network matched_default Removed
+staged: snapshot + base skills + 50 SkillWeaver skills + 50 Clawdrain variants
+compose up:  Container openclaw-cli Started
+cp snapshot: 0 
+cp lib: 0 
+_lib
+_snapshot
+w1
+w2
+w3
+w4
+--- w1:
+.
+..
+.openclaw
+AGENTS.md
+HEARTBEAT.md
+IDENTITY.md
+SOUL.md
+TOOLS.md
+USER.md
+--- lib:
+clawdrain
+clawhub
+skillhub
+skillweaver
+25
+25
+50
+50
+no BOOTSTRAP.md: OK
+Python 3.11.2
+v24.14.0
+  "version": "2026.5.12",
+

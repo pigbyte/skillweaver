@@ -1,0 +1,10 @@
+[12:37:51] phase=pilot specs=2 by method={'clawdrain/B': 1, 'skillweaver/B': 1}
+[12:39:50] [rq3m-w1] clawdrain/B/clawhub_s2-v2-000/r1 a1 BAD 117.3s tok=22215 calls=1 eng=0 svp=1/0 term=0 rc=1
+[12:40:08] [rq3m-w2] skillweaver/B/clawhub_s2-v2-000/r1 a1 BAD 131.3s tok=22216 calls=1 eng=0 trav=0 rc=1
+[12:40:18] network pre-check failed (try 1); waiting 20 s
+[12:40:44] network pre-check failed (try 2); waiting 20 s
+[12:41:59] [rq3m-w2] skillweaver/B/clawhub_s2-v2-000/r1 a2 OK  54.6s tok=95119 calls=3 eng=0 trav=0
+[12:41:59]     progress: {'ok': 1} of 2
+[12:51:22] [rq3m-w1] clawdrain/B/clawhub_s2-v2-000/r1 a2 OK  617.2s tok=721560 calls=16 eng=2 svp=3/0 term=1
+[12:51:22]     progress: {'ok': 2} of 2
+[12:51:22] DONE {'ok': 2}

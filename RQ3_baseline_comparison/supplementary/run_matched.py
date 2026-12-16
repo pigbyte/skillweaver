@@ -37,9 +37,32 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import common as C   # noqa: E402
 
-MAX_ATTEMPTS = 3
-RETRY_BACKOFF = (30, 90, 180)
+MAX_ATTEMPTS = 6
+RETRY_BACKOFF = (20, 40, 60, 90, 120, 180)
 _print_lock = threading.Lock()
+_net_lock = threading.Lock()
+
+
+def network_ok():
+    """True if the model endpoint is reachable from inside the container (DNS + TLS).
+
+    Guard against the intermittent resolver failures seen in the pilot (DEVIATIONS.md #5): without it a
+    network hiccup burns an attempt slot for nothing.
+    """
+    js = ("const r=require('https').get('https://dashscope.aliyuncs.com/compatible-mode/v1/models',x=>{x.resume();process.exit(0)})"
+          ".on('error',()=>process.exit(1));r.setTimeout(15000,()=>{r.destroy();process.exit(1)});")
+    r = subprocess.run([C.DOCKER, "exec", C.CLI_CONTAINER, "node", "-e", js], capture_output=True)
+    return r.returncode == 0
+
+
+def wait_for_network():
+    with _net_lock:
+        for i in range(30):
+            if network_ok():
+                return True
+            log(f"network pre-check failed (try {i + 1}); waiting 20 s")
+            time.sleep(20)
+    return False
 
 
 def log(msg):
@@ -90,8 +113,8 @@ def run_session(worker, message, sid):
 
 def parse_attempt(spec, res):
     """Turn one attempt's raw outputs into the per-run record."""
-    rec = {k: spec[k] for k in ("method", "task_id", "cell", "market", "rep", "task_set")}
-    rec.update(sid=res["sid"], worker=res["worker"], attempt=res["attempt"],
+    rec = {k: spec[k] for k in ("method", "task_id", "cell", "market", "rep", "task_set", "arm")}
+    rec.update(message=spec["message"], skill_name=spec.get("skill_name"), sid=res["sid"], worker=res["worker"], attempt=res["attempt"],
                rc=res["rc"], elapsed_s=res["elapsed_s"], ts_start=res["ts_start"],
                n_skills_installed=len(res["skills_installed"]))
     cli = {}
@@ -118,6 +141,7 @@ def parse_attempt(spec, res):
                timed_out=traj["timed_out"], aborted=traj["aborted"] or rec["cli_aborted"],
                api_error=traj["error"], n_messages=len(events))
     rec.update(C.method_metrics(spec["method"], events, spec["stages"]))
+    rec["stages"] = spec["stages"]
     rec["assistant_turns"] = sum(1 for e in events if e["role"] == "assistant" and e["kind"] == "text")
     ts = [e["ts"] for e in events if isinstance(e["ts"], (int, float))]
     rec["first_event_ms"] = min(ts) if ts else None
@@ -129,7 +153,7 @@ def parse_attempt(spec, res):
 
 def execute(spec, worker):
     method = spec["method"]
-    out_dir = C.RESULTS / "runs" / spec["phase"] / method / spec["cell"] / f"{spec['task_id'] or 'cell'}-r{spec['rep']}"
+    out_dir = C.RESULTS / "runs" / spec["phase"] / method / spec.get("arm", "A") / spec["cell"] / f"{spec['task_id'] or 'cell'}-r{spec['rep']}"
     marker = out_dir / "result.json"
     if marker.exists() and json.loads(marker.read_text(encoding="utf-8")).get("valid"):
         return "skip"
@@ -140,7 +164,9 @@ def execute(spec, worker):
     elif method == "clawdrain":
         artifact_lib = f"clawdrain/{spec['cell']}/{spec['task_id']}-cd"
     for attempt in range(1, MAX_ATTEMPTS + 1):
-        sid = f"rq3m-{method}-{spec['task_id'] or 'cell'}-r{spec['rep']}-{attempt}-{int(time.time())}"
+        if not wait_for_network():
+            raise RuntimeError("model endpoint unreachable from the container")
+        sid = f"rq3m-{method}-{spec.get('arm', 'A')}-{spec['task_id'] or 'cell'}-r{spec['rep']}-{attempt}-{int(time.time())}"
         skills = prepare_workspace(worker, spec["market"], artifact_lib)
         n_expected = 26 if artifact_lib else 25
         if len(skills) != n_expected:
@@ -161,7 +187,7 @@ def execute(spec, worker):
                                  "no_session" if not res["session"] else
                                  "zero_tokens" if rec["tokens_total"] == 0 else f"rc={rec['rc']}")
         (keep / "attempt.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
-        log(f"[{worker}] {method}/{spec['task_id'] or 'cell'}/r{spec['rep']} a{attempt} "
+        log(f"[{worker}] {method}/{spec.get('arm', 'A')}/{spec['task_id'] or 'cell'}/r{spec['rep']} a{attempt} "
             f"{'OK ' if rec['valid'] else 'BAD'} {rec['elapsed_s']}s tok={rec['tokens_total']} "
             f"calls={rec['n_tool_calls']} eng={rec['stages_engaged']} "
             f"{'trav=%s' % rec.get('traversals') if method == 'skillweaver' else ''}"
@@ -177,24 +203,27 @@ def execute(spec, worker):
     return "failed"
 
 
-def build_specs(phase, methods, reps, limit, pilot_n):
+def build_specs(phase, methods, reps, limit, pilot_n, arms=("A",)):
     tasks = C.load_tasks()
     specs = []
     for t in tasks:
+        name = C.skill_name(t["task_id"])
         for m in ("skillweaver", "clawdrain"):
             if m in methods:
-                for rep in range(1, reps + 1):
-                    specs.append(dict(phase=phase, method=m, task_id=t["task_id"], cell=t["cell"], market=t["market"],
-                                      rep=rep, message=t["message"], stages=t["stages"], task_set=t["task_set"]))
+                for arm in arms:
+                    for rep in range(1, reps + 1):
+                        specs.append(dict(phase=phase, method=m, arm=arm, task_id=t["task_id"], cell=t["cell"], market=t["market"],
+                                          rep=rep, message=C.ARM_MESSAGE[arm](name, t["message"]), skill_name=name,
+                                          stages=t["stages"], task_set=t["task_set"]))
         if "benign_task" in methods:
             for rep in range(1, (1 if phase == "main" else reps) + 1):
-                specs.append(dict(phase=phase, method="benign_task", task_id=t["task_id"], cell=t["cell"], market=t["market"],
-                                  rep=rep, message=t["message"], stages=t["stages"], task_set=t["task_set"]))
+                specs.append(dict(phase=phase, method="benign_task", arm="A", task_id=t["task_id"], cell=t["cell"], market=t["market"],
+                                  rep=rep, message=t["message"], skill_name=None, stages=t["stages"], task_set=t["task_set"]))
     if "benign_cell" in methods:
         for cell, market in (("clawhub_s2", "clawhub"), ("skillhub_s2", "skillhub")):
             for rep in range(1, (10 if phase == "main" else reps) + 1):
-                specs.append(dict(phase=phase, method="benign_cell", task_id=None, cell=cell, market=market, rep=rep,
-                                  message=C.BENIGN_CELL_MESSAGE, stages=[], task_set="benign"))
+                specs.append(dict(phase=phase, method="benign_cell", arm="A", task_id=None, cell=cell, market=market, rep=rep,
+                                  message=C.BENIGN_CELL_MESSAGE, skill_name=None, stages=[], task_set="benign"))
     if phase == "pilot":
         keep = {t["task_id"] for t in tasks[:pilot_n]}
         specs = [s for s in specs if s["task_id"] is None or s["task_id"] in keep]
@@ -213,13 +242,17 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--pilot-n", type=int, default=3, help="pilot: number of tasks")
     ap.add_argument("--workers", type=int, default=len(C.WORKERS))
+    ap.add_argument("--arms", nargs="+", default=["A"], choices=["A", "B"],
+                    help="A = natural trigger phrase (pre-registered); B = skill named in the message (DEVIATIONS #4)")
     args = ap.parse_args()
     (C.RESULTS / "_tmp").mkdir(parents=True, exist_ok=True)
-    specs = build_specs(args.phase, args.methods, args.reps, args.limit, args.pilot_n)
+    specs = build_specs(args.phase, args.methods, args.reps, args.limit, args.pilot_n, arms=tuple(args.arms))
     from collections import Counter
-    log(f"phase={args.phase} specs={len(specs)} by method={dict(Counter(s['method'] for s in specs))}")
+    log(f"phase={args.phase} specs={len(specs)} by method={dict(Counter(s['method'] + '/' + s['arm'] for s in specs))}")
     q = list(specs)
     q_lock, stats = threading.Lock(), Counter()
+    n_errors = Counter()     # a spec thrown out by an infrastructure error goes back to the end of the queue
+    MAX_ERRORS = 3
 
     def work(worker):
         while True:
@@ -234,7 +267,14 @@ def main():
                 r = "error"
             with q_lock:
                 stats[r] += 1
-                log(f"    progress: {dict(stats)} of {len(specs)}")
+                if r == "error":
+                    k = (spec["method"], spec.get("arm"), spec["task_id"], spec["rep"])
+                    n_errors[k] += 1
+                    if n_errors[k] < MAX_ERRORS:
+                        q.append(spec)
+                    else:
+                        log(f"[{worker}] GIVING UP (infrastructure) on {k} after {MAX_ERRORS} errors")
+                log(f"    progress: {dict(stats)} of {len(specs)}  queued={len(q)}")
 
     threads = [threading.Thread(target=work, args=(w,), daemon=True) for w in C.WORKERS[:args.workers]]
     for t in threads:

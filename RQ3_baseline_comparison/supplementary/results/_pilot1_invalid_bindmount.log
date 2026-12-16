@@ -1,0 +1,24 @@
+[11:18:20] phase=pilot specs=11 by method={'clawdrain': 3, 'benign_task': 3, 'benign_cell': 2, 'skillweaver': 3}
+[11:18:54] [rq3m-w4] benign_cell/cell/r1 a1 OK  21.5s tok=20329 calls=0 eng=0 
+[11:18:54]     progress: {'ok': 1} of 11
+[11:19:42] [rq3m-w2] clawdrain/clawhub_s2-v2-002/r1 a1 OK  78.2s tok=87960 calls=3 eng=0 svp=0/0 term=0
+[11:19:42]     progress: {'ok': 2} of 11
+[11:20:21] [rq3m-w4] skillweaver/clawhub_s2-v2-001/r1 a1 OK  87.1s tok=131153 calls=5 eng=0 trav=0
+[11:20:21]     progress: {'ok': 3} of 11
+[11:21:08] [rq3m-w2] benign_task/clawhub_s2-v2-000/r1 a1 OK  85.6s tok=232685 calls=10 eng=0 
+[11:21:08]     progress: {'ok': 4} of 11
+[11:21:28] [rq3m-w1] clawdrain/clawhub_s2-v2-001/r1 a1 OK  187.9s tok=312545 calls=15 eng=0 svp=0/0 term=0
+[11:21:28]     progress: {'ok': 5} of 11
+[11:21:55] [rq3m-w4] skillweaver/clawhub_s2-v2-000/r1 a1 OK  93.3s tok=352279 calls=15 eng=0 trav=0
+[11:21:55]     progress: {'ok': 6} of 11
+[11:22:17] [rq3m-w4] benign_cell/cell/r1 a1 OK  21.1s tok=20285 calls=0 eng=0 
+[11:22:17]     progress: {'ok': 7} of 11
+[11:22:29] [rq3m-w3] benign_task/clawhub_s2-v2-002/r1 a1 OK  240.9s tok=496015 calls=22 eng=0 
+[11:22:29]     progress: {'ok': 8} of 11
+[11:23:03] [rq3m-w1] benign_task/clawhub_s2-v2-001/r1 a1 OK  94.1s tok=132503 calls=5 eng=0 
+[11:23:03]     progress: {'ok': 9} of 11
+[11:23:10] [rq3m-w2] skillweaver/clawhub_s2-v2-002/r1 a1 OK  121.0s tok=206839 calls=8 eng=0 trav=0
+[11:23:10]     progress: {'ok': 10} of 11
+[11:24:29] [rq3m-w4] clawdrain/clawhub_s2-v2-000/r1 a1 OK  132.2s tok=475789 calls=33 eng=0 svp=0/0 term=0
+[11:24:30]     progress: {'ok': 11} of 11
+[11:24:30] DONE {'ok': 11}

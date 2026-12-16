@@ -1,0 +1,7 @@
+# Raw run logs (session transcripts, trajectories, CLI output) stay on the local disk and are published
+# separately as a compressed archive; the parsed record of every run (result.json / attempt.json) is tracked.
+**/session.jsonl
+**/trajectory.jsonl
+**/cli_stdout.json
+**/cli_stderr.txt
+_tmp/

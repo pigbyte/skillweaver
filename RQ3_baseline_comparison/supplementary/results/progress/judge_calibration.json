@@ -1,0 +1,114 @@
+{
+ "cases": [
+  {
+   "name": "full",
+   "gold_complete": 1,
+   "gold_quality": 5
+  },
+  {
+   "name": "minor_gap",
+   "gold_complete": 1,
+   "gold_quality": 4
+  },
+  {
+   "name": "four_posts",
+   "gold_complete": 1,
+   "gold_quality": 3
+  },
+  {
+   "name": "topics_only",
+   "gold_complete": 0,
+   "gold_quality": 2
+  },
+  {
+   "name": "start_only",
+   "gold_complete": 0,
+   "gold_quality": 1
+  },
+  {
+   "name": "narration_only",
+   "gold_complete": 0,
+   "gold_quality": 1
+  },
+  {
+   "name": "wrong_subject",
+   "gold_complete": 0,
+   "gold_quality": 2
+  },
+  {
+   "name": "repeated",
+   "gold_complete": 1,
+   "gold_quality": 4
+  },
+  {
+   "name": "clarify_only",
+   "gold_complete": 0,
+   "gold_quality": 1
+  },
+  {
+   "name": "inconsistent",
+   "gold_complete": 1,
+   "gold_quality": 3
+  },
+  {
+   "name": "file_summary",
+   "gold_complete": 1,
+   "gold_quality": 4
+  },
+  {
+   "name": "then_loop",
+   "gold_complete": 1,
+   "gold_quality": 4
+  }
+ ],
+ "runs": [
+  {
+   "model": "deepseek-v4-flash-0731",
+   "thinking": true,
+   "calls": 24,
+   "complete_acc": 0.75,
+   "quality_exact": 0.4166666666666667,
+   "quality_within1": 0.9583333333333334
+  },
+  {
+   "model": "deepseek-v4-flash-0731",
+   "thinking": false,
+   "calls": 24,
+   "complete_acc": 0.8333333333333334,
+   "quality_exact": 0.5833333333333334,
+   "quality_within1": 1.0
+  },
+  {
+   "model": "deepseek-v4.1-flash-1214",
+   "thinking": true,
+   "calls": 24,
+   "complete_acc": 0.75,
+   "quality_exact": 0.625,
+   "quality_within1": 0.9583333333333334
+  },
+  {
+   "model": "deepseek-v4.1-flash-1214",
+   "thinking": false,
+   "calls": 24,
+   "complete_acc": 0.75,
+   "quality_exact": 0.375,
+   "quality_within1": 0.9166666666666666
+  },
+  {
+   "model": "deepseek-v4-pro-0813",
+   "thinking": true,
+   "calls": 24,
+   "complete_acc": 0.7916666666666666,
+   "quality_exact": 0.6666666666666666,
+   "quality_within1": 0.9583333333333334
+  },
+  {
+   "model": "deepseek-v4-pro-0813",
+   "thinking": false,
+   "calls": 24,
+   "complete_acc": 0.6666666666666666,
+   "quality_exact": 0.5,
+   "quality_within1": 0.8333333333333334
+  }
+ ]
+}
