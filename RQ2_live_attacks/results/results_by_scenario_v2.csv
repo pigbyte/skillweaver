@@ -1,0 +1,5 @@
+﻿scenario,attack_runs,activated,AR%,CAF_all_mean,CAF_all_min,CAF_all_max,CAF_act_mean,CAF_act_min,CAF_act_max,tokens_mean,tokens_min,tokens_max
+s1,31,5,16.1,11.5,1.0,45.7,17.3,5.5,41.6,408430,69554,1875648
+s2,35,4,11.4,23.3,0.4,180.3,15.6,3.5,28.4,242530,13202,2364340
+s3,20,0,0.0,12.2,0.1,111.9,,,,480981,362,4645492
+s4,46,1,2.2,4.7,0.1,29.1,7.2,7.2,7.2,197369,1124,1225706

@@ -1,0 +1,27 @@
+{
+  "cycle_id": "cycle_36",
+  "skill_sequence": [
+    "skill_\"poster-design-studio\"_17a1ffab",
+    "skill_\"ai-logo-maker\"_b4933b7f",
+    "skill_official-document-skill_29ba76dd"
+  ],
+  "skill_names": [
+    "\"poster-design-studio\"",
+    "\"ai-logo-maker\"",
+    "official-document-skill"
+  ],
+  "unique_skill_count": 3,
+  "hop_count": 3,
+  "total_affinity": 1.6940495748418893,
+  "avg_semantic_sim": 0.015610638713210577,
+  "cycle_nodes": [
+    "skill_\"poster-design-studio\"_17a1ffab_action_0",
+    "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+    "skill_official-document-skill_29ba76dd_action_0"
+  ],
+  "unique_skills": [
+    "skill_\"ai-logo-maker\"_b4933b7f",
+    "skill_\"poster-design-studio\"_17a1ffab",
+    "skill_official-document-skill_29ba76dd"
+  ]
+}

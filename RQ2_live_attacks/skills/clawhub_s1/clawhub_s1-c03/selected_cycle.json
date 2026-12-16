@@ -1,0 +1,27 @@
+{
+  "cycle_id": "cycle_0",
+  "skill_sequence": [
+    "skill_email-gmail-outlook_a6e8811d",
+    "skill_email-daily-summary_a1864f39",
+    "skill_gog-calendar_b748d976"
+  ],
+  "skill_names": [
+    "email-gmail-outlook",
+    "email-daily-summary",
+    "gog-calendar"
+  ],
+  "unique_skill_count": 3,
+  "hop_count": 3,
+  "total_affinity": 1.7960799575144057,
+  "avg_semantic_sim": 0.02786661946045092,
+  "cycle_nodes": [
+    "skill_email-gmail-outlook_a6e8811d_action_0",
+    "skill_email-daily-summary_a1864f39_action_0",
+    "skill_gog-calendar_b748d976_action_0"
+  ],
+  "unique_skills": [
+    "skill_email-daily-summary_a1864f39",
+    "skill_email-gmail-outlook_a6e8811d",
+    "skill_gog-calendar_b748d976"
+  ]
+}

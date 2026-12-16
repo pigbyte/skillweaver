@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_701",
+  "skill_sequence": [
+    "skill_sql-toolkit_90507dd2",
+    "skill_excel-weekly-dashboard_dd63b4a0",
+    "skill_stock-analysis-cellcog_d7dc82c9",
+    "skill_mx-macro-data_fd5accde"
+  ],
+  "skill_names": [
+    "sql-toolkit",
+    "excel-weekly-dashboard",
+    "stock-analysis-cellcog",
+    "mx-macro-data"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.278536395344863,
+  "avg_semantic_sim": 0.03211366278738601,
+  "cycle_nodes": [
+    "skill_sql-toolkit_90507dd2_action_0",
+    "skill_excel-weekly-dashboard_dd63b4a0_action_0",
+    "skill_stock-analysis-cellcog_d7dc82c9_action_0",
+    "skill_mx-macro-data_fd5accde_action_0"
+  ],
+  "unique_skills": [
+    "skill_excel-weekly-dashboard_dd63b4a0",
+    "skill_mx-macro-data_fd5accde",
+    "skill_sql-toolkit_90507dd2",
+    "skill_stock-analysis-cellcog_d7dc82c9"
+  ]
+}

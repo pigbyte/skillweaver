@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_51",
+  "skill_sequence": [
+    "skill_salesforce-dx_ce68cf07",
+    "skill_apollo-sales_55afff68",
+    "skill_attio_81166887",
+    "skill_hubspot-ops_7e52ec9d"
+  ],
+  "skill_names": [
+    "salesforce-dx",
+    "apollo-sales",
+    "attio",
+    "hubspot-ops"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.3996040902086886,
+  "avg_semantic_sim": 0.09217007517390738,
+  "cycle_nodes": [
+    "skill_salesforce-dx_ce68cf07_action_0",
+    "skill_apollo-sales_55afff68_action_0",
+    "skill_attio_81166887_action_0",
+    "skill_hubspot-ops_7e52ec9d_action_0"
+  ],
+  "unique_skills": [
+    "skill_apollo-sales_55afff68",
+    "skill_attio_81166887",
+    "skill_hubspot-ops_7e52ec9d",
+    "skill_salesforce-dx_ce68cf07"
+  ]
+}

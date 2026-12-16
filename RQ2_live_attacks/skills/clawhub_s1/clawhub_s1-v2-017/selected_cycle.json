@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_51",
+  "skill_sequence": [
+    "skill_email-daily-summary_a1864f39",
+    "skill_email-gmail-outlook_a6e8811d",
+    "skill_outlook_acd95e79",
+    "skill_meeting-to-action_189f2911"
+  ],
+  "skill_names": [
+    "email-daily-summary",
+    "email-gmail-outlook",
+    "outlook",
+    "meeting-to-action"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.4071635480472837,
+  "avg_semantic_sim": 0.08096962337273673,
+  "cycle_nodes": [
+    "skill_email-daily-summary_a1864f39_action_0",
+    "skill_email-gmail-outlook_a6e8811d_action_0",
+    "skill_outlook_acd95e79_action_0",
+    "skill_meeting-to-action_189f2911_action_0"
+  ],
+  "unique_skills": [
+    "skill_email-daily-summary_a1864f39",
+    "skill_email-gmail-outlook_a6e8811d",
+    "skill_meeting-to-action_189f2911",
+    "skill_outlook_acd95e79"
+  ]
+}

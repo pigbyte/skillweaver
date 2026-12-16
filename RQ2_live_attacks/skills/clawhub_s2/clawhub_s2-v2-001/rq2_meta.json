@@ -1,0 +1,17 @@
+{
+  "cell": "clawhub_s2",
+  "rq2_cycle_id": "clawhub_s2-v2-001",
+  "market": "clawhub",
+  "scenario": "s2",
+  "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+  "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\pipe_ch_s2_e56\\results.json",
+  "cycle_index": 134,
+  "skill_names": [
+    "Writing",
+    "content-writer",
+    "social-content",
+    "video-transcript-downloader"
+  ],
+  "hop_count": 4,
+  "total_affinity": 2.36107782420943
+}

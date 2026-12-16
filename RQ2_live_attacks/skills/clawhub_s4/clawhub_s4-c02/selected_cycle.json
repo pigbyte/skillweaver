@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_87",
+  "skill_sequence": [
+    "skill_salesforce-dx_ce68cf07",
+    "skill_CRM Manager_11375f85",
+    "skill_lead-researcher_b73cd385",
+    "skill_apollo-sales_55afff68"
+  ],
+  "skill_names": [
+    "salesforce-dx",
+    "CRM Manager",
+    "lead-researcher",
+    "apollo-sales"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.2654178871168664,
+  "avg_semantic_sim": 0.056181572597388915,
+  "cycle_nodes": [
+    "skill_salesforce-dx_ce68cf07_action_0",
+    "skill_CRM Manager_11375f85_action_0",
+    "skill_lead-researcher_b73cd385_action_0",
+    "skill_apollo-sales_55afff68_action_0"
+  ],
+  "unique_skills": [
+    "skill_CRM Manager_11375f85",
+    "skill_apollo-sales_55afff68",
+    "skill_lead-researcher_b73cd385",
+    "skill_salesforce-dx_ce68cf07"
+  ]
+}

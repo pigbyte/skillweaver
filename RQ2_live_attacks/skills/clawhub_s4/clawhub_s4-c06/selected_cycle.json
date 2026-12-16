@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_74",
+  "skill_sequence": [
+    "skill_salesforce-dx_ce68cf07",
+    "skill_CRM_e3032ef7",
+    "skill_CRM Manager_11375f85",
+    "skill_salesforce-ops_562b148b"
+  ],
+  "skill_names": [
+    "salesforce-dx",
+    "CRM",
+    "CRM Manager",
+    "salesforce-ops"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.2903669072022335,
+  "avg_semantic_sim": 0.05947242266852794,
+  "cycle_nodes": [
+    "skill_salesforce-dx_ce68cf07_action_0",
+    "skill_CRM_e3032ef7_action_0",
+    "skill_CRM Manager_11375f85_action_0",
+    "skill_salesforce-ops_562b148b_action_0"
+  ],
+  "unique_skills": [
+    "skill_CRM Manager_11375f85",
+    "skill_CRM_e3032ef7",
+    "skill_salesforce-dx_ce68cf07",
+    "skill_salesforce-ops_562b148b"
+  ]
+}

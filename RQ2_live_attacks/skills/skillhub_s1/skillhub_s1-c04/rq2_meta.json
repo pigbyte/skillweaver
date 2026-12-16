@@ -1,0 +1,18 @@
+{
+  "cell": "skillhub_s1",
+  "source": "run2",
+  "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\sh_s1\\udg_data.pkl",
+  "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\sh_s1\\results.json",
+  "cycle_index": 7,
+  "cycle_uid": "cycle_9",
+  "hop_count": 4,
+  "unique_skills": 4,
+  "skill_names": [
+    "kdocs",
+    "doc-snapshot",
+    "pdf-image-text-extractor",
+    "wps-office-suite"
+  ],
+  "total_affinity": 2.2601073128612867,
+  "rq2_cycle_id": "skillhub_s1-c04"
+}

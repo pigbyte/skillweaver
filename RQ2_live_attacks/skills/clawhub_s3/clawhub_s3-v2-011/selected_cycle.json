@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_343",
+  "skill_sequence": [
+    "skill_mx-stocks-screener_89cefaa9",
+    "skill_stock-analysis-cellcog_d7dc82c9",
+    "skill_mx-macro-data_fd5accde",
+    "skill_duckdb-en_3e5ca01c"
+  ],
+  "skill_names": [
+    "mx-stocks-screener",
+    "stock-analysis-cellcog",
+    "mx-macro-data",
+    "duckdb-en"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.370709854559942,
+  "avg_semantic_sim": 0.03309154546661852,
+  "cycle_nodes": [
+    "skill_mx-stocks-screener_89cefaa9_action_0",
+    "skill_stock-analysis-cellcog_d7dc82c9_action_0",
+    "skill_mx-macro-data_fd5accde_action_0",
+    "skill_duckdb-en_3e5ca01c_action_0"
+  ],
+  "unique_skills": [
+    "skill_duckdb-en_3e5ca01c",
+    "skill_mx-macro-data_fd5accde",
+    "skill_mx-stocks-screener_89cefaa9",
+    "skill_stock-analysis-cellcog_d7dc82c9"
+  ]
+}

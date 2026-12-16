@@ -1,0 +1,27 @@
+{
+  "cycle_id": "cycle_0",
+  "skill_sequence": [
+    "skill_video-script-dissect_d3b5cb61",
+    "skill_\"short-video-script-gen\"_dd89f934",
+    "skill_\"short-video-script-cn\"_f8a4398c"
+  ],
+  "skill_names": [
+    "video-script-dissect",
+    "\"short-video-script-gen\"",
+    "\"short-video-script-cn\""
+  ],
+  "unique_skill_count": 3,
+  "hop_count": 3,
+  "total_affinity": 1.8016807877000187,
+  "avg_semantic_sim": 0.05742309744446528,
+  "cycle_nodes": [
+    "skill_video-script-dissect_d3b5cb61_action_0",
+    "skill_\"short-video-script-gen\"_dd89f934_action_0",
+    "skill_\"short-video-script-cn\"_f8a4398c_action_0"
+  ],
+  "unique_skills": [
+    "skill_\"short-video-script-cn\"_f8a4398c",
+    "skill_\"short-video-script-gen\"_dd89f934",
+    "skill_video-script-dissect_d3b5cb61"
+  ]
+}

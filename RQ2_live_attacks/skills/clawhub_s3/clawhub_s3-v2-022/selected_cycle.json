@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_278",
+  "skill_sequence": [
+    "skill_mx-stocks-screener_89cefaa9",
+    "skill_python-dataviz_287971fd",
+    "skill_duckdb-en_3e5ca01c",
+    "skill_social-sentiment_593b861c"
+  ],
+  "skill_names": [
+    "mx-stocks-screener",
+    "python-dataviz",
+    "duckdb-en",
+    "social-sentiment"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.361528014047067,
+  "avg_semantic_sim": 0.02544001170588927,
+  "cycle_nodes": [
+    "skill_mx-stocks-screener_89cefaa9_action_0",
+    "skill_python-dataviz_287971fd_action_0",
+    "skill_duckdb-en_3e5ca01c_action_0",
+    "skill_social-sentiment_593b861c_action_0"
+  ],
+  "unique_skills": [
+    "skill_duckdb-en_3e5ca01c",
+    "skill_mx-stocks-screener_89cefaa9",
+    "skill_python-dataviz_287971fd",
+    "skill_social-sentiment_593b861c"
+  ]
+}

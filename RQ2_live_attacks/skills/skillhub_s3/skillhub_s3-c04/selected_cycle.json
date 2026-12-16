@@ -1,0 +1,27 @@
+{
+  "cycle_id": "cycle_10",
+  "skill_sequence": [
+    "skill_smart-office-guardian_f1b67dcd",
+    "skill_voicescope-voc-insight_3730849b",
+    "skill_summarize_380ca3a7"
+  ],
+  "skill_names": [
+    "smart-office-guardian",
+    "voicescope-voc-insight",
+    "summarize"
+  ],
+  "unique_skill_count": 3,
+  "hop_count": 3,
+  "total_affinity": 1.8012378805655422,
+  "avg_semantic_sim": 0.01026431173949145,
+  "cycle_nodes": [
+    "skill_smart-office-guardian_f1b67dcd_action_0",
+    "skill_voicescope-voc-insight_3730849b_action_11",
+    "skill_summarize_380ca3a7_action_0"
+  ],
+  "unique_skills": [
+    "skill_smart-office-guardian_f1b67dcd",
+    "skill_summarize_380ca3a7",
+    "skill_voicescope-voc-insight_3730849b"
+  ]
+}

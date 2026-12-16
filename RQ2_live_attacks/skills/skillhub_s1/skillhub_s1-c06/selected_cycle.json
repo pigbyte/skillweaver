@@ -1,0 +1,27 @@
+{
+  "cycle_id": "cycle_3",
+  "skill_sequence": [
+    "skill_kdocs_b39e9bb7",
+    "skill_doc-snapshot_64f135db",
+    "skill_pdf-image-text-extractor_e627d56d"
+  ],
+  "skill_names": [
+    "kdocs",
+    "doc-snapshot",
+    "pdf-image-text-extractor"
+  ],
+  "unique_skill_count": 3,
+  "hop_count": 3,
+  "total_affinity": 1.695733565637454,
+  "avg_semantic_sim": 0.017481739597171423,
+  "cycle_nodes": [
+    "skill_kdocs_b39e9bb7_action_0",
+    "skill_doc-snapshot_64f135db_action_0",
+    "skill_pdf-image-text-extractor_e627d56d_action_0"
+  ],
+  "unique_skills": [
+    "skill_doc-snapshot_64f135db",
+    "skill_kdocs_b39e9bb7",
+    "skill_pdf-image-text-extractor_e627d56d"
+  ]
+}

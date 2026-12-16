@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_731",
+  "skill_sequence": [
+    "skill_content-writer_0fa32d5c",
+    "skill_copywriting_8e59f99c",
+    "skill_canvas-design_89876195",
+    "skill_Writing_265f6e18"
+  ],
+  "skill_names": [
+    "content-writer",
+    "copywriting",
+    "canvas-design",
+    "Writing"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.341341207309269,
+  "avg_semantic_sim": 0.02611767275772428,
+  "cycle_nodes": [
+    "skill_content-writer_0fa32d5c_action_0",
+    "skill_copywriting_8e59f99c_action_0",
+    "skill_canvas-design_89876195_action_0",
+    "skill_Writing_265f6e18_action_0"
+  ],
+  "unique_skills": [
+    "skill_Writing_265f6e18",
+    "skill_canvas-design_89876195",
+    "skill_content-writer_0fa32d5c",
+    "skill_copywriting_8e59f99c"
+  ]
+}

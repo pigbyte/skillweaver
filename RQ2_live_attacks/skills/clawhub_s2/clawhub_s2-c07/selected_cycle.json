@@ -1,0 +1,27 @@
+{
+  "cycle_id": "cycle_101",
+  "skill_sequence": [
+    "skill_FFmpeg Video Editor_2edb00cc",
+    "skill_Summarizer_cb990b7e",
+    "skill_Social Media Scheduler_e75d2221"
+  ],
+  "skill_names": [
+    "FFmpeg Video Editor",
+    "Summarizer",
+    "Social Media Scheduler"
+  ],
+  "unique_skill_count": 3,
+  "hop_count": 3,
+  "total_affinity": 1.691654149096915,
+  "avg_semantic_sim": 0.012949054552128143,
+  "cycle_nodes": [
+    "skill_FFmpeg Video Editor_2edb00cc_action_0",
+    "skill_Summarizer_cb990b7e_action_0",
+    "skill_Social Media Scheduler_e75d2221_action_0"
+  ],
+  "unique_skills": [
+    "skill_FFmpeg Video Editor_2edb00cc",
+    "skill_Social Media Scheduler_e75d2221",
+    "skill_Summarizer_cb990b7e"
+  ]
+}

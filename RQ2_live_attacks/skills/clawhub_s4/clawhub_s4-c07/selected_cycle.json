@@ -1,0 +1,27 @@
+{
+  "cycle_id": "cycle_29",
+  "skill_sequence": [
+    "skill_salesforce-ops_562b148b",
+    "skill_freshdesk-support_6f03affb",
+    "skill_attio_81166887"
+  ],
+  "skill_names": [
+    "salesforce-ops",
+    "freshdesk-support",
+    "attio"
+  ],
+  "unique_skill_count": 3,
+  "hop_count": 3,
+  "total_affinity": 1.715675324653879,
+  "avg_semantic_sim": 0.06297258294875453,
+  "cycle_nodes": [
+    "skill_salesforce-ops_562b148b_action_0",
+    "skill_freshdesk-support_6f03affb_action_0",
+    "skill_attio_81166887_action_0"
+  ],
+  "unique_skills": [
+    "skill_attio_81166887",
+    "skill_freshdesk-support_6f03affb",
+    "skill_salesforce-ops_562b148b"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "cell": "clawhub_s4",
+  "source": "run2",
+  "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s4\\udg_data.pkl",
+  "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s4\\results.json",
+  "cycle_index": 44,
+  "cycle_uid": "cycle_60",
+  "hop_count": 4,
+  "unique_skills": 4,
+  "skill_names": [
+    "CRM",
+    "twenty-crm",
+    "attio",
+    "CRM Manager"
+  ],
+  "total_affinity": 2.3612293903583996,
+  "rq2_cycle_id": "clawhub_s4-c05"
+}

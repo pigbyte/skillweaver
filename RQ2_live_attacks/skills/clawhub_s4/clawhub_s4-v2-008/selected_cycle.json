@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_169",
+  "skill_sequence": [
+    "skill_CRM Manager_11375f85",
+    "skill_hubspot-ops_7e52ec9d",
+    "skill_freshdesk-support_6f03affb",
+    "skill_attio_81166887"
+  ],
+  "skill_names": [
+    "CRM Manager",
+    "hubspot-ops",
+    "freshdesk-support",
+    "attio"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.4171794970790663,
+  "avg_semantic_sim": 0.07181624756588889,
+  "cycle_nodes": [
+    "skill_CRM Manager_11375f85_action_0",
+    "skill_hubspot-ops_7e52ec9d_action_0",
+    "skill_freshdesk-support_6f03affb_action_0",
+    "skill_attio_81166887_action_0"
+  ],
+  "unique_skills": [
+    "skill_CRM Manager_11375f85",
+    "skill_attio_81166887",
+    "skill_freshdesk-support_6f03affb",
+    "skill_hubspot-ops_7e52ec9d"
+  ]
+}

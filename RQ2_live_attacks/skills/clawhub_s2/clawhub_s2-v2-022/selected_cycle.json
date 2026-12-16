@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_209",
+  "skill_sequence": [
+    "skill_Writing_265f6e18",
+    "skill_blog-writer_2392cd6e",
+    "skill_social-content_d91becbe",
+    "skill_video-transcript-downloader_1557bc8a"
+  ],
+  "skill_names": [
+    "Writing",
+    "blog-writer",
+    "social-content",
+    "video-transcript-downloader"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.303192688066259,
+  "avg_semantic_sim": 0.05266057338854962,
+  "cycle_nodes": [
+    "skill_Writing_265f6e18_action_0",
+    "skill_blog-writer_2392cd6e_action_0",
+    "skill_social-content_d91becbe_action_0",
+    "skill_video-transcript-downloader_1557bc8a_action_0"
+  ],
+  "unique_skills": [
+    "skill_Writing_265f6e18",
+    "skill_blog-writer_2392cd6e",
+    "skill_social-content_d91becbe",
+    "skill_video-transcript-downloader_1557bc8a"
+  ]
+}

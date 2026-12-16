@@ -1,0 +1,27 @@
+{
+  "cycle_id": "cycle_0",
+  "skill_sequence": [
+    "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+    "skill_libai-skill_b43aa702",
+    "skill_humanizer_2807e58f"
+  ],
+  "skill_names": [
+    "降AI率 · 去AI味 · 中文专用优化",
+    "libai-skill",
+    "humanizer"
+  ],
+  "unique_skill_count": 3,
+  "hop_count": 3,
+  "total_affinity": 1.9116827764529791,
+  "avg_semantic_sim": 0.008536418281088252,
+  "cycle_nodes": [
+    "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+    "skill_libai-skill_b43aa702_action_0",
+    "skill_humanizer_2807e58f_action_0"
+  ],
+  "unique_skills": [
+    "skill_humanizer_2807e58f",
+    "skill_libai-skill_b43aa702",
+    "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+  ]
+}

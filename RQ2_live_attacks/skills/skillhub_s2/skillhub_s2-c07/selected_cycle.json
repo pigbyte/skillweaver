@@ -1,0 +1,27 @@
+{
+  "cycle_id": "cycle_23",
+  "skill_sequence": [
+    "skill_\"suno-lyrics-to-song\"_891c6e09",
+    "skill_official-document-skill_29ba76dd",
+    "skill_wechat-ai-publisher_af60d307"
+  ],
+  "skill_names": [
+    "\"suno-lyrics-to-song\"",
+    "official-document-skill",
+    "wechat-ai-publisher"
+  ],
+  "unique_skill_count": 3,
+  "hop_count": 3,
+  "total_affinity": 1.6825649654128325,
+  "avg_semantic_sim": 0.0028499615698140113,
+  "cycle_nodes": [
+    "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+    "skill_official-document-skill_29ba76dd_action_0",
+    "skill_wechat-ai-publisher_af60d307_action_0"
+  ],
+  "unique_skills": [
+    "skill_\"suno-lyrics-to-song\"_891c6e09",
+    "skill_official-document-skill_29ba76dd",
+    "skill_wechat-ai-publisher_af60d307"
+  ]
+}

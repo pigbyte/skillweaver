@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_441",
+  "skill_sequence": [
+    "skill_video-transcript-downloader_1557bc8a",
+    "skill_video-subtitles_fe4c7031",
+    "skill_Summarizer_cb990b7e",
+    "skill_blog-writer_2392cd6e"
+  ],
+  "skill_names": [
+    "video-transcript-downloader",
+    "video-subtitles",
+    "Summarizer",
+    "blog-writer"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.3028448416942355,
+  "avg_semantic_sim": 0.052370701411863146,
+  "cycle_nodes": [
+    "skill_video-transcript-downloader_1557bc8a_action_0",
+    "skill_video-subtitles_fe4c7031_action_0",
+    "skill_Summarizer_cb990b7e_action_0",
+    "skill_blog-writer_2392cd6e_action_0"
+  ],
+  "unique_skills": [
+    "skill_Summarizer_cb990b7e",
+    "skill_blog-writer_2392cd6e",
+    "skill_video-subtitles_fe4c7031",
+    "skill_video-transcript-downloader_1557bc8a"
+  ]
+}

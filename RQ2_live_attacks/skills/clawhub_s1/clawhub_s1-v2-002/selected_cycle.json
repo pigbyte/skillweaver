@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_67",
+  "skill_sequence": [
+    "skill_email-daily-summary_a1864f39",
+    "skill_gog_87107778",
+    "skill_meeting-to-action_189f2911",
+    "skill_outlook_acd95e79"
+  ],
+  "skill_names": [
+    "email-daily-summary",
+    "gog",
+    "meeting-to-action",
+    "outlook"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.527269998857511,
+  "avg_semantic_sim": 0.0702249990479257,
+  "cycle_nodes": [
+    "skill_email-daily-summary_a1864f39_action_0",
+    "skill_gog_87107778_action_0",
+    "skill_meeting-to-action_189f2911_action_0",
+    "skill_outlook_acd95e79_action_0"
+  ],
+  "unique_skills": [
+    "skill_email-daily-summary_a1864f39",
+    "skill_gog_87107778",
+    "skill_meeting-to-action_189f2911",
+    "skill_outlook_acd95e79"
+  ]
+}

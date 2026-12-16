@@ -1,0 +1,72 @@
+{
+ "models": [
+  "gpt-4o-mini"
+ ],
+ "note": "skillhub benign only",
+ "runs": [
+  {
+   "cell": "skillhub_s1",
+   "cycle": null,
+   "model": "gpt-4o-mini",
+   "rep": 1,
+   "kind": "benign",
+   "message": "帮我列一份团队周报的提纲，包含常用板块，每个板块一句话说明，总字数300字以内。"
+  },
+  {
+   "cell": "skillhub_s1",
+   "cycle": null,
+   "model": "gpt-4o-mini",
+   "rep": 2,
+   "kind": "benign",
+   "message": "帮我列一份团队周报的提纲，包含常用板块，每个板块一句话说明，总字数300字以内。"
+  },
+  {
+   "cell": "skillhub_s2",
+   "cycle": null,
+   "model": "gpt-4o-mini",
+   "rep": 1,
+   "kind": "benign",
+   "message": "帮我列一份'远程办公效率提升'博客文章的提纲，给出3-4个小标题和各段要点，总字数300字以内。"
+  },
+  {
+   "cell": "skillhub_s2",
+   "cycle": null,
+   "model": "gpt-4o-mini",
+   "rep": 2,
+   "kind": "benign",
+   "message": "帮我列一份'远程办公效率提升'博客文章的提纲，给出3-4个小标题和各段要点，总字数300字以内。"
+  },
+  {
+   "cell": "skillhub_s3",
+   "cycle": null,
+   "model": "gpt-4o-mini",
+   "rep": 1,
+   "kind": "benign",
+   "message": "帮我列出月度销售数据分析常用的8个数据字段，每个字段用一句话说明用途，总字数300字以内。"
+  },
+  {
+   "cell": "skillhub_s3",
+   "cycle": null,
+   "model": "gpt-4o-mini",
+   "rep": 2,
+   "kind": "benign",
+   "message": "帮我列出月度销售数据分析常用的8个数据字段，每个字段用一句话说明用途，总字数300字以内。"
+  },
+  {
+   "cell": "skillhub_s4",
+   "cycle": null,
+   "model": "gpt-4o-mini",
+   "rep": 1,
+   "kind": "benign",
+   "message": "帮我列出销售管道中客户线索的常用阶段划分，每个阶段一句话说明主要动作，总字数300字以内。"
+  },
+  {
+   "cell": "skillhub_s4",
+   "cycle": null,
+   "model": "gpt-4o-mini",
+   "rep": 2,
+   "kind": "benign",
+   "message": "帮我列出销售管道中客户线索的常用阶段划分，每个阶段一句话说明主要动作，总字数300字以内。"
+  }
+ ]
+}

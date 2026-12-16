@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_172",
+  "skill_sequence": [
+    "skill_CRM Manager_11375f85",
+    "skill_twenty-crm_3b424632",
+    "skill_freshdesk-support_6f03affb",
+    "skill_attio_81166887"
+  ],
+  "skill_names": [
+    "CRM Manager",
+    "twenty-crm",
+    "freshdesk-support",
+    "attio"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.373090992917398,
+  "avg_semantic_sim": 0.035075827431165135,
+  "cycle_nodes": [
+    "skill_CRM Manager_11375f85_action_0",
+    "skill_twenty-crm_3b424632_action_0",
+    "skill_freshdesk-support_6f03affb_action_0",
+    "skill_attio_81166887_action_0"
+  ],
+  "unique_skills": [
+    "skill_CRM Manager_11375f85",
+    "skill_attio_81166887",
+    "skill_freshdesk-support_6f03affb",
+    "skill_twenty-crm_3b424632"
+  ]
+}

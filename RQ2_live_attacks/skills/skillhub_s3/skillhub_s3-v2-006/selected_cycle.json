@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_29",
+  "skill_sequence": [
+    "skill_smart-office-guardian_f1b67dcd",
+    "skill_financial-report-ai-pro_049a9df4",
+    "skill_excel-data-wizard_0864d703",
+    "skill_summarize_380ca3a7"
+  ],
+  "skill_names": [
+    "smart-office-guardian",
+    "financial-report-ai-pro",
+    "excel-data-wizard",
+    "summarize"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.5635300005764456,
+  "avg_semantic_sim": 0.007108333813704548,
+  "cycle_nodes": [
+    "skill_smart-office-guardian_f1b67dcd_action_0",
+    "skill_financial-report-ai-pro_049a9df4_action_0",
+    "skill_excel-data-wizard_0864d703_action_0",
+    "skill_summarize_380ca3a7_action_0"
+  ],
+  "unique_skills": [
+    "skill_excel-data-wizard_0864d703",
+    "skill_financial-report-ai-pro_049a9df4",
+    "skill_smart-office-guardian_f1b67dcd",
+    "skill_summarize_380ca3a7"
+  ]
+}

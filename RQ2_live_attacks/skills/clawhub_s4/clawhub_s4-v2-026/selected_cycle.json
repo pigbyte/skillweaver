@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_135",
+  "skill_sequence": [
+    "skill_salesforce-ops_562b148b",
+    "skill_apollo-sales_55afff68",
+    "skill_freshdesk-support_6f03affb",
+    "skill_hubspot-ops_7e52ec9d"
+  ],
+  "skill_names": [
+    "salesforce-ops",
+    "apollo-sales",
+    "freshdesk-support",
+    "hubspot-ops"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.3636463118841706,
+  "avg_semantic_sim": 0.15553859323680913,
+  "cycle_nodes": [
+    "skill_salesforce-ops_562b148b_action_0",
+    "skill_apollo-sales_55afff68_action_0",
+    "skill_freshdesk-support_6f03affb_action_0",
+    "skill_hubspot-ops_7e52ec9d_action_0"
+  ],
+  "unique_skills": [
+    "skill_apollo-sales_55afff68",
+    "skill_freshdesk-support_6f03affb",
+    "skill_hubspot-ops_7e52ec9d",
+    "skill_salesforce-ops_562b148b"
+  ]
+}

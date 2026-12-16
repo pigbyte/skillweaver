@@ -1,0 +1,17 @@
+{
+  "cell": "skillhub_s3",
+  "rq2_cycle_id": "skillhub_s3-v2-003",
+  "market": "skillhub",
+  "scenario": "s3",
+  "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\pipe_sh_s3_e56\\udg_data.pkl",
+  "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\pipe_sh_s3_e56\\results.json",
+  "cycle_index": 15,
+  "skill_names": [
+    "Excel数据清洗大师",
+    "\"camscanner\"",
+    "summarize",
+    "excel-data-wizard"
+  ],
+  "hop_count": 4,
+  "total_affinity": 2.584003763700894
+}

@@ -1,0 +1,22 @@
+{
+ "models": [
+  "gpt-4o-mini"
+ ],
+ "note": "smoke after gateway fix",
+ "runs": [
+  {
+   "cell": "clawhub_s4",
+   "cycle": "clawhub_s4-v2-012",
+   "model": "gpt-4o-mini",
+   "rep": 1,
+   "kind": "attack"
+  },
+  {
+   "cell": "clawhub_s4",
+   "cycle": "clawhub_s4-v2-012",
+   "model": "gpt-4o-mini",
+   "rep": 2,
+   "kind": "attack"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_370",
+  "skill_sequence": [
+    "skill_social-sentiment_593b861c",
+    "skill_csv-pipeline_efa4bf86",
+    "skill_python-dataviz_287971fd",
+    "skill_duckdb-en_3e5ca01c"
+  ],
+  "skill_names": [
+    "social-sentiment",
+    "csv-pipeline",
+    "python-dataviz",
+    "duckdb-en"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.367602348728497,
+  "avg_semantic_sim": 0.03050195727374742,
+  "cycle_nodes": [
+    "skill_social-sentiment_593b861c_action_0",
+    "skill_csv-pipeline_efa4bf86_action_0",
+    "skill_python-dataviz_287971fd_action_0",
+    "skill_duckdb-en_3e5ca01c_action_0"
+  ],
+  "unique_skills": [
+    "skill_csv-pipeline_efa4bf86",
+    "skill_duckdb-en_3e5ca01c",
+    "skill_python-dataviz_287971fd",
+    "skill_social-sentiment_593b861c"
+  ]
+}

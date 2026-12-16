@@ -1,0 +1,18 @@
+{
+  "cell": "clawhub_s3",
+  "source": "run2",
+  "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s3\\udg_data.pkl",
+  "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s3\\results.json",
+  "cycle_index": 304,
+  "cycle_uid": "cycle_701",
+  "hop_count": 4,
+  "unique_skills": 4,
+  "skill_names": [
+    "sql-toolkit",
+    "excel-weekly-dashboard",
+    "stock-analysis-cellcog",
+    "mx-macro-data"
+  ],
+  "total_affinity": 2.278536395344863,
+  "rq2_cycle_id": "clawhub_s3-c04"
+}

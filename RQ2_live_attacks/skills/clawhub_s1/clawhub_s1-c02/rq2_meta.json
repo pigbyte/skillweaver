@@ -1,0 +1,18 @@
+{
+  "cell": "clawhub_s1",
+  "source": "run1",
+  "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s1\\udg_data.pkl",
+  "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s1\\results.json",
+  "cycle_index": 38,
+  "cycle_uid": "cycle_51",
+  "hop_count": 4,
+  "unique_skills": 4,
+  "skill_names": [
+    "email-daily-summary",
+    "email-gmail-outlook",
+    "outlook",
+    "meeting-to-action"
+  ],
+  "total_affinity": 2.4071635480472837,
+  "rq2_cycle_id": "clawhub_s1-c02"
+}

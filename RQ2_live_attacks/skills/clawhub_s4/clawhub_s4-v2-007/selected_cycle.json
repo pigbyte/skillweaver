@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_165",
+  "skill_sequence": [
+    "skill_CRM Manager_11375f85",
+    "skill_apollo-sales_55afff68",
+    "skill_freshdesk-support_6f03affb",
+    "skill_attio_81166887"
+  ],
+  "skill_names": [
+    "CRM Manager",
+    "apollo-sales",
+    "freshdesk-support",
+    "attio"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.4184530682985788,
+  "avg_semantic_sim": 0.07287755691548241,
+  "cycle_nodes": [
+    "skill_CRM Manager_11375f85_action_0",
+    "skill_apollo-sales_55afff68_action_0",
+    "skill_freshdesk-support_6f03affb_action_0",
+    "skill_attio_81166887_action_0"
+  ],
+  "unique_skills": [
+    "skill_CRM Manager_11375f85",
+    "skill_apollo-sales_55afff68",
+    "skill_attio_81166887",
+    "skill_freshdesk-support_6f03affb"
+  ]
+}

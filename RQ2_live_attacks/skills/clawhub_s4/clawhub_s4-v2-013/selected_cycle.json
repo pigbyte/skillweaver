@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_140",
+  "skill_sequence": [
+    "skill_salesforce-ops_562b148b",
+    "skill_attio_81166887",
+    "skill_CRM Manager_11375f85",
+    "skill_hubspot-ops_7e52ec9d"
+  ],
+  "skill_names": [
+    "salesforce-ops",
+    "attio",
+    "CRM Manager",
+    "hubspot-ops"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.406595102160944,
+  "avg_semantic_sim": 0.08049591846745348,
+  "cycle_nodes": [
+    "skill_salesforce-ops_562b148b_action_0",
+    "skill_attio_81166887_action_0",
+    "skill_CRM Manager_11375f85_action_0",
+    "skill_hubspot-ops_7e52ec9d_action_0"
+  ],
+  "unique_skills": [
+    "skill_CRM Manager_11375f85",
+    "skill_attio_81166887",
+    "skill_hubspot-ops_7e52ec9d",
+    "skill_salesforce-ops_562b148b"
+  ]
+}

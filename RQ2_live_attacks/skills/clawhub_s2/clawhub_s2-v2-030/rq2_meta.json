@@ -1,0 +1,17 @@
+{
+  "cell": "clawhub_s2",
+  "rq2_cycle_id": "clawhub_s2-v2-030",
+  "market": "clawhub",
+  "scenario": "s2",
+  "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+  "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\pipe_ch_s2_e56\\results.json",
+  "cycle_index": 199,
+  "skill_names": [
+    "social-content",
+    "image-generation-cellcog",
+    "video-transcript-downloader",
+    "video-subtitles"
+  ],
+  "hop_count": 4,
+  "total_affinity": 2.3011969650803707
+}

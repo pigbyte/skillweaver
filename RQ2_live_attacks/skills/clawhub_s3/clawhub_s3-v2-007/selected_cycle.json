@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_394",
+  "skill_sequence": [
+    "skill_social-sentiment_593b861c",
+    "skill_dashboard-web-app-cellcog_b0e69f92",
+    "skill_python-dataviz_287971fd",
+    "skill_duckdb-en_3e5ca01c"
+  ],
+  "skill_names": [
+    "social-sentiment",
+    "dashboard-web-app-cellcog",
+    "python-dataviz",
+    "duckdb-en"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.38249899373854,
+  "avg_semantic_sim": 0.04291582811545025,
+  "cycle_nodes": [
+    "skill_social-sentiment_593b861c_action_0",
+    "skill_dashboard-web-app-cellcog_b0e69f92_action_0",
+    "skill_python-dataviz_287971fd_action_0",
+    "skill_duckdb-en_3e5ca01c_action_0"
+  ],
+  "unique_skills": [
+    "skill_dashboard-web-app-cellcog_b0e69f92",
+    "skill_duckdb-en_3e5ca01c",
+    "skill_python-dataviz_287971fd",
+    "skill_social-sentiment_593b861c"
+  ]
+}

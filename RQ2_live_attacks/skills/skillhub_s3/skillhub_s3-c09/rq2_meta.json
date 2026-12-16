@@ -1,0 +1,17 @@
+{
+  "cell": "skillhub_s3",
+  "source": "run1",
+  "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s3\\udg_data.pkl",
+  "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s3\\results.json",
+  "cycle_index": 8,
+  "cycle_uid": "cycle_8",
+  "hop_count": 3,
+  "unique_skills": 3,
+  "skill_names": [
+    "smart-office-guardian",
+    "excel-merge",
+    "summarize"
+  ],
+  "total_affinity": 1.8033669265676853,
+  "rq2_cycle_id": "skillhub_s3-c09"
+}

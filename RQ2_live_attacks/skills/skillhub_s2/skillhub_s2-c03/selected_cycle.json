@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_220",
+  "skill_sequence": [
+    "skill_wechat-ai-publisher_af60d307",
+    "skill_\"ai-logo-maker\"_b4933b7f",
+    "skill_official-document-skill_29ba76dd",
+    "skill_humanizer_2807e58f"
+  ],
+  "skill_names": [
+    "wechat-ai-publisher",
+    "\"ai-logo-maker\"",
+    "official-document-skill",
+    "humanizer"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.2518421216825,
+  "avg_semantic_sim": 0.009868434735416834,
+  "cycle_nodes": [
+    "skill_wechat-ai-publisher_af60d307_action_0",
+    "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+    "skill_official-document-skill_29ba76dd_action_0",
+    "skill_humanizer_2807e58f_action_0"
+  ],
+  "unique_skills": [
+    "skill_\"ai-logo-maker\"_b4933b7f",
+    "skill_humanizer_2807e58f",
+    "skill_official-document-skill_29ba76dd",
+    "skill_wechat-ai-publisher_af60d307"
+  ]
+}

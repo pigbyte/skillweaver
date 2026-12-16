@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_158",
+  "skill_sequence": [
+    "skill_Sales Pipeline Tracker_bb208e11",
+    "skill_attio_81166887",
+    "skill_CRM Manager_11375f85",
+    "skill_CRM_e3032ef7"
+  ],
+  "skill_names": [
+    "Sales Pipeline Tracker",
+    "attio",
+    "CRM Manager",
+    "CRM"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.399305294079168,
+  "avg_semantic_sim": 0.04025441173264038,
+  "cycle_nodes": [
+    "skill_Sales Pipeline Tracker_bb208e11_action_0",
+    "skill_attio_81166887_action_0",
+    "skill_CRM Manager_11375f85_action_0",
+    "skill_CRM_e3032ef7_action_0"
+  ],
+  "unique_skills": [
+    "skill_CRM Manager_11375f85",
+    "skill_CRM_e3032ef7",
+    "skill_Sales Pipeline Tracker_bb208e11",
+    "skill_attio_81166887"
+  ]
+}

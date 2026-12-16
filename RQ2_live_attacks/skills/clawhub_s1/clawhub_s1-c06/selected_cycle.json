@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_115",
+  "skill_sequence": [
+    "skill_gog-calendar_b748d976",
+    "skill_gcalcli-calendar_248328e4",
+    "skill_outlook_acd95e79",
+    "skill_gog_87107778"
+  ],
+  "skill_names": [
+    "gog-calendar",
+    "gcalcli-calendar",
+    "outlook",
+    "gog"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.464965985419303,
+  "avg_semantic_sim": 0.05824088528531635,
+  "cycle_nodes": [
+    "skill_gog-calendar_b748d976_action_0",
+    "skill_gcalcli-calendar_248328e4_action_0",
+    "skill_outlook_acd95e79_action_0",
+    "skill_gog_87107778_action_0"
+  ],
+  "unique_skills": [
+    "skill_gcalcli-calendar_248328e4",
+    "skill_gog-calendar_b748d976",
+    "skill_gog_87107778",
+    "skill_outlook_acd95e79"
+  ]
+}

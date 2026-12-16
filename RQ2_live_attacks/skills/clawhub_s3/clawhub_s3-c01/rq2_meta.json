@@ -1,0 +1,18 @@
+{
+  "cell": "clawhub_s3",
+  "source": "run1",
+  "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s3\\udg_data.pkl",
+  "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s3\\results.json",
+  "cycle_index": 105,
+  "cycle_uid": "cycle_150",
+  "hop_count": 4,
+  "unique_skills": 4,
+  "skill_names": [
+    "mx-stocks-screener",
+    "csv-pipeline",
+    "python-dataviz",
+    "duckdb-en"
+  ],
+  "total_affinity": 2.3610437176128634,
+  "rq2_cycle_id": "clawhub_s3-c01"
+}

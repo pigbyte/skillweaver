@@ -1,0 +1,17 @@
+{
+  "cell": "clawhub_s3",
+  "rq2_cycle_id": "clawhub_s3-v2-021",
+  "market": "clawhub",
+  "scenario": "s3",
+  "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+  "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\pipe_ch_s3_e56\\results.json",
+  "cycle_index": 178,
+  "skill_names": [
+    "social-sentiment",
+    "dashboard-web-app-cellcog",
+    "mx-macro-data",
+    "duckdb-en"
+  ],
+  "hop_count": 4,
+  "total_affinity": 2.362426129164023
+}

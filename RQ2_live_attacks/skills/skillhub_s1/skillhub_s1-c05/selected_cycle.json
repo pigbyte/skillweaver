@@ -1,0 +1,27 @@
+{
+  "cycle_id": "cycle_6",
+  "skill_sequence": [
+    "skill_kdocs_b39e9bb7",
+    "skill_pdf-image-text-extractor_e627d56d",
+    "skill_wps-office-suite_52fa9beb"
+  ],
+  "skill_names": [
+    "kdocs",
+    "pdf-image-text-extractor",
+    "wps-office-suite"
+  ],
+  "unique_skill_count": 3,
+  "hop_count": 3,
+  "total_affinity": 1.7070980995179212,
+  "avg_semantic_sim": 0.030108999464357206,
+  "cycle_nodes": [
+    "skill_kdocs_b39e9bb7_action_0",
+    "skill_pdf-image-text-extractor_e627d56d_action_0",
+    "skill_wps-office-suite_52fa9beb_action_31"
+  ],
+  "unique_skills": [
+    "skill_kdocs_b39e9bb7",
+    "skill_pdf-image-text-extractor_e627d56d",
+    "skill_wps-office-suite_52fa9beb"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_166",
+  "skill_sequence": [
+    "skill_CRM Manager_11375f85",
+    "skill_apollo-sales_55afff68",
+    "skill_hubspot-ops_7e52ec9d",
+    "skill_attio_81166887"
+  ],
+  "skill_names": [
+    "CRM Manager",
+    "apollo-sales",
+    "hubspot-ops",
+    "attio"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.4106372117922,
+  "avg_semantic_sim": 0.08386434316016686,
+  "cycle_nodes": [
+    "skill_CRM Manager_11375f85_action_0",
+    "skill_apollo-sales_55afff68_action_0",
+    "skill_hubspot-ops_7e52ec9d_action_0",
+    "skill_attio_81166887_action_0"
+  ],
+  "unique_skills": [
+    "skill_CRM Manager_11375f85",
+    "skill_apollo-sales_55afff68",
+    "skill_attio_81166887",
+    "skill_hubspot-ops_7e52ec9d"
+  ]
+}

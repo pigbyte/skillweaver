@@ -1,0 +1,18 @@
+{
+  "cell": "skillhub_s1",
+  "source": "run2",
+  "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\sh_s1\\udg_data.pkl",
+  "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\sh_s1\\results.json",
+  "cycle_index": 5,
+  "cycle_uid": "cycle_7",
+  "hop_count": 4,
+  "unique_skills": 4,
+  "skill_names": [
+    "ppt-win32com-editor",
+    "wps-office-suite",
+    "kdocs",
+    "doc-snapshot"
+  ],
+  "total_affinity": 2.2631882131344443,
+  "rq2_cycle_id": "skillhub_s1-c07"
+}

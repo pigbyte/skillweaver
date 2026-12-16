@@ -1,0 +1,17 @@
+{
+  "cell": "skillhub_s2",
+  "source": "run1",
+  "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s2\\udg_data.pkl",
+  "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s2\\results.json",
+  "cycle_index": 21,
+  "cycle_uid": "cycle_37",
+  "hop_count": 3,
+  "unique_skills": 3,
+  "skill_names": [
+    "\"poster-design-studio\"",
+    "\"ai-logo-maker\"",
+    "\"personalized-song-maker\""
+  ],
+  "total_affinity": 1.69449115322933,
+  "rq2_cycle_id": "skillhub_s2-c01"
+}

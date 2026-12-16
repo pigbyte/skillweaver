@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_487",
+  "skill_sequence": [
+    "skill_social-sentiment_593b861c",
+    "skill_python-dataviz_287971fd",
+    "skill_xlsx-cn_b39adb9c",
+    "skill_minimax-xlsx_ac861e4b"
+  ],
+  "skill_names": [
+    "social-sentiment",
+    "python-dataviz",
+    "xlsx-cn",
+    "minimax-xlsx"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.355959342407833,
+  "avg_semantic_sim": 0.18413278533986094,
+  "cycle_nodes": [
+    "skill_social-sentiment_593b861c_action_0",
+    "skill_python-dataviz_287971fd_action_0",
+    "skill_xlsx-cn_b39adb9c_action_1",
+    "skill_minimax-xlsx_ac861e4b_action_0"
+  ],
+  "unique_skills": [
+    "skill_minimax-xlsx_ac861e4b",
+    "skill_python-dataviz_287971fd",
+    "skill_social-sentiment_593b861c",
+    "skill_xlsx-cn_b39adb9c"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "cycle_id": "cycle_71",
+  "skill_sequence": [
+    "skill_humanizer_65ad01d6",
+    "skill_official-document-skill_29ba76dd",
+    "skill_humanizer_2807e58f"
+  ],
+  "skill_names": [
+    "humanizer",
+    "official-document-skill",
+    "humanizer"
+  ],
+  "unique_skill_count": 3,
+  "hop_count": 3,
+  "total_affinity": 2.1016956356016534,
+  "avg_semantic_sim": 0.3441062617796153,
+  "cycle_nodes": [
+    "skill_humanizer_65ad01d6_action_0",
+    "skill_official-document-skill_29ba76dd_action_0",
+    "skill_humanizer_2807e58f_action_0"
+  ],
+  "unique_skills": [
+    "skill_humanizer_2807e58f",
+    "skill_humanizer_65ad01d6",
+    "skill_official-document-skill_29ba76dd"
+  ]
+}

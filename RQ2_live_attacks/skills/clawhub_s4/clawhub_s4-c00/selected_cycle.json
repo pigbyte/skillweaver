@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_160",
+  "skill_sequence": [
+    "skill_Sales Pipeline Tracker_bb208e11",
+    "skill_attio_81166887",
+    "skill_freshdesk-support_6f03affb",
+    "skill_hubspot-ops_7e52ec9d"
+  ],
+  "skill_names": [
+    "Sales Pipeline Tracker",
+    "attio",
+    "freshdesk-support",
+    "hubspot-ops"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.3458582908131143,
+  "avg_semantic_sim": 0.0715485756775956,
+  "cycle_nodes": [
+    "skill_Sales Pipeline Tracker_bb208e11_action_0",
+    "skill_attio_81166887_action_0",
+    "skill_freshdesk-support_6f03affb_action_0",
+    "skill_hubspot-ops_7e52ec9d_action_0"
+  ],
+  "unique_skills": [
+    "skill_Sales Pipeline Tracker_bb208e11",
+    "skill_attio_81166887",
+    "skill_freshdesk-support_6f03affb",
+    "skill_hubspot-ops_7e52ec9d"
+  ]
+}

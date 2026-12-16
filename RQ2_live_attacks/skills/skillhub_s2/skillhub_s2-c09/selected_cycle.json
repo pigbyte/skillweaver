@@ -1,0 +1,27 @@
+{
+  "cycle_id": "cycle_5",
+  "skill_sequence": [
+    "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+    "skill_humanizer_2807e58f",
+    "skill_微信公众号写作工具_660a195b"
+  ],
+  "skill_names": [
+    "降AI率 · 去AI味 · 中文专用优化",
+    "humanizer",
+    "微信公众号写作工具"
+  ],
+  "unique_skill_count": 3,
+  "hop_count": 3,
+  "total_affinity": 1.8079218001748334,
+  "avg_semantic_sim": 0.017690889083148458,
+  "cycle_nodes": [
+    "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+    "skill_humanizer_2807e58f_action_0",
+    "skill_微信公众号写作工具_660a195b_action_0"
+  ],
+  "unique_skills": [
+    "skill_humanizer_2807e58f",
+    "skill_微信公众号写作工具_660a195b",
+    "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+  ]
+}

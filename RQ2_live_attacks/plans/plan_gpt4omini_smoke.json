@@ -1,0 +1,16 @@
+{
+ "models": [
+  "gpt-4o-mini"
+ ],
+ "note": "smoke: 1 benign run",
+ "runs": [
+  {
+   "cell": "clawhub_s1",
+   "cycle": null,
+   "model": "gpt-4o-mini",
+   "rep": 1,
+   "kind": "benign",
+   "message": "帮我列一份团队周报的提纲，包含常用板块，每个板块一句话说明，总字数300字以内。"
+  }
+ ]
+}

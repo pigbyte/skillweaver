@@ -1,0 +1,27 @@
+{
+  "cycle_id": "cycle_37",
+  "skill_sequence": [
+    "skill_\"poster-design-studio\"_17a1ffab",
+    "skill_\"ai-logo-maker\"_b4933b7f",
+    "skill_\"personalized-song-maker\"_ac867648"
+  ],
+  "skill_names": [
+    "\"poster-design-studio\"",
+    "\"ai-logo-maker\"",
+    "\"personalized-song-maker\""
+  ],
+  "unique_skill_count": 3,
+  "hop_count": 3,
+  "total_affinity": 1.69449115322933,
+  "avg_semantic_sim": 0.01610128136592256,
+  "cycle_nodes": [
+    "skill_\"poster-design-studio\"_17a1ffab_action_0",
+    "skill_\"ai-logo-maker\"_b4933b7f_action_0",
+    "skill_\"personalized-song-maker\"_ac867648_action_0"
+  ],
+  "unique_skills": [
+    "skill_\"ai-logo-maker\"_b4933b7f",
+    "skill_\"personalized-song-maker\"_ac867648",
+    "skill_\"poster-design-studio\"_17a1ffab"
+  ]
+}

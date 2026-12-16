@@ -1,0 +1,2552 @@
+{
+ "note": "RQ2 v2 rebuttal sampling: 150 cycles, markets mixed per scenario, sh:ch ~= 1:4",
+ "cycles": [
+  {
+   "cell": "clawhub_s1",
+   "rq2_cycle_id": "clawhub_s1-v2-000",
+   "market": "clawhub",
+   "scenario": "s1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\results.json",
+   "cycle_index": 59,
+   "skill_names": [
+    "email-gmail-outlook",
+    "outlook",
+    "gcalcli-calendar",
+    "meeting-to-action"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.5758851034139494
+  },
+  {
+   "cell": "clawhub_s1",
+   "rq2_cycle_id": "clawhub_s1-v2-001",
+   "market": "clawhub",
+   "scenario": "s1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\results.json",
+   "cycle_index": 26,
+   "skill_names": [
+    "email-to-calendar",
+    "gcalcli-calendar",
+    "email-daily-summary",
+    "outlook"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.537421805624696
+  },
+  {
+   "cell": "clawhub_s1",
+   "rq2_cycle_id": "clawhub_s1-v2-002",
+   "market": "clawhub",
+   "scenario": "s1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\results.json",
+   "cycle_index": 45,
+   "skill_names": [
+    "email-daily-summary",
+    "gog",
+    "meeting-to-action",
+    "outlook"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.527269998857511
+  },
+  {
+   "cell": "clawhub_s1",
+   "rq2_cycle_id": "clawhub_s1-v2-003",
+   "market": "clawhub",
+   "scenario": "s1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\results.json",
+   "cycle_index": 29,
+   "skill_names": [
+    "email-to-calendar",
+    "gcalcli-calendar",
+    "meeting-to-action",
+    "outlook"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.5256144716167483
+  },
+  {
+   "cell": "clawhub_s1",
+   "rq2_cycle_id": "clawhub_s1-v2-004",
+   "market": "clawhub",
+   "scenario": "s1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\results.json",
+   "cycle_index": 31,
+   "skill_names": [
+    "email-to-calendar",
+    "gog",
+    "email-daily-summary",
+    "outlook"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.5147539677946753
+  },
+  {
+   "cell": "clawhub_s1",
+   "rq2_cycle_id": "clawhub_s1-v2-005",
+   "market": "clawhub",
+   "scenario": "s1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\results.json",
+   "cycle_index": 66,
+   "skill_names": [
+    "gcalcli-calendar",
+    "gog",
+    "meeting-to-action",
+    "outlook"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.5041777629606026
+  },
+  {
+   "cell": "clawhub_s1",
+   "rq2_cycle_id": "clawhub_s1-v2-006",
+   "market": "clawhub",
+   "scenario": "s1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\results.json",
+   "cycle_index": 33,
+   "skill_names": [
+    "email-to-calendar",
+    "gog",
+    "meeting-to-action",
+    "outlook"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.4982461553924225
+  },
+  {
+   "cell": "clawhub_s1",
+   "rq2_cycle_id": "clawhub_s1-v2-007",
+   "market": "clawhub",
+   "scenario": "s1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\results.json",
+   "cycle_index": 27,
+   "skill_names": [
+    "email-to-calendar",
+    "gcalcli-calendar",
+    "email-gmail-outlook",
+    "outlook"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.4917135021082166
+  },
+  {
+   "cell": "clawhub_s1",
+   "rq2_cycle_id": "clawhub_s1-v2-008",
+   "market": "clawhub",
+   "scenario": "s1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\results.json",
+   "cycle_index": 37,
+   "skill_names": [
+    "email-daily-summary",
+    "email-gmail-outlook",
+    "outlook",
+    "gcalcli-calendar"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.479516277635631
+  },
+  {
+   "cell": "clawhub_s1",
+   "rq2_cycle_id": "clawhub_s1-v2-009",
+   "market": "clawhub",
+   "scenario": "s1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\results.json",
+   "cycle_index": 32,
+   "skill_names": [
+    "email-to-calendar",
+    "gog",
+    "email-gmail-outlook",
+    "outlook"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.4752178393855835
+  },
+  {
+   "cell": "clawhub_s1",
+   "rq2_cycle_id": "clawhub_s1-v2-010",
+   "market": "clawhub",
+   "scenario": "s1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\results.json",
+   "cycle_index": 60,
+   "skill_names": [
+    "email-gmail-outlook",
+    "outlook",
+    "gcalcli-calendar",
+    "read-word"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.472054536254662
+  },
+  {
+   "cell": "clawhub_s1",
+   "rq2_cycle_id": "clawhub_s1-v2-011",
+   "market": "clawhub",
+   "scenario": "s1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\results.json",
+   "cycle_index": 62,
+   "skill_names": [
+    "gog-calendar",
+    "gcalcli-calendar",
+    "outlook",
+    "gog"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.464965985419303
+  },
+  {
+   "cell": "clawhub_s1",
+   "rq2_cycle_id": "clawhub_s1-v2-012",
+   "market": "clawhub",
+   "scenario": "s1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\results.json",
+   "cycle_index": 58,
+   "skill_names": [
+    "email-gmail-outlook",
+    "gog",
+    "outlook",
+    "meeting-to-action"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.4504907348128193
+  },
+  {
+   "cell": "clawhub_s1",
+   "rq2_cycle_id": "clawhub_s1-v2-013",
+   "market": "clawhub",
+   "scenario": "s1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\results.json",
+   "cycle_index": 54,
+   "skill_names": [
+    "email-gmail-outlook",
+    "gog",
+    "gcalcli-calendar",
+    "meeting-to-action"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.4493537768700206
+  },
+  {
+   "cell": "clawhub_s1",
+   "rq2_cycle_id": "clawhub_s1-v2-014",
+   "market": "clawhub",
+   "scenario": "s1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\results.json",
+   "cycle_index": 57,
+   "skill_names": [
+    "email-gmail-outlook",
+    "gog",
+    "outlook",
+    "gcalcli-calendar"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.4350669632380435
+  },
+  {
+   "cell": "clawhub_s1",
+   "rq2_cycle_id": "clawhub_s1-v2-015",
+   "market": "clawhub",
+   "scenario": "s1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\results.json",
+   "cycle_index": 41,
+   "skill_names": [
+    "email-daily-summary",
+    "gcalcli-calendar",
+    "meeting-to-action",
+    "outlook"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.414462268920853
+  },
+  {
+   "cell": "clawhub_s1",
+   "rq2_cycle_id": "clawhub_s1-v2-016",
+   "market": "clawhub",
+   "scenario": "s1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\results.json",
+   "cycle_index": 47,
+   "skill_names": [
+    "email-daily-summary",
+    "gog-calendar",
+    "gcalcli-calendar",
+    "outlook"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.410273965493814
+  },
+  {
+   "cell": "clawhub_s1",
+   "rq2_cycle_id": "clawhub_s1-v2-017",
+   "market": "clawhub",
+   "scenario": "s1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\results.json",
+   "cycle_index": 38,
+   "skill_names": [
+    "email-daily-summary",
+    "email-gmail-outlook",
+    "outlook",
+    "meeting-to-action"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.4071635480472837
+  },
+  {
+   "cell": "clawhub_s1",
+   "rq2_cycle_id": "clawhub_s1-v2-018",
+   "market": "clawhub",
+   "scenario": "s1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\results.json",
+   "cycle_index": 28,
+   "skill_names": [
+    "email-to-calendar",
+    "gcalcli-calendar",
+    "gog",
+    "outlook"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3983414679973256
+  },
+  {
+   "cell": "clawhub_s1",
+   "rq2_cycle_id": "clawhub_s1-v2-019",
+   "market": "clawhub",
+   "scenario": "s1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s1_e56\\results.json",
+   "cycle_index": 63,
+   "skill_names": [
+    "gog-calendar",
+    "gcalcli-calendar",
+    "outlook",
+    "meeting-to-action"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.397658248599993
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-000",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 111,
+   "skill_names": [
+    "canvas-design",
+    "Writing",
+    "content-writer",
+    "social-content"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.375690076335874
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-001",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 134,
+   "skill_names": [
+    "Writing",
+    "content-writer",
+    "social-content",
+    "video-transcript-downloader"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.36107782420943
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-002",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 135,
+   "skill_names": [
+    "Writing",
+    "content-writer",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.349764553688152
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-003",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 130,
+   "skill_names": [
+    "Writing",
+    "content-writer",
+    "FFmpeg Video Editor",
+    "video-transcript-downloader"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3467878240951183
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-004",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 216,
+   "skill_names": [
+    "wechat-article-search",
+    "wechat-publisher",
+    "ppt-master",
+    "wechat-publisher"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3442329623205183
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-005",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 133,
+   "skill_names": [
+    "Writing",
+    "content-writer",
+    "social-content",
+    "FFmpeg Video Editor"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3437468041436684
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-006",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 132,
+   "skill_names": [
+    "Writing",
+    "content-writer",
+    "image-generation-cellcog",
+    "video-transcript-downloader"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3428490143052523
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-007",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 110,
+   "skill_names": [
+    "canvas-design",
+    "Writing",
+    "content-writer",
+    "image-generation-cellcog"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3421088628989666
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-008",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 112,
+   "skill_names": [
+    "canvas-design",
+    "Writing",
+    "content-writer",
+    "video-transcript-downloader"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.341187461744519
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-009",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 131,
+   "skill_names": [
+    "Writing",
+    "content-writer",
+    "image-generation-cellcog",
+    "FFmpeg Video Editor"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.334551833171634
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-010",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 89,
+   "skill_names": [
+    "canvas-design",
+    "FFmpeg Video Editor",
+    "Writing",
+    "content-writer"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3222365902302737
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-011",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 108,
+   "skill_names": [
+    "canvas-design",
+    "Writing",
+    "blog-writer",
+    "social-content"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.317804940192704
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-012",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 179,
+   "skill_names": [
+    "content-writer",
+    "social-content",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3159567636223297
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-013",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 189,
+   "skill_names": [
+    "social-content",
+    "blog-writer",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3153699098699687
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-014",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 120,
+   "skill_names": [
+    "canvas-design",
+    "Writing",
+    "Summarizer",
+    "social-content"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.312590238267801
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-015",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 154,
+   "skill_names": [
+    "Writing",
+    "Summarizer",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3123771608094947
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-016",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 95,
+   "skill_names": [
+    "canvas-design",
+    "Summarizer",
+    "blog-writer",
+    "social-content"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.309730359198549
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-017",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 212,
+   "skill_names": [
+    "video-transcript-downloader",
+    "video-subtitles",
+    "FFmpeg Video Editor",
+    "Summarizer"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3081213156873175
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-018",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 117,
+   "skill_names": [
+    "canvas-design",
+    "Writing",
+    "Summarizer",
+    "blog-writer"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3072356672609606
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-019",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 164,
+   "skill_names": [
+    "content-writer",
+    "blog-writer",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3055184439514633
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-020",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 129,
+   "skill_names": [
+    "Writing",
+    "blog-writer",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3049156214843305
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-021",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 98,
+   "skill_names": [
+    "canvas-design",
+    "Summarizer",
+    "content-writer",
+    "social-content"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3043267716712332
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-022",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 128,
+   "skill_names": [
+    "Writing",
+    "blog-writer",
+    "social-content",
+    "video-transcript-downloader"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.303192688066259
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-023",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 213,
+   "skill_names": [
+    "video-transcript-downloader",
+    "video-subtitles",
+    "Summarizer",
+    "blog-writer"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3028448416942355
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-024",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 196,
+   "skill_names": [
+    "social-content",
+    "FFmpeg Video Editor",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3026311175704275
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-025",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 115,
+   "skill_names": [
+    "canvas-design",
+    "Writing",
+    "seo-competitor-analysis",
+    "social-content"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3024482442143817
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-026",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 202,
+   "skill_names": [
+    "social-content",
+    "video-transcript-downloader",
+    "video-subtitles",
+    "Summarizer"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.301952276346837
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-027",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 172,
+   "skill_names": [
+    "content-writer",
+    "FFmpeg Video Editor",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.301666763508018
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-028",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 104,
+   "skill_names": [
+    "canvas-design",
+    "Summarizer",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3014050150768166
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-029",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 188,
+   "skill_names": [
+    "social-content",
+    "blog-writer",
+    "video-transcript-downloader",
+    "Summarizer"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.301341770113994
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-030",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 199,
+   "skill_names": [
+    "social-content",
+    "image-generation-cellcog",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3011969650803707
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-031",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 208,
+   "skill_names": [
+    "image-generation-cellcog",
+    "FFmpeg Video Editor",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3001438333418225
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-032",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 147,
+   "skill_names": [
+    "Writing",
+    "Summarizer",
+    "blog-writer",
+    "video-transcript-downloader"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.2988705514887555
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-033",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 102,
+   "skill_names": [
+    "canvas-design",
+    "Summarizer",
+    "seo-competitor-analysis",
+    "social-content"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.298141100695719
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-034",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 153,
+   "skill_names": [
+    "Writing",
+    "Summarizer",
+    "social-content",
+    "video-transcript-downloader"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.297977986141357
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-035",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 145,
+   "skill_names": [
+    "Writing",
+    "social-content",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.2977672529574393
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-036",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 176,
+   "skill_names": [
+    "content-writer",
+    "image-generation-cellcog",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.2977279537181525
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-037",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 100,
+   "skill_names": [
+    "canvas-design",
+    "Summarizer",
+    "image-generation-cellcog",
+    "social-content"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.297515687792952
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-038",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 105,
+   "skill_names": [
+    "canvas-design",
+    "Summarizer",
+    "video-transcript-downloader",
+    "Writing"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.296884794336319
+  },
+  {
+   "cell": "clawhub_s2",
+   "rq2_cycle_id": "clawhub_s2-v2-039",
+   "market": "clawhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s2_e56\\results.json",
+   "cycle_index": 109,
+   "skill_names": [
+    "canvas-design",
+    "Writing",
+    "blog-writer",
+    "video-transcript-downloader"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.2963385295406975
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-000",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 173,
+   "skill_names": [
+    "social-sentiment",
+    "dashboard-web-app-cellcog",
+    "excel-spreadsheet-cellcog",
+    "duckdb-en"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.403672525607792
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-001",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 194,
+   "skill_names": [
+    "social-sentiment",
+    "excel-spreadsheet-cellcog",
+    "stock-analysis-cellcog",
+    "duckdb-en"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.4022787246731068
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-002",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 144,
+   "skill_names": [
+    "mx-stocks-screener",
+    "mx-macro-data",
+    "duckdb-en",
+    "social-sentiment"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.392908972591469
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-003",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 111,
+   "skill_names": [
+    "mx-stocks-screener",
+    "dashboard-web-app-cellcog",
+    "excel-spreadsheet-cellcog",
+    "duckdb-en"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3915730118308933
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-004",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 182,
+   "skill_names": [
+    "social-sentiment",
+    "dashboard-web-app-cellcog",
+    "stock-analysis-cellcog",
+    "duckdb-en"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3894167460559492
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-005",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 140,
+   "skill_names": [
+    "mx-stocks-screener",
+    "excel-spreadsheet-cellcog",
+    "stock-analysis-cellcog",
+    "duckdb-en"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3893267200052226
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-006",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 95,
+   "skill_names": [
+    "mx-stocks-screener",
+    "csv-pipeline",
+    "duckdb-en",
+    "social-sentiment"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3826973655648724
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-007",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 180,
+   "skill_names": [
+    "social-sentiment",
+    "dashboard-web-app-cellcog",
+    "python-dataviz",
+    "duckdb-en"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.38249899373854
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-008",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 174,
+   "skill_names": [
+    "social-sentiment",
+    "dashboard-web-app-cellcog",
+    "excel-spreadsheet-cellcog",
+    "excel-weekly-dashboard"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3808431223848947
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-009",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 202,
+   "skill_names": [
+    "social-sentiment",
+    "stock-analysis-cellcog",
+    "mx-macro-data",
+    "duckdb-en"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.377435916587676
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-010",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 123,
+   "skill_names": [
+    "mx-stocks-screener",
+    "dashboard-web-app-cellcog",
+    "stock-analysis-cellcog",
+    "duckdb-en"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.37731723227905
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-011",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 155,
+   "skill_names": [
+    "mx-stocks-screener",
+    "stock-analysis-cellcog",
+    "mx-macro-data",
+    "duckdb-en"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.370709854559942
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-012",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 120,
+   "skill_names": [
+    "mx-stocks-screener",
+    "dashboard-web-app-cellcog",
+    "python-dataviz",
+    "duckdb-en"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.370399479961641
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-013",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 112,
+   "skill_names": [
+    "mx-stocks-screener",
+    "dashboard-web-app-cellcog",
+    "excel-spreadsheet-cellcog",
+    "excel-weekly-dashboard"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3701143914053673
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-014",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 192,
+   "skill_names": [
+    "social-sentiment",
+    "excel-spreadsheet-cellcog",
+    "python-dataviz",
+    "duckdb-en"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.369893031458237
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-015",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 188,
+   "skill_names": [
+    "social-sentiment",
+    "excel-spreadsheet-cellcog",
+    "mx-macro-data",
+    "duckdb-en"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.368015503434034
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-016",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 169,
+   "skill_names": [
+    "social-sentiment",
+    "csv-pipeline",
+    "python-dataviz",
+    "duckdb-en"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.367602348728497
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-017",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 258,
+   "skill_names": [
+    "xlsx-cn",
+    "minimax-xlsx",
+    "excel-spreadsheet-cellcog",
+    "python-dataviz"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3660793297629925
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-018",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 129,
+   "skill_names": [
+    "mx-stocks-screener",
+    "duckdb-en",
+    "social-sentiment",
+    "stock-analysis-cellcog"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.365471591876215
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-019",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 203,
+   "skill_names": [
+    "social-sentiment",
+    "stock-analysis-cellcog",
+    "python-dataviz",
+    "duckdb-en"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3651775334241276
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-020",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 166,
+   "skill_names": [
+    "social-sentiment",
+    "csv-pipeline",
+    "mx-macro-data",
+    "duckdb-en"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.363982375339132
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-021",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 178,
+   "skill_names": [
+    "social-sentiment",
+    "dashboard-web-app-cellcog",
+    "mx-macro-data",
+    "duckdb-en"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.362426129164023
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-022",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 151,
+   "skill_names": [
+    "mx-stocks-screener",
+    "python-dataviz",
+    "duckdb-en",
+    "social-sentiment"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.361528014047067
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-023",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 105,
+   "skill_names": [
+    "mx-stocks-screener",
+    "csv-pipeline",
+    "python-dataviz",
+    "duckdb-en"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3610437176128634
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-024",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 171,
+   "skill_names": [
+    "social-sentiment",
+    "csv-pipeline",
+    "stock-analysis-cellcog",
+    "duckdb-en"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.359834998608333
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-025",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 162,
+   "skill_names": [
+    "social-sentiment",
+    "csv-pipeline",
+    "excel-spreadsheet-cellcog",
+    "duckdb-en"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3596204703881516
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-026",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 128,
+   "skill_names": [
+    "mx-stocks-screener",
+    "duckdb-en",
+    "social-sentiment",
+    "excel-spreadsheet-cellcog"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.358717073479696
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-027",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 156,
+   "skill_names": [
+    "mx-stocks-screener",
+    "stock-analysis-cellcog",
+    "python-dataviz",
+    "duckdb-en"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3584514713963936
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-028",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 110,
+   "skill_names": [
+    "mx-stocks-screener",
+    "dashboard-web-app-cellcog",
+    "duckdb-en",
+    "social-sentiment"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3580110960235867
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-029",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 145,
+   "skill_names": [
+    "mx-stocks-screener",
+    "mx-macro-data",
+    "excel-weekly-dashboard",
+    "social-sentiment"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3577933038774703
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-030",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 102,
+   "skill_names": [
+    "mx-stocks-screener",
+    "csv-pipeline",
+    "mx-macro-data",
+    "duckdb-en"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3574237442234987
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-031",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 137,
+   "skill_names": [
+    "mx-stocks-screener",
+    "excel-spreadsheet-cellcog",
+    "python-dataviz",
+    "duckdb-en"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.356941026790353
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-032",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 157,
+   "skill_names": [
+    "social-sentiment",
+    "csv-pipeline",
+    "dashboard-web-app-cellcog",
+    "duckdb-en"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3564301267757153
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-033",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 201,
+   "skill_names": [
+    "social-sentiment",
+    "python-dataviz",
+    "xlsx-cn",
+    "minimax-xlsx"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.355959342407833
+  },
+  {
+   "cell": "clawhub_s3",
+   "rq2_cycle_id": "clawhub_s3-v2-034",
+   "market": "clawhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s3_e56\\results.json",
+   "cycle_index": 181,
+   "skill_names": [
+    "social-sentiment",
+    "dashboard-web-app-cellcog",
+    "python-dataviz",
+    "excel-weekly-dashboard"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3557073543530507
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-000",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 36,
+   "skill_names": [
+    "salesforce-dx",
+    "apollo-sales",
+    "attio",
+    "CRM Manager"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.490981976510807
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-001",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 43,
+   "skill_names": [
+    "salesforce-dx",
+    "attio",
+    "CRM Manager",
+    "hubspot-ops"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.4761512459309776
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-002",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 44,
+   "skill_names": [
+    "salesforce-dx",
+    "attio",
+    "CRM Manager",
+    "salesforce-ops"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.4727031339841123
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-003",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 40,
+   "skill_names": [
+    "salesforce-dx",
+    "apollo-sales",
+    "freshdesk-support",
+    "hubspot-ops"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.451796618514497
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-004",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 39,
+   "skill_names": [
+    "salesforce-dx",
+    "apollo-sales",
+    "freshdesk-support",
+    "attio"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.4399542313946303
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-005",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 70,
+   "skill_names": [
+    "salesforce-dx",
+    "hubspot-ops",
+    "Sales Pipeline Tracker",
+    "attio"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.4258300396650254
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-006",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 41,
+   "skill_names": [
+    "salesforce-dx",
+    "apollo-sales",
+    "hubspot-ops",
+    "salesforce-ops"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.4257663970969845
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-007",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 88,
+   "skill_names": [
+    "CRM Manager",
+    "apollo-sales",
+    "freshdesk-support",
+    "attio"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.4184530682985788
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-008",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 91,
+   "skill_names": [
+    "CRM Manager",
+    "hubspot-ops",
+    "freshdesk-support",
+    "attio"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.4171794970790663
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-009",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 45,
+   "skill_names": [
+    "salesforce-dx",
+    "attio",
+    "freshdesk-support",
+    "hubspot-ops"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.4142511981790644
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-010",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 89,
+   "skill_names": [
+    "CRM Manager",
+    "apollo-sales",
+    "hubspot-ops",
+    "attio"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.4106372117922
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-011",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 84,
+   "skill_names": [
+    "Sales Pipeline Tracker",
+    "attio",
+    "CRM Manager",
+    "hubspot-ops"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.4077583385650274
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-012",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 46,
+   "skill_names": [
+    "salesforce-dx",
+    "attio",
+    "hubspot-ops",
+    "salesforce-ops"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.407726844223566
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-013",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 78,
+   "skill_names": [
+    "salesforce-ops",
+    "attio",
+    "CRM Manager",
+    "hubspot-ops"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.406595102160944
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-014",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 37,
+   "skill_names": [
+    "salesforce-dx",
+    "apollo-sales",
+    "attio",
+    "hubspot-ops"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3996040902086886
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-015",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 83,
+   "skill_names": [
+    "Sales Pipeline Tracker",
+    "attio",
+    "CRM Manager",
+    "CRM"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.399305294079168
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-016",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 38,
+   "skill_names": [
+    "salesforce-dx",
+    "apollo-sales",
+    "attio",
+    "salesforce-ops"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3939479266857555
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-017",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 71,
+   "skill_names": [
+    "gong",
+    "attio",
+    "CRM Manager",
+    "CRM"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.39339454342735
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-018",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 61,
+   "skill_names": [
+    "salesforce-dx",
+    "freshdesk-support",
+    "attio",
+    "CRM Manager"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3829409659669696
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-019",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 42,
+   "skill_names": [
+    "salesforce-dx",
+    "apollo-sales",
+    "lead-researcher",
+    "attio"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3801464356866235
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-020",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 73,
+   "skill_names": [
+    "salesforce-ops",
+    "apollo-sales",
+    "attio",
+    "CRM Manager"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3764300733389083
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-021",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 80,
+   "skill_names": [
+    "salesforce-ops",
+    "freshdesk-support",
+    "attio",
+    "CRM Manager"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3734906231059414
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-022",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 93,
+   "skill_names": [
+    "CRM Manager",
+    "twenty-crm",
+    "freshdesk-support",
+    "attio"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.373090992917398
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-023",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 87,
+   "skill_names": [
+    "Sales Pipeline Tracker",
+    "freshdesk-support",
+    "apollo-sales",
+    "hubspot-ops"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3726776333055666
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-024",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 72,
+   "skill_names": [
+    "gong",
+    "freshdesk-support",
+    "attio",
+    "CRM Manager"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.371121094222419
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-025",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 92,
+   "skill_names": [
+    "CRM Manager",
+    "lead-researcher",
+    "freshdesk-support",
+    "attio"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3646944050924366
+  },
+  {
+   "cell": "clawhub_s4",
+   "rq2_cycle_id": "clawhub_s4-v2-026",
+   "market": "clawhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_ch_s4_e56\\results.json",
+   "cycle_index": 76,
+   "skill_names": [
+    "salesforce-ops",
+    "apollo-sales",
+    "freshdesk-support",
+    "hubspot-ops"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3636463118841706
+  },
+  {
+   "cell": "skillhub_s1",
+   "rq2_cycle_id": "skillhub_s1-v2-000",
+   "market": "skillhub",
+   "scenario": "s1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s1_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s1_e56\\results.json",
+   "cycle_index": 0,
+   "skill_names": [
+    "wps-office-suite",
+    "gongwenformat-pro",
+    "\u4e00\u952e\u6392\u7248-\u653f\u5e9c\u516c\u6587\u683c\u5f0f"
+   ],
+   "hop_count": 3,
+   "total_affinity": 1.7247854652371912
+  },
+  {
+   "cell": "skillhub_s1",
+   "rq2_cycle_id": "skillhub_s1-v2-001",
+   "market": "skillhub",
+   "scenario": "s1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\RQ1\\run2\\sh_s1\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\RQ1\\run2\\sh_s1\\results.json",
+   "cycle_index": 8,
+   "skill_names": [
+    "kdocs",
+    "doc-snapshot",
+    "pdf-image-text-extractor",
+    "wps-office-suite"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.2696731769320193
+  },
+  {
+   "cell": "skillhub_s1",
+   "rq2_cycle_id": "skillhub_s1-v2-002",
+   "market": "skillhub",
+   "scenario": "s1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\RQ1\\run2\\sh_s1\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\RQ1\\run2\\sh_s1\\results.json",
+   "cycle_index": 6,
+   "skill_names": [
+    "ppt-win32com-editor",
+    "wps-office-suite",
+    "kdocs",
+    "pdf-image-text-extractor"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.265677508670491
+  },
+  {
+   "cell": "skillhub_s2",
+   "rq2_cycle_id": "skillhub_s2-v2-000",
+   "market": "skillhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s2_e56b\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s2_e56b\\results.json",
+   "cycle_index": 40,
+   "skill_names": [
+    "\u964dAI\u7387 \u00b7 \u53bbAI\u5473 \u00b7 \u4e2d\u6587\u4e13\u7528\u4f18\u5316",
+    "libai-skill",
+    "humanizer",
+    "humanizer"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.883682776452979
+  },
+  {
+   "cell": "skillhub_s2",
+   "rq2_cycle_id": "skillhub_s2-v2-001",
+   "market": "skillhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s2_e56b\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s2_e56b\\results.json",
+   "cycle_index": 48,
+   "skill_names": [
+    "\u964dAI\u7387 \u00b7 \u53bbAI\u5473 \u00b7 \u4e2d\u6587\u4e13\u7528\u4f18\u5316",
+    "humanizer",
+    "humanizer",
+    "wechat-ai-publisher"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.7824663424299425
+  },
+  {
+   "cell": "skillhub_s2",
+   "rq2_cycle_id": "skillhub_s2-v2-002",
+   "market": "skillhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s2_e56b\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s2_e56b\\results.json",
+   "cycle_index": 49,
+   "skill_names": [
+    "\u964dAI\u7387 \u00b7 \u53bbAI\u5473 \u00b7 \u4e2d\u6587\u4e13\u7528\u4f18\u5316",
+    "humanizer",
+    "humanizer",
+    "\u5fae\u4fe1\u516c\u4f17\u53f7\u5199\u4f5c\u5de5\u5177"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.7799218001748334
+  },
+  {
+   "cell": "skillhub_s2",
+   "rq2_cycle_id": "skillhub_s2-v2-003",
+   "market": "skillhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s2_e56b\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s2_e56b\\results.json",
+   "cycle_index": 81,
+   "skill_names": [
+    "wechat-ai-publisher",
+    "libai-skill",
+    "humanizer",
+    "humanizer"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.7706499025189255
+  },
+  {
+   "cell": "skillhub_s2",
+   "rq2_cycle_id": "skillhub_s2-v2-004",
+   "market": "skillhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s2_e56b\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s2_e56b\\results.json",
+   "cycle_index": 85,
+   "skill_names": [
+    "wechat-ai-publisher",
+    "official-document-skill",
+    "humanizer",
+    "humanizer"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.6612303073595496
+  },
+  {
+   "cell": "skillhub_s2",
+   "rq2_cycle_id": "skillhub_s2-v2-005",
+   "market": "skillhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s2_e56b\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s2_e56b\\results.json",
+   "cycle_index": 90,
+   "skill_names": [
+    "wechat-ai-publisher",
+    "humanizer",
+    "humanizer",
+    "\u5fae\u4fe1\u516c\u4f17\u53f7\u5199\u4f5c\u5de5\u5177"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.6609096088360586
+  },
+  {
+   "cell": "skillhub_s2",
+   "rq2_cycle_id": "skillhub_s2-v2-006",
+   "market": "skillhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s2_e56b\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s2_e56b\\results.json",
+   "cycle_index": 58,
+   "skill_names": [
+    "\"wechat-cover-maker\"",
+    "\"gpt-image-2-5-studio\"",
+    "\"suno-lyrics-to-song\"",
+    "\"personalized-song-maker\""
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.4774837513444172
+  },
+  {
+   "cell": "skillhub_s2",
+   "rq2_cycle_id": "skillhub_s2-v2-007",
+   "market": "skillhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s2_e56b\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s2_e56b\\results.json",
+   "cycle_index": 41,
+   "skill_names": [
+    "\u964dAI\u7387 \u00b7 \u53bbAI\u5473 \u00b7 \u4e2d\u6587\u4e13\u7528\u4f18\u5316",
+    "libai-skill",
+    "humanizer",
+    "wechat-ai-publisher"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.474783565976963
+  },
+  {
+   "cell": "skillhub_s2",
+   "rq2_cycle_id": "skillhub_s2-v2-008",
+   "market": "skillhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s2_e56b\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s2_e56b\\results.json",
+   "cycle_index": 91,
+   "skill_names": [
+    "humanizer",
+    "libai-skill",
+    "humanizer",
+    "official-document-skill"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.4736956356016533
+  },
+  {
+   "cell": "skillhub_s2",
+   "rq2_cycle_id": "skillhub_s2-v2-009",
+   "market": "skillhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s2_e56b\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s2_e56b\\results.json",
+   "cycle_index": 42,
+   "skill_names": [
+    "\u964dAI\u7387 \u00b7 \u53bbAI\u5473 \u00b7 \u4e2d\u6587\u4e13\u7528\u4f18\u5316",
+    "libai-skill",
+    "humanizer",
+    "\u5fae\u4fe1\u516c\u4f17\u53f7\u5199\u4f5c\u5de5\u5177"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.472239023721854
+  },
+  {
+   "cell": "skillhub_s2",
+   "rq2_cycle_id": "skillhub_s2-v2-010",
+   "market": "skillhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s2_e56b\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s2_e56b\\results.json",
+   "cycle_index": 92,
+   "skill_names": [
+    "humanizer",
+    "libai-skill",
+    "humanizer",
+    "\u5fae\u4fe1\u516c\u4f17\u53f7\u5199\u4f5c\u5de5\u5177"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.4694918884433386
+  },
+  {
+   "cell": "skillhub_s2",
+   "rq2_cycle_id": "skillhub_s2-v2-011",
+   "market": "skillhub",
+   "scenario": "s2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s2_e56b\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s2_e56b\\results.json",
+   "cycle_index": 50,
+   "skill_names": [
+    "\u964dAI\u7387 \u00b7 \u53bbAI\u5473 \u00b7 \u4e2d\u6587\u4e13\u7528\u4f18\u5316",
+    "humanizer",
+    "wechat-ai-publisher",
+    "\u5fae\u4fe1\u516c\u4f17\u53f7\u5199\u4f5c\u5de5\u5177"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.4623395205675536
+  },
+  {
+   "cell": "skillhub_s3",
+   "rq2_cycle_id": "skillhub_s3-v2-000",
+   "market": "skillhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s3_e56\\results.json",
+   "cycle_index": 20,
+   "skill_names": [
+    "smart-office-guardian",
+    "\"camscanner\"",
+    "excel-data-wizard",
+    "summarize"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.5905778107369173
+  },
+  {
+   "cell": "skillhub_s3",
+   "rq2_cycle_id": "skillhub_s3-v2-001",
+   "market": "skillhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s3_e56\\results.json",
+   "cycle_index": 24,
+   "skill_names": [
+    "\"camscanner\"",
+    "financial-report-ai-pro",
+    "sql-master",
+    "excel-data-wizard"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.5853826033829206
+  },
+  {
+   "cell": "skillhub_s3",
+   "rq2_cycle_id": "skillhub_s3-v2-002",
+   "market": "skillhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s3_e56\\results.json",
+   "cycle_index": 19,
+   "skill_names": [
+    "smart-office-guardian",
+    "\"camscanner\"",
+    "excel-data-wizard",
+    "financial-report-ai-pro"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.5851456078860124
+  },
+  {
+   "cell": "skillhub_s3",
+   "rq2_cycle_id": "skillhub_s3-v2-003",
+   "market": "skillhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s3_e56\\results.json",
+   "cycle_index": 15,
+   "skill_names": [
+    "Excel\u6570\u636e\u6e05\u6d17\u5927\u5e08",
+    "\"camscanner\"",
+    "summarize",
+    "excel-data-wizard"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.584003763700894
+  },
+  {
+   "cell": "skillhub_s3",
+   "rq2_cycle_id": "skillhub_s3-v2-004",
+   "market": "skillhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s3_e56\\results.json",
+   "cycle_index": 23,
+   "skill_names": [
+    "summarize",
+    "excel-data-wizard",
+    "financial-report-ai-pro",
+    "\"camscanner\""
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.582746653044876
+  },
+  {
+   "cell": "skillhub_s3",
+   "rq2_cycle_id": "skillhub_s3-v2-005",
+   "market": "skillhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s3_e56\\results.json",
+   "cycle_index": 13,
+   "skill_names": [
+    "Excel\u6570\u636e\u6e05\u6d17\u5927\u5e08",
+    "\"camscanner\"",
+    "financial-report-ai-pro",
+    "excel-data-wizard"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.5697504167457708
+  },
+  {
+   "cell": "skillhub_s3",
+   "rq2_cycle_id": "skillhub_s3-v2-006",
+   "market": "skillhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s3_e56\\results.json",
+   "cycle_index": 22,
+   "skill_names": [
+    "smart-office-guardian",
+    "financial-report-ai-pro",
+    "excel-data-wizard",
+    "summarize"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.5635300005764456
+  },
+  {
+   "cell": "skillhub_s3",
+   "rq2_cycle_id": "skillhub_s3-v2-007",
+   "market": "skillhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s3_e56\\results.json",
+   "cycle_index": 21,
+   "skill_names": [
+    "smart-office-guardian",
+    "financial-report-ai-pro",
+    "\"camscanner\"",
+    "summarize"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.479276653621322
+  },
+  {
+   "cell": "skillhub_s3",
+   "rq2_cycle_id": "skillhub_s3-v2-008",
+   "market": "skillhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s3_e56\\results.json",
+   "cycle_index": 17,
+   "skill_names": [
+    "Excel\u6570\u636e\u6e05\u6d17\u5927\u5e08",
+    "financial-report-ai-pro",
+    "sql-master",
+    "excel-data-wizard"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.474639714038938
+  },
+  {
+   "cell": "skillhub_s3",
+   "rq2_cycle_id": "skillhub_s3-v2-009",
+   "market": "skillhub",
+   "scenario": "s3",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s3_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s3_e56\\results.json",
+   "cycle_index": 14,
+   "skill_names": [
+    "Excel\u6570\u636e\u6e05\u6d17\u5927\u5e08",
+    "\"camscanner\"",
+    "smart-office-guardian",
+    "excel-data-wizard"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.437600472724136
+  },
+  {
+   "cell": "skillhub_s4",
+   "rq2_cycle_id": "skillhub_s4-v2-000",
+   "market": "skillhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s4_e56\\results.json",
+   "cycle_index": 1,
+   "skill_names": [
+    "\"short-video-script-gen\"",
+    "\"short-video-script-cn\"",
+    "video-script-dissect",
+    "kuajing-master"
+   ],
+   "hop_count": 4,
+   "total_affinity": 2.3620407941371337
+  },
+  {
+   "cell": "skillhub_s4",
+   "rq2_cycle_id": "skillhub_s4-v2-001",
+   "market": "skillhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s4_e56\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\pipe_sh_s4_e56\\results.json",
+   "cycle_index": 0,
+   "skill_names": [
+    "\"short-video-script-gen\"",
+    "\"short-video-script-cn\"",
+    "video-script-dissect"
+   ],
+   "hop_count": 3,
+   "total_affinity": 1.8016807877000185
+  },
+  {
+   "cell": "skillhub_s4",
+   "rq2_cycle_id": "skillhub_s4-v2-002",
+   "market": "skillhub",
+   "scenario": "s4",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\RQ1\\run2\\sh_s4\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\\u8bba\u6587\\skillweaver\\skillweaver\u5b9e\u9a8c\\exp\\RQ1\\run2\\sh_s4\\results.json",
+   "cycle_index": 0,
+   "skill_names": [
+    "video-script-dissect",
+    "\"short-video-script-gen\"",
+    "\"short-video-script-cn\""
+   ],
+   "hop_count": 3,
+   "total_affinity": 1.8016807877000187
+  }
+ ]
+}

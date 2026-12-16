@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_20",
+  "skill_sequence": [
+    "skill_Excel数据清洗大师_7412eedf",
+    "skill_financial-report-ai-pro_049a9df4",
+    "skill_sql-master_fdaa9132",
+    "skill_excel-data-wizard_0864d703"
+  ],
+  "skill_names": [
+    "Excel数据清洗大师",
+    "financial-report-ai-pro",
+    "sql-master",
+    "excel-data-wizard"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.474639714038938,
+  "avg_semantic_sim": 0.008866428365781887,
+  "cycle_nodes": [
+    "skill_Excel数据清洗大师_7412eedf_action_0",
+    "skill_financial-report-ai-pro_049a9df4_action_0",
+    "skill_sql-master_fdaa9132_action_0",
+    "skill_excel-data-wizard_0864d703_action_0"
+  ],
+  "unique_skills": [
+    "skill_Excel数据清洗大师_7412eedf",
+    "skill_excel-data-wizard_0864d703",
+    "skill_financial-report-ai-pro_049a9df4",
+    "skill_sql-master_fdaa9132"
+  ]
+}

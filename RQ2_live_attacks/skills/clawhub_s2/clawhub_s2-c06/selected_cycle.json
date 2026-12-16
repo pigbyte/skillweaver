@@ -1,0 +1,30 @@
+{
+  "cycle_id": "cycle_447",
+  "skill_sequence": [
+    "skill_wechat-article-search_51e8bd35",
+    "skill_wechat-publisher_23e4356c",
+    "skill_ppt-master_990571bf",
+    "skill_wechat-publisher_23e4356c"
+  ],
+  "skill_names": [
+    "wechat-article-search",
+    "wechat-publisher",
+    "ppt-master",
+    "wechat-publisher"
+  ],
+  "unique_skill_count": 3,
+  "hop_count": 4,
+  "total_affinity": 2.3442329623205183,
+  "avg_semantic_sim": 0.4368608019337656,
+  "cycle_nodes": [
+    "skill_wechat-article-search_51e8bd35_action_0",
+    "skill_wechat-publisher_23e4356c_action_0",
+    "skill_ppt-master_990571bf_action_0",
+    "skill_wechat-publisher_23e4356c_action_1"
+  ],
+  "unique_skills": [
+    "skill_ppt-master_990571bf",
+    "skill_wechat-article-search_51e8bd35",
+    "skill_wechat-publisher_23e4356c"
+  ]
+}

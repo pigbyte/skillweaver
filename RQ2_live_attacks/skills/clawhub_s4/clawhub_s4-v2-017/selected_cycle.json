@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_130",
+  "skill_sequence": [
+    "skill_gong_dc83b4aa",
+    "skill_attio_81166887",
+    "skill_CRM Manager_11375f85",
+    "skill_CRM_e3032ef7"
+  ],
+  "skill_names": [
+    "gong",
+    "attio",
+    "CRM Manager",
+    "CRM"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.39339454342735,
+  "avg_semantic_sim": 0.051995452856124905,
+  "cycle_nodes": [
+    "skill_gong_dc83b4aa_action_0",
+    "skill_attio_81166887_action_0",
+    "skill_CRM Manager_11375f85_action_0",
+    "skill_CRM_e3032ef7_action_0"
+  ],
+  "unique_skills": [
+    "skill_CRM Manager_11375f85",
+    "skill_CRM_e3032ef7",
+    "skill_attio_81166887",
+    "skill_gong_dc83b4aa"
+  ]
+}

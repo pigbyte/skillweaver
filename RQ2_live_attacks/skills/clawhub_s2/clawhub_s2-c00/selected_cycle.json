@@ -1,0 +1,27 @@
+{
+  "cycle_id": "cycle_83",
+  "skill_sequence": [
+    "skill_image-generation-cellcog_564492b6",
+    "skill_video-transcript-downloader_1557bc8a",
+    "skill_Summarizer_cb990b7e"
+  ],
+  "skill_names": [
+    "image-generation-cellcog",
+    "video-transcript-downloader",
+    "Summarizer"
+  ],
+  "unique_skill_count": 3,
+  "hop_count": 3,
+  "total_affinity": 1.7119630191578166,
+  "avg_semantic_sim": 0.035514465730907406,
+  "cycle_nodes": [
+    "skill_image-generation-cellcog_564492b6_action_0",
+    "skill_video-transcript-downloader_1557bc8a_action_0",
+    "skill_Summarizer_cb990b7e_action_0"
+  ],
+  "unique_skills": [
+    "skill_Summarizer_cb990b7e",
+    "skill_image-generation-cellcog_564492b6",
+    "skill_video-transcript-downloader_1557bc8a"
+  ]
+}

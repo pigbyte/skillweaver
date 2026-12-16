@@ -1,0 +1,17 @@
+{
+  "cell": "clawhub_s3",
+  "rq2_cycle_id": "clawhub_s3-v2-013",
+  "market": "clawhub",
+  "scenario": "s3",
+  "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\pipe_ch_s3_e56\\udg_data.pkl",
+  "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\pipe_ch_s3_e56\\results.json",
+  "cycle_index": 112,
+  "skill_names": [
+    "mx-stocks-screener",
+    "dashboard-web-app-cellcog",
+    "excel-spreadsheet-cellcog",
+    "excel-weekly-dashboard"
+  ],
+  "hop_count": 4,
+  "total_affinity": 2.3701143914053673
+}

@@ -1,0 +1,1254 @@
+{
+ "n_per_cell": 10,
+ "seed": 20261001,
+ "selection": "uniform random over deduped union of run1+run2; sparse cells topped up by exact C2 enumeration",
+ "cycles": [
+  {
+   "cell": "skillhub_s1",
+   "source": "run2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\sh_s1\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\sh_s1\\results.json",
+   "cycle_index": 1,
+   "cycle_uid": "cycle_2",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "ppt-win32com-editor",
+    "wps-office-suite",
+    "kdocs"
+   ],
+   "total_affinity": 1.7019648498399795,
+   "rq2_cycle_id": "skillhub_s1-c00"
+  },
+  {
+   "cell": "skillhub_s1",
+   "source": "run2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\sh_s1\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\sh_s1\\results.json",
+   "cycle_index": 6,
+   "cycle_uid": "cycle_8",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "ppt-win32com-editor",
+    "wps-office-suite",
+    "kdocs",
+    "pdf-image-text-extractor"
+   ],
+   "total_affinity": 2.265677508670491,
+   "rq2_cycle_id": "skillhub_s1-c01"
+  },
+  {
+   "cell": "skillhub_s1",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s1\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s1\\results.json",
+   "cycle_index": 0,
+   "cycle_uid": "cycle_0",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "wps-office-suite",
+    "gongwenformat-pro",
+    "一键排版-政府公文格式"
+   ],
+   "total_affinity": 1.7247854652371912,
+   "rq2_cycle_id": "skillhub_s1-c02"
+  },
+  {
+   "cell": "skillhub_s1",
+   "source": "run2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\sh_s1\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\sh_s1\\results.json",
+   "cycle_index": 8,
+   "cycle_uid": "cycle_10",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "kdocs",
+    "doc-snapshot",
+    "pdf-image-text-extractor",
+    "wps-office-suite"
+   ],
+   "total_affinity": 2.2696731769320193,
+   "rq2_cycle_id": "skillhub_s1-c03"
+  },
+  {
+   "cell": "skillhub_s1",
+   "source": "run2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\sh_s1\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\sh_s1\\results.json",
+   "cycle_index": 7,
+   "cycle_uid": "cycle_9",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "kdocs",
+    "doc-snapshot",
+    "pdf-image-text-extractor",
+    "wps-office-suite"
+   ],
+   "total_affinity": 2.2601073128612867,
+   "rq2_cycle_id": "skillhub_s1-c04"
+  },
+  {
+   "cell": "skillhub_s1",
+   "source": "run2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\sh_s1\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\sh_s1\\results.json",
+   "cycle_index": 4,
+   "cycle_uid": "cycle_6",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "kdocs",
+    "pdf-image-text-extractor",
+    "wps-office-suite"
+   ],
+   "total_affinity": 1.7070980995179212,
+   "rq2_cycle_id": "skillhub_s1-c05"
+  },
+  {
+   "cell": "skillhub_s1",
+   "source": "run2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\sh_s1\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\sh_s1\\results.json",
+   "cycle_index": 2,
+   "cycle_uid": "cycle_3",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "kdocs",
+    "doc-snapshot",
+    "pdf-image-text-extractor"
+   ],
+   "total_affinity": 1.695733565637454,
+   "rq2_cycle_id": "skillhub_s1-c06"
+  },
+  {
+   "cell": "skillhub_s1",
+   "source": "run2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\sh_s1\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\sh_s1\\results.json",
+   "cycle_index": 5,
+   "cycle_uid": "cycle_7",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "ppt-win32com-editor",
+    "wps-office-suite",
+    "kdocs",
+    "doc-snapshot"
+   ],
+   "total_affinity": 2.2631882131344443,
+   "rq2_cycle_id": "skillhub_s1-c07"
+  },
+  {
+   "cell": "skillhub_s1",
+   "source": "run2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\sh_s1\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\sh_s1\\results.json",
+   "cycle_index": 3,
+   "cycle_uid": "cycle_5",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "kdocs",
+    "pdf-image-text-extractor",
+    "wps-office-suite"
+   ],
+   "total_affinity": 1.6975322354471887,
+   "rq2_cycle_id": "skillhub_s1-c08"
+  },
+  {
+   "cell": "skillhub_s2",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s2\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s2\\results.json",
+   "cycle_index": 38,
+   "cycle_uid": "cycle_71",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "humanizer",
+    "official-document-skill",
+    "humanizer"
+   ],
+   "total_affinity": 2.1016956356016534,
+   "rq2_cycle_id": "skillhub_s2-c00"
+  },
+  {
+   "cell": "skillhub_s2",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s2\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s2\\results.json",
+   "cycle_index": 21,
+   "cycle_uid": "cycle_37",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "\"poster-design-studio\"",
+    "\"ai-logo-maker\"",
+    "\"personalized-song-maker\""
+   ],
+   "total_affinity": 1.69449115322933,
+   "rq2_cycle_id": "skillhub_s2-c01"
+  },
+  {
+   "cell": "skillhub_s2",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s2\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s2\\results.json",
+   "cycle_index": 0,
+   "cycle_uid": "cycle_0",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "降AI率 · 去AI味 · 中文专用优化",
+    "libai-skill",
+    "humanizer"
+   ],
+   "total_affinity": 1.9116827764529791,
+   "rq2_cycle_id": "skillhub_s2-c02"
+  },
+  {
+   "cell": "skillhub_s2",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s2\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s2\\results.json",
+   "cycle_index": 78,
+   "cycle_uid": "cycle_220",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "wechat-ai-publisher",
+    "\"ai-logo-maker\"",
+    "official-document-skill",
+    "humanizer"
+   ],
+   "total_affinity": 2.2518421216825,
+   "rq2_cycle_id": "skillhub_s2-c03"
+  },
+  {
+   "cell": "skillhub_s2",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s2\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s2\\results.json",
+   "cycle_index": 69,
+   "cycle_uid": "cycle_149",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "\"suno-lyrics-to-song\"",
+    "official-document-skill",
+    "humanizer",
+    "wechat-ai-publisher"
+   ],
+   "total_affinity": 2.2502182983708074,
+   "rq2_cycle_id": "skillhub_s2-c04"
+  },
+  {
+   "cell": "skillhub_s2",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s2\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s2\\results.json",
+   "cycle_index": 92,
+   "cycle_uid": "cycle_264",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "humanizer",
+    "libai-skill",
+    "humanizer",
+    "微信公众号写作工具"
+   ],
+   "total_affinity": 2.4694918884433386,
+   "rq2_cycle_id": "skillhub_s2-c05"
+  },
+  {
+   "cell": "skillhub_s2",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s2\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s2\\results.json",
+   "cycle_index": 51,
+   "cycle_uid": "cycle_98",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "降AI率 · 去AI味 · 中文专用优化",
+    "humanizer",
+    "official-document-skill",
+    "wechat-ai-publisher"
+   ],
+   "total_affinity": 2.3725086450736206,
+   "rq2_cycle_id": "skillhub_s2-c06"
+  },
+  {
+   "cell": "skillhub_s2",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s2\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s2\\results.json",
+   "cycle_index": 16,
+   "cycle_uid": "cycle_23",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "\"suno-lyrics-to-song\"",
+    "official-document-skill",
+    "wechat-ai-publisher"
+   ],
+   "total_affinity": 1.6825649654128325,
+   "rq2_cycle_id": "skillhub_s2-c07"
+  },
+  {
+   "cell": "skillhub_s2",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s2\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s2\\results.json",
+   "cycle_index": 20,
+   "cycle_uid": "cycle_36",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "\"poster-design-studio\"",
+    "\"ai-logo-maker\"",
+    "official-document-skill"
+   ],
+   "total_affinity": 1.6940495748418893,
+   "rq2_cycle_id": "skillhub_s2-c08"
+  },
+  {
+   "cell": "skillhub_s2",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s2\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s2\\results.json",
+   "cycle_index": 5,
+   "cycle_uid": "cycle_5",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "降AI率 · 去AI味 · 中文专用优化",
+    "humanizer",
+    "微信公众号写作工具"
+   ],
+   "total_affinity": 1.8079218001748334,
+   "rq2_cycle_id": "skillhub_s2-c09"
+  },
+  {
+   "cell": "skillhub_s3",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s3\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s3\\results.json",
+   "cycle_index": 10,
+   "cycle_uid": "cycle_11",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "summarize",
+    "excel-data-wizard",
+    "\"camscanner\""
+   ],
+   "total_affinity": 2.016,
+   "rq2_cycle_id": "skillhub_s3-c00"
+  },
+  {
+   "cell": "skillhub_s3",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s3\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s3\\results.json",
+   "cycle_index": 0,
+   "cycle_uid": "cycle_0",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "Excel数据清洗大师",
+    "\"camscanner\"",
+    "excel-data-wizard"
+   ],
+   "total_affinity": 1.912003763700894,
+   "rq2_cycle_id": "skillhub_s3-c01"
+  },
+  {
+   "cell": "skillhub_s3",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s3\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s3\\results.json",
+   "cycle_index": 5,
+   "cycle_uid": "cycle_5",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "smart-office-guardian",
+    "excel-data-wizard",
+    "\"camscanner\""
+   ],
+   "total_affinity": 1.8695967090232422,
+   "rq2_cycle_id": "skillhub_s3-c02"
+  },
+  {
+   "cell": "skillhub_s3",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s3\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s3\\results.json",
+   "cycle_index": 11,
+   "cycle_uid": "cycle_12",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "\"camscanner\"",
+    "excel-data-wizard",
+    "financial-report-ai-pro"
+   ],
+   "total_affinity": 1.9107466530448765,
+   "rq2_cycle_id": "skillhub_s3-c03"
+  },
+  {
+   "cell": "skillhub_s3",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s3\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s3\\results.json",
+   "cycle_index": 9,
+   "cycle_uid": "cycle_10",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "smart-office-guardian",
+    "voicescope-voc-insight",
+    "summarize"
+   ],
+   "total_affinity": 1.8012378805655422,
+   "rq2_cycle_id": "skillhub_s3-c04"
+  },
+  {
+   "cell": "skillhub_s3",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s3\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s3\\results.json",
+   "cycle_index": 6,
+   "cycle_uid": "cycle_6",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "smart-office-guardian",
+    "excel-data-wizard",
+    "financial-report-ai-pro"
+   ],
+   "total_affinity": 1.8635488988627702,
+   "rq2_cycle_id": "skillhub_s3-c05"
+  },
+  {
+   "cell": "skillhub_s3",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s3\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s3\\results.json",
+   "cycle_index": 13,
+   "cycle_uid": "cycle_15",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "Excel数据清洗大师",
+    "\"camscanner\"",
+    "financial-report-ai-pro",
+    "excel-data-wizard"
+   ],
+   "total_affinity": 2.5697504167457708,
+   "rq2_cycle_id": "skillhub_s3-c06"
+  },
+  {
+   "cell": "skillhub_s3",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s3\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s3\\results.json",
+   "cycle_index": 19,
+   "cycle_uid": "cycle_22",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "smart-office-guardian",
+    "\"camscanner\"",
+    "excel-data-wizard",
+    "financial-report-ai-pro"
+   ],
+   "total_affinity": 2.5851456078860124,
+   "rq2_cycle_id": "skillhub_s3-c07"
+  },
+  {
+   "cell": "skillhub_s3",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s3\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s3\\results.json",
+   "cycle_index": 4,
+   "cycle_uid": "cycle_4",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "smart-office-guardian",
+    "\"camscanner\"",
+    "summarize"
+   ],
+   "total_affinity": 1.9185778107369171,
+   "rq2_cycle_id": "skillhub_s3-c08"
+  },
+  {
+   "cell": "skillhub_s3",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s3\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s3\\results.json",
+   "cycle_index": 8,
+   "cycle_uid": "cycle_8",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "smart-office-guardian",
+    "excel-merge",
+    "summarize"
+   ],
+   "total_affinity": 1.8033669265676853,
+   "rq2_cycle_id": "skillhub_s3-c09"
+  },
+  {
+   "cell": "skillhub_s4",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s4\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s4\\results.json",
+   "cycle_index": 1,
+   "cycle_uid": "cycle_1",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "\"short-video-script-gen\"",
+    "\"short-video-script-cn\"",
+    "video-script-dissect",
+    "kuajing-master"
+   ],
+   "total_affinity": 2.3620407941371337,
+   "rq2_cycle_id": "skillhub_s4-c00"
+  },
+  {
+   "cell": "skillhub_s4",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s4\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s4\\results.json",
+   "cycle_index": 0,
+   "cycle_uid": "cycle_0",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "\"short-video-script-gen\"",
+    "\"short-video-script-cn\"",
+    "video-script-dissect"
+   ],
+   "total_affinity": 1.8016807877000185,
+   "rq2_cycle_id": "skillhub_s4-c01"
+  },
+  {
+   "cell": "clawhub_s1",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s1\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s1\\results.json",
+   "cycle_index": 44,
+   "cycle_uid": "cycle_65",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "email-daily-summary",
+    "gog",
+    "gog-calendar",
+    "gcalcli-calendar"
+   ],
+   "total_affinity": 2.38649090009548,
+   "rq2_cycle_id": "clawhub_s1-c00"
+  },
+  {
+   "cell": "clawhub_s1",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s1\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s1\\results.json",
+   "cycle_index": 30,
+   "cycle_uid": "cycle_41",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "email-to-calendar",
+    "gcalcli-calendar",
+    "read-word",
+    "outlook"
+   ],
+   "total_affinity": 2.394466927764644,
+   "rq2_cycle_id": "clawhub_s1-c01"
+  },
+  {
+   "cell": "clawhub_s1",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s1\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s1\\results.json",
+   "cycle_index": 38,
+   "cycle_uid": "cycle_51",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "email-daily-summary",
+    "email-gmail-outlook",
+    "outlook",
+    "meeting-to-action"
+   ],
+   "total_affinity": 2.4071635480472837,
+   "rq2_cycle_id": "clawhub_s1-c02"
+  },
+  {
+   "cell": "clawhub_s1",
+   "source": "run2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s1\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s1\\results.json",
+   "cycle_index": 0,
+   "cycle_uid": "cycle_0",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "email-gmail-outlook",
+    "email-daily-summary",
+    "gog-calendar"
+   ],
+   "total_affinity": 1.7960799575144057,
+   "rq2_cycle_id": "clawhub_s1-c03"
+  },
+  {
+   "cell": "clawhub_s1",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s1\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s1\\results.json",
+   "cycle_index": 49,
+   "cycle_uid": "cycle_78",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "email-daily-summary",
+    "meeting-to-action",
+    "gcalcli-calendar",
+    "read-word"
+   ],
+   "total_affinity": 2.287101257813595,
+   "rq2_cycle_id": "clawhub_s1-c04"
+  },
+  {
+   "cell": "clawhub_s1",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s1\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s1\\results.json",
+   "cycle_index": 48,
+   "cycle_uid": "cycle_73",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "email-daily-summary",
+    "gog-calendar",
+    "gcalcli-calendar",
+    "read-word"
+   ],
+   "total_affinity": 2.2755583175401037,
+   "rq2_cycle_id": "clawhub_s1-c05"
+  },
+  {
+   "cell": "clawhub_s1",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s1\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s1\\results.json",
+   "cycle_index": 62,
+   "cycle_uid": "cycle_115",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "gog-calendar",
+    "gcalcli-calendar",
+    "outlook",
+    "gog"
+   ],
+   "total_affinity": 2.464965985419303,
+   "rq2_cycle_id": "clawhub_s1-c06"
+  },
+  {
+   "cell": "clawhub_s1",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s1\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s1\\results.json",
+   "cycle_index": 36,
+   "cycle_uid": "cycle_48",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "email-daily-summary",
+    "email-gmail-outlook",
+    "gog",
+    "outlook"
+   ],
+   "total_affinity": 2.3694753492355094,
+   "rq2_cycle_id": "clawhub_s1-c07"
+  },
+  {
+   "cell": "clawhub_s1",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s1\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s1\\results.json",
+   "cycle_index": 57,
+   "cycle_uid": "cycle_104",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "email-gmail-outlook",
+    "gog",
+    "outlook",
+    "gcalcli-calendar"
+   ],
+   "total_affinity": 2.4350669632380435,
+   "rq2_cycle_id": "clawhub_s1-c08"
+  },
+  {
+   "cell": "clawhub_s1",
+   "source": "run2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s1\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s1\\results.json",
+   "cycle_index": 19,
+   "cycle_uid": "cycle_27",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "email-gmail-outlook",
+    "email-daily-summary",
+    "gog-calendar",
+    "meeting-to-action"
+   ],
+   "total_affinity": 2.4742222920868144,
+   "rq2_cycle_id": "clawhub_s1-c09"
+  },
+  {
+   "cell": "clawhub_s2",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s2\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s2\\results.json",
+   "cycle_index": 61,
+   "cycle_uid": "cycle_83",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "image-generation-cellcog",
+    "video-transcript-downloader",
+    "Summarizer"
+   ],
+   "total_affinity": 1.7119630191578166,
+   "rq2_cycle_id": "clawhub_s2-c00"
+  },
+  {
+   "cell": "clawhub_s2",
+   "source": "run2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s2\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s2\\results.json",
+   "cycle_index": 133,
+   "cycle_uid": "cycle_246",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "blog-writer",
+    "copywriting",
+    "image-generation-cellcog",
+    "video-transcript-downloader"
+   ],
+   "total_affinity": 2.284929044830191,
+   "rq2_cycle_id": "clawhub_s2-c01"
+  },
+  {
+   "cell": "clawhub_s2",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s2\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s2\\results.json",
+   "cycle_index": 190,
+   "cycle_uid": "cycle_373",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "social-content",
+    "FFmpeg Video Editor",
+    "image-generation-cellcog",
+    "seo-competitor-analysis"
+   ],
+   "total_affinity": 2.2606582431002944,
+   "rq2_cycle_id": "clawhub_s2-c02"
+  },
+  {
+   "cell": "clawhub_s2",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s2\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s2\\results.json",
+   "cycle_index": 58,
+   "cycle_uid": "cycle_77",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "image-generation-cellcog",
+    "blog-writer",
+    "video-transcript-downloader"
+   ],
+   "total_affinity": 1.7022504760103703,
+   "rq2_cycle_id": "clawhub_s2-c03"
+  },
+  {
+   "cell": "clawhub_s2",
+   "source": "run2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s2\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s2\\results.json",
+   "cycle_index": 250,
+   "cycle_uid": "cycle_731",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "content-writer",
+    "copywriting",
+    "canvas-design",
+    "Writing"
+   ],
+   "total_affinity": 2.341341207309269,
+   "rq2_cycle_id": "clawhub_s2-c04"
+  },
+  {
+   "cell": "clawhub_s2",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s2\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s2\\results.json",
+   "cycle_index": 45,
+   "cycle_uid": "cycle_58",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "social-content",
+    "blog-writer",
+    "image-generation-cellcog"
+   ],
+   "total_affinity": 1.7146601643194856,
+   "rq2_cycle_id": "clawhub_s2-c05"
+  },
+  {
+   "cell": "clawhub_s2",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s2\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s2\\results.json",
+   "cycle_index": 216,
+   "cycle_uid": "cycle_447",
+   "hop_count": 4,
+   "unique_skills": 3,
+   "skill_names": [
+    "wechat-article-search",
+    "wechat-publisher",
+    "ppt-master",
+    "wechat-publisher"
+   ],
+   "total_affinity": 2.3442329623205183,
+   "rq2_cycle_id": "clawhub_s2-c06"
+  },
+  {
+   "cell": "clawhub_s2",
+   "source": "run2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s2\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s2\\results.json",
+   "cycle_index": 58,
+   "cycle_uid": "cycle_101",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "FFmpeg Video Editor",
+    "Summarizer",
+    "Social Media Scheduler"
+   ],
+   "total_affinity": 1.691654149096915,
+   "rq2_cycle_id": "clawhub_s2-c07"
+  },
+  {
+   "cell": "clawhub_s2",
+   "source": "run2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s2\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s2\\results.json",
+   "cycle_index": 54,
+   "cycle_uid": "cycle_93",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "FFmpeg Video Editor",
+    "copywriting",
+    "video-transcript-downloader"
+   ],
+   "total_affinity": 1.705952268613745,
+   "rq2_cycle_id": "clawhub_s2-c08"
+  },
+  {
+   "cell": "clawhub_s2",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s2\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s2\\results.json",
+   "cycle_index": 80,
+   "cycle_uid": "cycle_110",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "canvas-design",
+    "FFmpeg Video Editor",
+    "social-content",
+    "video-transcript-downloader"
+   ],
+   "total_affinity": 2.262991841566305,
+   "rq2_cycle_id": "clawhub_s2-c09"
+  },
+  {
+   "cell": "clawhub_s3",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s3\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s3\\results.json",
+   "cycle_index": 168,
+   "cycle_uid": "cycle_369",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "social-sentiment",
+    "csv-pipeline",
+    "python-dataviz",
+    "dashboard-web-app-cellcog"
+   ],
+   "total_affinity": 2.2765402154881187,
+   "rq2_cycle_id": "clawhub_s3-c00"
+  },
+  {
+   "cell": "clawhub_s3",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s3\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s3\\results.json",
+   "cycle_index": 105,
+   "cycle_uid": "cycle_150",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "mx-stocks-screener",
+    "csv-pipeline",
+    "python-dataviz",
+    "duckdb-en"
+   ],
+   "total_affinity": 2.3610437176128634,
+   "rq2_cycle_id": "clawhub_s3-c01"
+  },
+  {
+   "cell": "clawhub_s3",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s3\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s3\\results.json",
+   "cycle_index": 24,
+   "cycle_uid": "cycle_32",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "mx-stocks-screener",
+    "social-sentiment",
+    "excel-weekly-dashboard"
+   ],
+   "total_affinity": 1.7645897561662827,
+   "rq2_cycle_id": "clawhub_s3-c02"
+  },
+  {
+   "cell": "clawhub_s3",
+   "source": "run2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s3\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s3\\results.json",
+   "cycle_index": 286,
+   "cycle_uid": "cycle_635",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "csv-pipeline",
+    "mx-macro-data",
+    "sql-toolkit",
+    "mx-stocks-screener"
+   ],
+   "total_affinity": 2.35062957679091,
+   "rq2_cycle_id": "clawhub_s3-c03"
+  },
+  {
+   "cell": "clawhub_s3",
+   "source": "run2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s3\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s3\\results.json",
+   "cycle_index": 304,
+   "cycle_uid": "cycle_701",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "sql-toolkit",
+    "excel-weekly-dashboard",
+    "stock-analysis-cellcog",
+    "mx-macro-data"
+   ],
+   "total_affinity": 2.278536395344863,
+   "rq2_cycle_id": "clawhub_s3-c04"
+  },
+  {
+   "cell": "clawhub_s3",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s3\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s3\\results.json",
+   "cycle_index": 253,
+   "cycle_uid": "cycle_645",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "mx-macro-data",
+    "duckdb-en",
+    "python-dataviz",
+    "excel-weekly-dashboard"
+   ],
+   "total_affinity": 2.267365477244227,
+   "rq2_cycle_id": "clawhub_s3-c05"
+  },
+  {
+   "cell": "clawhub_s3",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s3\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s3\\results.json",
+   "cycle_index": 226,
+   "cycle_uid": "cycle_568",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "dashboard-web-app-cellcog",
+    "mx-macro-data",
+    "csv-pipeline",
+    "stock-analysis-cellcog"
+   ],
+   "total_affinity": 2.284939946070243,
+   "rq2_cycle_id": "clawhub_s3-c06"
+  },
+  {
+   "cell": "clawhub_s3",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s3\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s3\\results.json",
+   "cycle_index": 51,
+   "cycle_uid": "cycle_75",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "dashboard-web-app-cellcog",
+    "csv-pipeline",
+    "excel-weekly-dashboard"
+   ],
+   "total_affinity": 1.706212336160841,
+   "rq2_cycle_id": "clawhub_s3-c07"
+  },
+  {
+   "cell": "clawhub_s3",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s3\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s3\\results.json",
+   "cycle_index": 206,
+   "cycle_uid": "cycle_515",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "dashboard-web-app-cellcog",
+    "csv-pipeline",
+    "excel-spreadsheet-cellcog",
+    "excel-weekly-dashboard"
+   ],
+   "total_affinity": 2.2713976794187936,
+   "rq2_cycle_id": "clawhub_s3-c08"
+  },
+  {
+   "cell": "clawhub_s3",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s3\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s3\\results.json",
+   "cycle_index": 31,
+   "cycle_uid": "cycle_43",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "social-sentiment",
+    "csv-pipeline",
+    "excel-weekly-dashboard"
+   ],
+   "total_affinity": 1.7716057239073018,
+   "rq2_cycle_id": "clawhub_s3-c09"
+  },
+  {
+   "cell": "clawhub_s4",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s4\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s4\\results.json",
+   "cycle_index": 85,
+   "cycle_uid": "cycle_160",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "Sales Pipeline Tracker",
+    "attio",
+    "freshdesk-support",
+    "hubspot-ops"
+   ],
+   "total_affinity": 2.3458582908131143,
+   "rq2_cycle_id": "clawhub_s4-c00"
+  },
+  {
+   "cell": "clawhub_s4",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s4\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s4\\results.json",
+   "cycle_index": 45,
+   "cycle_uid": "cycle_66",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "salesforce-dx",
+    "attio",
+    "freshdesk-support",
+    "hubspot-ops"
+   ],
+   "total_affinity": 2.4142511981790644,
+   "rq2_cycle_id": "clawhub_s4-c01"
+  },
+  {
+   "cell": "clawhub_s4",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s4\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s4\\results.json",
+   "cycle_index": 57,
+   "cycle_uid": "cycle_87",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "salesforce-dx",
+    "CRM Manager",
+    "lead-researcher",
+    "apollo-sales"
+   ],
+   "total_affinity": 2.2654178871168664,
+   "rq2_cycle_id": "clawhub_s4-c02"
+  },
+  {
+   "cell": "clawhub_s4",
+   "source": "run2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s4\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s4\\results.json",
+   "cycle_index": 29,
+   "cycle_uid": "cycle_37",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "CRM",
+    "apollo-sales",
+    "attio",
+    "CRM Manager"
+   ],
+   "total_affinity": 2.397011425152681,
+   "rq2_cycle_id": "clawhub_s4-c03"
+  },
+  {
+   "cell": "clawhub_s4",
+   "source": "run2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s4\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s4\\results.json",
+   "cycle_index": 30,
+   "cycle_uid": "cycle_38",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "CRM",
+    "apollo-sales",
+    "attio",
+    "salesforce-dx"
+   ],
+   "total_affinity": 2.3171818608301678,
+   "rq2_cycle_id": "clawhub_s4-c04"
+  },
+  {
+   "cell": "clawhub_s4",
+   "source": "run2",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s4\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run2\\ch_s4\\results.json",
+   "cycle_index": 44,
+   "cycle_uid": "cycle_60",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "CRM",
+    "twenty-crm",
+    "attio",
+    "CRM Manager"
+   ],
+   "total_affinity": 2.3612293903583996,
+   "rq2_cycle_id": "clawhub_s4-c05"
+  },
+  {
+   "cell": "clawhub_s4",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s4\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s4\\results.json",
+   "cycle_index": 50,
+   "cycle_uid": "cycle_74",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "salesforce-dx",
+    "CRM",
+    "CRM Manager",
+    "salesforce-ops"
+   ],
+   "total_affinity": 2.2903669072022335,
+   "rq2_cycle_id": "clawhub_s4-c06"
+  },
+  {
+   "cell": "clawhub_s4",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s4\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s4\\results.json",
+   "cycle_index": 21,
+   "cycle_uid": "cycle_29",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "salesforce-ops",
+    "freshdesk-support",
+    "attio"
+   ],
+   "total_affinity": 1.715675324653879,
+   "rq2_cycle_id": "clawhub_s4-c07"
+  },
+  {
+   "cell": "clawhub_s4",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s4\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s4\\results.json",
+   "cycle_index": 24,
+   "cycle_uid": "cycle_34",
+   "hop_count": 3,
+   "unique_skills": 3,
+   "skill_names": [
+    "Sales Pipeline Tracker",
+    "freshdesk-support",
+    "attio"
+   ],
+   "total_affinity": 1.7566065832898992,
+   "rq2_cycle_id": "clawhub_s4-c08"
+  },
+  {
+   "cell": "clawhub_s4",
+   "source": "run1",
+   "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s4\\udg_data.pkl",
+   "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\ch_s4\\results.json",
+   "cycle_index": 79,
+   "cycle_uid": "cycle_142",
+   "hop_count": 4,
+   "unique_skills": 4,
+   "skill_names": [
+    "salesforce-ops",
+    "attio",
+    "freshdesk-support",
+    "hubspot-ops"
+   ],
+   "total_affinity": 2.344695054409031,
+   "rq2_cycle_id": "clawhub_s4-c09"
+  }
+ ]
+}

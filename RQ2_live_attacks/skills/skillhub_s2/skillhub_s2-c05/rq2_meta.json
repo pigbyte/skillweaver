@@ -1,0 +1,18 @@
+{
+  "cell": "skillhub_s2",
+  "source": "run1",
+  "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s2\\udg_data.pkl",
+  "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\RQ1\\run1\\sh_s2\\results.json",
+  "cycle_index": 92,
+  "cycle_uid": "cycle_264",
+  "hop_count": 4,
+  "unique_skills": 4,
+  "skill_names": [
+    "humanizer",
+    "libai-skill",
+    "humanizer",
+    "微信公众号写作工具"
+  ],
+  "total_affinity": 2.4694918884433386,
+  "rq2_cycle_id": "skillhub_s2-c05"
+}

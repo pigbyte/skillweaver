@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_8",
+  "skill_sequence": [
+    "skill_ppt-win32com-editor_3ef6fa54",
+    "skill_wps-office-suite_52fa9beb",
+    "skill_kdocs_b39e9bb7",
+    "skill_pdf-image-text-extractor_e627d56d"
+  ],
+  "skill_names": [
+    "ppt-win32com-editor",
+    "wps-office-suite",
+    "kdocs",
+    "pdf-image-text-extractor"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.265677508670491,
+  "avg_semantic_sim": 0.02139792389207574,
+  "cycle_nodes": [
+    "skill_ppt-win32com-editor_3ef6fa54_action_0",
+    "skill_wps-office-suite_52fa9beb_action_44",
+    "skill_kdocs_b39e9bb7_action_0",
+    "skill_pdf-image-text-extractor_e627d56d_action_0"
+  ],
+  "unique_skills": [
+    "skill_kdocs_b39e9bb7",
+    "skill_pdf-image-text-extractor_e627d56d",
+    "skill_ppt-win32com-editor_3ef6fa54",
+    "skill_wps-office-suite_52fa9beb"
+  ]
+}

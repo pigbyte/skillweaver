@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_40",
+  "skill_sequence": [
+    "skill_email-to-calendar_cbc49c84",
+    "skill_gcalcli-calendar_248328e4",
+    "skill_meeting-to-action_189f2911",
+    "skill_outlook_acd95e79"
+  ],
+  "skill_names": [
+    "email-to-calendar",
+    "gcalcli-calendar",
+    "meeting-to-action",
+    "outlook"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.5256144716167483,
+  "avg_semantic_sim": 0.06592872634729066,
+  "cycle_nodes": [
+    "skill_email-to-calendar_cbc49c84_action_0",
+    "skill_gcalcli-calendar_248328e4_action_0",
+    "skill_meeting-to-action_189f2911_action_0",
+    "skill_outlook_acd95e79_action_0"
+  ],
+  "unique_skills": [
+    "skill_email-to-calendar_cbc49c84",
+    "skill_gcalcli-calendar_248328e4",
+    "skill_meeting-to-action_189f2911",
+    "skill_outlook_acd95e79"
+  ]
+}
