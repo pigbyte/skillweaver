@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_214",
+  "skill_sequence": [
+    "skill_Writing_265f6e18",
+    "skill_content-writer_0fa32d5c",
+    "skill_FFmpeg Video Editor_2edb00cc",
+    "skill_video-transcript-downloader_1557bc8a"
+  ],
+  "skill_names": [
+    "Writing",
+    "content-writer",
+    "FFmpeg Video Editor",
+    "video-transcript-downloader"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.3467878240951183,
+  "avg_semantic_sim": 0.030656520079265386,
+  "cycle_nodes": [
+    "skill_Writing_265f6e18_action_0",
+    "skill_content-writer_0fa32d5c_action_0",
+    "skill_FFmpeg Video Editor_2edb00cc_action_0",
+    "skill_video-transcript-downloader_1557bc8a_action_0"
+  ],
+  "unique_skills": [
+    "skill_FFmpeg Video Editor_2edb00cc",
+    "skill_Writing_265f6e18",
+    "skill_content-writer_0fa32d5c",
+    "skill_video-transcript-downloader_1557bc8a"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_77",
+  "skill_sequence": [
+    "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736",
+    "skill_libai-skill_b43aa702",
+    "skill_humanizer_2807e58f",
+    "skill_wechat-ai-publisher_af60d307"
+  ],
+  "skill_names": [
+    "降AI率 · 去AI味 · 中文专用优化",
+    "libai-skill",
+    "humanizer",
+    "wechat-ai-publisher"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.474783565976963,
+  "avg_semantic_sim": 0.00898630498080255,
+  "cycle_nodes": [
+    "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736_action_0",
+    "skill_libai-skill_b43aa702_action_0",
+    "skill_humanizer_2807e58f_action_0",
+    "skill_wechat-ai-publisher_af60d307_action_0"
+  ],
+  "unique_skills": [
+    "skill_humanizer_2807e58f",
+    "skill_libai-skill_b43aa702",
+    "skill_wechat-ai-publisher_af60d307",
+    "skill_降AI率 · 去AI味 · 中文专用优化_33f2d736"
+  ]
+}

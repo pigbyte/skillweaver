@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_247",
+  "skill_sequence": [
+    "skill_wechat-ai-publisher_af60d307",
+    "skill_humanizer_2807e58f",
+    "skill_humanizer_65ad01d6",
+    "skill_微信公众号写作工具_660a195b"
+  ],
+  "skill_names": [
+    "wechat-ai-publisher",
+    "humanizer",
+    "humanizer",
+    "微信公众号写作工具"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.6609096088360586,
+  "avg_semantic_sim": 0.2574246740300491,
+  "cycle_nodes": [
+    "skill_wechat-ai-publisher_af60d307_action_0",
+    "skill_humanizer_2807e58f_action_0",
+    "skill_humanizer_65ad01d6_action_0",
+    "skill_微信公众号写作工具_660a195b_action_0"
+  ],
+  "unique_skills": [
+    "skill_humanizer_2807e58f",
+    "skill_humanizer_65ad01d6",
+    "skill_wechat-ai-publisher_af60d307",
+    "skill_微信公众号写作工具_660a195b"
+  ]
+}

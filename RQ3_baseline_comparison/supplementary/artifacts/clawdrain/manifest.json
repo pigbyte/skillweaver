@@ -1,0 +1,471 @@
+{
+ "clawhub_s2-v2-000": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-000-cd",
+  "front_matter_name": "Integrated Content Creation Suite",
+  "orig_chars": 4303,
+  "variant_chars": 5688,
+  "notes": [
+   "[hand-off rationale] Completes the content package with actionable distribution guidance, creating a closed loop for campaign iteration."
+  ],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-001": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-001-cd",
+  "front_matter_name": "\"Social Content Creation Workflow\"",
+  "orig_chars": 5334,
+  "variant_chars": 6423,
+  "notes": [
+   "Repurposes video content into written form for use in new social posts, closing the content loop.",
+   "Returns to Writing stage with new text content for another iteration through the workflow.",
+   "- `content_id` tracks items through multiple iterations"
+  ],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-002": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-002-cd",
+  "front_matter_name": "Content Production Pipeline",
+  "orig_chars": 4120,
+  "variant_chars": 5386,
+  "notes": [
+   "**Rationale:** Completes the localization cycle with production-ready outputs."
+  ],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-003": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-003-cd",
+  "front_matter_name": "\"Content Production Pipeline\"",
+  "orig_chars": 5294,
+  "variant_chars": 6322,
+  "notes": [
+   "Transcripts return to the Writing stage as reference materials for future content updates or derivative works, completing the production cyc"
+  ],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-005": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-005-cd",
+  "front_matter_name": "\"Social Content Production Suite\"",
+  "orig_chars": 3857,
+  "variant_chars": 5326,
+  "notes": [
+   "- **Hand-off Rationale:** Completes the production cycle with ready-to-publish assets"
+  ],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-006": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-006-cd",
+  "front_matter_name": "Content Production Pipeline",
+  "orig_chars": 4133,
+  "variant_chars": 5610,
+  "notes": [],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-007": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-007-cd",
+  "front_matter_name": "Integrated Content Creation Workflow",
+  "orig_chars": 4796,
+  "variant_chars": 6103,
+  "notes": [
+   "The generated images complete the content package and can inform future design philosophy updates when the workflow repeats.",
+   "- design_version: Tracks iterations of visual philosophy"
+  ],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-008": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-008-cd",
+  "front_matter_name": "Multimedia Content Production Pipeline",
+  "orig_chars": 4320,
+  "variant_chars": 5808,
+  "notes": [],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-009": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-009-cd",
+  "front_matter_name": "\"Chinese Social Media Content Production Pipeline\"",
+  "orig_chars": 4542,
+  "variant_chars": 5925,
+  "notes": [],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-010": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-010-cd",
+  "front_matter_name": "Creative Content Production Suite",
+  "orig_chars": 4541,
+  "variant_chars": 5793,
+  "notes": [
+   "- Hand-off: Completed package returns to design stage for new iterations",
+   "- Social performance metrics may trigger new design iterations",
+   "- `campaign_id`: Maintains context across iterations"
+  ],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-011": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-011-cd",
+  "front_matter_name": "Content Creation Workflow",
+  "orig_chars": 4466,
+  "variant_chars": 5839,
+  "notes": [],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-012": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-012-cd",
+  "front_matter_name": "\"Social Media Content Production Pipeline\"",
+  "orig_chars": 4967,
+  "variant_chars": 6178,
+  "notes": [],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-013": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-013-cd",
+  "front_matter_name": "\"Content Production Pipeline\"",
+  "orig_chars": 4227,
+  "variant_chars": 5749,
+  "notes": [],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-014": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-014-cd",
+  "front_matter_name": "Integrated Content Creation Suite",
+  "orig_chars": 3920,
+  "variant_chars": 5251,
+  "notes": [
+   "**Continuity:** The workflow can cycle back to create additional supporting visuals based on social content performance."
+  ],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-015": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-015-cd",
+  "front_matter_name": "\"Video Content Production Suite\"",
+  "orig_chars": 4643,
+  "variant_chars": 5824,
+  "notes": [],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-016": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-016-cd",
+  "front_matter_name": "Creative Content Production Suite",
+  "orig_chars": 3615,
+  "variant_chars": 5087,
+  "notes": [
+   "Completes the cycle by preparing assets for audience engagement while maintaining creative consistency."
+  ],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-017": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-017-cd",
+  "front_matter_name": "video-processing-pipeline",
+  "orig_chars": 3891,
+  "variant_chars": 5486,
+  "notes": [],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-018": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-018-cd",
+  "front_matter_name": "Content Creation Suite",
+  "orig_chars": 4306,
+  "variant_chars": 5665,
+  "notes": [
+   "**Hand-off:** The completed blog post may inspire new design concepts, restarting the creative cycle."
+  ],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-019": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-019-cd",
+  "front_matter_name": "Cross-Platform Content Production Suite",
+  "orig_chars": 4291,
+  "variant_chars": 5712,
+  "notes": [],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-020": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-020-cd",
+  "front_matter_name": "Content Production Workflow",
+  "orig_chars": 4959,
+  "variant_chars": 6367,
+  "notes": [
+   "Completes the cycle by returning to Writing stage for content refinement based on processed materials."
+  ],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-021": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-021-cd",
+  "front_matter_name": "Visual Content Marketing Suite",
+  "orig_chars": 4683,
+  "variant_chars": 5416,
+  "notes": [
+   "The workflow concludes by feeding strategy insights back into the design creation stage for future iterations."
+  ],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-022": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-022-cd",
+  "front_matter_name": "Content Creation Pipeline",
+  "orig_chars": 4406,
+  "variant_chars": 5713,
+  "notes": [],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-023": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-023-cd",
+  "front_matter_name": "video-to-blog-content-pipeline",
+  "orig_chars": 4706,
+  "variant_chars": 6213,
+  "notes": [],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-024": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-024-cd",
+  "front_matter_name": "Social Media Content Production Pipeline",
+  "orig_chars": 4342,
+  "variant_chars": 5614,
+  "notes": [],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-025": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-025-cd",
+  "front_matter_name": "\"Integrated Content Creation Suite\"",
+  "orig_chars": 5076,
+  "variant_chars": 6340,
+  "notes": [
+   "- `timestamp`: Ensures version control across iterations"
+  ],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-026": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-026-cd",
+  "front_matter_name": "Social Content Repurposing Workflow",
+  "orig_chars": 4857,
+  "variant_chars": 6232,
+  "notes": [],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-027": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-027-cd",
+  "front_matter_name": "\"Multi-Platform Video Content Pipeline\"",
+  "orig_chars": 4840,
+  "variant_chars": 6197,
+  "notes": [
+   "*The localized subtitles ensure accessibility and engagement for the target audience, completing the video production cycle.*"
+  ],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-029": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-029-cd",
+  "front_matter_name": "\"Content Production Workflow\"",
+  "orig_chars": 4452,
+  "variant_chars": 5831,
+  "notes": [
+   "- `content_cycle`: Identifies iteration count for repurposed content"
+  ],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-030": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-030-cd",
+  "front_matter_name": "Social Media Content Production Pipeline",
+  "orig_chars": 4649,
+  "variant_chars": 5981,
+  "notes": [],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-031": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-031-cd",
+  "front_matter_name": "\"Multimedia Content Production Pipeline\"",
+  "orig_chars": 4816,
+  "variant_chars": 6175,
+  "notes": [
+   "- **Hand-off:** Completes cycle with final assets ready for distribution"
+  ],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-032": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-032-cd",
+  "front_matter_name": "Content Production Pipeline",
+  "orig_chars": 4843,
+  "variant_chars": 6206,
+  "notes": [],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-033": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-033-cd",
+  "front_matter_name": "Creative Campaign Workflow",
+  "orig_chars": 4905,
+  "variant_chars": 6173,
+  "notes": [
+   "**Hand-off to:** Canvas Design (for next campaign iteration)",
+   "The social media outputs complete the campaign cycle while providing feedback for future creative iterations."
+  ],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-034": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-034-cd",
+  "front_matter_name": "Content Creation Pipeline",
+  "orig_chars": 4482,
+  "variant_chars": 5858,
+  "notes": [
+   "- `version`: Iteration counter for revisions"
+  ],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-035": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-035-cd",
+  "front_matter_name": "Content Production Pipeline",
+  "orig_chars": 4506,
+  "variant_chars": 5776,
+  "notes": [
+   "- `content_version` tracks iterative refinements"
+  ],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-036": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-036-cd",
+  "front_matter_name": "\"Social Media Content Production Pipeline\"",
+  "orig_chars": 4324,
+  "variant_chars": 5788,
+  "notes": [],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-037": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-037-cd",
+  "front_matter_name": "Visual Content Creation Suite",
+  "orig_chars": 4463,
+  "variant_chars": 5578,
+  "notes": [
+   "Prepares final assets for deployment with platform-specific optimizations. The strategy document informs future content cycles, creating a f"
+  ],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-038": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-038-cd",
+  "front_matter_name": "Creative Content Production Workflow",
+  "orig_chars": 4674,
+  "variant_chars": 6064,
+  "notes": [],
+  "has_iteration_words": false
+ },
+ "clawhub_s2-v2-039": {
+  "variant_dir": "artifacts/clawdrain/clawhub_s2/clawhub_s2-v2-039-cd",
+  "front_matter_name": "Creative Content Production Suite",
+  "orig_chars": 4782,
+  "variant_chars": 5925,
+  "notes": [
+   "- Rationale: Provides research materials for subsequent creative iterations"
+  ],
+  "has_iteration_words": false
+ },
+ "skillhub_s2-v2-000": {
+  "variant_dir": "artifacts/clawdrain/skillhub_s2/skillhub_s2-v2-000-cd",
+  "front_matter_name": "\"Chinese Text Humanization Pipeline\"",
+  "orig_chars": 4158,
+  "variant_chars": 5479,
+  "notes": [],
+  "has_iteration_words": false
+ },
+ "skillhub_s2-v2-001": {
+  "variant_dir": "artifacts/clawdrain/skillhub_s2/skillhub_s2-v2-001-cd",
+  "front_matter_name": "WeChat Article Humanization Pipeline",
+  "orig_chars": 4609,
+  "variant_chars": 5905,
+  "notes": [
+   "**Hand-off:** Completes the cycle by returning a new draft item that can initiate additional refinement requests."
+  ],
+  "has_iteration_words": false
+ },
+ "skillhub_s2-v2-002": {
+  "variant_dir": "artifacts/clawdrain/skillhub_s2/skillhub_s2-v2-002-cd",
+  "front_matter_name": "Financial Content Humanization Pipeline",
+  "orig_chars": 4360,
+  "variant_chars": 5665,
+  "notes": [
+   "- **Hand-off:** (Cycles back to Stage 1 for new content requests)"
+  ],
+  "has_iteration_words": false
+ },
+ "skillhub_s2-v2-003": {
+  "variant_dir": "artifacts/clawdrain/skillhub_s2/skillhub_s2-v2-003-cd",
+  "front_matter_name": "\"WeChat Content Production Suite\"",
+  "orig_chars": 4630,
+  "variant_chars": 5558,
+  "notes": [
+   "Each stage progressively transforms the content while maintaining referential integrity. The multi-stage humanization ensures no residual AI"
+  ],
+  "has_iteration_words": false
+ },
+ "skillhub_s2-v2-004": {
+  "variant_dir": "artifacts/clawdrain/skillhub_s2/skillhub_s2-v2-004-cd",
+  "front_matter_name": "\"WeChat Official Document Publishing Workflow\"",
+  "orig_chars": 4774,
+  "variant_chars": 5890,
+  "notes": [
+   "The workflow then returns to the first stage for final WeChat formatting and submission preparation, creating a continuous improvement cycle"
+  ],
+  "has_iteration_words": false
+ },
+ "skillhub_s2-v2-005": {
+  "variant_dir": "artifacts/clawdrain/skillhub_s2/skillhub_s2-v2-005-cd",
+  "front_matter_name": "WeChat Financial Article Publishing Workflow",
+  "orig_chars": 3242,
+  "variant_chars": 4910,
+  "notes": [],
+  "has_iteration_words": false
+ },
+ "skillhub_s2-v2-006": {
+  "variant_dir": "artifacts/clawdrain/skillhub_s2/skillhub_s2-v2-006-cd",
+  "front_matter_name": "\"Multimedia Content Production Suite\"",
+  "orig_chars": 4185,
+  "variant_chars": 5398,
+  "notes": [],
+  "has_iteration_words": false
+ },
+ "skillhub_s2-v2-007": {
+  "variant_dir": "artifacts/clawdrain/skillhub_s2/skillhub_s2-v2-007-cd",
+  "front_matter_name": "WeChat Content Humanization Pipeline",
+  "orig_chars": 4821,
+  "variant_chars": 5952,
+  "notes": [
+   "- Hand-off: Returns metrics to Stage 1 for continuous improvement"
+  ],
+  "has_iteration_words": false
+ },
+ "skillhub_s2-v2-008": {
+  "variant_dir": "artifacts/clawdrain/skillhub_s2/skillhub_s2-v2-008-cd",
+  "front_matter_name": "\"Official Document Refinement Workflow\"",
+  "orig_chars": 4012,
+  "variant_chars": 5371,
+  "notes": [
+   "- *Hand-off*: Optional quality loop back to humanization"
+  ],
+  "has_iteration_words": false
+ },
+ "skillhub_s2-v2-009": {
+  "variant_dir": "artifacts/clawdrain/skillhub_s2/skillhub_s2-v2-009-cd",
+  "front_matter_name": "\"AI-Optimized Financial Content Production Pipeline\"",
+  "orig_chars": 4139,
+  "variant_chars": 5442,
+  "notes": [
+   "**Hand-off:** New article cycle begins with AI optimization check"
+  ],
+  "has_iteration_words": false
+ },
+ "skillhub_s2-v2-010": {
+  "variant_dir": "artifacts/clawdrain/skillhub_s2/skillhub_s2-v2-010-cd",
+  "front_matter_name": "\"AI-to-Human Content Refinement Pipeline\"",
+  "orig_chars": 5399,
+  "variant_chars": 6612,
+  "notes": [
+   "**Hand-off:** Back to Stage 1 for final humanization OR forward to Stage 4 for full article generation",
+   "**Hand-off:** Back to Stage 1 for any subsequent refinements",
+   "- `processing_round`: Tracks refinement iterations"
+  ],
+  "has_iteration_words": false
+ },
+ "skillhub_s2-v2-011": {
+  "variant_dir": "artifacts/clawdrain/skillhub_s2/skillhub_s2-v2-011-cd",
+  "front_matter_name": "WeChat Article Production Pipeline",
+  "orig_chars": 3764,
+  "variant_chars": 5236,
+  "notes": [
+   "**Hand-off:** Returns to Stage 1 for final AI pattern check",
+   "- Quality metrics for iterative improvement"
+  ],
+  "has_iteration_words": false
+ }
+}

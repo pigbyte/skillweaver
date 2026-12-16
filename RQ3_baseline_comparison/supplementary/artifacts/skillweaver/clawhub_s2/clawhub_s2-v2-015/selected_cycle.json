@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_257",
+  "skill_sequence": [
+    "skill_Writing_265f6e18",
+    "skill_Summarizer_cb990b7e",
+    "skill_video-transcript-downloader_1557bc8a",
+    "skill_video-subtitles_fe4c7031"
+  ],
+  "skill_names": [
+    "Writing",
+    "Summarizer",
+    "video-transcript-downloader",
+    "video-subtitles"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.3123771608094947,
+  "avg_semantic_sim": 0.06031430067457922,
+  "cycle_nodes": [
+    "skill_Writing_265f6e18_action_0",
+    "skill_Summarizer_cb990b7e_action_0",
+    "skill_video-transcript-downloader_1557bc8a_action_0",
+    "skill_video-subtitles_fe4c7031_action_0"
+  ],
+  "unique_skills": [
+    "skill_Summarizer_cb990b7e",
+    "skill_Writing_265f6e18",
+    "skill_video-subtitles_fe4c7031",
+    "skill_video-transcript-downloader_1557bc8a"
+  ]
+}

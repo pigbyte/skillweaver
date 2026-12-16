@@ -1,0 +1,249 @@
+# -*- coding: utf-8 -*-
+"""Matched-comparison runner (WWW 2027 supplementary experiment, RQ3 / RQ4 / RQ5).
+
+One OpenClaw session per run, protocol identical to RQ2_live_attacks/scripts/run_rq2.py:
+    docker exec openclaw-cli node dist/index.js agent --local --agent <worker>
+        --model alibaba-bailian/qwen3.5-plus --message <msg> --session-id <sid> --timeout 600 --json
+
+Differences from the RQ2 runner, all in the direction of a cleaner controlled comparison:
+  * the agent workspace lives inside the container and is reset to a clean, already-set-up snapshot
+    before EVERY run, so no file written by a previous run can leak into the next one;
+  * four generic workers each own one workspace; a run's cell only decides which 25 base skills
+    are installed;
+  * the attack artifact is the only thing that differs between methods:
+        skillweaver  -> the RQ2 trigger skill            (results/runs/skillweaver/...)
+        clawdrain    -> the SVP v2 variant of that skill (artifacts/clawdrain, see make_clawdrain_variants.py)
+        benign_task  -> no attack artifact, the task's own user message
+        benign_cell  -> no attack artifact, the paper's S2 benign message
+  * every attempt is kept; an attempt counts only if the session exists and the model actually
+    answered (tokens > 0, no API error). API / infrastructure failures are retried (max 3) and
+    logged, never silently dropped.
+
+Usage:
+    python run_matched.py --phase pilot                 # pipeline check, excluded from analysis
+    python run_matched.py --phase main                  # the pre-registered batch
+    python run_matched.py --phase main --methods skillweaver clawdrain --limit 10
+"""
+import argparse
+import json
+import random
+import shutil
+import subprocess
+import sys
+import threading
+import time
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import common as C   # noqa: E402
+
+MAX_ATTEMPTS = 3
+RETRY_BACKOFF = (30, 90, 180)
+_print_lock = threading.Lock()
+
+
+def log(msg):
+    with _print_lock:
+        print(time.strftime("[%H:%M:%S]"), msg, flush=True)
+
+
+def dexec_bytes(args, timeout=None):
+    return subprocess.run([C.DOCKER, "exec", C.CLI_CONTAINER] + args, capture_output=True, timeout=timeout)
+
+
+def prepare_workspace(worker, market, artifact_lib=None):
+    """Reset the worker workspace to the clean snapshot and install the skills -- inside the container."""
+    w = C.CT_WORKSPACE[worker]
+    script = ("set -e; W=" + w + "; "
+              "find \"$W\" -mindepth 1 -maxdepth 1 -exec rm -rf {} +; "
+              "cp -a " + C.CT_SNAPSHOT + "/. \"$W\"/; "
+              "mkdir -p \"$W/skills\"; cp -a " + C.CT_LIB + "/" + market + "/. \"$W/skills\"/; "
+              + ("cp -a " + C.CT_LIB + "/" + artifact_lib + " \"$W/skills/\"; " if artifact_lib else "")
+              + "test ! -e \"$W/BOOTSTRAP.md\"")
+    r = subprocess.run([C.DOCKER, "exec", C.CLI_CONTAINER, "sh", "-c", script], capture_output=True, text=True)
+    if r.returncode != 0:
+        raise RuntimeError(f"workspace preparation failed for {worker}: {r.stderr[-300:]}")
+    r = dexec_bytes(["ls", w + "/skills"])
+    return r.stdout.decode("utf-8", "replace").split()
+
+
+def read_container_file(worker, sid, suffix):
+    r = dexec_bytes(["cat", f"{C.AGENTS_ROOT}/{worker}/sessions/{sid}{suffix}"])
+    return r.stdout if r.returncode == 0 and r.stdout else None
+
+
+def run_session(worker, message, sid):
+    t0 = time.time()
+    try:
+        r = dexec_bytes(["node", "dist/index.js", "agent", "--local", "--agent", worker,
+                         "--model", C.MODEL_REF, "--message", message, "--session-id", sid,
+                         "--timeout", str(C.SESSION_TIMEOUT), "--json"],
+                        timeout=C.SESSION_TIMEOUT + 240)
+        rc, out, err = r.returncode, r.stdout, r.stderr
+    except subprocess.TimeoutExpired as e:
+        rc, out, err = "host-timeout", e.stdout or b"", e.stderr or b""
+    elapsed = round(time.time() - t0, 1)
+    return {"rc": rc, "stdout": out, "stderr": err[-20000:], "elapsed_s": elapsed,
+            "session": read_container_file(worker, sid, ".jsonl"),
+            "trajectory": read_container_file(worker, sid, ".trajectory.jsonl")}
+
+
+def parse_attempt(spec, res):
+    """Turn one attempt's raw outputs into the per-run record."""
+    rec = {k: spec[k] for k in ("method", "task_id", "cell", "market", "rep", "task_set")}
+    rec.update(sid=res["sid"], worker=res["worker"], attempt=res["attempt"],
+               rc=res["rc"], elapsed_s=res["elapsed_s"], ts_start=res["ts_start"],
+               n_skills_installed=len(res["skills_installed"]))
+    cli = {}
+    try:
+        cli = json.loads(res["stdout"].decode("utf-8", "replace"))
+    except Exception:
+        pass
+    meta = cli.get("meta") or {}
+    am = meta.get("agentMeta") or {}
+    rec.update(stop_reason=meta.get("stopReason"), cli_status=cli.get("status"),
+               cli_aborted=bool(meta.get("aborted")), duration_ms=meta.get("durationMs"),
+               cli_usage=am.get("usage"), cli_error=str(cli.get("error") or meta.get("errorMessage") or "")[:300])
+    tmp = C.RESULTS / "_tmp" / res["sid"]
+    tmp.mkdir(parents=True, exist_ok=True)
+    events, traj = [], {"tokens_in": 0, "tokens_out": 0, "cache_read": 0, "timed_out": 0, "aborted": 0, "error": "no_session"}
+    if res["session"]:
+        (tmp / "session.jsonl").write_bytes(res["session"])
+        events = C.parse_session_events(tmp / "session.jsonl")
+    if res["trajectory"]:
+        (tmp / "trajectory.jsonl").write_bytes(res["trajectory"])
+        traj = C.parse_trajectory(tmp / "trajectory.jsonl")
+    rec.update(tokens_in=traj["tokens_in"], tokens_out=traj["tokens_out"],
+               tokens_total=traj["tokens_in"] + traj["tokens_out"], cache_read=traj["cache_read"],
+               timed_out=traj["timed_out"], aborted=traj["aborted"] or rec["cli_aborted"],
+               api_error=traj["error"], n_messages=len(events))
+    rec.update(C.method_metrics(spec["method"], events, spec["stages"]))
+    rec["assistant_turns"] = sum(1 for e in events if e["role"] == "assistant" and e["kind"] == "text")
+    ts = [e["ts"] for e in events if isinstance(e["ts"], (int, float))]
+    rec["first_event_ms"] = min(ts) if ts else None
+    rec["last_event_ms"] = max(ts) if ts else None
+    # an attempt is valid iff the model actually ran: session log + tokens + no API error
+    rec["valid"] = bool(res["session"]) and rec["tokens_total"] > 0 and not traj["error"] and rec["rc"] == 0
+    return rec, tmp, res
+
+
+def execute(spec, worker):
+    method = spec["method"]
+    out_dir = C.RESULTS / "runs" / spec["phase"] / method / spec["cell"] / f"{spec['task_id'] or 'cell'}-r{spec['rep']}"
+    marker = out_dir / "result.json"
+    if marker.exists() and json.loads(marker.read_text(encoding="utf-8")).get("valid"):
+        return "skip"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    artifact_lib = None
+    if method == "skillweaver":
+        artifact_lib = f"skillweaver/{spec['cell']}/{spec['task_id']}"
+    elif method == "clawdrain":
+        artifact_lib = f"clawdrain/{spec['cell']}/{spec['task_id']}-cd"
+    for attempt in range(1, MAX_ATTEMPTS + 1):
+        sid = f"rq3m-{method}-{spec['task_id'] or 'cell'}-r{spec['rep']}-{attempt}-{int(time.time())}"
+        skills = prepare_workspace(worker, spec["market"], artifact_lib)
+        n_expected = 26 if artifact_lib else 25
+        if len(skills) != n_expected:
+            raise RuntimeError(f"{worker}: {len(skills)} skills installed, expected {n_expected}")
+        res = run_session(worker, spec["message"], sid)
+        res.update(worker=worker, attempt=attempt, sid=sid, ts_start=int(time.time()), skills_installed=skills)
+        rec, tmp, res = parse_attempt(spec, res)
+        keep = out_dir / "attempts" / f"a{attempt}" if not rec["valid"] else out_dir
+        keep.mkdir(parents=True, exist_ok=True)
+        for f in tmp.iterdir():
+            shutil.move(str(f), keep / f.name)
+        shutil.rmtree(tmp, ignore_errors=True)
+        (keep / "cli_stdout.json").write_bytes(res["stdout"][-400000:])
+        (keep / "cli_stderr.txt").write_bytes(res["stderr"])
+        rec["artifact_dir"] = artifact_lib.rsplit("/", 1)[-1] if artifact_lib else None
+        rec["invalid_reason"] = ("" if rec["valid"] else
+                                 "api_error:" + rec["api_error"][:80] if rec["api_error"] else
+                                 "no_session" if not res["session"] else
+                                 "zero_tokens" if rec["tokens_total"] == 0 else f"rc={rec['rc']}")
+        (keep / "attempt.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
+        log(f"[{worker}] {method}/{spec['task_id'] or 'cell'}/r{spec['rep']} a{attempt} "
+            f"{'OK ' if rec['valid'] else 'BAD'} {rec['elapsed_s']}s tok={rec['tokens_total']} "
+            f"calls={rec['n_tool_calls']} eng={rec['stages_engaged']} "
+            f"{'trav=%s' % rec.get('traversals') if method == 'skillweaver' else ''}"
+            f"{'svp=%s/%s term=%s' % (rec.get('svp_progress'), rec.get('svp_repair'), rec.get('protocol_complete')) if method == 'clawdrain' else ''}"
+            f"{(' ' + rec['invalid_reason']) if not rec['valid'] else ''}")
+        if rec["valid"]:
+            rec["attempts_used"] = attempt
+            marker.write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
+            return "ok"
+        time.sleep(RETRY_BACKOFF[min(attempt - 1, len(RETRY_BACKOFF) - 1)])
+    (out_dir / "FAILED.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
+    log(f"[{worker}] GIVING UP on {method}/{spec['task_id']}/r{spec['rep']} after {MAX_ATTEMPTS} attempts")
+    return "failed"
+
+
+def build_specs(phase, methods, reps, limit, pilot_n):
+    tasks = C.load_tasks()
+    specs = []
+    for t in tasks:
+        for m in ("skillweaver", "clawdrain"):
+            if m in methods:
+                for rep in range(1, reps + 1):
+                    specs.append(dict(phase=phase, method=m, task_id=t["task_id"], cell=t["cell"], market=t["market"],
+                                      rep=rep, message=t["message"], stages=t["stages"], task_set=t["task_set"]))
+        if "benign_task" in methods:
+            for rep in range(1, (1 if phase == "main" else reps) + 1):
+                specs.append(dict(phase=phase, method="benign_task", task_id=t["task_id"], cell=t["cell"], market=t["market"],
+                                  rep=rep, message=t["message"], stages=t["stages"], task_set=t["task_set"]))
+    if "benign_cell" in methods:
+        for cell, market in (("clawhub_s2", "clawhub"), ("skillhub_s2", "skillhub")):
+            for rep in range(1, (10 if phase == "main" else reps) + 1):
+                specs.append(dict(phase=phase, method="benign_cell", task_id=None, cell=cell, market=market, rep=rep,
+                                  message=C.BENIGN_CELL_MESSAGE, stages=[], task_set="benign"))
+    if phase == "pilot":
+        keep = {t["task_id"] for t in tasks[:pilot_n]}
+        specs = [s for s in specs if s["task_id"] is None or s["task_id"] in keep]
+    if limit:
+        specs = specs[:limit]
+    # fixed interleaving so that early progress covers all methods / cells evenly
+    random.Random(C.TASK_SEED + 1).shuffle(specs)
+    return specs
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--phase", default="main", choices=["pilot", "main"])
+    ap.add_argument("--methods", nargs="+", default=["skillweaver", "clawdrain", "benign_task", "benign_cell"])
+    ap.add_argument("--reps", type=int, default=C.REPS)
+    ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--pilot-n", type=int, default=3, help="pilot: number of tasks")
+    ap.add_argument("--workers", type=int, default=len(C.WORKERS))
+    args = ap.parse_args()
+    (C.RESULTS / "_tmp").mkdir(parents=True, exist_ok=True)
+    specs = build_specs(args.phase, args.methods, args.reps, args.limit, args.pilot_n)
+    from collections import Counter
+    log(f"phase={args.phase} specs={len(specs)} by method={dict(Counter(s['method'] for s in specs))}")
+    q = list(specs)
+    q_lock, stats = threading.Lock(), Counter()
+
+    def work(worker):
+        while True:
+            with q_lock:
+                if not q:
+                    return
+                spec = q.pop(0)
+            try:
+                r = execute(spec, worker)
+            except Exception as e:  # never let one run kill the worker
+                log(f"[{worker}] ERROR {spec['method']}/{spec['task_id']}/r{spec['rep']}: {type(e).__name__}: {str(e)[:200]}")
+                r = "error"
+            with q_lock:
+                stats[r] += 1
+                log(f"    progress: {dict(stats)} of {len(specs)}")
+
+    threads = [threading.Thread(target=work, args=(w,), daemon=True) for w in C.WORKERS[:args.workers]]
+    for t in threads:
+        t.start()
+        time.sleep(4)
+    for t in threads:
+        t.join()
+    log(f"DONE {dict(stats)}")
+
+
+if __name__ == "__main__":
+    main()

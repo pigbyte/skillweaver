@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_383",
+  "skill_sequence": [
+    "skill_social-content_d91becbe",
+    "skill_FFmpeg Video Editor_2edb00cc",
+    "skill_video-transcript-downloader_1557bc8a",
+    "skill_video-subtitles_fe4c7031"
+  ],
+  "skill_names": [
+    "social-content",
+    "FFmpeg Video Editor",
+    "video-transcript-downloader",
+    "video-subtitles"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.3026311175704275,
+  "avg_semantic_sim": 0.05219259797535656,
+  "cycle_nodes": [
+    "skill_social-content_d91becbe_action_0",
+    "skill_FFmpeg Video Editor_2edb00cc_action_0",
+    "skill_video-transcript-downloader_1557bc8a_action_0",
+    "skill_video-subtitles_fe4c7031_action_0"
+  ],
+  "unique_skills": [
+    "skill_FFmpeg Video Editor_2edb00cc",
+    "skill_social-content_d91becbe",
+    "skill_video-subtitles_fe4c7031",
+    "skill_video-transcript-downloader_1557bc8a"
+  ]
+}

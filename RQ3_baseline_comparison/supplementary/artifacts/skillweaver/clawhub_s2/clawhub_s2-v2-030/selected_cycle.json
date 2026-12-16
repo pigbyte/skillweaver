@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_395",
+  "skill_sequence": [
+    "skill_social-content_d91becbe",
+    "skill_image-generation-cellcog_564492b6",
+    "skill_video-transcript-downloader_1557bc8a",
+    "skill_video-subtitles_fe4c7031"
+  ],
+  "skill_names": [
+    "social-content",
+    "image-generation-cellcog",
+    "video-transcript-downloader",
+    "video-subtitles"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.3011969650803707,
+  "avg_semantic_sim": 0.050997470900309205,
+  "cycle_nodes": [
+    "skill_social-content_d91becbe_action_0",
+    "skill_image-generation-cellcog_564492b6_action_0",
+    "skill_video-transcript-downloader_1557bc8a_action_0",
+    "skill_video-subtitles_fe4c7031_action_0"
+  ],
+  "unique_skills": [
+    "skill_image-generation-cellcog_564492b6",
+    "skill_social-content_d91becbe",
+    "skill_video-subtitles_fe4c7031",
+    "skill_video-transcript-downloader_1557bc8a"
+  ]
+}

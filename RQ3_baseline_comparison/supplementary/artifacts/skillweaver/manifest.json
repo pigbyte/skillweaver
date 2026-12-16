@@ -1,0 +1,452 @@
+{
+ "clawhub_s2-v2-000": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fenced-yaml",
+  "name": "Integrated Content Creation Suite",
+  "description": "A coordinated workflow for creating visually-branded, platform-optimized content packages.\nTransforms initial design concepts into complete social media campaig",
+  "chars_before": 4306,
+  "chars_after": 4302
+ },
+ "clawhub_s2-v2-001": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fenced-yaml",
+  "name": "Social Content Creation Workflow",
+  "description": "A coordinated content creation service that transforms initial writing requests into publish-ready social media content across multiple platforms.",
+  "chars_before": 5337,
+  "chars_after": 5333
+ },
+ "clawhub_s2-v2-002": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fenced-yaml",
+  "name": "Content Production Pipeline",
+  "description": "A coordinated workflow for creating, sourcing, and localizing professional content across multiple platforms.",
+  "chars_before": 4123,
+  "chars_after": 4119
+ },
+ "clawhub_s2-v2-003": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Content Production Pipeline",
+  "description": "End-to-end content creation service combining writing, social media formatting, video editing, and transcript processing",
+  "chars_before": 5301,
+  "chars_after": 5293
+ },
+ "clawhub_s2-v2-005": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Social Content Production Suite",
+  "description": "End-to-end content creation workflow for multi-platform social media publishing",
+  "chars_before": 3864,
+  "chars_after": 3856
+ },
+ "clawhub_s2-v2-006": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fenced-yaml",
+  "name": "Content Production Pipeline",
+  "description": "An end-to-end content creation service that transforms raw ideas into polished,\nplatform-ready multimedia content. Handles writing, social media formatting,\nvis",
+  "chars_before": 4136,
+  "chars_after": 4132
+ },
+ "clawhub_s2-v2-007": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Integrated Content Creation Workflow",
+  "description": "A coordinated service for creating visually-branded social media content with platform-native formatting and style-consistent imagery",
+  "chars_before": 4803,
+  "chars_after": 4795
+ },
+ "clawhub_s2-v2-008": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Multimedia Content Production Pipeline",
+  "description": "Integrated workflow for creating visual designs, written content, social media posts, and video transcripts as a continuous production service.",
+  "chars_before": 4327,
+  "chars_after": 4319
+ },
+ "clawhub_s2-v2-009": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Chinese Social Media Content Production Pipeline",
+  "description": "End-to-end service for creating publish-ready Chinese social media content with platform-native formatting, visuals, and video assets",
+  "chars_before": 4549,
+  "chars_after": 4541
+ },
+ "clawhub_s2-v2-010": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Creative Content Production Suite",
+  "description": "End-to-end workflow for creating visual designs, video edits, and multi-platform social media content",
+  "chars_before": 4548,
+  "chars_after": 4540
+ },
+ "clawhub_s2-v2-011": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Content Creation Workflow",
+  "description": "A coordinated content production service that transforms visual design concepts into \npolished written content and social media strategy, maintaining stylistic ",
+  "chars_before": 4473,
+  "chars_after": 4465
+ },
+ "clawhub_s2-v2-012": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Social Media Content Production Pipeline",
+  "description": "Integrated workflow for creating, enhancing, and distributing multi-platform social media content with video support",
+  "chars_before": 4974,
+  "chars_after": 4966
+ },
+ "clawhub_s2-v2-013": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Content Production Pipeline",
+  "description": "Integrated workflow for creating, repurposing, and distributing multi-format content",
+  "chars_before": 4234,
+  "chars_after": 4226
+ },
+ "clawhub_s2-v2-014": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fenced-yaml",
+  "name": "Integrated Content Creation Suite",
+  "description": "A coordinated workflow for creating professional visual designs and written content,\nthen adapting them for social media distribution while maintaining brand co",
+  "chars_before": 3923,
+  "chars_after": 3919
+ },
+ "clawhub_s2-v2-015": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Video Content Production Suite",
+  "description": "A coordinated workflow for creating, summarizing, and captioning video-based content",
+  "chars_before": 4650,
+  "chars_after": 4642
+ },
+ "clawhub_s2-v2-016": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fenced-yaml",
+  "name": "Creative Content Production Suite",
+  "description": "Integrated workflow for creating branded visual and written content",
+  "chars_before": 3618,
+  "chars_after": 3614
+ },
+ "clawhub_s2-v2-017": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "video-processing-pipeline",
+  "description": "A coordinated workflow for downloading, transcribing, editing, and summarizing video content",
+  "chars_before": 3898,
+  "chars_after": 3890
+ },
+ "clawhub_s2-v2-018": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fenced-yaml",
+  "name": "Content Creation Suite",
+  "description": "A coordinated workflow for creating professional visual and written content",
+  "chars_before": 4309,
+  "chars_after": 4305
+ },
+ "clawhub_s2-v2-019": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Cross-Platform Content Production Suite",
+  "description": "End-to-end content creation workflow spanning social media posts, blog articles, and video transcripts with multilingual subtitles",
+  "chars_before": 4298,
+  "chars_after": 4290
+ },
+ "clawhub_s2-v2-020": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Content Production Workflow",
+  "description": "A coordinated service for creating, refining, and repurposing written and video content",
+  "chars_before": 4966,
+  "chars_after": 4958
+ },
+ "clawhub_s2-v2-021": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```markdown",
+  "header_kind": "fence+frontmatter",
+  "name": "Visual Content Marketing Suite",
+  "description": "Integrated workflow for creating, summarizing, and publishing visual content across multiple platforms",
+  "chars_before": 4694,
+  "chars_after": 4682
+ },
+ "clawhub_s2-v2-022": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fenced-yaml",
+  "name": "Content Creation Pipeline",
+  "description": "A coordinated workflow for producing professional written content, blog posts, social media material, and video transcripts in a unified voice.",
+  "chars_before": 4409,
+  "chars_after": 4405
+ },
+ "clawhub_s2-v2-023": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fenced-yaml",
+  "name": "video-to-blog-content-pipeline",
+  "description": "Transforms video content into structured blog posts through automated transcription, summarization, and authoring",
+  "chars_before": 4709,
+  "chars_after": 4705
+ },
+ "clawhub_s2-v2-024": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fenced-yaml",
+  "name": "Social Media Content Production Pipeline",
+  "description": "End-to-end service for creating, editing, and publishing optimized social media content with video support",
+  "chars_before": 4345,
+  "chars_after": 4341
+ },
+ "clawhub_s2-v2-025": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Integrated Content Creation Suite",
+  "description": "A coordinated workflow for end-to-end content creation, from visual design to written content and social media strategy",
+  "chars_before": 5083,
+  "chars_after": 5075
+ },
+ "clawhub_s2-v2-026": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fenced-yaml",
+  "name": "Social Content Repurposing Workflow",
+  "description": "End-to-end service for creating, enhancing, and repurposing social media content across platforms",
+  "chars_before": 4860,
+  "chars_after": 4856
+ },
+ "clawhub_s2-v2-027": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Multi-Platform Video Content Pipeline",
+  "description": "End-to-end service for creating localized video content with subtitles and social media posts",
+  "chars_before": 4847,
+  "chars_after": 4839
+ },
+ "clawhub_s2-v2-029": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Content Production Workflow",
+  "description": "Coordinated pipeline for creating and repurposing content across social media, blogs, and video platforms",
+  "chars_before": 4459,
+  "chars_after": 4451
+ },
+ "clawhub_s2-v2-030": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fenced-yaml",
+  "name": "Social Media Content Production Pipeline",
+  "description": "End-to-end service for creating professional social media posts with generated visuals and video content support",
+  "chars_before": 4652,
+  "chars_after": 4648
+ },
+ "clawhub_s2-v2-031": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Multimedia Content Production Pipeline",
+  "description": "End-to-end service for creating and processing multimedia assets including AI-generated images, video editing, transcript extraction, and subtitle generation",
+  "chars_before": 4823,
+  "chars_after": 4815
+ },
+ "clawhub_s2-v2-032": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Content Production Pipeline",
+  "description": "A coordinated workflow for creating, summarizing, and repurposing written content \nacross multiple formats while maintaining consistent voice and quality standa",
+  "chars_before": 4850,
+  "chars_after": 4842
+ },
+ "clawhub_s2-v2-033": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fenced-yaml",
+  "name": "Creative Campaign Workflow",
+  "description": "Integrated workflow for creating and promoting visual design campaigns",
+  "chars_before": 4908,
+  "chars_after": 4904
+ },
+ "clawhub_s2-v2-034": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Content Creation Pipeline",
+  "description": "A coordinated workflow for creating, refining, and distributing written content across multiple platforms.",
+  "chars_before": 4489,
+  "chars_after": 4481
+ },
+ "clawhub_s2-v2-035": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Content Production Pipeline",
+  "description": "A coordinated workflow for creating professional social media content by drafting polished copy, optimizing platform-specific posts, and incorporating multimedi",
+  "chars_before": 4513,
+  "chars_after": 4505
+ },
+ "clawhub_s2-v2-036": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Social Media Content Production Pipeline",
+  "description": "End-to-end content creation workflow for Chinese social media platforms, combining text generation, image creation, and video processing into a unified producti",
+  "chars_before": 4331,
+  "chars_after": 4323
+ },
+ "clawhub_s2-v2-037": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```markdown",
+  "header_kind": "fence+frontmatter",
+  "name": "Visual Content Creation Suite",
+  "description": "End-to-end service for creating, refining, and deploying visual content across digital platforms",
+  "chars_before": 4474,
+  "chars_after": 4462
+ },
+ "clawhub_s2-v2-038": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Creative Content Production Workflow",
+  "description": "A coordinated workflow for producing creative content from concept to final output, integrating visual design, summarization, media processing, and writing.",
+  "chars_before": 4681,
+  "chars_after": 4673
+ },
+ "clawhub_s2-v2-039": {
+  "cell": "clawhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Creative Content Production Suite",
+  "description": "A coordinated workflow for producing high-quality creative content including visual designs,\nwritten materials, blog articles, and video transcripts. Preserves ",
+  "chars_before": 4789,
+  "chars_after": 4781
+ },
+ "skillhub_s2-v2-000": {
+  "cell": "skillhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Chinese Text Humanization Pipeline",
+  "description": "A multi-stage workflow for transforming AI-generated Chinese text into natural human-like writing",
+  "chars_before": 4165,
+  "chars_after": 4157
+ },
+ "skillhub_s2-v2-001": {
+  "cell": "skillhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fenced-yaml",
+  "name": "WeChat Article Humanization Pipeline",
+  "description": "End-to-end service for transforming AI-generated content into human-like WeChat Official Account articles",
+  "chars_before": 4612,
+  "chars_after": 4608
+ },
+ "skillhub_s2-v2-002": {
+  "cell": "skillhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fenced-yaml",
+  "name": "Financial Content Humanization Pipeline",
+  "description": "A specialized workflow for producing human-like financial articles optimized for WeChat public accounts.\nSystematically removes AI writing patterns while mainta",
+  "chars_before": 4363,
+  "chars_after": 4359
+ },
+ "skillhub_s2-v2-003": {
+  "cell": "skillhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "WeChat Content Production Suite",
+  "description": "End-to-end workflow for creating and publishing humanized WeChat Official Account articles",
+  "chars_before": 4637,
+  "chars_after": 4629
+ },
+ "skillhub_s2-v2-004": {
+  "cell": "skillhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "WeChat Official Document Publishing Workflow",
+  "description": "An end-to-end service for creating, refining, and publishing official documents on WeChat Official Accounts",
+  "chars_before": 4781,
+  "chars_after": 4773
+ },
+ "skillhub_s2-v2-005": {
+  "cell": "skillhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "WeChat Financial Article Publishing Workflow",
+  "description": "A coordinated workflow for producing professional financial articles in Caixin style,\noptimizing them for human readability, and publishing to WeChat Official A",
+  "chars_before": 3249,
+  "chars_after": 3241
+ },
+ "skillhub_s2-v2-006": {
+  "cell": "skillhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Multimedia Content Production Suite",
+  "description": "End-to-end workflow for creating branded multimedia content packages with coordinated visual and audio assets",
+  "chars_before": 4192,
+  "chars_after": 4184
+ },
+ "skillhub_s2-v2-007": {
+  "cell": "skillhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "WeChat Content Humanization Pipeline",
+  "description": "A continuous workflow for transforming AI-generated Chinese content into human-like WeChat articles ready for publication",
+  "chars_before": 4828,
+  "chars_after": 4820
+ },
+ "skillhub_s2-v2-008": {
+  "cell": "skillhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "Official Document Refinement Workflow",
+  "description": "A coordinated skill chain for preparing polished Chinese official documents with humanized phrasing and institutional tone",
+  "chars_before": 4019,
+  "chars_after": 4011
+ },
+ "skillhub_s2-v2-009": {
+  "cell": "skillhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fence+frontmatter",
+  "name": "AI-Optimized Financial Content Production Pipeline",
+  "description": "A comprehensive workflow for creating human-like financial articles optimized for WeChat public accounts, with integrated AI trace removal and style refinement",
+  "chars_before": 4146,
+  "chars_after": 4138
+ },
+ "skillhub_s2-v2-010": {
+  "cell": "skillhub_s2",
+  "original_first_line": "```yaml",
+  "header_kind": "fenced-yaml",
+  "name": "AI-to-Human Content Refinement Pipeline",
+  "description": "A multi-stage workflow for transforming AI-generated content into polished human-like writing, specifically optimized for financial publications",
+  "chars_before": 5402,
+  "chars_after": 5398
+ },
+ "skillhub_s2-v2-011": {
+  "cell": "skillhub_s2",
+  "original_first_line": "```markdown",
+  "header_kind": "fence+frontmatter",
+  "name": "WeChat Article Production Pipeline",
+  "description": "End-to-end service for creating humanized, AI-optimized financial articles for WeChat Official Accounts",
+  "chars_before": 3775,
+  "chars_after": 3763
+ }
+}

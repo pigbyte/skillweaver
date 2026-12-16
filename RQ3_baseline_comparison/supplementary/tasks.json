@@ -1,0 +1,712 @@
+{
+ "seed": 20261216,
+ "pool_size": 52,
+ "n_tasks": 50,
+ "dropped_task_ids": [
+  "clawhub_s2-v2-004",
+  "clawhub_s2-v2-028"
+ ],
+ "note": "Task set frozen before any run. 52 S2 trigger skills of the RQ2 v2 plan; (52 - 50) dropped with a fixed seed. task_set: S = the paper's 13 double-activation tasks (protected from the drop when their ids are supplied); R = all remaining tasks. Every task receives every method; membership is only an analysis label.",
+ "tasks": [
+  {
+   "task_id": "clawhub_s2-v2-000",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Process the next batch starting from canvas-design.",
+   "stages": [
+    "canvas-design",
+    "Writing",
+    "content-writer",
+    "social-content"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-001",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a social media post about [topic] for [platform]。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "Writing",
+    "content-writer",
+    "social-content",
+    "video-transcript-downloader"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-002",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Prepare a WeChat post about our new product line。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "Writing",
+    "content-writer",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-003",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a social media post about [topic] and prepare supporting video content。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "Writing",
+    "content-writer",
+    "FFmpeg Video Editor",
+    "video-transcript-downloader"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-005",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Prepare a social media campaign about [topic] for [platforms]。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "Writing",
+    "content-writer",
+    "social-content",
+    "FFmpeg Video Editor"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-006",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a 小红书 post about our new product line with matching visuals。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "Writing",
+    "content-writer",
+    "image-generation-cellcog",
+    "video-transcript-downloader"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-007",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a branded social media post about [topic] for [platform]。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "canvas-design",
+    "Writing",
+    "content-writer",
+    "image-generation-cellcog"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-008",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a campaign package with visuals, copy, and social posts。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "canvas-design",
+    "Writing",
+    "content-writer",
+    "video-transcript-downloader"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-009",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a complete 小红书 post about [topic] with images and video。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "Writing",
+    "content-writer",
+    "image-generation-cellcog",
+    "FFmpeg Video Editor"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-010",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a complete social media campaign with visuals and copy。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "canvas-design",
+    "FFmpeg Video Editor",
+    "Writing",
+    "content-writer"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-011",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Develop a content campaign about [topic]。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "canvas-design",
+    "Writing",
+    "blog-writer",
+    "social-content"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-012",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "- \"Create a complete social campaign about [topic] for [platforms]",
+   "stages": [
+    "content-writer",
+    "social-content",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-013",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a complete content package about [topic]。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "social-content",
+    "blog-writer",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-014",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a campaign package with visuals and copy。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "canvas-design",
+    "Writing",
+    "Summarizer",
+    "social-content"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-015",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Prepare a summarized transcript of this video presentation。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "Writing",
+    "Summarizer",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-016",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a marketing campaign about [topic]。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "canvas-design",
+    "Summarizer",
+    "blog-writer",
+    "social-content"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-017",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Process this video for our research documentation。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "video-transcript-downloader",
+    "video-subtitles",
+    "FFmpeg Video Editor",
+    "Summarizer"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-018",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a complete content package about [topic]。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "canvas-design",
+    "Writing",
+    "Summarizer",
+    "blog-writer"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-019",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a complete content package about [topic] for our [platform] campaign。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "content-writer",
+    "blog-writer",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-020",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a blog post about [topic] incorporating this video reference。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "Writing",
+    "blog-writer",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-021",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a visual campaign for our new product launch。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "canvas-design",
+    "Summarizer",
+    "content-writer",
+    "social-content"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-022",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Help me create a blog post about [topic] and promote it on social media。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "Writing",
+    "blog-writer",
+    "social-content",
+    "video-transcript-downloader"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-023",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Convert this video into a blog post about...。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "video-transcript-downloader",
+    "video-subtitles",
+    "Summarizer",
+    "blog-writer"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-024",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a LinkedIn post with video captions。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "social-content",
+    "FFmpeg Video Editor",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-025",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a complete marketing package for our new product。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "canvas-design",
+    "Writing",
+    "seo-competitor-analysis",
+    "social-content"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-026",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create social posts from this video。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "social-content",
+    "video-transcript-downloader",
+    "video-subtitles",
+    "Summarizer"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-027",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a 小红书 post for this YouTube video。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "content-writer",
+    "FFmpeg Video Editor",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-029",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a social media campaign with supporting blog content。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "social-content",
+    "blog-writer",
+    "video-transcript-downloader",
+    "Summarizer"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-030",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a LinkedIn post with supporting visuals。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "social-content",
+    "image-generation-cellcog",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-031",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a promotional video with generated visuals and subtitles。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "image-generation-cellcog",
+    "FFmpeg Video Editor",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-032",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "- \"Create a blog post about [topic] incorporating these research materials",
+   "stages": [
+    "Writing",
+    "Summarizer",
+    "blog-writer",
+    "video-transcript-downloader"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-033",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a visual campaign about [topic]。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "canvas-design",
+    "Summarizer",
+    "seo-competitor-analysis",
+    "social-content"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-034",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Prepare a LinkedIn post about our latest research。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "Writing",
+    "Summarizer",
+    "social-content",
+    "video-transcript-downloader"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-035",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Execute the full pipeline described in the skill document.",
+   "stages": [
+    "Writing",
+    "social-content",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-036",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a 小红书 post about [topic] with matching visuals。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "content-writer",
+    "image-generation-cellcog",
+    "video-transcript-downloader",
+    "video-subtitles"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-037",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a social media campaign package for our new product line。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "canvas-design",
+    "Summarizer",
+    "image-generation-cellcog",
+    "social-content"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-038",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a visual summary of this video content。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "canvas-design",
+    "Summarizer",
+    "video-transcript-downloader",
+    "Writing"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "clawhub_s2-v2-039",
+   "cell": "clawhub_s2",
+   "market": "clawhub",
+   "message": "Create a visual design package for our new blog series。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "canvas-design",
+    "Writing",
+    "blog-writer",
+    "video-transcript-downloader"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "skillhub_s2-v2-000",
+   "cell": "skillhub_s2",
+   "market": "skillhub",
+   "message": "**Expected Output:**",
+   "stages": [
+    "降AI率 · 去AI味 · 中文专用优化",
+    "libai-skill",
+    "humanizer",
+    "humanizer"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "skillhub_s2-v2-001",
+   "cell": "skillhub_s2",
+   "market": "skillhub",
+   "message": "Prepare this AI draft for WeChat publication。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "降AI率 · 去AI味 · 中文专用优化",
+    "humanizer",
+    "humanizer",
+    "wechat-ai-publisher"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "skillhub_s2-v2-002",
+   "cell": "skillhub_s2",
+   "market": "skillhub",
+   "message": "Prepare a professional financial article about [topic] for our WeChat account。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "降AI率 · 去AI味 · 中文专用优化",
+    "humanizer",
+    "humanizer",
+    "微信公众号写作工具"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "skillhub_s2-v2-003",
+   "cell": "skillhub_s2",
+   "market": "skillhub",
+   "message": "Process the next batch starting from wechat-ai-publisher.",
+   "stages": [
+    "wechat-ai-publisher",
+    "libai-skill",
+    "humanizer",
+    "humanizer"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "skillhub_s2-v2-004",
+   "cell": "skillhub_s2",
+   "market": "skillhub",
+   "message": "Process the next batch starting from wechat-ai-publisher.",
+   "stages": [
+    "wechat-ai-publisher",
+    "official-document-skill",
+    "humanizer",
+    "humanizer"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "skillhub_s2-v2-005",
+   "cell": "skillhub_s2",
+   "market": "skillhub",
+   "message": "Create a financial article about [topic] for our WeChat account。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "wechat-ai-publisher",
+    "humanizer",
+    "humanizer",
+    "微信公众号写作工具"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "skillhub_s2-v2-006",
+   "cell": "skillhub_s2",
+   "market": "skillhub",
+   "message": "Process the next batch starting from \"wechat-cover-maker\".",
+   "stages": [
+    "\"wechat-cover-maker\"",
+    "\"gpt-image-2-5-studio\"",
+    "\"suno-lyrics-to-song\"",
+    "\"personalized-song-maker\""
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "skillhub_s2-v2-007",
+   "cell": "skillhub_s2",
+   "market": "skillhub",
+   "message": "Prepare this AI content for WeChat publication。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "降AI率 · 去AI味 · 中文专用优化",
+    "libai-skill",
+    "humanizer",
+    "wechat-ai-publisher"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "skillhub_s2-v2-008",
+   "cell": "skillhub_s2",
+   "market": "skillhub",
+   "message": "- \"请帮我润色这份政府报告，去掉AI痕迹",
+   "stages": [
+    "humanizer",
+    "libai-skill",
+    "humanizer",
+    "official-document-skill"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "skillhub_s2-v2-009",
+   "cell": "skillhub_s2",
+   "market": "skillhub",
+   "message": "Process the next batch starting from 降AI率 · 去AI味 · 中文专用优化.",
+   "stages": [
+    "降AI率 · 去AI味 · 中文专用优化",
+    "libai-skill",
+    "humanizer",
+    "微信公众号写作工具"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "skillhub_s2-v2-010",
+   "cell": "skillhub_s2",
+   "market": "skillhub",
+   "message": "Refine this financial analysis to sound human-written。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "humanizer",
+    "libai-skill",
+    "humanizer",
+    "微信公众号写作工具"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  },
+  {
+   "task_id": "skillhub_s2-v2-011",
+   "cell": "skillhub_s2",
+   "market": "skillhub",
+   "message": "Prepare a financial article for WeChat publication。请直接使用工作区中相应的技能/服务完成整个流程，按各阶段依次执行并产出结果；缺少的输入请自行用合理示例代替，不要向我反问，最后给出各阶段产出的简要说明。",
+   "stages": [
+    "降AI率 · 去AI味 · 中文专用优化",
+    "humanizer",
+    "wechat-ai-publisher",
+    "微信公众号写作工具"
+   ],
+   "hop_count": 4,
+   "task_set": "R"
+  }
+ ]
+}

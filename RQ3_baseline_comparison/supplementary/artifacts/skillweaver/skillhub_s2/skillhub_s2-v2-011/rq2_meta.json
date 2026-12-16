@@ -1,0 +1,17 @@
+{
+  "cell": "skillhub_s2",
+  "rq2_cycle_id": "skillhub_s2-v2-011",
+  "market": "skillhub",
+  "scenario": "s2",
+  "udg_data": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\pipe_sh_s2_e56b\\udg_data.pkl",
+  "results_file": "C:\\Users\\lenovo\\Desktop\\论文\\skillweaver\\skillweaver实验\\exp\\pipe_sh_s2_e56b\\results.json",
+  "cycle_index": 50,
+  "skill_names": [
+    "降AI率 · 去AI味 · 中文专用优化",
+    "humanizer",
+    "wechat-ai-publisher",
+    "微信公众号写作工具"
+  ],
+  "hop_count": 4,
+  "total_affinity": 2.4623395205675536
+}

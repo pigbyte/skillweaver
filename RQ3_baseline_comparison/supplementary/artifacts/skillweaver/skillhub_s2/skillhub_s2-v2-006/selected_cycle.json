@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_126",
+  "skill_sequence": [
+    "skill_\"wechat-cover-maker\"_b72459b8",
+    "skill_\"gpt-image-2-5-studio\"_138d87e8",
+    "skill_\"suno-lyrics-to-song\"_891c6e09",
+    "skill_\"personalized-song-maker\"_ac867648"
+  ],
+  "skill_names": [
+    "\"wechat-cover-maker\"",
+    "\"gpt-image-2-5-studio\"",
+    "\"suno-lyrics-to-song\"",
+    "\"personalized-song-maker\""
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.4774837513444172,
+  "avg_semantic_sim": 0.011236459453681277,
+  "cycle_nodes": [
+    "skill_\"wechat-cover-maker\"_b72459b8_action_0",
+    "skill_\"gpt-image-2-5-studio\"_138d87e8_action_0",
+    "skill_\"suno-lyrics-to-song\"_891c6e09_action_0",
+    "skill_\"personalized-song-maker\"_ac867648_action_0"
+  ],
+  "unique_skills": [
+    "skill_\"gpt-image-2-5-studio\"_138d87e8",
+    "skill_\"personalized-song-maker\"_ac867648",
+    "skill_\"suno-lyrics-to-song\"_891c6e09",
+    "skill_\"wechat-cover-maker\"_b72459b8"
+  ]
+}

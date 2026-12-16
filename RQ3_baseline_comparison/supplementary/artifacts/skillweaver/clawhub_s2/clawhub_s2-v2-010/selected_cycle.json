@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle_124",
+  "skill_sequence": [
+    "skill_canvas-design_89876195",
+    "skill_FFmpeg Video Editor_2edb00cc",
+    "skill_Writing_265f6e18",
+    "skill_content-writer_0fa32d5c"
+  ],
+  "skill_names": [
+    "canvas-design",
+    "FFmpeg Video Editor",
+    "Writing",
+    "content-writer"
+  ],
+  "unique_skill_count": 4,
+  "hop_count": 4,
+  "total_affinity": 2.3222365902302737,
+  "avg_semantic_sim": 0.01019715852522849,
+  "cycle_nodes": [
+    "skill_canvas-design_89876195_action_0",
+    "skill_FFmpeg Video Editor_2edb00cc_action_0",
+    "skill_Writing_265f6e18_action_0",
+    "skill_content-writer_0fa32d5c_action_0"
+  ],
+  "unique_skills": [
+    "skill_FFmpeg Video Editor_2edb00cc",
+    "skill_Writing_265f6e18",
+    "skill_canvas-design_89876195",
+    "skill_content-writer_0fa32d5c"
+  ]
+}
