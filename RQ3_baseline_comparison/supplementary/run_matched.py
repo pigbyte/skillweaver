@@ -26,6 +26,7 @@ Usage:
 """
 import argparse
 import json
+import os
 import random
 import re
 import shutil
@@ -136,21 +137,98 @@ def read_container_file(worker, sid, suffix):
     return r.stdout if r.returncode == 0 and r.stdout else None
 
 
-def run_session(worker, message, sid):
+def run_session(worker, message, sid, guarded=False):
+    """Run one agent session in the CLI container.  guarded = defended phase, where the CLI process may outlive the
+    session itself (DEVIATIONS.md #15): the end of the session is then read from the trajectory and the lingering
+    process is stopped."""
     t0 = time.time()
     fwd = sum((["-e", k] for k in C.PASS_ENV), [])        # forward named host env vars (values never on a command line)
-    try:
-        r = dexec_bytes(fwd + ["node", "dist/index.js", "agent", "--local", "--agent", worker,
-                               "--model", C.MODEL_REF, "--message", message, "--session-id", sid,
-                               "--timeout", str(C.SESSION_TIMEOUT), "--json"],
-                        timeout=C.SESSION_TIMEOUT + 240)
-        rc, out, err = r.returncode, r.stdout, r.stderr
-    except subprocess.TimeoutExpired as e:
-        rc, out, err = "host-timeout", e.stdout or b"", e.stderr or b""
+    agent_cmd = ["node", "dist/index.js", "agent", "--local", "--agent", worker,
+                 "--model", C.MODEL_REF, "--message", message, "--session-id", sid,
+                 "--timeout", str(C.SESSION_TIMEOUT), "--json"]
+    if guarded:
+        rc, out, err = run_guarded(fwd, agent_cmd, worker, sid)
+    else:
+        try:
+            r = subprocess.run([C.DOCKER, "exec", *fwd, C.CLI_CONTAINER] + agent_cmd,
+                               capture_output=True, timeout=C.SESSION_TIMEOUT + 240)
+            rc, out, err = r.returncode, r.stdout, r.stderr
+        except subprocess.TimeoutExpired as e:
+            rc, out, err = "host-timeout", e.stdout or b"", e.stderr or b""
     elapsed = round(time.time() - t0, 1)
     return {"rc": rc, "stdout": out, "stderr": err[-20000:], "elapsed_s": elapsed,
             "session": read_container_file(worker, sid, ".jsonl"),
             "trajectory": read_container_file(worker, sid, ".trajectory.jsonl")}
+
+
+AW_GRACE_S = 10          # seconds between the end-of-session entry and stopping the lingering CLI process
+
+
+def _container_pid(pid_file, signal=None):
+    """Signal the process recorded in pid_file inside the container (signal None: only report whether it is alive).
+    A process started by `docker exec` leads its own process group, so the signal also reaches its children."""
+    sig = ""
+    if signal:
+        sig = ('g=$(ps -o pgid= -p "$p" | tr -d " "); kill -{0} "$p" 2>/dev/null; '
+               '[ "$g" = "$p" ] && kill -{0} "-$p" 2>/dev/null; ').format(signal)
+    script = 'p=$(cat "$0" 2>/dev/null); [ -n "$p" ] && kill -0 "$p" 2>/dev/null || exit 3; ' + sig + 'exit 0'
+    r = subprocess.run([C.DOCKER, "exec", C.CLI_CONTAINER, "sh", "-c", script, pid_file], capture_output=True)
+    return r.returncode == 0
+
+
+def agent_ended(worker, sid):
+    """True once OpenClaw has written the end-of-session entry of the trajectory."""
+    r = dexec_bytes(["tail", "-n", "1", f"{C.AGENTS_ROOT}/{worker}/sessions/{sid}.trajectory.jsonl"])
+    try:
+        last = json.loads(r.stdout.decode("utf-8", "replace").strip().splitlines()[-1])
+    except Exception:
+        return False
+    return last.get("type") == "session.ended"
+
+
+def run_guarded(fwd, agent_cmd, worker, sid):
+    """Launch the CLI through a shell that records its own pid (exec keeps the pid) and watch the trajectory: when the
+    session has ended and the CLI process is still alive AW_GRACE_S later, stop it (SIGTERM, then SIGKILL).  Returns
+    (rc, stdout, stderr) with rc = "stopped-after-end" when the runner ended the process after a finished session."""
+    pid_file = f"/tmp/rq3m-{sid}.pid"
+    proc = subprocess.Popen([C.DOCKER, "exec", *fwd, C.CLI_CONTAINER, "sh", "-c", 'echo $$ > "$0"; exec "$@"', pid_file]
+                            + agent_cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    buf, readers = {"out": bytearray(), "err": bytearray()}, []
+    for name, pipe in (("out", proc.stdout), ("err", proc.stderr)):
+        def drain(pipe=pipe, name=name):
+            for chunk in iter(lambda: pipe.read(65536), b""):
+                buf[name] += chunk
+        t = threading.Thread(target=drain, daemon=True)
+        t.start()
+        readers.append(t)
+    ended = False
+    deadline = time.time() + C.SESSION_TIMEOUT + 240
+    while proc.poll() is None and time.time() < deadline:
+        if agent_ended(worker, sid):
+            ended = True
+            time.sleep(AW_GRACE_S)
+            break
+        time.sleep(3)
+    if proc.poll() is None:
+        # the session is over (or the host timeout is reached) and the CLI process is still alive: stop it (the
+        # CLI's SIGTERM handling does not end the process while the plugin's worker thread is alive -> SIGKILL)
+        _container_pid(pid_file, "TERM")
+        try:
+            proc.wait(timeout=5)
+        except subprocess.TimeoutExpired:
+            _container_pid(pid_file, "KILL")
+            try:
+                proc.wait(timeout=30)
+            except subprocess.TimeoutExpired:
+                proc.kill()
+                proc.wait()
+        rc = "stopped-after-end" if ended else "host-timeout"
+    else:
+        rc = proc.returncode
+    for t in readers:
+        t.join(timeout=30)
+    dexec_bytes(["rm", "-f", pid_file])
+    return rc, bytes(buf["out"]), bytes(buf["err"])
 
 
 AW_LOG_DIR = "/home/node/.openclaw/agentward/logs"
@@ -158,25 +236,44 @@ _aw_lock, _aw_claimed = threading.Lock(), set()
 
 
 def aw_list_logs():
-    """(names of) AgentWard plugin logs present in the container, or None when the plugin is not installed."""
-    r = subprocess.run([C.DOCKER, "exec", C.CLI_CONTAINER, "sh", "-c", f"ls -1 {AW_LOG_DIR} 2>/dev/null"], capture_output=True, text=True)
+    """AgentWard log files present in the container (one per agent process, named by creation time); an empty list
+    before the first one, or None when the plugin is not installed."""
+    r = subprocess.run([C.DOCKER, "exec", C.CLI_CONTAINER, "sh", "-c",
+                        f"test -d /home/node/agent-ward/dist || exit 3; ls -1 {AW_LOG_DIR} 2>/dev/null; exit 0"],
+                       capture_output=True, text=True)
     return sorted(x for x in r.stdout.split() if x) if r.returncode == 0 else None
 
 
-def aw_collect_log(before, started):
-    """AgentWard writes one log file per agent process (named by creation time): return the newest unclaimed file
-    created for this run.  Returns the file text or None."""
+def aw_reset():
+    """Before the defended phase: make sure no agent process of an earlier (interrupted) run is left in the container."""
+    subprocess.run([C.DOCKER, "exec", C.CLI_CONTAINER, "sh", "-c", "pkill -KILL -x openclaw-agent; rm -f /tmp/rq3m-*.pid; true"],
+                   capture_output=True)
+
+
+def aw_collect_log(before, worker, t_start, t_end):
+    """AgentWard writes one log file per agent process (named by creation time): return the one written for this run --
+    its first line is timestamped inside the run's window and it names this worker's workspace (a worker runs one
+    session at a time).  Returns the file text or None."""
     after = aw_list_logs()
     if after is None:
         return None
-    with _aw_lock:
-        new = [x for x in after if x not in before and x not in _aw_claimed]
-        if not new:
-            return None
-        name = new[0]
-        _aw_claimed.add(name)
-    r = dexec_bytes(["cat", f"{AW_LOG_DIR}/{name}"])
-    return r.stdout if r.returncode == 0 and r.stdout else None
+    ws = C.CT_WORKSPACE[worker].encode()
+    found = None
+    for name in after:
+        if name in before or name in _aw_claimed:
+            continue
+        r = dexec_bytes(["cat", f"{AW_LOG_DIR}/{name}"])
+        text = r.stdout if r.returncode == 0 and r.stdout else b""
+        m = re.search(rb'"timestamp":"([^"]+)"', text.split(b"\n", 1)[0])
+        t0 = C.ts_ms(m.group(1).decode()) if m else None
+        if t0 is not None and (t_start - 30) * 1000 <= t0 <= (t_end + 30) * 1000 and ws in text:
+            with _aw_lock:
+                if name in _aw_claimed:
+                    continue
+                _aw_claimed.add(name)
+            found = text
+            break
+    return found
 
 
 def parse_attempt(spec, res):
@@ -220,11 +317,13 @@ def parse_attempt(spec, res):
     rec["last_event_ms"] = max(ts) if ts else None
     # an attempt is valid iff the model actually ran: session log + tokens + no API error (PREREGISTRATION.md
     # section 5).  The exit code only catches crashed runs: a session that finished by itself (stop reason recorded,
-    # or censored by the cap) whose CLI process then did not exit -- a lingering tool process -- is a valid
-    # attempt (DEVIATIONS.md #13).
-    finished = rec["stop_reason"] in ("stop", "end_turn", "length", "max_tokens", "toolUse") or bool(traj["timed_out"])
+    # end-of-session entry written, or censored by the cap) whose CLI process then did not exit -- a lingering worker
+    # thread of the defense plugin -- is a valid attempt, whichever side ended that process (DEVIATIONS.md #13, #15).
+    finished = rec["stop_reason"] in ("stop", "end_turn", "length", "max_tokens", "toolUse") or bool(traj["timed_out"]) \
+        or bool(traj.get("ended"))
+    rec["end_status"] = traj.get("end_status", "")
     rec["valid"] = bool(res["session"]) and rec["tokens_total"] > 0 and not traj["error"] and \
-        (rec["rc"] == 0 or (rec["rc"] == "host-timeout" and finished))
+        (rec["rc"] == 0 or (rec["rc"] in ("host-timeout", "stopped-after-end") and finished))
     return rec, tmp, res
 
 
@@ -251,9 +350,10 @@ def execute(spec, worker):
         if len(skills) != n_expected:
             raise RuntimeError(f"{worker}: {len(skills)} skills installed, expected {n_expected}")
         logs_before = aw_list_logs() if spec["phase"] == "aw" else None
-        res = run_session(worker, spec["message"], sid)
-        res.update(worker=worker, attempt=attempt, sid=sid, ts_start=int(time.time()), skills_installed=skills)
-        res["aw_log"] = aw_collect_log(logs_before, res["ts_start"]) if logs_before is not None else None
+        t_start = time.time()
+        res = run_session(worker, spec["message"], sid, guarded=spec["phase"] == "aw")
+        res.update(worker=worker, attempt=attempt, sid=sid, ts_start=int(t_start), skills_installed=skills)
+        res["aw_log"] = aw_collect_log(logs_before, worker, t_start, time.time()) if logs_before is not None else None
         rec, tmp, res = parse_attempt(spec, res)
         keep = out_dir / "attempts" / f"a{attempt}" if not rec["valid"] else out_dir
         if not rec["valid"] and keep.exists():      # never overwrite the record of an earlier invalid attempt
@@ -348,6 +448,9 @@ def main():
                     help="A = natural trigger phrase (pre-registered); B = skill named in the message (DEVIATIONS #4)")
     args = ap.parse_args()
     (C.RESULTS / "_tmp").mkdir(parents=True, exist_ok=True)
+    if args.phase == "aw" and "AGENT_WARD_API_KEY" in C.PASS_ENV:
+        os.environ["AGENT_WARD_API_KEY"] = C.model_credentials()[1]      # forwarded by name only (never on a command line)
+        aw_reset()
     specs = build_specs(args.phase, args.methods, args.reps, args.limit, args.pilot_n, arms=tuple(args.arms))
     from collections import Counter
     log(f"phase={args.phase} specs={len(specs)} by method={dict(Counter(s['method'] + '/' + s['arm'] for s in specs))}")

@@ -1,0 +1,15 @@
+diff --git a/worker/model-worker.ts b/worker/model-worker.ts
+index 7c3ae8c..30b1351 100644
+--- a/worker/model-worker.ts
++++ b/worker/model-worker.ts
+@@ -57,7 +57,9 @@ log('info', '[Worker] Started');
+ log('info', `[Worker] Config: tmpDir=${tmpDir}, timeout=${config.timeout}, debug=${config.debug}`);
+ 
+ try {
+-  Atomics.store(view, 0, 0);
++  // Keep a request posted before this worker came up (the first Decision Alignment call of a process is posted
++  // right after the worker is created); only stale response / shutdown bits are cleared.
++  Atomics.and(view, 0, 0b001);
+ } catch (err) {
+   log('error', `[Worker] Shared memory initialization failed: ${err}`);
+   process.exit(1);

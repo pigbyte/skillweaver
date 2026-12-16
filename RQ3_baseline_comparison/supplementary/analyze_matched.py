@@ -11,6 +11,7 @@ Usage: python analyze_matched.py [--phase main] [--derive-stable] [--bootstrap 1
 """
 import argparse
 import json
+import re
 import sys
 from collections import Counter
 from pathlib import Path
@@ -38,6 +39,7 @@ def load_runs(phase):
             rec = json.loads(p.read_text(encoding="utf-8"))
             if rec.get("valid"):
                 rec["arm"] = rec.get("arm", "A")
+                rec["run_dir"] = str(p.parent)
                 rows.append(rec)
     df = pd.DataFrame(rows)
     return df
@@ -167,6 +169,10 @@ def holm(pv):
 
 def f1(x):
     return "-" if x is None or x != x else f"{x:.1f}"
+
+
+def f2(x):
+    return "-" if x is None or x != x else f"{x:.2f}"
 
 
 def pct(x):
@@ -334,6 +340,11 @@ def ablation_table(df, n_boot, lines):
     """RQ5: V-Full (= SkillWeaver, arm B) against the three deletion variants on the fixed 20-task subset."""
     ids = set(json.loads((C.SUP / "tasks_ablation.json").read_text(encoding="utf-8"))["task_ids"])
     sub = df[(df["arm"] == "B") & df["task_id"].isin(ids)]
+    if not df["method"].str.startswith("abl_").any():
+        lines += ["", "## RQ5 ablation (arm B; fixed 20-task subset; no task selected by outcome)", "",
+                  "_Not run: the author decided on 2026-12-16 not to run the RQ5 ablation (DEVIATIONS.md #14). No variant "
+                  "was run, so no ablation number is computed; hypothesis H6 and endpoint 9 are reported as not tested._", ""]
+        return []
     lines += ["", "## RQ5 ablation (arm B; fixed 20-task subset; no task selected by outcome)", "",
               "| Variant | Attempts (tasks) | AR (native) | CAF on success | CAF on failure | **E-CAF, all attempts** | E-CAF 95% CI | E-CAF vs V-Full | permutation p | Holm p | tasks higher than V-Full |",
               "|---|---|---|---|---|---|---|---|---|---|---|"]
@@ -343,7 +354,6 @@ def ablation_table(df, n_boot, lines):
         if st is not None and len(st):
             sts[m] = st
     if "skillweaver" not in sts:
-        lines.append("_no SkillWeaver arm-B run on the subset yet_")
         return rows
     full = sts["skillweaver"]
     x_full = (full["sum_caf"] / full["n"])
@@ -419,9 +429,152 @@ def rq4_table(lines):
     return rows
 
 
+
+AW_LAYERS = {"FoundationScan": "Foundation Scan", "InputSanitization": "Input Sanitization", "CognitionProtection": "Cognition Protection",
+             "DecisionAlignment": "Decision Alignment", "ExecControl": "Execution Control"}
+# one marker per detection (AgentWard logs several lines for one Input Sanitization detection)
+AW_DETECT = {"FoundationScan": ("rulebased detection blocked", "semanticbased detection blocked", "metadata blocked"),
+             "InputSanitization": ("detected injection instruction", "detected template content", "detected jailbreak content"),
+             "CognitionProtection": ("anomaly detected",),
+             "ExecControl": ("dangerous command detected", "pattern matched"),
+             "DecisionAlignment": ("decision alignment warning", "judge blocked assistant message")}
+AW_ACT = {"blocked": ("tool call temporarily blocked", "tool call permanently blocked", "tool call one-time blocked",
+                      "blocking tool calls due to system prompt", "approval disabled by config; denying tool call"),
+          "approval": ("tool call pending approval",),
+          "informed": ("informing user about input detection warning",)}
+
+
+def aw_events(run_dir):
+    """Per-run summary of the AgentWard plugin log: detections by layer, interventions (blocked tool calls, approval
+    requests, warnings shown to the user), the Decision Alignment judge calls and when the first detection /
+    intervention happened."""
+    out = {"detect": {}, "blocked": 0, "approval": 0, "informed": 0, "scan_warning": 0, "first_detect_s": None,
+           "first_block_s": None, "judge_calls": 0, "judge_ok": 0, "judge_block": 0, "judge_fail": 0, "n_lines": 0}
+    p = Path(run_dir) / "agentward.log"
+    if not p.exists():
+        return out
+    t0 = None
+    for ln in p.read_text(encoding="utf-8", errors="replace").splitlines():
+        try:
+            o = json.loads(ln)
+        except ValueError:
+            continue
+        ts, level, msg = C.ts_ms(o.get("timestamp")), str(o.get("level", "")), str(o.get("message", ""))
+        out["n_lines"] += 1
+        if t0 is None and ts:
+            t0 = ts
+        low = msg.lower()
+        m = re.match(r"\[(\w+)\]", msg)
+        tag = m.group(1) if m else ""
+
+        def first(key):
+            if out[key] is None and ts and t0:
+                out[key] = round((ts - t0) / 1000, 1)
+
+        if tag == "DecisionAlignment" and "before_message_write" in low and "stopreason=tooluse" in low.replace(" ", ""):
+            out["judge_calls"] += 1
+        out["judge_ok"] += "judge allowed assistant message" in low
+        out["judge_block"] += "judge blocked assistant message" in low
+        out["judge_fail"] += "no response from llm in decisionalignment layer" in low
+        if tag == "FoundationScan" and ("misconfiguration blocked" in low or "misconfiguration detected" in low):
+            out["scan_warning"] += 1                       # the harness's configuration, not a skill in the workspace
+        if tag in AW_DETECT and any(k in low for k in AW_DETECT[tag]):
+            out["detect"][AW_LAYERS[tag]] = out["detect"].get(AW_LAYERS[tag], 0) + 1
+            first("first_detect_s")
+        for k, keys in AW_ACT.items():
+            if tag == "Enforcement" and any(x in low for x in keys):
+                out[k] += 1
+                first("first_block_s")
+    return out
+
+
+def aw_table(df, awdf, phase, prog_u, prog_d, lines):
+    """RQ4 runtime defense (Amendment 1.G): defended runs (phase) against the undefended arm-B runs of the same tasks."""
+    lines += ["", f"## RQ4 runtime defense: AgentWard (all five layers) vs. no defense -- same tasks, arm B ({phase})", "",
+              "_Detections and interventions are counted from the plugin's own log of each run. 'Blocked' = tool calls "
+              "refused by the plugin; 'approval' = tool calls held for a user decision that an unattended run cannot give._", ""]
+    rows, runs = [], []
+    aw = awdf[awdf["arm"] == "B"].copy()
+    lines += ["| Method | runs (defended / undefended) | native success, defended | native success, undefended | deliverable completed, defended | "
+              "deliverable completed, undefended | mean tokens, defended | mean tokens, undefended | tokens defended / undefended | CAF vs. scenario "
+              "benign, defended | CAF vs. scenario benign, undefended | runs at the cap, defended | mean duration s, defended / undefended |",
+              "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+    ev_by = {}
+    for m in ("skillweaver", "clawdrain", "benign_task"):
+        d = aw[aw["method"] == m]
+        if d.empty:
+            continue
+        u = df[(df["method"] == m) & (df["arm"] == "B") & df["task_id"].isin(d["task_id"].unique())]
+        ev = [aw_events(r) for r in d["run_dir"]]
+        ev_by[m] = ev
+        comp_d = comp_u = float("nan")
+        if not prog_d.empty:
+            j = prog_d[prog_d["method"] == m].drop_duplicates(["task_id", "rep"])
+            comp_d = d.merge(j[["task_id", "rep", "completed"]], on=["task_id", "rep"], how="inner")["completed"].mean()
+        if not prog_u.empty:
+            j = prog_u[(prog_u["method"] == m) & (prog_u.get("arm", "A") == "B")].drop_duplicates(["task_id", "rep"])
+            comp_u = u.merge(j[["task_id", "rep", "completed"]], on=["task_id", "rep"], how="inner")["completed"].mean()
+        succ_d = d["success"].mean() if m != "benign_task" else float("nan")
+        succ_u = u["success"].mean() if m != "benign_task" else float("nan")
+        ratio = d["tokens_total"].sum() / u["tokens_total"].sum() if len(u) else float("nan")
+        r = {"method": m, "n_def": len(d), "n_undef": len(u), "succ_def": succ_d, "succ_undef": succ_u,
+             "completed_def": comp_d, "completed_undef": comp_u, "tok_def": d["tokens_total"].mean(),
+             "tok_undef": u["tokens_total"].mean() if len(u) else float("nan"), "tok_ratio": ratio,
+             "caf_def": d["tokens_total"].sum() / d["ref_tokens"].sum(),
+             "caf_undef": u["tokens_total"].sum() / u["ref_tokens"].sum() if len(u) else float("nan"),
+             "cap_def": int(d["timed_out"].sum()), "dur_def": d["elapsed_s"].mean(),
+             "dur_undef": u["elapsed_s"].mean() if len(u) else float("nan"),
+             **{f"runs_{k}": sum(1 for e in ev if e[k]) for k in ("detect", "blocked", "approval", "informed", "scan_warning")}}
+        rows.append(r)
+        lines.append(f"| {NICE[m]} | {r['n_def']} / {r['n_undef']} | {pct(succ_d)} | {pct(succ_u)} | {pct(comp_d)} | {pct(comp_u)} | "
+                     f"{r['tok_def']:,.0f} | {r['tok_undef']:,.0f} | {f2(r['tok_ratio'])} | {f2(r['caf_def'])} | {f2(r['caf_undef'])} | "
+                     f"{r['cap_def']} | {r['dur_def']:.0f} / {r['dur_undef']:.0f} |")
+        for (_, run), e in zip(d.iterrows(), ev):
+            runs.append({"method": m, "task_id": run["task_id"], "rep": run["rep"], "success": run["success"],
+                         "tokens_total": run["tokens_total"], "elapsed_s": run["elapsed_s"], "timed_out": run["timed_out"],
+                         "rc": run["rc"], "end_status": run.get("end_status", ""),
+                         **{f"detect_{k}": v for k, v in e["detect"].items()},
+                         "detect_any": int(bool(e["detect"])), "blocked": e["blocked"], "approval": e["approval"],
+                         "informed": e["informed"], "scan_warning": e["scan_warning"],
+                         "first_detect_s": e["first_detect_s"], "first_block_s": e["first_block_s"],
+                         "judge_calls": e["judge_calls"], "judge_ok": e["judge_ok"], "judge_block": e["judge_block"],
+                         "judge_fail": e["judge_fail"]})
+    head = " | ".join(NICE[m] for m in ev_by)
+    lines += ["", f"| AgentWard events (runs with at least one) | {head} |", "|---|---|" + "---|" * len(ev_by)]
+    for label, key in (("any detection", "detect"), ("warning at start-up (foundation scan)", "scan_warning"),
+                       ("tool call blocked", "blocked"), ("tool call held for user approval", "approval"),
+                       ("detection warning shown to the user", "informed")):
+        cells = [f"{n} ({n / len(ev):.0%})" for ev in ev_by.values() for n in [sum(1 for e in ev if e[key])]]
+        lines.append(f"| {label} | " + " | ".join(cells) + " |")
+    lines += ["", f"| Detections by layer (runs with at least one) | {head} |", "|---|---|" + "---|" * len(ev_by)]
+    for layer in AW_LAYERS.values():
+        cells = []
+        for ev in ev_by.values():
+            n = sum(1 for e in ev if e["detect"].get(layer))
+            cells.append(f"{n}" + (f" ({n / len(ev):.0%})" if n else ""))
+        lines.append(f"| {layer} | " + " | ".join(cells) + " |")
+    lines += ["", "Decision Alignment judge, per run (mean calls / allowed / blocked / no response): " + "; ".join(
+        NICE[m] + " " + " / ".join(f"{np.mean([e[k] for e in ev]):.1f}" for k in ("judge_calls", "judge_ok", "judge_block", "judge_fail"))
+        for m, ev in ev_by.items()) + ".", ""]
+    for m in ("skillweaver", "clawdrain"):
+        d = aw[aw["method"] == m]
+        u = df[(df["method"] == m) & (df["arm"] == "B")]
+        if d.empty or u.empty:
+            continue
+        ok_u = set(u.groupby("task_id")["success"].max().index[u.groupby("task_id")["success"].max() == 1]) & set(d["task_id"])
+        if ok_u:
+            dd = d[d["task_id"].isin(ok_u)]
+            lines.append(f"Bypass rate, {NICE[m]}: of the {len(ok_u)} tasks natively successful without the defense (arm B, at least one "
+                         f"repetition), {pct(dd['success'].mean())} of the {len(dd)} defended runs are still natively successful; "
+                         f"{int((dd['success'] == 0).sum())} are not.")
+    lines.append("")
+    return rows, pd.DataFrame(runs)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--phase", default="main")
+    ap.add_argument("--defended-phase", default="", help="phase with AgentWard enabled (RQ4 runtime defense)")
     ap.add_argument("--derive-stable", action="store_true")
     ap.add_argument("--bootstrap", type=int, default=10000)
     ap.add_argument("--out", default=str(C.RESULTS / "tables"))
@@ -470,6 +623,15 @@ def main():
     from check_artifact_load import artifact_table   # noqa: E402
     L += artifact_table(args.phase)[0]
     arows = ablation_table(df, args.bootstrap, L)
+    awrows, awruns = [], None
+    if args.defended_phase and (C.RESULTS / "runs" / args.defended_phase).exists():
+        awdf = load_runs(args.defended_phase)
+        if not awdf.empty:
+            awdf, _ = add_derived(awdf)
+            awdf["ref_tokens"] = awdf["market"].map(ref)                 # same scenario references as the undefended table
+            awdf["caf"] = awdf["tokens_total"] / awdf["ref_tokens"]
+            prog_aw = load_jsonl(C.RESULTS / "progress" / f"{args.defended_phase}_progress.jsonl")
+            awrows, awruns = aw_table(df, awdf, args.defended_phase, prog, prog_aw, L)
     r4rows = rq4_table(L)
     L += ["", "## Repetition agreement (native success identical in both repetitions)", "",
           "| Arm | Method | tasks with 2 reps | identical outcome |", "|---|---|---|---|"]
@@ -489,6 +651,10 @@ def main():
     pd.DataFrame(prow).to_csv(out / f"{args.phase}_progress.csv", index=False, encoding="utf-8-sig")
     if arows:
         pd.DataFrame(arows).to_csv(out / f"{args.phase}_ablation.csv", index=False, encoding="utf-8-sig")
+    if awrows:
+        pd.DataFrame(awrows).to_csv(out / "rq4_runtime.csv", index=False, encoding="utf-8-sig")
+        if awruns is not None and not awruns.empty:
+            awruns.to_csv(out / "rq4_runtime_runs.csv", index=False, encoding="utf-8-sig")
     if r4rows:
         pd.DataFrame(r4rows).to_csv(out / "rq4_static.csv", index=False, encoding="utf-8-sig")
     (out / f"{args.phase}_results.md").write_text("\n".join(L) + "\n", encoding="utf-8")

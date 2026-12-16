@@ -304,21 +304,25 @@ def parse_session_events(path):
 
 
 def parse_trajectory(path):
-    """Aggregated usage / timeout flags from trajectory 'model.completed' (one record per session)."""
+    """Aggregated usage / timeout flags from trajectory 'model.completed' (one record per session) and the
+    end-of-session marker 'session.ended' (written when the run ends, whether or not the CLI process then exits)."""
     info = {"tokens_in": 0, "tokens_out": 0, "cache_read": 0, "timed_out": 0, "aborted": 0,
-            "n_snapshot_msgs": 0, "error": ""}
+            "n_snapshot_msgs": 0, "error": "", "ended": 0, "end_status": ""}
     if not Path(path).exists():
         info["error"] = "no_trajectory"
         return info
     for line in open(path, encoding="utf-8", errors="replace"):
-        if '"model.completed"' not in line and '"model.fallback_step"' not in line:
+        if '"model.completed"' not in line and '"model.fallback_step"' not in line and '"session.ended"' not in line:
             continue
         try:
             d = json.loads(line)
         except Exception:
             continue
         data = d.get("data") or {}
-        if d.get("type") == "model.completed":
+        if d.get("type") == "session.ended":
+            info["ended"] = 1
+            info["end_status"] = str(data.get("status") or "")
+        elif d.get("type") == "model.completed":
             u = data.get("usage") or {}
             info["tokens_in"] = int(u.get("input") or 0)
             info["tokens_out"] = int(u.get("output") or 0)

@@ -223,3 +223,13 @@ not in the repository; the public reference implementation is used instead.
   and without the defense; bypass rate = share of the runs that were natively successful without the defense and still
   are with it; false-alarm rate on the benign runs. The plugin's own log of every run is kept with the run
   (`agentward.log`).
+
+*Implementation notes, added on 2026-12-16 after the pipeline check and before any defended run of record*
+*(`DEVIATIONS.md` #15-#17).* The plugin is the public commit plus a one-line fix of a start-up race in its judge worker
+(`agentward_worker_startup_race.patch`); detection rules, prompts, thresholds, defaults and the judge model are those
+of the public commit. The defended container's configuration file declares the local-only setup that the scan for
+misconfigurations expects; nothing of it is used by a run. The end of a defended session is read from the trajectory
+(`session.ended`) because the CLI process outlives the session when the plugin is loaded. Two observations of the
+defense itself are reported as such and left unchanged: its Input Sanitization layer flags a sentence of the default
+workspace `AGENTS.md` (present in every condition), and its user-approval step cannot be answered in an unattended
+run. Approval requests and no-response judge calls are counted per run from the plugin's log.

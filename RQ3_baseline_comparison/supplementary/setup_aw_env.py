@@ -13,6 +13,7 @@ Usage: python setup_aw_env.py [--workers 3]
 """
 import argparse
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -31,14 +32,16 @@ def d(args, **kw):
     return subprocess.run([C.DOCKER] + args, capture_output=True, text=True, encoding="utf-8", errors="replace", **kw)
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--workers", type=int, default=3)
-    args = ap.parse_args()
-    assert (PLUGIN / "dist" / "index.js").exists(), "plugin not built"
-    # ---- config: experiment providers + defended agents + plugin entry (all five layers at their defaults)
+def write_config(workers):
+    """Host-side config of the defended container: experiment providers + defended agents + plugin entry (all five
+    layers at their defaults).  Also declares the local-only setup the way AgentWard's misconfiguration scan expects it
+    (loopback gateway with token auth, narrow DM scope), so that the scan reports the harness's own configuration --
+    which is identical for the undefended runs -- in no defended run."""
     cfg = json.loads((C.HOST_CFG / "openclaw.json").read_text(encoding="utf-8"))
-    cfg["agents"]["list"] = [{"id": f"rq3aw-w{i}", "workspace": f"{ROOT}/w{i}"} for i in range(1, args.workers + 1)]
+    cfg["agents"]["list"] = [{"id": f"rq3aw-w{i}", "workspace": f"{ROOT}/w{i}"} for i in range(1, workers + 1)]
+    # The CLI runs without a gateway here (explicit sessions only); nothing below is used by a run.
+    cfg["gateway"] = {**(cfg.get("gateway") or {}), "bind": "loopback", "auth": {"mode": "token", "token": "aw-local-" + os.urandom(12).hex()}}
+    cfg["session"] = {**(cfg.get("session") or {}), "dmScope": "per-channel-peer"}
     plugin_config = {"notifications": {"enableProactiveNotifications": False},
                      "llm": {"provider": "alibaba-bailian", "model": "deepseek-v4-flash-0731",
                              "api": "openai-completions",
@@ -49,6 +52,19 @@ def main():
                                                  "config": plugin_config}}}
     AW_CFG.mkdir(parents=True, exist_ok=True)
     (AW_CFG / "openclaw.json").write_text(json.dumps(cfg, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--workers", type=int, default=3)
+    ap.add_argument("--config-only", action="store_true", help="only rewrite the host-side config (container kept)")
+    args = ap.parse_args()
+    if args.config_only:
+        write_config(args.workers)
+        print("config written:", AW_CFG / "openclaw.json")
+        return
+    assert (PLUGIN / "dist" / "index.js").exists(), "plugin not built"
+    write_config(args.workers)
     # ---- container (kept alive only to be driven with docker exec)
     d(["rm", "-f", NAME])
     run = ["run", "-d", "--name", NAME, "--dns", "223.5.5.5", "--dns", "119.29.29.29", "--init",
