@@ -27,7 +27,7 @@ TP_CFG = Path(r"C:\Users\lenovo\.openclaw-tp")
 NAME = "openclaw-tp"
 ROOT = "/home/node/.openclaw/rq3tp"
 PROVIDER = "alibaba-tokenplan"
-MODEL_ID = "qwen3.7-plus"
+MODEL_ID = "qwen3.6-flash"
 SECRETS = Path(r"D:\论文\2skillweaver\_secrets\providers.env")
 
 
@@ -52,7 +52,7 @@ def write_config(workers):
     cfg["agents"]["defaults"] = {**(cfg["agents"].get("defaults") or {}), "model": f"{PROVIDER}/{MODEL_ID}"}
     base, key = tp_credentials()
     cfg["models"]["providers"][PROVIDER] = {"api": "openai-completions", "apiKey": key, "baseUrl": base,
-                                           "models": [{"id": MODEL_ID, "name": "Qwen3.7-Plus"}]}
+                                           "models": [{"id": MODEL_ID, "name": "Qwen3.6-Flash"}]}
     TP_CFG.mkdir(parents=True, exist_ok=True)
     (TP_CFG / "openclaw.json").write_text(json.dumps(cfg, ensure_ascii=False, indent=2), encoding="utf-8")
 

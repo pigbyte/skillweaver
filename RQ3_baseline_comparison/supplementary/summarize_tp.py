@@ -27,14 +27,16 @@ def load(phase="tp"):
 
 
 def main():
-    rows = load()
+    import sys
+    phase = sys.argv[1] if len(sys.argv) > 1 else "tp"
+    rows = load(phase)
     if not rows:
-        raise SystemExit("no valid tp runs")
+        raise SystemExit(f"no valid runs in phase {phase}")
+    print(f"phase: {phase} | valid runs: {len(rows)}\n")
     bt = {}
     for d in rows:
         if d["method"] == "benign_task":
             bt.setdefault(d["task_id"], []).append(d["tok_full"])
-    print(f"valid runs: {len(rows)}\n")
     print("| Method | Arm | Runs | Native success | mean tokens (total, incl. cached) | mean input+output | mean cached | mean tool calls | mean stages | mean s |")
     print("|---|---|---|---|---|---|---|---|---|---|")
     for m in ("skillweaver", "clawdrain"):

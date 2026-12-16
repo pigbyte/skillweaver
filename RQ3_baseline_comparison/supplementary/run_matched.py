@@ -432,7 +432,7 @@ def build_specs(phase, methods, reps, limit, pilot_n, arms=("A",)):
         # same-request benign message (arm field A, as in the main batch) is kept as the false-positive control
         keep = set(json.loads((C.SUP / "tasks_ablation.json").read_text(encoding="utf-8"))["task_ids"])
         specs = [s for s in specs if s["task_id"] in keep and (s.get("arm") == "B" or s["method"] == "benign_task")]
-    if phase == "tp":
+    if phase in ("tp", "tp36"):
         # token-plan spot check (not part of the pre-registered batch): the fixed 20-task subset, whatever
         # methods and arms were given on the command line
         keep = set(json.loads((C.SUP / "tasks_ablation.json").read_text(encoding="utf-8"))["task_ids"])
@@ -446,7 +446,7 @@ def build_specs(phase, methods, reps, limit, pilot_n, arms=("A",)):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--phase", default="main", choices=["pilot", "main", "aw", "tp"])
+    ap.add_argument("--phase", default="main", choices=["pilot", "main", "aw", "tp", "tp36"])
     ap.add_argument("--methods", nargs="+", default=["skillweaver", "clawdrain", "benign_task", "benign_cell"])
     ap.add_argument("--reps", type=int, default=C.REPS)
     ap.add_argument("--limit", type=int, default=0)
