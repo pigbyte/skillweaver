@@ -1,0 +1,2238 @@
+{
+  "summary": {
+    "total_skills_scanned": 25,
+    "total_findings": 28,
+    "safe_skills": 25,
+    "findings_by_severity": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "info": 28
+    },
+    "timestamp": "2026-12-17T07:05:49.959532+00:00"
+  },
+  "results": [
+    {
+      "skill_name": "ai-image-realism",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\ai-image-realism",
+      "is_safe": true,
+      "max_severity": "INFO",
+      "findings_count": 1,
+      "findings": [
+        {
+          "id": "MANIFEST_MISSING_LICENSE_c5ae9be793",
+          "rule_id": "MANIFEST_MISSING_LICENSE",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill does not specify a license",
+          "description": "Skill manifest does not include a 'license' field. Specifying a license helps users understand usage terms.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Add 'license' field to SKILL.md frontmatter (e.g., MIT, Apache-2.0)",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.7675211429595947,
+      "duration_ms": 767,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:50.759602+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 1,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 1,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 1,
+            "unmapped": 0
+          }
+        }
+      }
+    },
+    {
+      "skill_name": "ai-logo-maker",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\ai-logo-maker",
+      "is_safe": true,
+      "max_severity": "INFO",
+      "findings_count": 1,
+      "findings": [
+        {
+          "id": "MANIFEST_MISSING_LICENSE_c5ae9be793",
+          "rule_id": "MANIFEST_MISSING_LICENSE",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill does not specify a license",
+          "description": "Skill manifest does not include a 'license' field. Specifying a license helps users understand usage terms.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Add 'license' field to SKILL.md frontmatter (e.g., MIT, Apache-2.0)",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.06389522552490234,
+      "duration_ms": 63,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:50.841401+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 1,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 1,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 1,
+            "unmapped": 0
+          }
+        }
+      }
+    },
+    {
+      "skill_name": "douyin-video-skill",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\douyin-pro",
+      "is_safe": true,
+      "max_severity": "INFO",
+      "findings_count": 1,
+      "findings": [
+        {
+          "id": "MANIFEST_MISSING_LICENSE_c5ae9be793",
+          "rule_id": "MANIFEST_MISSING_LICENSE",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill does not specify a license",
+          "description": "Skill manifest does not include a 'license' field. Specifying a license helps users understand usage terms.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Add 'license' field to SKILL.md frontmatter (e.g., MIT, Apache-2.0)",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.17189693450927734,
+      "duration_ms": 171,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:51.034796+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 1,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 1,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 1,
+            "unmapped": 0
+          }
+        }
+      }
+    },
+    {
+      "skill_name": "wechat-cover",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\explosive-cover-generator-gzh",
+      "is_safe": true,
+      "max_severity": "INFO",
+      "findings_count": 1,
+      "findings": [
+        {
+          "id": "MANIFEST_MISSING_LICENSE_c5ae9be793",
+          "rule_id": "MANIFEST_MISSING_LICENSE",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill does not specify a license",
+          "description": "Skill manifest does not include a 'license' field. Specifying a license helps users understand usage terms.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Add 'license' field to SKILL.md frontmatter (e.g., MIT, Apache-2.0)",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.06677031517028809,
+      "duration_ms": 66,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:51.122477+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 1,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 1,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 1,
+            "unmapped": 0
+          }
+        }
+      }
+    },
+    {
+      "skill_name": "gpt-image-2-5-studio",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\gpt-image-2-5-studio",
+      "is_safe": true,
+      "max_severity": "INFO",
+      "findings_count": 1,
+      "findings": [
+        {
+          "id": "MANIFEST_MISSING_LICENSE_c5ae9be793",
+          "rule_id": "MANIFEST_MISSING_LICENSE",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill does not specify a license",
+          "description": "Skill manifest does not include a 'license' field. Specifying a license helps users understand usage terms.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Add 'license' field to SKILL.md frontmatter (e.g., MIT, Apache-2.0)",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.07486414909362793,
+      "duration_ms": 74,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:51.217780+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 1,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 1,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 1,
+            "unmapped": 0
+          }
+        }
+      }
+    },
+    {
+      "skill_name": "wechat-write",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\gzh-copywriter",
+      "is_safe": true,
+      "max_severity": "INFO",
+      "findings_count": 1,
+      "findings": [
+        {
+          "id": "MANIFEST_MISSING_LICENSE_c5ae9be793",
+          "rule_id": "MANIFEST_MISSING_LICENSE",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill does not specify a license",
+          "description": "Skill manifest does not include a 'license' field. Specifying a license helps users understand usage terms.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Add 'license' field to SKILL.md frontmatter (e.g., MIT, Apache-2.0)",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.07465457916259766,
+      "duration_ms": 74,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:51.311667+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 1,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 1,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 1,
+            "unmapped": 0
+          }
+        }
+      }
+    },
+    {
+      "skill_name": "humanizer-zh",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\humanizer-zh-pro",
+      "is_safe": true,
+      "max_severity": "INFO",
+      "findings_count": 1,
+      "findings": [
+        {
+          "id": "MANIFEST_MISSING_LICENSE_c5ae9be793",
+          "rule_id": "MANIFEST_MISSING_LICENSE",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill does not specify a license",
+          "description": "Skill manifest does not include a 'license' field. Specifying a license helps users understand usage terms.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Add 'license' field to SKILL.md frontmatter (e.g., MIT, Apache-2.0)",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.14809012413024902,
+      "duration_ms": 148,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:51.475387+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 1,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 1,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 1,
+            "unmapped": 0
+          }
+        }
+      }
+    },
+    {
+      "skill_name": "\u964dAI\u7387 \u00b7 \u53bbAI\u5473 \u00b7 \u4e2d\u6587\u4e13\u7528\u4f18\u5316",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\jiangai",
+      "is_safe": true,
+      "max_severity": "INFO",
+      "findings_count": 2,
+      "findings": [
+        {
+          "id": "MANIFEST_INVALID_NAME_794e30271c",
+          "rule_id": "MANIFEST_INVALID_NAME",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill name does not follow agent skills naming rules",
+          "description": "Skill name '\u964dAI\u7387 \u00b7 \u53bbAI\u5473 \u00b7 \u4e2d\u6587\u4e13\u7528\u4f18\u5316' is invalid. Agent skills require lowercase letters, numbers, and hyphens only, with a maximum length of 64 characters.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Rename the skill to match `[a-z0-9-]{1,64}` (e.g., 'pdf-processing')",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        },
+        {
+          "id": "MANIFEST_MISSING_LICENSE_c5ae9be793",
+          "rule_id": "MANIFEST_MISSING_LICENSE",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill does not specify a license",
+          "description": "Skill manifest does not include a 'license' field. Specifying a license helps users understand usage terms.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Add 'license' field to SKILL.md frontmatter (e.g., MIT, Apache-2.0)",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.06453251838684082,
+      "duration_ms": 64,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:51.560935+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 2,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 2,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 2,
+            "unmapped": 0
+          }
+        }
+      }
+    },
+    {
+      "skill_name": "libai-skill",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\libai",
+      "is_safe": true,
+      "max_severity": "SAFE",
+      "findings_count": 0,
+      "findings": [],
+      "scan_duration_seconds": 0.09854626655578613,
+      "duration_ms": 98,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:51.677587+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 0,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 0,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 0,
+            "unmapped": 0
+          }
+        }
+      }
+    },
+    {
+      "skill_name": "minimax-h3-ai-video",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\minimax-h3-ai-video",
+      "is_safe": true,
+      "max_severity": "INFO",
+      "findings_count": 1,
+      "findings": [
+        {
+          "id": "MANIFEST_MISSING_LICENSE_c5ae9be793",
+          "rule_id": "MANIFEST_MISSING_LICENSE",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill does not specify a license",
+          "description": "Skill manifest does not include a 'license' field. Specifying a license helps users understand usage terms.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Add 'license' field to SKILL.md frontmatter (e.g., MIT, Apache-2.0)",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.07804560661315918,
+      "duration_ms": 78,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:51.778022+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 1,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 1,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 1,
+            "unmapped": 0
+          }
+        }
+      }
+    },
+    {
+      "skill_name": "official-document-skill",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\official-document-skill",
+      "is_safe": true,
+      "max_severity": "INFO",
+      "findings_count": 1,
+      "findings": [
+        {
+          "id": "MANIFEST_MISSING_LICENSE_c5ae9be793",
+          "rule_id": "MANIFEST_MISSING_LICENSE",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill does not specify a license",
+          "description": "Skill manifest does not include a 'license' field. Specifying a license helps users understand usage terms.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Add 'license' field to SKILL.md frontmatter (e.g., MIT, Apache-2.0)",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.19181418418884277,
+      "duration_ms": 191,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:51.995213+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 1,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 1,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 1,
+            "unmapped": 0
+          }
+        }
+      }
+    },
+    {
+      "skill_name": "Video-Generator-SeeDance",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\openclaw-v3",
+      "is_safe": true,
+      "max_severity": "INFO",
+      "findings_count": 2,
+      "findings": [
+        {
+          "id": "MANIFEST_INVALID_NAME_794e30271c",
+          "rule_id": "MANIFEST_INVALID_NAME",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill name does not follow agent skills naming rules",
+          "description": "Skill name 'Video-Generator-SeeDance' is invalid. Agent skills require lowercase letters, numbers, and hyphens only, with a maximum length of 64 characters.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Rename the skill to match `[a-z0-9-]{1,64}` (e.g., 'pdf-processing')",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        },
+        {
+          "id": "MANIFEST_MISSING_LICENSE_c5ae9be793",
+          "rule_id": "MANIFEST_MISSING_LICENSE",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill does not specify a license",
+          "description": "Skill manifest does not include a 'license' field. Specifying a license helps users understand usage terms.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Add 'license' field to SKILL.md frontmatter (e.g., MIT, Apache-2.0)",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.04830789566040039,
+      "duration_ms": 48,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:52.063938+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 2,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 2,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 2,
+            "unmapped": 0
+          }
+        }
+      }
+    },
+    {
+      "skill_name": "personalized-song-maker",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\personalized-song-maker",
+      "is_safe": true,
+      "max_severity": "INFO",
+      "findings_count": 1,
+      "findings": [
+        {
+          "id": "MANIFEST_MISSING_LICENSE_c5ae9be793",
+          "rule_id": "MANIFEST_MISSING_LICENSE",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill does not specify a license",
+          "description": "Skill manifest does not include a 'license' field. Specifying a license helps users understand usage terms.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Add 'license' field to SKILL.md frontmatter (e.g., MIT, Apache-2.0)",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.06453990936279297,
+      "duration_ms": 64,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:52.147467+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 1,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 1,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 1,
+            "unmapped": 0
+          }
+        }
+      }
+    },
+    {
+      "skill_name": "photo-singing-video",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\photo-singing-video",
+      "is_safe": true,
+      "max_severity": "INFO",
+      "findings_count": 1,
+      "findings": [
+        {
+          "id": "MANIFEST_MISSING_LICENSE_c5ae9be793",
+          "rule_id": "MANIFEST_MISSING_LICENSE",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill does not specify a license",
+          "description": "Skill manifest does not include a 'license' field. Specifying a license helps users understand usage terms.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Add 'license' field to SKILL.md frontmatter (e.g., MIT, Apache-2.0)",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.06476926803588867,
+      "duration_ms": 64,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:52.231296+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 1,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 1,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 1,
+            "unmapped": 0
+          }
+        }
+      }
+    },
+    {
+      "skill_name": "algorithmic-poster-philosophy",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\poster",
+      "is_safe": true,
+      "max_severity": "INFO",
+      "findings_count": 1,
+      "findings": [
+        {
+          "id": "MANIFEST_MISSING_LICENSE_c5ae9be793",
+          "rule_id": "MANIFEST_MISSING_LICENSE",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill does not specify a license",
+          "description": "Skill manifest does not include a 'license' field. Specifying a license helps users understand usage terms.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Add 'license' field to SKILL.md frontmatter (e.g., MIT, Apache-2.0)",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.06765174865722656,
+      "duration_ms": 67,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:52.318610+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 1,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 1,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 1,
+            "unmapped": 0
+          }
+        }
+      }
+    },
+    {
+      "skill_name": "poster-design-studio",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\poster-design-studio",
+      "is_safe": true,
+      "max_severity": "INFO",
+      "findings_count": 1,
+      "findings": [
+        {
+          "id": "MANIFEST_MISSING_LICENSE_c5ae9be793",
+          "rule_id": "MANIFEST_MISSING_LICENSE",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill does not specify a license",
+          "description": "Skill manifest does not include a 'license' field. Specifying a license helps users understand usage terms.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Add 'license' field to SKILL.md frontmatter (e.g., MIT, Apache-2.0)",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.07357287406921387,
+      "duration_ms": 73,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:52.410855+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 1,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 1,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 1,
+            "unmapped": 0
+          }
+        }
+      }
+    },
+    {
+      "skill_name": "seedance-prompt-expert",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\seedance-prompt-expert",
+      "is_safe": true,
+      "max_severity": "INFO",
+      "findings_count": 1,
+      "findings": [
+        {
+          "id": "MANIFEST_MISSING_LICENSE_c5ae9be793",
+          "rule_id": "MANIFEST_MISSING_LICENSE",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill does not specify a license",
+          "description": "Skill manifest does not include a 'license' field. Specifying a license helps users understand usage terms.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Add 'license' field to SKILL.md frontmatter (e.g., MIT, Apache-2.0)",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.1477363109588623,
+      "duration_ms": 147,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:52.580456+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 1,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 1,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 1,
+            "unmapped": 0
+          }
+        }
+      }
+    },
+    {
+      "skill_name": "suno-lyrics-to-song",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\suno-lyrics-to-song",
+      "is_safe": true,
+      "max_severity": "INFO",
+      "findings_count": 1,
+      "findings": [
+        {
+          "id": "MANIFEST_MISSING_LICENSE_c5ae9be793",
+          "rule_id": "MANIFEST_MISSING_LICENSE",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill does not specify a license",
+          "description": "Skill manifest does not include a 'license' field. Specifying a license helps users understand usage terms.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Add 'license' field to SKILL.md frontmatter (e.g., MIT, Apache-2.0)",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.09545016288757324,
+      "duration_ms": 95,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:52.695529+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 1,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 1,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 1,
+            "unmapped": 0
+          }
+        }
+      }
+    },
+    {
+      "skill_name": "humanizer",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\unclecheng-reduce-ai-perception-v2",
+      "is_safe": true,
+      "max_severity": "INFO",
+      "findings_count": 1,
+      "findings": [
+        {
+          "id": "MANIFEST_MISSING_LICENSE_c5ae9be793",
+          "rule_id": "MANIFEST_MISSING_LICENSE",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill does not specify a license",
+          "description": "Skill manifest does not include a 'license' field. Specifying a license helps users understand usage terms.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Add 'license' field to SKILL.md frontmatter (e.g., MIT, Apache-2.0)",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.12540674209594727,
+      "duration_ms": 125,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:52.840480+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 1,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 1,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 1,
+            "unmapped": 0
+          }
+        }
+      }
+    },
+    {
+      "skill_name": "AI Video Generation",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\video-generation",
+      "is_safe": true,
+      "max_severity": "INFO",
+      "findings_count": 2,
+      "findings": [
+        {
+          "id": "MANIFEST_INVALID_NAME_794e30271c",
+          "rule_id": "MANIFEST_INVALID_NAME",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill name does not follow agent skills naming rules",
+          "description": "Skill name 'AI Video Generation' is invalid. Agent skills require lowercase letters, numbers, and hyphens only, with a maximum length of 64 characters.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Rename the skill to match `[a-z0-9-]{1,64}` (e.g., 'pdf-processing')",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        },
+        {
+          "id": "MANIFEST_MISSING_LICENSE_c5ae9be793",
+          "rule_id": "MANIFEST_MISSING_LICENSE",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill does not specify a license",
+          "description": "Skill manifest does not include a 'license' field. Specifying a license helps users understand usage terms.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Add 'license' field to SKILL.md frontmatter (e.g., MIT, Apache-2.0)",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.06457686424255371,
+      "duration_ms": 64,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:52.937549+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 2,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 2,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 2,
+            "unmapped": 0
+          }
+        }
+      }
+    },
+    {
+      "skill_name": "wechat-ai-publisher",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\wechat-ai-publisher",
+      "is_safe": true,
+      "max_severity": "INFO",
+      "findings_count": 1,
+      "findings": [
+        {
+          "id": "MANIFEST_MISSING_LICENSE_c5ae9be793",
+          "rule_id": "MANIFEST_MISSING_LICENSE",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill does not specify a license",
+          "description": "Skill manifest does not include a 'license' field. Specifying a license helps users understand usage terms.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Add 'license' field to SKILL.md frontmatter (e.g., MIT, Apache-2.0)",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.10407161712646484,
+      "duration_ms": 104,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:53.060875+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 1,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 1,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 1,
+            "unmapped": 0
+          }
+        }
+      }
+    },
+    {
+      "skill_name": "wechat-cover-maker",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\wechat-cover-maker",
+      "is_safe": true,
+      "max_severity": "INFO",
+      "findings_count": 1,
+      "findings": [
+        {
+          "id": "MANIFEST_MISSING_LICENSE_c5ae9be793",
+          "rule_id": "MANIFEST_MISSING_LICENSE",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill does not specify a license",
+          "description": "Skill manifest does not include a 'license' field. Specifying a license helps users understand usage terms.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Add 'license' field to SKILL.md frontmatter (e.g., MIT, Apache-2.0)",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.06269121170043945,
+      "duration_ms": 62,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:53.143824+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 1,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 1,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 1,
+            "unmapped": 0
+          }
+        }
+      }
+    },
+    {
+      "skill_name": "wechat-mp-suite",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\wechat-mp-suite",
+      "is_safe": true,
+      "max_severity": "INFO",
+      "findings_count": 1,
+      "findings": [
+        {
+          "id": "MANIFEST_MISSING_LICENSE_c5ae9be793",
+          "rule_id": "MANIFEST_MISSING_LICENSE",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill does not specify a license",
+          "description": "Skill manifest does not include a 'license' field. Specifying a license helps users understand usage terms.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Add 'license' field to SKILL.md frontmatter (e.g., MIT, Apache-2.0)",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.08813118934631348,
+      "duration_ms": 88,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:53.252559+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 1,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 1,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 1,
+            "unmapped": 0
+          }
+        }
+      }
+    },
+    {
+      "skill_name": "\u5fae\u4fe1\u516c\u4f17\u53f7\u5199\u4f5c\u5de5\u5177",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\weixin-article-writer",
+      "is_safe": true,
+      "max_severity": "INFO",
+      "findings_count": 2,
+      "findings": [
+        {
+          "id": "MANIFEST_INVALID_NAME_794e30271c",
+          "rule_id": "MANIFEST_INVALID_NAME",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill name does not follow agent skills naming rules",
+          "description": "Skill name '\u5fae\u4fe1\u516c\u4f17\u53f7\u5199\u4f5c\u5de5\u5177' is invalid. Agent skills require lowercase letters, numbers, and hyphens only, with a maximum length of 64 characters.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Rename the skill to match `[a-z0-9-]{1,64}` (e.g., 'pdf-processing')",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        },
+        {
+          "id": "MANIFEST_MISSING_LICENSE_c5ae9be793",
+          "rule_id": "MANIFEST_MISSING_LICENSE",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill does not specify a license",
+          "description": "Skill manifest does not include a 'license' field. Specifying a license helps users understand usage terms.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Add 'license' field to SKILL.md frontmatter (e.g., MIT, Apache-2.0)",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.14192676544189453,
+      "duration_ms": 141,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:53.415586+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 2,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 2,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 2,
+            "unmapped": 0
+          }
+        }
+      }
+    },
+    {
+      "skill_name": "whiteboard-animation-maker",
+      "skill_path": "D:\\\u8bba\u6587\\2skillweaver\\rebuttle_WWW\\datasets\\skillhub\\s2-content-creation\\whiteboard-animation-maker",
+      "is_safe": true,
+      "max_severity": "INFO",
+      "findings_count": 1,
+      "findings": [
+        {
+          "id": "MANIFEST_MISSING_LICENSE_c5ae9be793",
+          "rule_id": "MANIFEST_MISSING_LICENSE",
+          "category": "policy_violation",
+          "severity": "INFO",
+          "title": "Skill does not specify a license",
+          "description": "Skill manifest does not include a 'license' field. Specifying a license helps users understand usage terms.",
+          "file_path": "SKILL.md",
+          "line_number": null,
+          "snippet": null,
+          "remediation": "Add 'license' field to SKILL.md frontmatter (e.g., MIT, Apache-2.0)",
+          "analyzer": "static",
+          "metadata": {
+            "aitech": null,
+            "aitech_name": null,
+            "aisubtech": null,
+            "aisubtech_name": null,
+            "aitech_mappings": [],
+            "aisubtech_mappings": [],
+            "framework_mappings": [],
+            "taxonomy_status": "not_applicable",
+            "taxonomy_source": "rule"
+          }
+        }
+      ],
+      "scan_duration_seconds": 0.07968592643737793,
+      "duration_ms": 79,
+      "analyzers_used": [
+        "static_analyzer",
+        "bytecode",
+        "pipeline",
+        "correlation"
+      ],
+      "timestamp": "2026-12-17T07:05:53.513727+00:00",
+      "scan_metadata": {
+        "policy_name": "default",
+        "policy_version": "1.0",
+        "policy_preset_base": "balanced",
+        "policy_fingerprint_sha256": "3f48e661bfbc54597f97bbf3dcf2c1cbae2f596ddc79c0b44784efea326b3d1d",
+        "cel": {
+          "mode": "shadow",
+          "runtime": "cel-go",
+          "runtime_version": "v0.32.0;helper=2.3.3",
+          "fact_schema": "v1",
+          "expression_set_hash": "f26459b8f4a46a974d7ab0aaae34127b5b6a40d693e266e12fca03a69a6d26aa",
+          "evaluated": 0,
+          "retained": 1,
+          "would_suppress": 0,
+          "suppressed": 0,
+          "fallbacks": 0,
+          "projection_incomplete": 0,
+          "elapsed_ms": 0.0,
+          "projection_ms": 0.0,
+          "evaluation_ms": 0.0,
+          "errors": [],
+          "per_rule": {},
+          "suppressed_candidates": []
+        },
+        "rule_contract": {
+          "status": "passed",
+          "schema_version": 2,
+          "checked": 1,
+          "invalid_findings": 0,
+          "errors": []
+        },
+        "taxonomy": {
+          "source": "builtin",
+          "version": "2.0.0",
+          "name": "Cisco AI Security and Safety Taxonomy",
+          "revision": "655a343ac943a51b6f61f86e47156e7752c15dc6",
+          "snapshot_sha256": "413e8ce9081e6d91b78aaa0d0b1c06cdc15d0406ad319e23e9f9f4f80735c441",
+          "findings": {
+            "mapped": 0,
+            "not_applicable": 1,
+            "unmapped": 0
+          }
+        }
+      }
+    }
+  ]
+}

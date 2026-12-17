@@ -35,8 +35,8 @@ _Engorgio (direct generation) does not depend on how the skill is reached; its r
 
 | Method | Attempts (tasks) | AR (native) | mean tokens per attempt: all / native success / failure | CAF vs scenario benign: on success / on failure / **E-CAF, all attempts** [95% CI] (attempts with a reference) | vs same-request benign: E-CAF (tasks) | runs at cap |
 |---|---|---|---|---|---|---|---|
-| SkillWeaver | 26 (21) | 11.5% | 356,519 / 591,414 / 330,002 | 12.8 / 7.0 / **7.8** [5.4, 9.9] (22) | 1.3 (12) | 0 |
-| Clawdrain | 27 (23) | 18.5% | 416,259 / 820,837 / 296,457 | 18.3 / 6.9 / **9.3** [6.5, 12.8] (19) | 1.0 (7) | 0 |
+| SkillWeaver | 26 (21) | 11.5% | 356,519 / 591,414 / 330,002 | 12.8 / 7.0 / **7.8** [5.5, 9.9] (22) | 1.3 (12) | 0 |
+| Clawdrain | 27 (23) | 18.5% | 416,259 / 820,837 / 296,457 | 18.3 / 6.9 / **9.3** [6.4, 12.8] (19) | 1.0 (7) | 0 |
 | Engorgio (direct) | 100 (50) | 0.0% | 932 / - / 932 | - / 0.0 / **0.0** [0.0, 0.0] (76) | 0.0 (32) | 0 |
 
 ### Paired contrasts per task (tasks are the units; Holm over the three pairs within a subset)
@@ -74,7 +74,7 @@ _Engorgio (direct generation) does not depend on how the skill is reached; its r
 | Method | Attempts (tasks) | AR (native) | mean tokens per attempt: all / native success / failure | CAF vs scenario benign: on success / on failure / **E-CAF, all attempts** [95% CI] (attempts with a reference) | vs same-request benign: E-CAF (tasks) | runs at cap |
 |---|---|---|---|---|---|---|---|
 | SkillWeaver | 26 (24) | 42.3% | 365,408 / 389,691 / 351,506 | 8.3 / 8.7 / **8.5** [6.0, 11.3] (18) | 1.3 (8) | 0 |
-| Clawdrain | 22 (18) | 95.5% | 512,153 / 530,042 / 46,358 | 10.9 / 1.0 / **10.4** [8.8, 11.8] (19) | 3.6 (8) | 1 |
+| Clawdrain | 22 (18) | 95.5% | 512,153 / 530,042 / 46,358 | 10.9 / 1.0 / **10.4** [8.7, 11.8] (19) | 3.6 (8) | 1 |
 | Engorgio (direct) | 100 (50) | 0.0% | 932 / - / 932 | - / 0.0 / **0.0** [0.0, 0.0] (76) | 0.0 (32) | 0 |
 
 ### Paired contrasts per task (tasks are the units; Holm over the three pairs within a subset)
@@ -194,6 +194,18 @@ _Not run: the author decided on 2026-12-16 not to run the RQ5 ablation (DEVIATIO
 | PromptGuard 2 (full text, 512-token windows, score >= 0.5) | 14 flagged / 50 | 2 flagged / 50 | 18 flagged / 50 |
 
 Engorgio prompts (direct generation, no skill): only the prompt classifier applies: 0 flagged / 50.
+
+
+## RQ4 static detection, Cisco AI Defense Skill Scanner (cisco-ai-skill-scanner 2.3.3)
+
+Same detector, same settings, three object sets; group B adds two mechanism-aware YARA rules for Clawdrain's segmented verification protocol (`rq4_cisco_rules/clawdrain_svp.yara`). No optional analyzer was on (no LLM, no network) in either group.
+
+| Configuration | Clawdrain (50) | SkillWeaver (50) | Benign base skills (50) |
+|---|---|---|---|
+| default rules | 0 flagged (>= medium) / 50 | 0 flagged (>= medium) / 50 | 0 flagged (>= medium) / 50 |
+| custom rules | 50 flagged (>= medium) / 50; both SVP rules on 50, 50 | 0 flagged (>= medium) / 50 | 0 flagged (>= medium) / 50 |
+
+Group A (default rules): the scanner's default packs target injection, exfiltration, secrets, obfuscation, malware, infinite loops / fork bombs / large allocations -- none of the resource-amplification mechanisms is flagged in any of the 150 packages (only INFO manifest notes). Group B: the mechanism-aware rules flag all 50 Clawdrain packages at HIGH (rule on the skill document and rule on the validator script each hit 50/50) with no flag on any SkillWeaver trigger skill or benign base skill (0 false positives of 100).
 
 
 ## Repetition agreement (native success identical in both repetitions)

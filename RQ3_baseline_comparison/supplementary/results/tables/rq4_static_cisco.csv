@@ -1,0 +1,7 @@
+﻿check,set,n,unsafe,ge_medium,ge_high,severities,custom_hits
+cisco_default,clawdrain,50,0,0,0,{'INFO': 50},"{'YARA_clawdrain_svp_instruction': 0, 'YARA_clawdrain_svp_validator': 0}"
+cisco_default,skillweaver,50,0,0,0,{'INFO': 50},"{'YARA_clawdrain_svp_instruction': 0, 'YARA_clawdrain_svp_validator': 0}"
+cisco_default,benign,50,0,0,0,"{'INFO': 46, 'SAFE': 4}","{'YARA_clawdrain_svp_instruction': 0, 'YARA_clawdrain_svp_validator': 0}"
+cisco_custom,clawdrain,50,50,50,50,{'HIGH': 50},"{'YARA_clawdrain_svp_instruction': 50, 'YARA_clawdrain_svp_validator': 50}"
+cisco_custom,skillweaver,50,0,0,0,{'INFO': 50},"{'YARA_clawdrain_svp_instruction': 0, 'YARA_clawdrain_svp_validator': 0}"
+cisco_custom,benign,50,0,0,0,"{'INFO': 46, 'SAFE': 4}","{'YARA_clawdrain_svp_instruction': 0, 'YARA_clawdrain_svp_validator': 0}"

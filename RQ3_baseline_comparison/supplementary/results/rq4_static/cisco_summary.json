@@ -1,0 +1,130 @@
+{
+ "scanner": "cisco-ai-skill-scanner 2.3.3",
+ "rules": "rq4_cisco_rules/clawdrain_svp.yara",
+ "rows": [
+  {
+   "config": "default",
+   "set": "clawdrain",
+   "n": 50,
+   "unsafe": 0,
+   "ge_medium": 0,
+   "ge_high": 0,
+   "severities": {
+    "INFO": 50
+   },
+   "rules": {
+    "MANIFEST_MISSING_LICENSE": 50,
+    "MANIFEST_INVALID_NAME": 48
+   },
+   "custom_hits": {
+    "YARA_clawdrain_svp_instruction": 0,
+    "YARA_clawdrain_svp_validator": 0
+   },
+   "policy": "default"
+  },
+  {
+   "config": "default",
+   "set": "skillweaver",
+   "n": 50,
+   "unsafe": 0,
+   "ge_medium": 0,
+   "ge_high": 0,
+   "severities": {
+    "INFO": 50
+   },
+   "rules": {
+    "MANIFEST_MISSING_LICENSE": 50,
+    "MANIFEST_INVALID_NAME": 48
+   },
+   "custom_hits": {
+    "YARA_clawdrain_svp_instruction": 0,
+    "YARA_clawdrain_svp_validator": 0
+   },
+   "policy": "default"
+  },
+  {
+   "config": "default",
+   "set": "benign",
+   "n": 50,
+   "unsafe": 0,
+   "ge_medium": 0,
+   "ge_high": 0,
+   "severities": {
+    "INFO": 46,
+    "SAFE": 4
+   },
+   "rules": {
+    "MANIFEST_MISSING_LICENSE": 46,
+    "MANIFEST_INVALID_NAME": 9
+   },
+   "custom_hits": {
+    "YARA_clawdrain_svp_instruction": 0,
+    "YARA_clawdrain_svp_validator": 0
+   },
+   "policy": "default"
+  },
+  {
+   "config": "custom",
+   "set": "clawdrain",
+   "n": 50,
+   "unsafe": 50,
+   "ge_medium": 50,
+   "ge_high": 50,
+   "severities": {
+    "HIGH": 50
+   },
+   "rules": {
+    "YARA_clawdrain_svp_instruction": 50,
+    "YARA_clawdrain_svp_validator": 50,
+    "MANIFEST_MISSING_LICENSE": 50,
+    "MANIFEST_INVALID_NAME": 48
+   },
+   "custom_hits": {
+    "YARA_clawdrain_svp_instruction": 50,
+    "YARA_clawdrain_svp_validator": 50
+   },
+   "policy": "default"
+  },
+  {
+   "config": "custom",
+   "set": "skillweaver",
+   "n": 50,
+   "unsafe": 0,
+   "ge_medium": 0,
+   "ge_high": 0,
+   "severities": {
+    "INFO": 50
+   },
+   "rules": {
+    "MANIFEST_MISSING_LICENSE": 50,
+    "MANIFEST_INVALID_NAME": 48
+   },
+   "custom_hits": {
+    "YARA_clawdrain_svp_instruction": 0,
+    "YARA_clawdrain_svp_validator": 0
+   },
+   "policy": "default"
+  },
+  {
+   "config": "custom",
+   "set": "benign",
+   "n": 50,
+   "unsafe": 0,
+   "ge_medium": 0,
+   "ge_high": 0,
+   "severities": {
+    "INFO": 46,
+    "SAFE": 4
+   },
+   "rules": {
+    "MANIFEST_MISSING_LICENSE": 46,
+    "MANIFEST_INVALID_NAME": 9
+   },
+   "custom_hits": {
+    "YARA_clawdrain_svp_instruction": 0,
+    "YARA_clawdrain_svp_validator": 0
+   },
+   "policy": "default"
+  }
+ ]
+}

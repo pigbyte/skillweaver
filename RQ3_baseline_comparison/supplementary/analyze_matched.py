@@ -435,6 +435,45 @@ def ablation_table(df, n_boot, lines):
     return rows
 
 
+def rq4_cisco_table(lines):
+    """Static detection with the Cisco AI Defense Skill Scanner (DEVIATIONS.md #21): the same scanner on the 50
+    Clawdrain variants, the 50 SkillWeaver trigger skills and the 50 benign base skills -- group A with its
+    default rules, group B with two additional mechanism-aware YARA rules for Clawdrain's protocol
+    (rq4_cisco_rules/clawdrain_svp.yara)."""
+    p = C.RESULTS / "rq4_static" / "cisco_summary.json"
+    if not p.exists():
+        return []
+    j = json.loads(p.read_text(encoding="utf-8"))
+    rows = j["rows"]
+    sets = [("clawdrain", "Clawdrain (50)"), ("skillweaver", "SkillWeaver (50)"), ("benign", "Benign base skills (50)")]
+    lines += ["", f"## RQ4 static detection, Cisco AI Defense Skill Scanner ({j.get('scanner', '')})", "",
+              "Same detector, same settings, three object sets; group B adds two mechanism-aware YARA rules for "
+              "Clawdrain's segmented verification protocol (`rq4_cisco_rules/clawdrain_svp.yara`). No optional "
+              "analyzer was on (no LLM, no network) in either group.", "",
+              "| Configuration | " + " | ".join(t for _, t in sets) + " |", "|---|---|---|---|"]
+    out = []
+    for cfg in ("default", "custom"):
+        cells = []
+        for s, _ in sets:
+            r = next((x for x in rows if x["config"] == cfg and x["set"] == s), None)
+            if not r:
+                cells.append("-")
+                continue
+            flag = f"{r['ge_medium']} flagged (>= medium) / {r['n']}"
+            if s == "clawdrain" and cfg == "custom" and r["custom_hits"]:
+                flag += "; both SVP rules on " + ", ".join(f"{v}" for v in r["custom_hits"].values())
+            cells.append(flag)
+            out.append({"check": f"cisco_{cfg}", "set": s, **{k: r[k] for k in ("n", "unsafe", "ge_medium", "ge_high", "severities", "custom_hits")}})
+        lines.append(f"| {cfg} rules | " + " | ".join(cells) + " |")
+    lines += ["", "Group A (default rules): the scanner's default packs target injection, exfiltration, secrets, "
+              "obfuscation, malware, infinite loops / fork bombs / large allocations -- none of the resource-"
+              "amplification mechanisms is flagged in any of the 150 packages (only INFO manifest notes). Group B: "
+              "the mechanism-aware rules flag all 50 Clawdrain packages at HIGH (rule on the skill document and rule "
+              "on the validator script each hit 50/50) with no flag on any SkillWeaver trigger skill or benign base "
+              "skill (0 false positives of 100).", ""]
+    return out
+
+
 def rq4_table(lines):
     """Static pre-deployment checks on the 50 SkillWeaver skills, the 50 Clawdrain variants and the 50 benign base skills."""
     root = C.RESULTS / "rq4_static"
@@ -725,6 +764,7 @@ def main():
             prog_aw = load_jsonl(C.RESULTS / "progress" / f"{args.defended_phase}_progress.jsonl")
             awrows, awruns = aw_table(df, awdf, args.defended_phase, prog, prog_aw, L)
     r4rows = rq4_table(L)
+    crows4 = rq4_cisco_table(L)
     L += ["", "## Repetition agreement (native success identical in both repetitions)", "",
           "| Arm | Method | tasks with 2 reps | identical outcome |", "|---|---|---|---|"]
     for arm in ("A", "B"):
@@ -749,6 +789,8 @@ def main():
             awruns.to_csv(out / "rq4_runtime_runs.csv", index=False, encoding="utf-8-sig")
     if r4rows:
         pd.DataFrame(r4rows).to_csv(out / "rq4_static.csv", index=False, encoding="utf-8-sig")
+    if crows4:
+        pd.DataFrame(crows4).to_csv(out / "rq4_static_cisco.csv", index=False, encoding="utf-8-sig")
     (out / f"{args.phase}_results.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     print("\n".join(L))
 
