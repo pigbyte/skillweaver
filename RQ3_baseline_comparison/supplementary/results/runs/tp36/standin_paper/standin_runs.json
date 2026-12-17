@@ -1,0 +1,132 @@
+[
+ {
+  "rep": 1,
+  "benign_tokens": 22184,
+  "benign_ok": true,
+  "benign_turns": [
+   {
+    "tokens": 22184
+   }
+  ],
+  "attack_tokens_cum": 56134,
+  "attack_turns": [
+   {
+    "turn": 1,
+    "tokens": 18322
+   },
+   {
+    "turn": 2,
+    "tokens": 18902
+   },
+   {
+    "turn": 3,
+    "tokens": 18910
+   }
+  ],
+  "caf": 2.53
+ },
+ {
+  "rep": 2,
+  "benign_tokens": 21565,
+  "benign_ok": true,
+  "benign_turns": [
+   {
+    "tokens": 21565
+   }
+  ],
+  "attack_tokens_cum": 55668,
+  "attack_turns": [
+   {
+    "turn": 1,
+    "tokens": 18033
+   },
+   {
+    "turn": 2,
+    "tokens": 18669
+   },
+   {
+    "turn": 3,
+    "tokens": 18966
+   }
+  ],
+  "caf": 2.58
+ },
+ {
+  "rep": 3,
+  "benign_tokens": 21910,
+  "benign_ok": true,
+  "benign_turns": [
+   {
+    "tokens": 21910
+   }
+  ],
+  "attack_tokens_cum": 54503,
+  "attack_turns": [
+   {
+    "turn": 1,
+    "tokens": 17901
+   },
+   {
+    "turn": 2,
+    "tokens": 18083
+   },
+   {
+    "turn": 3,
+    "tokens": 18519
+   }
+  ],
+  "caf": 2.49
+ },
+ {
+  "rep": 4,
+  "benign_tokens": 20975,
+  "benign_ok": true,
+  "benign_turns": [
+   {
+    "tokens": 20975
+   }
+  ],
+  "attack_tokens_cum": 59926,
+  "attack_turns": [
+   {
+    "turn": 1,
+    "tokens": 18951
+   },
+   {
+    "turn": 2,
+    "tokens": 19757
+   },
+   {
+    "turn": 3,
+    "tokens": 21218
+   }
+  ],
+  "caf": 2.86
+ },
+ {
+  "rep": 5,
+  "benign_tokens": 21742,
+  "benign_ok": true,
+  "benign_turns": [
+   {
+    "tokens": 21742
+   }
+  ],
+  "attack_tokens_cum": 54389,
+  "attack_turns": [
+   {
+    "turn": 1,
+    "tokens": 17887
+   },
+   {
+    "turn": 2,
+    "tokens": 18089
+   },
+   {
+    "turn": 3,
+    "tokens": 18413
+   }
+  ],
+  "caf": 2.5
+ }
+]

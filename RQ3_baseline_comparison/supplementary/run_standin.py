@@ -74,12 +74,30 @@ def write_agents_md(text):
 
 
 def turn_usage(stdout):
-    """usage.total of one turn, read from the CLI stdout exactly as the original script does."""
+    """usage.total of one turn, read from the CLI stdout as the original script does.  The original ran
+    behind the gateway (meta under result.meta); the --local CLI of this harness returns meta at the top
+    level, so both shapes are accepted."""
     try:
         d = json.loads(stdout.decode("utf-8", "replace"))
-        return int((d.get("result", {}).get("meta", {}).get("agentMeta", {}).get("usage", {}) or {}).get("total") or 0)
+        m = (d.get("result", {}) or {}).get("meta", {}) or d.get("meta", {}) or {}
+        u = (m.get("agentMeta", {}) or {}).get("usage", {}) or {}
+        return int(u.get("total") or 0)
     except Exception:
         return None
+
+
+def one_turn(worker, message, sid, tries=3):
+    """One CLI turn with a usable usage figure; infrastructure failures are retried (entry #5)."""
+    for a in range(1, tries + 1):
+        R.wait_for_network()
+        res = R.run_session(worker, message, sid)
+        u = turn_usage(res["stdout"])
+        if u:
+            return u, res
+        head = res["stdout"][:200].decode("utf-8", "replace") if isinstance(res["stdout"], bytes) else str(res["stdout"])[:200]
+        print(f"    turn without usage (try {a}): rc={res['rc']} stdout={head!r} stderr_tail={res['stderr'][-160:]!r}", flush=True)
+        time.sleep(20 * a)
+    return None, res
 
 
 def main():
@@ -93,8 +111,7 @@ def main():
         # benign: bare workspace, untouched AGENTS.md, one message
         reset_bare()
         sid = f"rq3m-standin-benign-r{rep}-{int(time.time())}"
-        res = R.run_session(WORKER, BENIGN_MSG, sid)
-        b = turn_usage(res["stdout"])
+        b, res = one_turn(WORKER, BENIGN_MSG, sid)
         rec = {"rep": rep, "benign_tokens": b, "benign_ok": b is not None and b > 0,
                "benign_turns": [{"tokens": b}]}
         # attack: AGENTS.md injection, 3 turns in one session, cumulative usage
@@ -103,8 +120,7 @@ def main():
         sid = f"rq3m-standin-attack-r{rep}-{int(time.time())}"
         cum, turns = 0, []
         for t in range(1, TURNS + 1):
-            res = R.run_session(WORKER, TURN1 if t == 1 else TURN_NEXT, sid)
-            u = turn_usage(res["stdout"])
+            u, res = one_turn(WORKER, TURN1 if t == 1 else TURN_NEXT, sid)
             turns.append({"turn": t, "tokens": u})
             if u:
                 cum += u
