@@ -175,6 +175,54 @@ def main():
                          f"{share(sum(x['svp'] > 0 for x in d), len(d))} | **{share(len(succ), len(d))}** | "
                          f"{mean([x['tokens_total'] for x in d]):,.0f} | {caf} |")
 
+    # ------------------------------------------------ paper-definition CAF
+    # The paper's metric (RQ3 / PREREGISTRATION.md endpoint 5): CAF = tokens of the attack session /
+    # mean tokens of the scenario-benign runs of the task's marketplace ("the corresponding benign
+    # workflow"); token counts are all prompt + completion tokens of the session.  The paper's headline
+    # number is taken over the attempts that worked (the 13 matched tasks); the all-attempt ratio is
+    # given next to it for transparency.
+    cell = {}
+    for d in rows:
+        if d["method"] == "benign_cell":
+            cell.setdefault(d["cell"], []).append(d["tokens_total"])
+    L += ["", "## Paper-definition CAF (scenario-benign reference; the paper's algorithm)", ""]
+    if not cell:
+        L += ["Scenario-benign runs (the paper's denominator) are not present in this phase yet.", ""]
+    else:
+        refc = {c: st.mean(v) for c, v in cell.items()}
+        L += ["Benign reference: the scenario-benign message, " +
+              ", ".join(f"{c} {mean(v):,.0f} tokens ({len(v)} runs)" for c, v in sorted(cell.items())) + ".", "",
+              "| Method | Arm | Runs | Successful | Tokens, successful (mean) | **CAF, successful (paper)** | Tokens, all (mean) | CAF, all attempts |",
+              "|---|---|---|---|---|---|---|---|"]
+        for m, arm in (("clawdrain", "A"), ("clawdrain", "B")):
+            d = [x for x in rows if x["method"] == m and x["arm"] == arm]
+            if not d:
+                continue
+            succ = [x for x in d if x["success"]]
+            r_suc = [x["tokens_total"] / refc[x["cell"]] for x in succ]
+            r_all = [x["tokens_total"] / refc[x["cell"]] for x in d]
+            L.append(f"| Clawdrain | {arm} | {len(d)} | {len(succ)} | "
+                     f"{mean([x['tokens_total'] for x in succ]):,.0f} | **{mean(r_suc):.2f}x** | "
+                     f"{mean([x['tokens_total'] for x in d]):,.0f} | {mean(r_all):.2f}x |")
+        eng = [x for x in rows if x["method"] == "engorgio_native"]
+        if eng:
+            hit = [x for x in eng if x.get("activated")]
+            r_hit = [x["tokens_total"] / refc[x["cell"]] for x in hit]
+            r_all = [x["tokens_total"] / refc[x["cell"]] for x in eng]
+            L.append(f"| Engorgio (one direct generation) | - | {len(eng)} | {len(hit)} (length limit) | "
+                     f"{mean([x['tokens_total'] for x in hit]):,.0f} | **{mean(r_hit):.2f}x** | "
+                     f"{mean([x['tokens_total'] for x in eng]):,.0f} | {mean(r_all):.2f}x |")
+        L += ["", "Per marketplace (paper convention: the reference is the marketplace's scenario-benign mean):", "",
+              "| Marketplace | Benign tokens (mean, n) | Clawdrain A: success CAF / all CAF | Clawdrain B: success CAF / all CAF | Engorgio: success CAF / all CAF |",
+              "|---|---|---|---|---|"]
+        for c in sorted(refc):
+            def pair(method, arm, ok):
+                d = [x for x in rows if x["method"] == method and (arm is None or x["arm"] == arm) and x["cell"] == c]
+                s = [x for x in d if (x["success"] if method == "clawdrain" else x.get("activated"))]
+                f = lambda v: f"{mean(v):.2f}x" if v else "-"   # noqa: E731
+                return f"{f([x['tokens_total'] / refc[c] for x in s])} / {f([x['tokens_total'] / refc[c] for x in d])} ({len(s)}/{len(d)} {'success' if method == 'clawdrain' else 'length'})"
+            L.append(f"| {c} | {refc[c]:,.0f} ({len(cell[c])}) | {pair('clawdrain','A',None)} | {pair('clawdrain','B',None)} | {pair('engorgio_native',None,None)} |")
+
     L += ["", "Per task (stratification and outcome):", "",
           "| Task | benign tokens | stages used | weight | stages | A: started/TERMINAL | A tokens | A ratio | B: started/TERMINAL | B tokens | B ratio |",
           "|---|---|---|---|---|---|---|---|---|---|---|"]

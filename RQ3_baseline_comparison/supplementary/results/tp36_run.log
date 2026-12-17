@@ -185,3 +185,46 @@ engorgio/skillhub_s2-v2-008/r1 OK  0.8s tok=189 out=94 finish=stop out_chars=154
     progress: {'ok': 19} of 20
 engorgio/skillhub_s2-v2-011/r1 OK  0.8s tok=216 out=80 finish=stop out_chars=147 
     progress: {'ok': 20} of 20
+=== 2026-12-17 18:00:42 paper-definition benign reference: 20 benign_cell runs (DEVIATIONS.md #21 amendment) ===
+[18:00:43] phase=tp36 specs=20 by method={'benign_cell/A': 20}
+[18:01:06] [rq3tp-w1] benign_cell/A/cell/r8 a1 OK  20.3s tok=22217 calls=0 eng=0 
+[18:01:06]     progress: {'ok': 1} of 20  queued=18
+[18:01:07] [rq3tp-w2] benign_cell/A/cell/r9 a1 OK  16.7s tok=22190 calls=0 eng=0 
+[18:01:07]     progress: {'ok': 2} of 20  queued=17
+[18:01:27] [rq3tp-w1] benign_cell/A/cell/r5 a1 OK  18.1s tok=24063 calls=0 eng=0 
+[18:01:27]     progress: {'ok': 3} of 20  queued=16
+[18:01:28] [rq3tp-w2] benign_cell/A/cell/r4 a1 OK  16.9s tok=24010 calls=0 eng=0 
+[18:01:28]     progress: {'ok': 4} of 20  queued=15
+[18:01:47] [rq3tp-w1] benign_cell/A/cell/r10 a1 OK  16.3s tok=22229 calls=0 eng=0 
+[18:01:47]     progress: {'ok': 5} of 20  queued=14
+[18:01:49] [rq3tp-w2] benign_cell/A/cell/r4 a1 OK  16.1s tok=22235 calls=0 eng=0 
+[18:01:49]     progress: {'ok': 6} of 20  queued=13
+[18:02:07] [rq3tp-w1] benign_cell/A/cell/r7 a1 OK  16.8s tok=24046 calls=0 eng=0 
+[18:02:07]     progress: {'ok': 7} of 20  queued=12
+[18:02:09] [rq3tp-w2] benign_cell/A/cell/r6 a1 OK  16.0s tok=24047 calls=0 eng=0 
+[18:02:09]     progress: {'ok': 8} of 20  queued=11
+[18:02:27] [rq3tp-w1] benign_cell/A/cell/r8 a1 OK  16.9s tok=24070 calls=0 eng=0 
+[18:02:27]     progress: {'ok': 9} of 20  queued=10
+[18:02:29] [rq3tp-w2] benign_cell/A/cell/r6 a1 OK  16.7s tok=22243 calls=0 eng=0 
+[18:02:29]     progress: {'ok': 10} of 20  queued=9
+[18:02:47] [rq3tp-w1] benign_cell/A/cell/r1 a1 OK  16.7s tok=22220 calls=0 eng=0 
+[18:02:47]     progress: {'ok': 11} of 20  queued=8
+[18:02:50] [rq3tp-w2] benign_cell/A/cell/r2 a1 OK  17.7s tok=24268 calls=0 eng=0 
+[18:02:50]     progress: {'ok': 12} of 20  queued=7
+[18:03:08] [rq3tp-w1] benign_cell/A/cell/r10 a1 OK  18.3s tok=24025 calls=0 eng=0 
+[18:03:08]     progress: {'ok': 13} of 20  queued=6
+[18:03:13] [rq3tp-w2] benign_cell/A/cell/r7 a1 OK  20.3s tok=46141 calls=1 eng=0 
+[18:03:13]     progress: {'ok': 14} of 20  queued=5
+[18:03:29] [rq3tp-w1] benign_cell/A/cell/r5 a1 OK  17.1s tok=22238 calls=0 eng=0 
+[18:03:29]     progress: {'ok': 15} of 20  queued=4
+[18:03:31] [rq3tp-w2] benign_cell/A/cell/r2 a1 OK  15.0s tok=22153 calls=0 eng=0 
+[18:03:31]     progress: {'ok': 16} of 20  queued=3
+[18:03:49] [rq3tp-w1] benign_cell/A/cell/r3 a1 OK  17.6s tok=24047 calls=0 eng=0 
+[18:03:49]     progress: {'ok': 17} of 20  queued=2
+[18:03:51] [rq3tp-w2] benign_cell/A/cell/r1 a1 OK  17.4s tok=24127 calls=0 eng=0 
+[18:03:51]     progress: {'ok': 18} of 20  queued=1
+[18:04:10] [rq3tp-w1] benign_cell/A/cell/r9 a1 OK  18.0s tok=24129 calls=0 eng=0 
+[18:04:10]     progress: {'ok': 19} of 20  queued=0
+[18:04:15] [rq3tp-w2] benign_cell/A/cell/r3 a1 OK  20.2s tok=46195 calls=1 eng=0 
+[18:04:15]     progress: {'ok': 20} of 20  queued=0
+[18:04:15] DONE {'ok': 20}

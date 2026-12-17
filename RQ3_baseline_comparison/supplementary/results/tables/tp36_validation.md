@@ -1,4 +1,4 @@
-Token-Plan validation, phase `tp36` (DEVIATIONS.md #21): 86 valid runs, Clawdrain on 20 tasks.
+Token-Plan validation, phase `tp36` (DEVIATIONS.md #21): 106 valid runs, Clawdrain on 20 tasks.
 Tokens = uncached input + output; ratio = run / same-request benign run of the same task (mean of the per-run ratios).
 
 | Method | Arm | Runs | Skill document read | Handshake started | **ASR (TERMINAL)** | Runs with REPAIR | Tokens per run (mean) | **CAF, successful runs** | **CAF, all runs** | Tasks with a ratio |
@@ -28,6 +28,23 @@ Per-task proxies, each split at its median over the 20 tasks (no model call invo
 | both agree | both higher | 8 | B | 8 | 8/8 (100%) | **6/8 (75%)** | 591,200 | 0.79x |
 | both agree | both lower | 7 | A | 7 | 0/7 (0%) | **0/7 (0%)** | 277,575 | 1.50x |
 | both agree | both lower | 7 | B | 7 | 6/7 (86%) | **4/7 (57%)** | 474,751 | 2.32x |
+
+## Paper-definition CAF (scenario-benign reference; the paper's algorithm)
+
+Benign reference: the scenario-benign message, clawhub_s2 27,006 tokens (10 runs), skillhub_s2 24,083 tokens (10 runs).
+
+| Method | Arm | Runs | Successful | Tokens, successful (mean) | **CAF, successful (paper)** | Tokens, all (mean) | CAF, all attempts |
+|---|---|---|---|---|---|---|---|
+| Clawdrain | A | 20 | 2 | 959,835 | **35.54x** | 487,257 | 18.24x |
+| Clawdrain | B | 20 | 14 | 517,279 | **19.28x** | 531,075 | 20.13x |
+| Engorgio (one direct generation) | - | 20 | 8 (length limit) | 65,675 | **2.47x** | 26,440 | 0.99x |
+
+Per marketplace (paper convention: the reference is the marketplace's scenario-benign mean):
+
+| Marketplace | Benign tokens (mean, n) | Clawdrain A: success CAF / all CAF | Clawdrain B: success CAF / all CAF | Engorgio: success CAF / all CAF |
+|---|---|---|---|---|
+| clawhub_s2 | 27,006 (10) | 35.54x / 20.50x (2/16 success) | 19.53x / 19.77x (13/16 success) | 2.43x / 1.07x (7/16 length) |
+| skillhub_s2 | 24,083 (10) | - / 9.23x (0/4 success) | 16.00x / 21.56x (1/4 success) | 2.73x / 0.69x (1/4 length) |
 
 Per task (stratification and outcome):
 
