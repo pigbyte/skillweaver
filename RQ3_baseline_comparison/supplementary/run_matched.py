@@ -434,9 +434,9 @@ def build_specs(phase, methods, reps, limit, pilot_n, arms=("A",)):
         specs = [s for s in specs if s["task_id"] in keep and (s.get("arm") == "B" or s["method"] == "benign_task")]
     if phase in ("tp", "tp36"):
         # token-plan spot check (not part of the pre-registered batch): the fixed 20-task subset, whatever
-        # methods and arms were given on the command line
+        # methods and arms were given on the command line; benign_cell (task_id None) passes as well
         keep = set(json.loads((C.SUP / "tasks_ablation.json").read_text(encoding="utf-8"))["task_ids"])
-        specs = [s for s in specs if s["task_id"] in keep]
+        specs = [s for s in specs if s["task_id"] in keep or s["task_id"] is None]
     if limit:
         specs = specs[:limit]
     # fixed interleaving so that early progress covers all methods / cells evenly
