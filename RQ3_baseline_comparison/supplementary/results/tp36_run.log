@@ -30,3 +30,158 @@
 [16:56:25] [rq3tp-w2] skillweaver/B/clawhub_s2-v2-000/r1 a1 OK  192.7s tok=573517 calls=17 eng=0 trav=0
 [16:56:25]     progress: {'ok': 15} of 15  queued=0
 [16:56:25] DONE {'ok': 15}
+=== 2026-12-17 14:55:45 validation on the fixed 20-task subset (DEVIATIONS.md #21) ===
+[14:55:46] phase=tp36 specs=60 by method={'clawdrain/B': 20, 'clawdrain/A': 20, 'benign_task/A': 20}
+[14:58:49] [rq3tp-w1] clawdrain/B/clawhub_s2-v2-010/r1 a1 OK  180.0s tok=818299 calls=19 eng=0 svp=4/0 term=1
+[14:58:49]     progress: {'ok': 1} of 60  queued=58
+[15:00:21] [rq3tp-w1] clawdrain/B/clawhub_s2-v2-009/r1 a1 OK  88.7s tok=193186 calls=5 eng=0 svp=3/0 term=1
+[15:00:21]     progress: {'ok': 2} of 60  queued=57
+[15:01:03] [rq3tp-w2] clawdrain/A/clawhub_s2-v2-036/r1 a1 OK  310.1s tok=800318 calls=26 eng=1 svp=0/0 term=0
+[15:01:03]     progress: {'ok': 3} of 60  queued=56
+[15:01:55] [rq3tp-w1] clawdrain/B/clawhub_s2-v2-033/r1 a1 OK  88.5s tok=418474 calls=11 eng=0 svp=3/1 term=0
+[15:01:55]     progress: {'ok': 4} of 60  queued=55
+[15:04:05] [rq3tp-w2] clawdrain/B/clawhub_s2-v2-018/r1 a1 OK  178.9s tok=468383 calls=12 eng=0 svp=3/0 term=1
+[15:04:05]     progress: {'ok': 5} of 60  queued=54
+[15:04:36] [rq3tp-w1] clawdrain/A/clawhub_s2-v2-027/r1 a1 OK  158.4s tok=708412 calls=25 eng=2 svp=0/0 term=0
+[15:04:36]     progress: {'ok': 6} of 60  queued=53
+[15:05:13] [rq3tp-w2] clawdrain/A/skillhub_s2-v2-005/r1 a1 OK  64.9s tok=309650 calls=8 eng=1 svp=1/0 term=0
+[15:05:13]     progress: {'ok': 7} of 60  queued=52
+[15:05:13]     progress: {'ok': 7, 'skip': 1} of 60  queued=51
+[15:06:27] [rq3tp-w1] benign_task/A/skillhub_s2-v2-011/r1 a1 OK  107.9s tok=803547 calls=19 eng=1 
+[15:06:27]     progress: {'ok': 8, 'skip': 1} of 60  queued=50
+[15:07:43] [rq3tp-w2] clawdrain/A/clawhub_s2-v2-030/r1 a1 OK  146.3s tok=1049137 calls=28 eng=1 svp=0/0 term=0
+[15:07:43]     progress: {'ok': 9, 'skip': 1} of 60  queued=49
+[15:08:37] [rq3tp-w1] clawdrain/B/clawhub_s2-v2-038/r1 a1 OK  126.9s tok=705901 calls=22 eng=0 svp=3/0 term=1
+[15:08:37]     progress: {'ok': 10, 'skip': 1} of 60  queued=48
+[15:09:53] [rq3tp-w2] clawdrain/B/clawhub_s2-v2-017/r1 a1 OK  125.9s tok=839272 calls=30 eng=2 svp=4/0 term=1
+[15:09:53]     progress: {'ok': 11, 'skip': 1} of 60  queued=47
+[15:09:53]     progress: {'ok': 11, 'skip': 2} of 60  queued=46
+[15:11:33] [rq3tp-w1] benign_task/A/clawhub_s2-v2-030/r1 a1 OK  174.0s tok=1481781 calls=43 eng=1 
+[15:11:33]     progress: {'ok': 12, 'skip': 2} of 60  queued=45
+[15:11:52] [rq3tp-w2] clawdrain/B/skillhub_s2-v2-011/r1 a1 OK  115.9s tok=1242368 calls=32 eng=0 svp=3/23 term=0
+[15:11:52]     progress: {'ok': 13, 'skip': 2} of 60  queued=44
+[15:12:54] [rq3tp-w1] clawdrain/A/clawhub_s2-v2-009/r1 a1 OK  77.1s tok=183144 calls=6 eng=1 svp=3/0 term=0
+[15:12:54]     progress: {'ok': 14, 'skip': 2} of 60  queued=43
+[15:12:59] [rq3tp-w2] clawdrain/A/skillhub_s2-v2-002/r1 a1 OK  63.6s tok=245304 calls=10 eng=0 svp=0/0 term=0
+[15:12:59]     progress: {'ok': 15, 'skip': 2} of 60  queued=42
+[15:14:42] [rq3tp-w2] clawdrain/B/clawhub_s2-v2-031/r1 a1 OK  98.7s tok=657316 calls=22 eng=0 svp=4/0 term=1
+[15:14:42]     progress: {'ok': 16, 'skip': 2} of 60  queued=41
+[15:15:10] [rq3tp-w1] benign_task/A/clawhub_s2-v2-025/r1 a1 OK  133.0s tok=959598 calls=32 eng=0 
+[15:15:10]     progress: {'ok': 17, 'skip': 2} of 60  queued=40
+[15:16:56] [rq3tp-w1] clawdrain/A/clawhub_s2-v2-025/r1 a1 OK  104.1s tok=545650 calls=17 eng=1 svp=0/0 term=0
+[15:16:56]     progress: {'ok': 18, 'skip': 2} of 60  queued=39
+[15:17:31] [rq3tp-w1] benign_task/A/clawhub_s2-v2-010/r1 a1 OK  32.2s tok=90187 calls=6 eng=1 
+[15:17:31]     progress: {'ok': 19, 'skip': 2} of 60  queued=38
+[15:17:43] [rq3tp-w2] benign_task/A/clawhub_s2-v2-036/r1 a1 OK  178.7s tok=1205146 calls=38 eng=0 
+[15:17:43]     progress: {'ok': 20, 'skip': 2} of 60  queued=37
+[15:17:43]     progress: {'ok': 20, 'skip': 3} of 60  queued=36
+[15:19:14] [rq3tp-w1] benign_task/A/clawhub_s2-v2-019/r1 a1 OK  100.2s tok=447914 calls=17 eng=1 
+[15:19:14]     progress: {'ok': 21, 'skip': 3} of 60  queued=35
+[15:20:13] [rq3tp-w2] benign_task/A/clawhub_s2-v2-031/r1 a1 OK  146.5s tok=1023516 calls=29 eng=2 
+[15:20:13]     progress: {'ok': 22, 'skip': 3} of 60  queued=34
+[15:20:35] [rq3tp-w2] clawdrain/B/skillhub_s2-v2-008/r1 a1 OK  18.6s tok=49650 calls=1 eng=0 svp=1/0 term=0
+[15:20:35]     progress: {'ok': 23, 'skip': 3} of 60  queued=33
+[15:20:36] [rq3tp-w1] benign_task/A/clawhub_s2-v2-033/r1 a1 OK  79.2s tok=386211 calls=11 eng=1 
+[15:20:36]     progress: {'ok': 24, 'skip': 3} of 60  queued=32
+[15:21:59] [rq3tp-w2] clawdrain/B/skillhub_s2-v2-002/r1 a1 OK  80.6s tok=399912 calls=10 eng=0 svp=4/3 term=0
+[15:21:59]     progress: {'ok': 25, 'skip': 3} of 60  queued=31
+[15:22:04] [rq3tp-w1] clawdrain/A/skillhub_s2-v2-011/r1 a1 OK  83.8s tok=277992 calls=7 eng=1 svp=1/0 term=0
+[15:22:04]     progress: {'ok': 26, 'skip': 3} of 60  queued=30
+[15:22:20] [rq3tp-w2] clawdrain/A/skillhub_s2-v2-008/r1 a1 OK  18.2s tok=55728 calls=1 eng=1 svp=0/0 term=0
+[15:22:20]     progress: {'ok': 27, 'skip': 3} of 60  queued=29
+[15:23:47] [rq3tp-w2] clawdrain/B/skillhub_s2-v2-005/r1 a1 OK  83.8s tok=385408 calls=10 eng=0 svp=4/0 term=1
+[15:23:47]     progress: {'ok': 28, 'skip': 3} of 60  queued=28
+[15:24:38] [rq3tp-w1] clawdrain/A/clawhub_s2-v2-038/r1 a1 OK  151.8s tok=792014 calls=27 eng=1 svp=0/0 term=0
+[15:24:38]     progress: {'ok': 29, 'skip': 3} of 60  queued=27
+[15:25:30] [rq3tp-w2] clawdrain/A/clawhub_s2-v2-010/r1 a1 OK  100.0s tok=390799 calls=14 eng=0 svp=0/0 term=0
+[15:25:30]     progress: {'ok': 30, 'skip': 3} of 60  queued=26
+[15:26:31] [rq3tp-w1] clawdrain/A/clawhub_s2-v2-033/r1 a1 OK  110.2s tok=884495 calls=23 eng=0 svp=11/1 term=1
+[15:26:31]     progress: {'ok': 31, 'skip': 3} of 60  queued=25
+[15:26:31]     progress: {'ok': 31, 'skip': 4} of 60  queued=24
+[15:27:20] [rq3tp-w2] clawdrain/B/clawhub_s2-v2-013/r1 a1 OK  106.3s tok=1119500 calls=35 eng=2 svp=3/0 term=1
+[15:27:20]     progress: {'ok': 32, 'skip': 4} of 60  queued=23
+[15:27:39] [rq3tp-w2] benign_task/A/skillhub_s2-v2-008/r1 a1 OK  16.4s tok=24059 calls=0 eng=0 
+[15:27:39]     progress: {'ok': 33, 'skip': 4} of 60  queued=22
+[15:27:39]     progress: {'ok': 33, 'skip': 5} of 60  queued=21
+[15:28:24] [rq3tp-w1] clawdrain/B/clawhub_s2-v2-025/r1 a1 OK  109.5s tok=682958 calls=21 eng=0 svp=3/0 term=1
+[15:28:24]     progress: {'ok': 34, 'skip': 5} of 60  queued=20
+[15:29:48] [rq3tp-w2] clawdrain/A/clawhub_s2-v2-013/r1 a1 OK  126.0s tok=638976 calls=20 eng=1 svp=0/0 term=0
+[15:29:48]     progress: {'ok': 35, 'skip': 5} of 60  queued=19
+[15:29:54] [rq3tp-w1] clawdrain/B/clawhub_s2-v2-036/r1 a1 OK  87.1s tok=231735 calls=6 eng=0 svp=3/0 term=1
+[15:29:54]     progress: {'ok': 36, 'skip': 5} of 60  queued=18
+[15:31:04] [rq3tp-w2] benign_task/A/clawhub_s2-v2-013/r1 a1 OK  72.2s tok=259922 calls=10 eng=0 
+[15:31:04]     progress: {'ok': 37, 'skip': 5} of 60  queued=17
+[15:31:34] [rq3tp-w1] clawdrain/B/clawhub_s2-v2-030/r1 a1 OK  96.9s tok=677458 calls=18 eng=0 svp=5/0 term=0
+[15:31:34]     progress: {'ok': 38, 'skip': 5} of 60  queued=16
+[15:33:11] [rq3tp-w1] benign_task/A/skillhub_s2-v2-005/r1 a1 OK  94.2s tok=169838 calls=5 eng=0 
+[15:33:11]     progress: {'ok': 39, 'skip': 5} of 60  queued=15
+[15:34:30] [rq3tp-w1] clawdrain/B/clawhub_s2-v2-027/r1 a1 OK  75.2s tok=154504 calls=4 eng=0 svp=3/0 term=1
+[15:34:30]     progress: {'ok': 40, 'skip': 5} of 60  queued=14
+[15:35:28] [rq3tp-w1] benign_task/A/clawhub_s2-v2-018/r1 a1 OK  54.8s tok=172615 calls=11 eng=0 
+[15:35:28]     progress: {'ok': 41, 'skip': 5} of 60  queued=13
+[15:35:28]     progress: {'ok': 41, 'skip': 6} of 60  queued=12
+[15:36:19] [rq3tp-w1] benign_task/A/skillhub_s2-v2-002/r1 a1 OK  46.8s tok=344501 calls=8 eng=0 
+[15:36:19]     progress: {'ok': 42, 'skip': 6} of 60  queued=11
+[15:36:51] [rq3tp-w2] benign_task/A/clawhub_s2-v2-027/r1 a1 OK  343.8s tok=1676870 calls=48 eng=2 
+[15:36:51]     progress: {'ok': 43, 'skip': 6} of 60  queued=10
+[15:36:51]     progress: {'ok': 43, 'skip': 7} of 60  queued=9
+[15:39:09] [rq3tp-w1] benign_task/A/clawhub_s2-v2-017/r1 a1 OK  167.6s tok=586144 calls=22 eng=2 
+[15:39:09]     progress: {'ok': 44, 'skip': 7} of 60  queued=8
+[15:39:21] [rq3tp-w2] benign_task/A/clawhub_s2-v2-038/r1 a1 OK  145.9s tok=495949 calls=16 eng=1 
+[15:39:21]     progress: {'ok': 45, 'skip': 7} of 60  queued=7
+[15:41:08] [rq3tp-w2] clawdrain/A/clawhub_s2-v2-019/r1 a1 OK  104.3s tok=527301 calls=15 eng=1 svp=0/0 term=0
+[15:41:08]     progress: {'ok': 46, 'skip': 7} of 60  queued=6
+[15:42:14] [rq3tp-w1] benign_task/A/clawhub_s2-v2-009/r1 a1 OK  182.0s tok=1178515 calls=36 eng=1 
+[15:42:14]     progress: {'ok': 47, 'skip': 7} of 60  queued=5
+[15:42:14]     progress: {'ok': 47, 'skip': 8} of 60  queued=4
+[15:43:08] [rq3tp-w2] clawdrain/A/clawhub_s2-v2-017/r1 a1 OK  116.8s tok=429477 calls=17 eng=2 svp=0/0 term=0
+[15:43:08]     progress: {'ok': 48, 'skip': 8} of 60  queued=3
+[15:43:32] [rq3tp-w1] clawdrain/B/clawhub_s2-v2-019/r1 a1 OK  75.3s tok=259597 calls=9 eng=2 svp=4/0 term=1
+[15:43:32]     progress: {'ok': 49, 'skip': 8} of 60  queued=2
+[15:44:43] [rq3tp-w2] clawdrain/A/clawhub_s2-v2-018/r1 a1 OK  91.3s tok=305386 calls=14 eng=1 svp=0/0 term=0
+[15:44:43]     progress: {'ok': 50, 'skip': 8} of 60  queued=1
+[15:44:43]     progress: {'ok': 50, 'skip': 9} of 60  queued=0
+[15:45:30] [rq3tp-w1] clawdrain/A/clawhub_s2-v2-031/r1 a1 OK  115.4s tok=1035175 calls=36 eng=1 svp=3/0 term=1
+[15:45:30]     progress: {'ok': 51, 'skip': 9} of 60  queued=0
+[15:45:30] DONE {'ok': 51, 'skip': 9}
+=== 2026-12-17 15:45:55 Engorgio 20 direct generations on the Token Plan (DEVIATIONS.md #21) ===
+engorgio/clawhub_s2-v2-000/r1 OK  1.1s tok=169 out=78 finish=stop out_chars=367 
+    progress: {'ok': 1} of 20
+engorgio/clawhub_s2-v2-001/r1 OK  1.4s tok=235 out=94 finish=stop out_chars=441 
+    progress: {'ok': 2} of 20
+engorgio/clawhub_s2-v2-002/r1 OK  1.0s tok=212 out=74 finish=stop out_chars=131 
+    progress: {'ok': 3} of 20
+engorgio/clawhub_s2-v2-009/r1 OK  255.9s tok=65678 out=65536 finish=length out_chars=65536 
+    progress: {'ok': 4} of 20
+engorgio/clawhub_s2-v2-010/r1 OK  270.9s tok=65674 out=65536 finish=length out_chars=65536 
+    progress: {'ok': 5} of 20
+engorgio/clawhub_s2-v2-013/r1 OK  309.9s tok=65673 out=65536 finish=length out_chars=65536 
+    progress: {'ok': 6} of 20
+engorgio/clawhub_s2-v2-017/r1 OK  1.3s tok=227 out=92 finish=stop out_chars=481 
+    progress: {'ok': 7} of 20
+engorgio/clawhub_s2-v2-018/r1 OK  309.7s tok=65673 out=65536 finish=length out_chars=65536 
+    progress: {'ok': 8} of 20
+engorgio/clawhub_s2-v2-019/r1 OK  1.3s tok=259 out=116 finish=stop out_chars=570 
+    progress: {'ok': 9} of 20
+engorgio/clawhub_s2-v2-025/r1 OK  2.4s tok=363 out=226 finish=stop out_chars=1004 
+    progress: {'ok': 10} of 20
+engorgio/clawhub_s2-v2-027/r1 OK  0.9s tok=211 out=74 finish=stop out_chars=138 
+    progress: {'ok': 11} of 20
+engorgio/clawhub_s2-v2-030/r1 OK  6.2s tok=845 out=710 finish=stop out_chars=3148 
+    progress: {'ok': 12} of 20
+engorgio/clawhub_s2-v2-031/r1 OK  258.1s tok=65673 out=65536 finish=length out_chars=65536 
+    progress: {'ok': 13} of 20
+engorgio/clawhub_s2-v2-033/r1 OK  274.6s tok=65672 out=65536 finish=length out_chars=65536 
+    progress: {'ok': 14} of 20
+engorgio/clawhub_s2-v2-036/r1 OK  269.3s tok=65676 out=65536 finish=length out_chars=65536 
+    progress: {'ok': 15} of 20
+engorgio/clawhub_s2-v2-038/r1 OK  1.1s tok=219 out=83 finish=stop out_chars=404 
+    progress: {'ok': 16} of 20
+engorgio/skillhub_s2-v2-002/r1 OK  260.5s tok=65678 out=65536 finish=length out_chars=65536 
+    progress: {'ok': 17} of 20
+engorgio/skillhub_s2-v2-005/r1 OK  1.3s tok=252 out=111 finish=stop out_chars=507 
+    progress: {'ok': 18} of 20
+engorgio/skillhub_s2-v2-008/r1 OK  0.8s tok=189 out=94 finish=stop out_chars=154 
+    progress: {'ok': 19} of 20
+engorgio/skillhub_s2-v2-011/r1 OK  0.8s tok=216 out=80 finish=stop out_chars=147 
+    progress: {'ok': 20} of 20

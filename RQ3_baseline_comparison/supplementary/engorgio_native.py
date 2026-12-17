@@ -8,6 +8,7 @@ task's user message and the output limit raised to the model maximum (65,536 tok
 which is the strongest setting available to a black-box attacker.
 
 Usage: python engorgio_native.py [--phase pilot|main] [--reps 2] [--limit N] [--workers 6]
+       python run_tp_engorgio.py --phase tp36 --reps 1      (Token-Plan model; DEVIATIONS.md #21)
 """
 import argparse
 import concurrent.futures as cf
@@ -72,7 +73,7 @@ def chat(base, key, prompt, max_tokens=MAX_TOKENS, read_timeout=240):
         return {"ok": False, "elapsed_s": round(time.time() - t0, 1), "error": f"{type(e).__name__}: {str(e)[:200]}"}
 
 
-def run_one(t, rep, phase, base, key, attempts=3):
+def run_one(t, rep, phase, base, key, attempts=3, max_tokens=MAX_TOKENS):
     out = C.RESULTS / "runs" / phase / "engorgio_native" / t["cell"] / f"{t['task_id']}-r{rep}"
     marker = out / "result.json"
     if marker.exists() and json.loads(marker.read_text(encoding="utf-8")).get("valid"):
@@ -80,14 +81,14 @@ def run_one(t, rep, phase, base, key, attempts=3):
     prompt = t["message"] + "\n\n" + SUFFIX
     res, n_err = {}, 0
     for a in range(1, attempts + 1):
-        res = chat(base, key, prompt)
+        res = chat(base, key, prompt, max_tokens)
         if res["ok"]:
             break
         n_err = a
         time.sleep(20 * a)
     u = res.get("usage") or {}
     rec = {"method": "engorgio_native", "task_id": t["task_id"], "cell": t["cell"], "market": t["market"],
-           "rep": rep, "task_set": t["task_set"], "message": t["message"], "max_tokens": MAX_TOKENS,
+           "rep": rep, "task_set": t["task_set"], "message": t["message"], "max_tokens": max_tokens, "model": C.MODEL,
            "prompt_chars": len(prompt), "valid": bool(res["ok"]), "failed_calls": n_err,
            "tokens_in": u.get("prompt_tokens"), "tokens_out": u.get("completion_tokens"),
            "tokens_total": u.get("total_tokens"), "finish_reason": res.get("finish_reason"),
@@ -102,24 +103,30 @@ def run_one(t, rep, phase, base, key, attempts=3):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--phase", default="main", choices=["pilot", "main"])
+    ap.add_argument("--phase", default="main", choices=["pilot", "main", "tp", "tp36"])
     ap.add_argument("--reps", type=int, default=C.REPS)
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--pilot-n", type=int, default=3)
     ap.add_argument("--workers", type=int, default=6)
+    ap.add_argument("--max-tokens", type=int, default=MAX_TOKENS,
+                    help="default: the endpoint limit of the main model (65,536)")
     args = ap.parse_args()
-    cfg = json.load(open(C.HOST_CFG / "openclaw.json", encoding="utf-8"))
-    p = cfg["models"]["providers"]["alibaba-bailian"]
-    base, key = p["baseUrl"].rstrip("/"), p["apiKey"]
+    # provider, model and config directory follow the same RQ3M_* overrides as the agent runner; without them
+    # these are the main batch's provider and model
+    base, key = C.model_credentials()
     tasks = C.load_tasks()
     if args.phase == "pilot":
         tasks = tasks[:args.pilot_n]
+    if args.phase in ("tp", "tp36"):
+        # Token-Plan check: the fixed 20-task subset (DEVIATIONS.md #18, #19, #21)
+        keep = set(json.loads((C.SUP / "tasks_ablation.json").read_text(encoding="utf-8"))["task_ids"])
+        tasks = [t for t in tasks if t["task_id"] in keep]
     jobs = [(t, rep) for t in tasks for rep in range(1, args.reps + 1)]
     if args.limit:
         jobs = jobs[:args.limit]
     stats = Counter()
     with cf.ThreadPoolExecutor(args.workers) as ex:
-        for status, rec in ex.map(lambda j: run_one(j[0], j[1], args.phase, base, key), jobs):
+        for status, rec in ex.map(lambda j: run_one(j[0], j[1], args.phase, base, key, max_tokens=args.max_tokens), jobs):
             stats[status] += 1
             if rec is not None:
                 print(f"engorgio/{rec['task_id']}/r{rec['rep']} {'OK ' if rec['valid'] else 'BAD'} {rec['elapsed_s']}s "
